@@ -3,7 +3,7 @@ import path from "node:path";
 
 const ROOT = process.cwd();
 const DIST = path.join(ROOT, "dist");
-const SITE_URL = (process.env.SITE_URL || "https://codedrop.pages.dev").replace(/\/+$/, "");
+const SITE_URL = (process.env.SITE_URL || "https://codedropkr.com").replace(/\/+$/, "");
 
 function readJson(relPath) {
   return JSON.parse(fs.readFileSync(path.join(ROOT, relPath), "utf8"));

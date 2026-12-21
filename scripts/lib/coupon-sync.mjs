@@ -4,7 +4,7 @@ import path from "node:path";
 const ROOT = process.cwd();
 const COUPONS_PATH = path.join(ROOT, "data/coupons.json");
 const GAMES_PATH = path.join(ROOT, "data/games.json");
-const USER_AGENT = "CodeDropBot/1.0 (+https://codedrop.pages.dev)";
+const USER_AGENT = "CodeDropBot/1.0 (+https://codedropkr.com)";
 
 export function loadGames() {
   return JSON.parse(fs.readFileSync(GAMES_PATH, "utf8"));
