@@ -47,7 +47,7 @@
     "starts_at": "2026-12-20T16:00:00.000Z",
     "expires_at": "2026-12-21T16:00:00.000Z",
     "is_flash": true,
-    "status": "active",
+    "status": "expired",
     "claim_url": "https://store.epicgames.com/ko/p/graveyard-keeper-fa5116",
     "source_track": "regular_scan",
     "source_url": "https://store.epicgames.com/ko/free-games",
