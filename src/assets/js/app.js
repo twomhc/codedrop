@@ -1,8 +1,29 @@
 (() => {
+  const PIN_STORAGE_KEY = "codedrop_pinned_games";
+
+  function loadPinnedGames() {
+    try {
+      const raw = localStorage.getItem(PIN_STORAGE_KEY);
+      const parsed = JSON.parse(raw || "[]");
+      return new Set(Array.isArray(parsed) ? parsed : []);
+    } catch {
+      return new Set();
+    }
+  }
+
+  function savePinnedGames(pinSet) {
+    try {
+      localStorage.setItem(PIN_STORAGE_KEY, JSON.stringify([...pinSet]));
+    } catch {
+      // ignore storage quota errors
+    }
+  }
+
   const state = {
     categories: [],
     gamesMap: new Map(),
     coupons: [],
+    pinnedGames: loadPinnedGames(),
     selectedCategory: "all",
     selectedStatus: "all",
     searchQuery: "",
@@ -147,6 +168,10 @@
         return true;
       })
       .sort((a, b) => {
+        const pinA = state.pinnedGames.has(a.coupon.game_id) ? 0 : 1;
+        const pinB = state.pinnedGames.has(b.coupon.game_id) ? 0 : 1;
+        if (pinA !== pinB) return pinA - pinB;
+
         const rank = { expiring: 0, active: 1, expired: 2 };
         if (rank[a.computedStatus] !== rank[b.computedStatus]) {
           return rank[a.computedStatus] - rank[b.computedStatus];
@@ -195,10 +220,15 @@
               </div>
             `;
 
+        const isPinned = state.pinnedGames.has(coupon.game_id);
+
         return `
-          <article class="coupon-card is-${computedStatus}" data-expires-at="${escapeHtml(coupon.expires_at || "")}" data-is-flash="${coupon.is_flash ? "true" : "false"}" data-status="${escapeHtml(coupon.status)}">
+          <article class="coupon-card is-${computedStatus} ${isPinned ? "is-pinned" : ""}" data-expires-at="${escapeHtml(coupon.expires_at || "")}" data-is-flash="${coupon.is_flash ? "true" : "false"}" data-status="${escapeHtml(coupon.status)}">
             <div class="card-top">
-              <a class="game-link" href="/guide/${escapeHtml(game?.slug || coupon.game_id)}/">${escapeHtml(game?.short_name || coupon.game_id)}</a>
+              <div class="game-title-wrap">
+                <button type="button" class="pin-btn ${isPinned ? "is-pinned" : ""}" data-pin-game="${escapeHtml(coupon.game_id)}" aria-label="내 게임 상단 고정" title="${isPinned ? "상단 고정 해제" : "내 게임 상단 고정"}">${isPinned ? "★" : "☆"}</button>
+                <a class="game-link" href="/guide/${escapeHtml(game?.slug || coupon.game_id)}/">${escapeHtml(game?.short_name || coupon.game_id)}</a>
+              </div>
               <div class="badge-group">
                 ${statusBadge}
                 <span class="badge badge-category">${escapeHtml(catObj?.label || coupon.category)}</span>
@@ -295,6 +325,23 @@
     });
 
     document.addEventListener("click", (e) => {
+      const pinBtn = e.target.closest("[data-pin-game]");
+      if (pinBtn) {
+        const gameId = pinBtn.getAttribute("data-pin-game");
+        if (!gameId) return;
+        const gameName = state.gamesMap.get(gameId)?.short_name || gameId;
+        if (state.pinnedGames.has(gameId)) {
+          state.pinnedGames.delete(gameId);
+          showToast(`${gameName} 상단 고정 해제`);
+        } else {
+          state.pinnedGames.add(gameId);
+          showToast(`★ ${gameName} 상단 고정됨`);
+        }
+        savePinnedGames(state.pinnedGames);
+        renderCoupons();
+        return;
+      }
+
       const copyBtn = e.target.closest(".js-copy-btn");
       if (!copyBtn) return;
       const code = copyBtn.getAttribute("data-code");

@@ -7,6 +7,7 @@ import {
   saveCoupons,
   saveGames,
   syncEpicFreeGames,
+  syncSteamFreeGames,
   upsertCoupon,
 } from "./lib/coupon-sync.mjs";
 
@@ -46,6 +47,16 @@ async function main() {
     }
   } catch (err) {
     console.error(`[Epic Free Games] fetch failed: ${err.message}`);
+  }
+
+  try {
+    const steamItems = await syncSteamFreeGames(coupons, nowMs);
+    console.log(`[Steam Free Games] synced ${steamItems.length} active 100% off item(s):`);
+    for (const item of steamItems) {
+      console.log(`  - ${item.title} (${item.type}, ${item.origFmt}) -> ${item.claimUrl}`);
+    }
+  } catch (err) {
+    console.error(`[Steam Free Games] fetch failed: ${err.message}`);
   }
 
   const candidates = await fetchRssNewsCandidates(REGULAR_RSS_FEEDS, CODE_KEYWORDS, 72);

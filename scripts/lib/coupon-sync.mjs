@@ -406,3 +406,65 @@ export async function syncEpicFreeGames(coupons, nowMs = Date.now()) {
 
   return syncedTitles;
 }
+
+export async function syncSteamFreeGames(coupons, nowMs = Date.now()) {
+  const searchUrl =
+    "https://store.steampowered.com/search/results/?query&maxprice=free&specials=1&cc=KR&l=koreana&json=1";
+  const searchPayload = await fetchJson(searchUrl);
+  const items = (searchPayload?.items || []).slice(0, 10);
+
+  const activeSteamIds = new Set();
+  const syncedTitles = [];
+
+  for (const item of items) {
+    const appMatch = String(item.logo || "").match(/\/steam\/apps\/(\d+)\//i);
+    if (!appMatch) continue;
+    const appId = appMatch[1];
+
+    try {
+      const detailUrl = `https://store.steampowered.com/api/appdetails?appids=${appId}&cc=kr&l=koreana&filters=price_overview,basic`;
+      const detailPayload = await fetchJson(detailUrl);
+      const data = detailPayload?.[appId]?.data;
+      if (!data || data?.price_overview?.discount_percent !== 100) continue;
+
+      const isDlc = data.type === "dlc";
+      const origFmt = data.price_overview.initial_formatted || "유료";
+      const id = `steam-${appId}`;
+      const claimUrl = `https://store.steampowered.com/app/${appId}/`;
+
+      activeSteamIds.add(id);
+      syncedTitles.push({ title: data.name, type: data.type, origFmt, claimUrl });
+
+      upsertCoupon(coupons, {
+        id,
+        game_id: "steam-free-games",
+        category: "free-game",
+        code: null,
+        offer_type: "free_claim",
+        title: isDlc ? `스팀 100% 무료 DLC - ${data.name}` : `스팀 무료 배포 - ${data.name}`,
+        reward_summary: `100% 할인 영구 소장 (정가 ${origFmt} → ₩0)`,
+        note: isDlc
+          ? "스팀 본편 보유 시 '계정에 추가'로 무료 영구 소장"
+          : "스팀 로그인 후 '계정에 추가' 클릭 시 영구 소장",
+        starts_at: new Date(nowMs).toISOString(),
+        expires_at: null,
+        is_flash: false,
+        status: "active",
+        claim_url: claimUrl,
+        source_track: "regular_scan",
+        source_url: claimUrl,
+        verified_at: new Date(nowMs).toISOString(),
+      });
+    } catch (err) {
+      console.warn(`[Steam app ${appId}] skipped: ${err.message}`);
+    }
+  }
+
+  for (const c of coupons) {
+    if (c.game_id === "steam-free-games" && c.status === "active" && !activeSteamIds.has(c.id)) {
+      c.status = "expired";
+    }
+  }
+
+  return syncedTitles;
+}

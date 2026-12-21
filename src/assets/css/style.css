@@ -300,6 +300,11 @@ a:hover {
   gap: 10px;
 }
 
+.coupon-card.is-pinned {
+  border-color: #93c5fd;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.1);
+}
+
 .coupon-card.is-expiring {
   border-color: var(--flash-border);
   background: linear-gradient(180deg, #fffafa 0%, #ffffff 40%);
@@ -316,6 +321,41 @@ a:hover {
   justify-content: space-between;
   gap: 8px;
   flex-wrap: wrap;
+}
+
+.game-title-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.pin-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-muted);
+  color: #94a3b8;
+  font-size: 0.95rem;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+}
+
+.pin-btn:hover {
+  border-color: #fbbf24;
+  color: #f59e0b;
+}
+
+.pin-btn.is-pinned {
+  background: #fffbeb;
+  border-color: #fcd34d;
+  color: #d97706;
 }
 
 .game-link {
