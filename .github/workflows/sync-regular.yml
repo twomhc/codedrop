@@ -1,0 +1,33 @@
+name: Track 1 - Regular Coupon & Free Game Sync
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-regular:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run regular coupon & Epic free games fetch
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: npm run fetch:regular
+
+      - name: Validate coupon & game data
+        run: npm run validate
+
+      - name: Commit updated data if changed
+        run: |
+          git config user.name "codedrop-bot"
+          git config user.email "bot@codedrop.local"
+          git add data/coupons.json data/games.json
+          git diff --cached --quiet || (git commit -m "chore: regular coupon sync" && git push)

@@ -1,0 +1,60 @@
+<section class="hero-compact">
+  <div class="container">
+    <h1>실시간 리딤코드 &amp; 무료 배포 허브</h1>
+    <p class="hero-sub">공식 방송 긴급 쿠폰부터 주간 무료 게임까지, 복사 한 번으로 바로 입력하세요.</p>
+  </div>
+</section>
+
+<section class="filter-bar-sticky" aria-label="검색 및 필터">
+  <div class="container">
+    <div class="search-wrap">
+      <input
+        type="search"
+        id="searchInput"
+        class="search-input"
+        placeholder="게임명, 쿠폰 코드, 보상 검색 (예: 원신, 원석, 에픽)"
+        autocomplete="off"
+        aria-label="쿠폰 검색"
+      >
+      <button type="button" id="clearSearch" class="search-clear" aria-label="검색어 지우기" hidden>&times;</button>
+    </div>
+
+    <div class="filter-rows">
+      <div id="categoryFilters" class="chip-scroll" role="tablist" aria-label="카테고리 필터">
+        <!-- JS/빌드에서 동적 생성 -->
+      </div>
+      <div id="statusFilters" class="chip-scroll status-chips" role="tablist" aria-label="상태 필터">
+        <button type="button" class="chip active" data-status="all">전체</button>
+        <button type="button" class="chip" data-status="active">진행 중</button>
+        <button type="button" class="chip chip-flash" data-status="expiring">긴급 마감 임박</button>
+        <button type="button" class="chip" data-status="expired">만료됨</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container content-section">
+  <div class="section-head">
+    <h2 id="listHeading">전체 쿠폰 및 배포 (<span id="resultCount">0</span>)</h2>
+    <span class="sync-badge" id="lastSyncText">실시간 카운트다운 적용 중</span>
+  </div>
+
+  <div id="couponGrid" class="coupon-grid">
+    {{INITIAL_COUPON_CARDS}}
+  </div>
+
+  <div id="emptyState" class="empty-state" hidden>
+    <p>조건에 맞는 쿠폰이나 무료 배포가 없습니다.</p>
+    <button type="button" id="resetFiltersBtn" class="btn btn-secondary">필터 초기화</button>
+  </div>
+</section>
+
+<section id="guides" class="container content-section guides-section">
+  <div class="section-head">
+    <h2>게임·스토어별 입력 가이드 &amp; 보상표</h2>
+  </div>
+  <p class="section-desc">각 항목을 누르면 보상 표, 단계별 입력 방법, 자주 묻는 질문(FAQ)과 전체 쿠폰 이력을 확인할 수 있습니다.</p>
+  <div class="guide-grid">
+    {{GUIDE_DIRECTORY_CARDS}}
+  </div>
+</section>

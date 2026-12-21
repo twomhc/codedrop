@@ -1,0 +1,37 @@
+[
+  {
+    "id": "mobile-game",
+    "label": "모바일 게임",
+    "group": "game",
+    "enabled": true,
+    "order": 1
+  },
+  {
+    "id": "pc-game",
+    "label": "PC 게임",
+    "group": "game",
+    "enabled": true,
+    "order": 2
+  },
+  {
+    "id": "free-game",
+    "label": "스팀·에픽 무료배포",
+    "group": "game",
+    "enabled": true,
+    "order": 3
+  },
+  {
+    "id": "ai-tool",
+    "label": "AI·생산성",
+    "group": "lifestyle",
+    "enabled": false,
+    "order": 4
+  },
+  {
+    "id": "subscription",
+    "label": "구독·생활 할인",
+    "group": "lifestyle",
+    "enabled": false,
+    "order": 5
+  }
+]

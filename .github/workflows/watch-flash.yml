@@ -1,0 +1,33 @@
+name: Track 2 - Official Livestream Flash Watcher
+
+on:
+  schedule:
+    - cron: "*/20 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  watch-flash:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run flash livestream watcher
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: npm run fetch:flash
+
+      - name: Validate coupon & game data
+        run: npm run validate
+
+      - name: Commit flash coupons if detected
+        run: |
+          git config user.name "codedrop-flash-bot"
+          git config user.email "flash-bot@codedrop.local"
+          git add data/coupons.json
+          git diff --cached --quiet || (git commit -m "feat: add flash livestream coupon" && git push)

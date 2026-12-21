@@ -1,0 +1,74 @@
+<article class="container detail-page" data-game-id="{{GAME_ID}}">
+  <nav class="breadcrumb" aria-label="현재 위치">
+    <a href="/">홈</a>
+    <span>/</span>
+    <span>{{CATEGORY_LABEL}}</span>
+    <span>/</span>
+    <strong>{{SHORT_NAME}}</strong>
+  </nav>
+
+  <header class="detail-header card">
+    <div class="detail-meta-top">
+      <span class="badge badge-category">{{CATEGORY_LABEL}}</span>
+      <span class="badge badge-platform">{{PLATFORMS}}</span>
+    </div>
+    <h1>{{NAME}} 리딤코드 &amp; 입력 가이드</h1>
+    <p class="detail-summary">{{SUMMARY}}</p>
+    <p class="detail-desc">{{DESCRIPTION}}</p>
+    <div class="detail-actions">
+      <a href="{{OFFICIAL_URL}}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">공식 홈페이지</a>
+      {{REDEEM_HEADER_BTN}}
+      <span class="updated-at">최종 확인: {{UPDATED_AT_LABEL}}</span>
+    </div>
+  </header>
+
+  <section class="detail-section" aria-labelledby="active-coupons-title">
+    <div class="section-head">
+      <h2 id="active-coupons-title">{{ACTIVE_COUPONS_TITLE}}</h2>
+      <div class="mini-status-tabs" id="detailStatusTabs">
+        <button type="button" class="chip active" data-filter="available">진행 중</button>
+        <button type="button" class="chip" data-filter="all">만료 포함 전체</button>
+      </div>
+    </div>
+    {{SEO_INTRO_HTML}}
+    <div id="detailCouponList" class="coupon-grid">
+      {{DETAIL_COUPON_CARDS}}
+    </div>
+  </section>
+
+  <section id="redeem-guide" class="detail-section card" aria-labelledby="redeem-guide-title">
+    <h2 id="redeem-guide-title">{{REDEEM_SECTION_TITLE}}</h2>
+    <ol class="step-list">
+      {{REDEEM_STEPS_HTML}}
+    </ol>
+  </section>
+
+  <section id="rewards" class="detail-section card" aria-labelledby="rewards-title">
+    <h2 id="rewards-title">주요 보상 안내</h2>
+    <div class="table-wrap">
+      <table class="reward-table">
+        <thead>
+          <tr>
+            <th>보상 아이템</th>
+            <th>일반 수량</th>
+            <th>주요 용도</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{REWARD_TABLE_ROWS}}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="faq" class="detail-section card" aria-labelledby="faq-title">
+    <h2 id="faq-title">{{FAQ_SECTION_TITLE}}</h2>
+    <div class="faq-list">
+      {{FAQ_ITEMS_HTML}}
+    </div>
+  </section>
+
+  <section class="detail-section back-bar">
+    <a href="/" class="btn btn-secondary">&larr; 전체 쿠폰 허브로 돌아가기</a>
+  </section>
+</article>

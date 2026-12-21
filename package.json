@@ -1,0 +1,14 @@
+{
+  "name": "codedrop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CodeDrop (코드드랍) - 게임 리딤코드·쿠폰 및 무료 게임 배포 허브",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate-data.mjs",
+    "fetch:regular": "node scripts/fetch-regular.mjs",
+    "fetch:flash": "node scripts/fetch-flash.mjs",
+    "dev": "node scripts/build.mjs && npx --yes serve dist -l 4173"
+  }
+}
