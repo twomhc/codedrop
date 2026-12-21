@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: codedrop-data-sync
+  cancel-in-progress: false
+
 jobs:
   watch-flash:
     runs-on: ubuntu-latest
@@ -30,4 +34,4 @@ jobs:
           git config user.name "codedrop-flash-bot"
           git config user.email "flash-bot@codedrop.local"
           git add data/coupons.json
-          git diff --cached --quiet || (git commit -m "feat: add flash livestream coupon" && git push)
+          git diff --cached --quiet || (git commit -m "feat: add flash livestream coupon" && git pull --rebase origin main && git push)

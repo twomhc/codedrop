@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: codedrop-data-sync
+  cancel-in-progress: false
+
 jobs:
   sync-regular:
     runs-on: ubuntu-latest
@@ -30,4 +34,4 @@ jobs:
           git config user.name "codedrop-bot"
           git config user.email "bot@codedrop.local"
           git add data/coupons.json data/games.json
-          git diff --cached --quiet || (git commit -m "chore: regular coupon sync" && git push)
+          git diff --cached --quiet || (git commit -m "chore: regular coupon sync" && git pull --rebase origin main && git push)
