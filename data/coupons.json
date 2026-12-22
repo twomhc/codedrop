@@ -1,5 +1,23 @@
 [
   {
+    "id": "epic-dungeon-clawler-e9f16f-2026-12-23",
+    "game_id": "epic-games-store",
+    "category": "free-game",
+    "code": null,
+    "offer_type": "free_claim",
+    "title": "에픽 무료 배포 - Dungeon Clawler",
+    "reward_summary": "PC 본편 무료 영구 소장 (기간 한정 ₩0)",
+    "note": "홀리데이 24시간 한정 무료 배포 · 마감 전 수령 필수",
+    "starts_at": "2026-12-22T16:00:00.000Z",
+    "expires_at": "2026-12-23T16:00:00.000Z",
+    "is_flash": true,
+    "status": "active",
+    "claim_url": "https://store.epicgames.com/ko/p/dungeon-clawler-e9f16f",
+    "source_track": "regular_scan",
+    "source_url": "https://store.epicgames.com/ko/free-games",
+    "verified_at": "2026-12-22T16:29:00.849Z"
+  },
+  {
     "id": "epic-games-store-1797942946290",
     "game_id": "epic-games-store",
     "category": "free-game",
