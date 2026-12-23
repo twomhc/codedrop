@@ -1,5 +1,22 @@
 [
   {
+    "id": "epic-games-store-1798050748234",
+    "game_id": "epic-games-store",
+    "category": "free-game",
+    "code": null,
+    "offer_type": "free_claim",
+    "title": "에픽게임즈 던전 클로울러 무료 배포",
+    "reward_summary": "던전 클로울러 게임 본편",
+    "note": "24시간 한정 무료 배포",
+    "starts_at": "2026-12-23T18:32:28.234Z",
+    "expires_at": null,
+    "is_flash": true,
+    "status": "active",
+    "source_track": "regular_scan",
+    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93Q1F3dTRUTHdTc1NBN2p1MGkyLTdDMmxBVElEempNbUc5QmdhYjNrSVk2Z1dmb1BqVFExTmFrNnE2Q3B3dlp5MGtiei1Qd1B6dGhHRjlzaTfSAVtBVV95cUxPanQ2Z2hQSTVoTW1uY3ZiZ3pKU1MxeFNBVzd3MmpIR2xtS1NzNTFNVEpTVDVVeDNwanZPLVZUVG9OczQ2b01vcFlndU9NbmR2b1p2aWJtZWRyX1Fj?oc=5",
+    "verified_at": "2026-12-23T18:32:28.234Z"
+  },
+  {
     "id": "epic-fortune-seller-218103-2026-12-24",
     "game_id": "epic-games-store",
     "category": "free-game",
@@ -15,7 +32,7 @@
     "claim_url": "https://store.epicgames.com/ko/p/fortune-seller-218103",
     "source_track": "regular_scan",
     "source_url": "https://store.epicgames.com/ko/free-games",
-    "verified_at": "2026-12-23T17:42:31.275Z"
+    "verified_at": "2026-12-23T18:32:19.512Z"
   },
   {
     "id": "epic-games-store-1798008047807",
@@ -112,14 +129,14 @@
     "title": "스팀 100% 무료 DLC - Avatar Legends: The Fighting Game - Tagah Character Pack",
     "reward_summary": "100% 할인 영구 소장 (정가 ₩ 8,000 → ₩0)",
     "note": "스팀 본편 보유 시 '계정에 추가'로 무료 영구 소장",
-    "starts_at": "2026-12-23T12:35:26.249Z",
+    "starts_at": "2026-12-23T18:32:19.512Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "claim_url": "https://store.steampowered.com/app/5557680/",
     "source_track": "regular_scan",
     "source_url": "https://store.steampowered.com/app/5557680/",
-    "verified_at": "2026-12-23T12:35:26.249Z"
+    "verified_at": "2026-12-23T18:32:19.512Z"
   },
   {
     "id": "steam-222621",
@@ -130,14 +147,14 @@
     "title": "스팀 100% 무료 DLC - The Holiday Express",
     "reward_summary": "100% 할인 영구 소장 (정가 ₩ 7,500 → ₩0)",
     "note": "스팀 본편 보유 시 '계정에 추가'로 무료 영구 소장",
-    "starts_at": "2026-12-23T12:35:26.249Z",
+    "starts_at": "2026-12-23T18:32:19.512Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "claim_url": "https://store.steampowered.com/app/222621/",
     "source_track": "regular_scan",
     "source_url": "https://store.steampowered.com/app/222621/",
-    "verified_at": "2026-12-23T12:35:26.249Z"
+    "verified_at": "2026-12-23T18:32:19.512Z"
   },
   {
     "id": "steam-4680240",
@@ -148,14 +165,14 @@
     "title": "스팀 100% 무료 DLC - Train Sim World® 7: Metrolink Holiday Train Pack",
     "reward_summary": "100% 할인 영구 소장 (정가 ₩ 6,550 → ₩0)",
     "note": "스팀 본편 보유 시 '계정에 추가'로 무료 영구 소장",
-    "starts_at": "2026-12-23T12:35:26.249Z",
+    "starts_at": "2026-12-23T18:32:19.512Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "claim_url": "https://store.steampowered.com/app/4680240/",
     "source_track": "regular_scan",
     "source_url": "https://store.steampowered.com/app/4680240/",
-    "verified_at": "2026-12-23T12:35:26.249Z"
+    "verified_at": "2026-12-23T18:32:19.512Z"
   },
   {
     "id": "epic-graveyard-keeper-fa5116-2026-12-21",
