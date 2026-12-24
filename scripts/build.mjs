@@ -53,6 +53,17 @@ function getStatus(coupon, nowMs = Date.now()) {
   return coupon.is_flash ? "expiring" : "active";
 }
 
+function formatDisplayTitle(coupon) {
+  const rawTitle = String(coupon?.title || "").trim();
+  const ko = String(coupon?.title_ko || "").trim();
+  if (!ko || rawTitle.includes(ko)) return rawTitle;
+  const prefixMatch = rawTitle.match(/^(에픽\s*무료\s*배포|스팀\s*100%\s*무료\s*DLC|스팀\s*무료\s*배포)\s*-\s*(.+)$/i);
+  if (prefixMatch) {
+    return `${prefixMatch[1]} - ${ko} (${prefixMatch[2].trim()})`;
+  }
+  return `${ko} (${rawTitle})`;
+}
+
 function buildAction(coupon, game) {
   if (coupon.offer_type === "free_claim") {
     return {
@@ -120,7 +131,7 @@ function renderCouponCard(coupon, game, catLabel) {
           <span class="badge badge-category">${escapeHtml(catLabel)}</span>
         </div>
       </div>
-      <h3 class="coupon-title">${escapeHtml(coupon.title)}</h3>
+      <h3 class="coupon-title">${escapeHtml(formatDisplayTitle(coupon))}</h3>
       <p class="coupon-reward">${escapeHtml(coupon.reward_summary)}</p>
       ${coupon.note ? `<p class="coupon-note">${escapeHtml(coupon.note)}</p>` : ""}
       <div class="countdown-row">
@@ -133,19 +144,25 @@ function renderCouponCard(coupon, game, catLabel) {
   `;
 }
 
-function buildSeoCopy(game) {
+function buildSeoCopy(game, gameCoupons = []) {
   const kws = Array.isArray(game.seo_keywords) ? game.seo_keywords.filter(Boolean) : [];
+  const koTitles = gameCoupons
+    .map((c) => c.title_ko)
+    .filter(Boolean)
+    .filter((v, i, a) => a.indexOf(v) === i)
+    .slice(0, 3);
   const kw0 = kws[0] || `${game.short_name} 쿠폰`;
   const kw1 = kws[1] || `${game.short_name} 리딤코드`;
   const kw2 = kws[2] || kw1;
   const kw3 = kws[3] || kw0;
 
+  const koSuffix = koTitles.length ? ` (${koTitles.join(", ")})` : "";
   const title =
     kw0 !== kw1
-      ? `${kw1} · ${kw0} 모음 및 입력 방법 | CodeDrop`
-      : `${game.short_name} 리딤코드 · 쿠폰 및 입력 가이드 | CodeDrop`;
+      ? `${kw1} · ${kw0}${koSuffix} 모음 및 입력 방법 | CodeDrop`
+      : `${game.short_name} 리딤코드 · 쿠폰${koSuffix} 및 입력 가이드 | CodeDrop`;
 
-  const description = `${game.summary} ${kw0}, ${kw2} 확인부터 보상 수령 방법까지 한눈에 정리했습니다.`;
+  const description = `${game.summary} ${koTitles.length ? `${koTitles.join(", ")} 등 ` : ""}${kw0}, ${kw2} 확인부터 보상 수령 방법까지 한눈에 정리했습니다.`;
   const activeCouponsTitle = `사용 가능한 ${kw1} · ${kw0}`;
   const seoIntroHtml = `<p class="section-desc">최신 <strong>${escapeHtml(kw2)}</strong>과 <strong>${escapeHtml(kw3)}</strong> 등 현재 적용 가능한 혜택을 실시간 남은 시간과 함께 확인하세요.</p>`;
   const redeemSectionTitle = `${game.short_name} 입력 방법 (${kw0} 등록 가이드)`;
@@ -290,7 +307,34 @@ function main() {
           })}</script>`
         : "";
 
-    const seo = buildSeoCopy(game);
+    const seo = buildSeoCopy(game, gameCoupons);
+    const expiredCoupons = gameCoupons.filter((c) => getStatus(c) === "expired");
+    const expiredArchiveHtml = expiredCoupons.length
+      ? `<div class="table-wrap">
+          <table class="reward-table">
+            <thead>
+              <tr>
+                <th>코드 / 배포명</th>
+                <th>보상 요약</th>
+                <th>만료일</th>
+                <th>비고</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${expiredCoupons.map((c) => {
+                const expDate = c.expires_at ? String(c.expires_at).slice(0, 10) : "-";
+                const codeOrTitle = c.code ? `${c.code} (${formatDisplayTitle(c)})` : formatDisplayTitle(c);
+                return `<tr>
+                  <td class="archive-code">${escapeHtml(codeOrTitle)}</td>
+                  <td>${escapeHtml(c.reward_summary)}</td>
+                  <td>${escapeHtml(expDate)}</td>
+                  <td>${escapeHtml(c.note || "-")}</td>
+                </tr>`;
+              }).join("\n")}
+            </tbody>
+          </table>
+        </div>`
+      : `<p class="muted">아직 만료된 코드나 지난 무료 배포 기록이 없습니다.</p>`;
 
     let detailContent = detailTpl
       .replaceAll("{{GAME_ID}}", escapeHtml(game.id))
@@ -310,7 +354,8 @@ function main() {
       .replaceAll("{{DETAIL_COUPON_CARDS}}", detailCards)
       .replaceAll("{{REDEEM_STEPS_HTML}}", stepsHtml)
       .replaceAll("{{REWARD_TABLE_ROWS}}", rewardRows)
-      .replaceAll("{{FAQ_ITEMS_HTML}}", faqHtml);
+      .replaceAll("{{FAQ_ITEMS_HTML}}", faqHtml)
+      .replaceAll("{{EXPIRED_ARCHIVE_HTML}}", expiredArchiveHtml);
 
     const pageUrl = `${SITE_URL}/guide/${game.slug}/`;
     sitemapUrls.push(pageUrl);

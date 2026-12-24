@@ -76,6 +76,35 @@
     showToast(`코드 복사 완료: ${code}`);
   });
 
+  document.getElementById("shareCopyGuideBtn")?.addEventListener("click", async () => {
+    if (!list) return;
+    const activeCards = [...list.querySelectorAll(".coupon-card:not(.is-expired)")];
+    if (!activeCards.length) {
+      showToast("복사할 진행 중 항목이 없습니다.");
+      return;
+    }
+    const pageTitle = document.querySelector(".detail-header h1")?.textContent?.trim() || "CodeDrop";
+    const lines = activeCards.map((card) => {
+      const title = card.querySelector(".coupon-title")?.textContent?.trim() || "";
+      const code = card.querySelector(".code-box span")?.textContent?.trim();
+      const link = card.querySelector(".card-actions a.btn-primary")?.getAttribute("href") || "";
+      return `• ${title} → ${code || link}`;
+    });
+    const shareUrl = `https://codedropkr.com${location.pathname}`;
+    const text = `[${pageTitle}]\n${lines.join("\n")}\n\n👉 가이드 보기: ${shareUrl}`;
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+    }
+    showToast(`진행 중 ${activeCards.length}건 공유 목록 복사 완료!`);
+  });
+
   filterCards("available");
   tickCountdowns();
   setInterval(tickCountdowns, 1000);

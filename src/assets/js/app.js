@@ -38,8 +38,21 @@
     resultCount: document.getElementById("resultCount"),
     emptyState: document.getElementById("emptyState"),
     resetFiltersBtn: document.getElementById("resetFiltersBtn"),
+    expiringWidget: document.getElementById("expiringWidget"),
+    shareCopyHubBtn: document.getElementById("shareCopyHubBtn"),
     toast: document.getElementById("toast"),
   };
+
+  function formatDisplayTitle(coupon) {
+    const rawTitle = String(coupon?.title || "").trim();
+    const ko = String(coupon?.title_ko || "").trim();
+    if (!ko || rawTitle.includes(ko)) return rawTitle;
+    const prefixMatch = rawTitle.match(/^(에픽\s*무료\s*배포|스팀\s*100%\s*무료\s*DLC|스팀\s*무료\s*배포)\s*-\s*(.+)$/i);
+    if (prefixMatch) {
+      return `${prefixMatch[1]} - ${ko} (${prefixMatch[2].trim()})`;
+    }
+    return `${ko} (${rawTitle})`;
+  }
 
   function showToast(msg) {
     if (!els.toast) return;
@@ -156,6 +169,7 @@
             game?.short_name,
             ...(game?.seo_keywords || []),
             coupon.title,
+            coupon.title_ko,
             coupon.code,
             coupon.reward_summary,
             coupon.note,
@@ -234,7 +248,7 @@
                 <span class="badge badge-category">${escapeHtml(catObj?.label || coupon.category)}</span>
               </div>
             </div>
-            <h3 class="coupon-title">${escapeHtml(coupon.title)}</h3>
+            <h3 class="coupon-title">${escapeHtml(formatDisplayTitle(coupon))}</h3>
             <p class="coupon-reward">${escapeHtml(coupon.reward_summary)}</p>
             ${coupon.note ? `<p class="coupon-note">${escapeHtml(coupon.note)}</p>` : ""}
             <div class="countdown-row">
@@ -247,6 +261,53 @@
         `;
       })
       .join("");
+  }
+
+  function renderExpiringWidget() {
+    if (!els.expiringWidget) return;
+    const nowMs = Date.now();
+    const soon = state.coupons
+      .filter((c) => {
+        const st = getCouponStatus(c, nowMs);
+        if (st === "expired" || !c.expires_at) return false;
+        const diff = Date.parse(c.expires_at) - nowMs;
+        return !Number.isNaN(diff) && diff > 0 && diff <= 7 * 24 * 3600 * 1000;
+      })
+      .sort((a, b) => Date.parse(a.expires_at) - Date.parse(b.expires_at))
+      .slice(0, 4);
+
+    if (!soon.length) {
+      els.expiringWidget.hidden = true;
+      els.expiringWidget.innerHTML = "";
+      return;
+    }
+
+    els.expiringWidget.hidden = false;
+    els.expiringWidget.innerHTML = `
+      <div class="expiring-box">
+        <div class="expiring-head">
+          <span>⏰ 오늘 · 곧 마감 혜택 (${soon.length})</span>
+        </div>
+        <div class="expiring-list">
+          ${soon.map((c) => {
+            const game = state.gamesMap.get(c.game_id);
+            const diffDays = Math.floor((Date.parse(c.expires_at) - nowMs) / 86400000);
+            const dday = diffDays <= 0 ? "오늘 마감" : `D-${diffDays}`;
+            const copyVal = c.code || c.claim_url || `${location.origin}/guide/${game?.slug || c.game_id}/`;
+            const btnLabel = c.code ? "코드 복사" : "링크 복사";
+            return `
+              <div class="expiring-item">
+                <div class="expiring-info">
+                  <span class="expiring-dday">${escapeHtml(dday)}</span>
+                  <span class="expiring-name">${escapeHtml(game?.short_name || c.game_id)} · ${escapeHtml(formatDisplayTitle(c))}</span>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm js-copy-btn" data-code="${escapeHtml(copyVal)}">${btnLabel}</button>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      </div>
+    `;
   }
 
   function tickCountdowns() {
@@ -299,6 +360,7 @@
       if (!btn) return;
       state.selectedCategory = btn.getAttribute("data-category") || "all";
       renderCategoryChips();
+      renderExpiringWidget();
       renderCoupons();
     });
 
@@ -321,7 +383,25 @@
         c.classList.toggle("active", c.getAttribute("data-status") === "all");
       });
       renderCategoryChips();
+      renderExpiringWidget();
       renderCoupons();
+    });
+
+    els.shareCopyHubBtn?.addEventListener("click", () => {
+      const nowMs = Date.now();
+      const activeList = state.coupons.filter((c) => getCouponStatus(c, nowMs) !== "expired");
+      if (!activeList.length) {
+        showToast("복사할 진행 중 항목이 없습니다.");
+        return;
+      }
+      const lines = activeList.map((c) => {
+        const gName = state.gamesMap.get(c.game_id)?.short_name || c.game_id;
+        const val = c.code ? c.code : (c.claim_url || `https://codedropkr.com/guide/${c.game_id}/`);
+        return `• [${gName}] ${formatDisplayTitle(c)} → ${val}`;
+      });
+      const text = `[CodeDrop 진행 중 쿠폰·무료배포]\n${lines.join("\n")}\n\n👉 전체 확인: https://codedropkr.com/`;
+      copyText(text, els.shareCopyHubBtn);
+      showToast(`진행 중 ${activeList.length}건 공유 목록 복사 완료!`);
     });
 
     document.addEventListener("click", (e) => {
@@ -379,6 +459,7 @@
       }
 
       renderCategoryChips();
+      renderExpiringWidget();
       renderCoupons();
       setInterval(tickCountdowns, 1000);
     } catch (err) {

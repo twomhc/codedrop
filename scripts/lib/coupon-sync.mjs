@@ -4,7 +4,107 @@ import path from "node:path";
 const ROOT = process.cwd();
 const COUPONS_PATH = path.join(ROOT, "data/coupons.json");
 const GAMES_PATH = path.join(ROOT, "data/games.json");
+const TITLE_KO_CACHE_PATH = path.join(ROOT, "data/title-ko-cache.json");
 const USER_AGENT = "CodeDropBot/1.0 (+https://codedropkr.com)";
+
+const GAME_NAME_ALIASES = {
+  "그레이브야드키퍼": "graveyardkeeper",
+  "graveyardkeeper": "graveyardkeeper",
+  "던전클로울러": "dungeonclawler",
+  "던전크롤러": "dungeonclawler",
+  "dungeonclawler": "dungeonclawler",
+  "포춘셀러": "fortuneseller",
+  "fortuneseller": "fortuneseller",
+};
+
+export function loadTitleKoCache() {
+  try {
+    if (fs.existsSync(TITLE_KO_CACHE_PATH)) {
+      return JSON.parse(fs.readFileSync(TITLE_KO_CACHE_PATH, "utf8"));
+    }
+  } catch {}
+  return {};
+}
+
+export function saveTitleKoCache(cache) {
+  fs.writeFileSync(TITLE_KO_CACHE_PATH, JSON.stringify(cache, null, 2) + "\n", "utf8");
+}
+
+function stripTitleDecorations(str) {
+  return String(str || "")
+    .replace(/^(에픽\s*무료\s*배포|에픽게임즈\s*스토어|에픽게임즈|스팀\s*100%\s*무료\s*DLC|스팀\s*무료\s*배포|스팀)\s*[-–:|]?\s*/gi, "")
+    .replace(/\s*(에픽게임즈\s*스토어|에픽게임즈|스팀)\s*무료\s*배포.*$/gi, "")
+    .replace(/\s*(무료\s*배포|무료\s*증정|100%\s*할인|free\s*giveaway|giveaway|free)\s*$/gi, "")
+    .replace(/\([^)]*\)/g, " ")
+    .trim();
+}
+
+export function normalizeFreeGameKey(title, titleKoCache = null) {
+  const cleaned = stripTitleDecorations(title);
+  const compact = cleaned.toLowerCase().replace(/[^a-z0-9가-힣]/g, "");
+  if (!compact) return "";
+  if (GAME_NAME_ALIASES[compact]) return GAME_NAME_ALIASES[compact];
+  const cache = titleKoCache || loadTitleKoCache();
+  for (const [en, ko] of Object.entries(cache)) {
+    const enKey = en.toLowerCase().replace(/[^a-z0-9가-힣]/g, "");
+    const koKey = String(ko || "").toLowerCase().replace(/[^a-z0-9가-힣]/g, "");
+    if (compact === enKey || (koKey && compact === koKey)) {
+      return GAME_NAME_ALIASES[enKey] || enKey;
+    }
+  }
+  return compact;
+}
+
+function getPromoRefMs(coupon) {
+  const exp = coupon?.expires_at ? Date.parse(coupon.expires_at) : NaN;
+  if (!Number.isNaN(exp)) return exp;
+  const ver = coupon?.verified_at ? Date.parse(coupon.verified_at) : NaN;
+  if (!Number.isNaN(ver)) return ver;
+  const st = coupon?.starts_at ? Date.parse(coupon.starts_at) : NaN;
+  return Number.isNaN(st) ? null : st;
+}
+
+function isOfficialFreeEntry(c) {
+  const id = String(c?.id || "");
+  return (id.startsWith("epic-") && !id.startsWith("epic-games-store-")) || id.startsWith("steam-");
+}
+
+export function isSameFreeClaim(a, b, titleKoCache = null) {
+  if (!a || !b) return false;
+  if (a.game_id !== b.game_id) return false;
+  if (a.offer_type !== "free_claim" || b.offer_type !== "free_claim") return false;
+  const keyA = normalizeFreeGameKey(a.title_ko || a.title, titleKoCache) || normalizeFreeGameKey(a.title, titleKoCache);
+  const keyB = normalizeFreeGameKey(b.title_ko || b.title, titleKoCache) || normalizeFreeGameKey(b.title, titleKoCache);
+  if (!keyA || !keyB || keyA !== keyB) return false;
+
+  const msA = getPromoRefMs(a);
+  const msB = getPromoRefMs(b);
+  if (msA === null || msB === null) return true;
+  return Math.abs(msA - msB) <= 7 * 24 * 3600 * 1000;
+}
+
+export function dedupeCoupons(coupons) {
+  const cache = loadTitleKoCache();
+  const result = [];
+  for (const item of coupons) {
+    const idx = result.findIndex(
+      (c) =>
+        c.id === item.id ||
+        (item.code && c.game_id === item.game_id && c.code === item.code) ||
+        isSameFreeClaim(c, item, cache)
+    );
+    if (idx < 0) {
+      result.push(item);
+    } else {
+      const existing = result[idx];
+      const preferIncoming = isOfficialFreeEntry(item) && !isOfficialFreeEntry(existing);
+      const base = preferIncoming ? { ...existing, ...item } : { ...item, ...existing };
+      if (!base.title_ko) base.title_ko = item.title_ko || existing.title_ko;
+      result[idx] = base;
+    }
+  }
+  return result;
+}
 
 export function loadGames() {
   return JSON.parse(fs.readFileSync(GAMES_PATH, "utf8"));
@@ -37,13 +137,30 @@ export function expireOldCoupons(coupons, nowMs = Date.now()) {
 }
 
 export function upsertCoupon(coupons, incoming) {
+  const cache = loadTitleKoCache();
   const idx = coupons.findIndex(
     (c) =>
       c.id === incoming.id ||
-      (incoming.code && c.game_id === incoming.game_id && c.code === incoming.code)
+      (incoming.code && c.game_id === incoming.game_id && c.code === incoming.code) ||
+      isSameFreeClaim(c, incoming, cache)
   );
   if (idx >= 0) {
-    coupons[idx] = { ...coupons[idx], ...incoming, id: coupons[idx].id };
+    const existing = coupons[idx];
+    const preferIncoming = isOfficialFreeEntry(incoming) || !isOfficialFreeEntry(existing);
+    if (preferIncoming) {
+      coupons[idx] = {
+        ...existing,
+        ...incoming,
+        id: isOfficialFreeEntry(incoming) ? incoming.id : existing.id,
+        title_ko: incoming.title_ko || existing.title_ko,
+      };
+    } else {
+      coupons[idx] = {
+        ...incoming,
+        ...existing,
+        title_ko: existing.title_ko || incoming.title_ko,
+      };
+    }
     return "updated";
   }
   coupons.unshift(incoming);
@@ -162,6 +279,84 @@ export async function fetchRssNewsCandidates(feeds, keywordsRegex, maxAgeHours =
   return candidates;
 }
 
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+export async function callGeminiJson(prompt, { retries = 2, timeoutMs = 25000, temperature = 0.1 } = {}) {
+  const apiKey = process.env.GEMINI_API_KEY;
+  if (!apiKey) return null;
+  const model = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
+
+  let lastErr = null;
+  for (let attempt = 0; attempt <= retries; attempt += 1) {
+    try {
+      const res = await fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: prompt }] }],
+          generationConfig: { responseMimeType: "application/json", temperature },
+        }),
+        signal: AbortSignal.timeout(timeoutMs),
+      });
+      if (res.status === 503 || res.status === 429) {
+        const errBody = await res.text().catch(() => "");
+        lastErr = new Error(`Gemini HTTP ${res.status}: ${errBody.slice(0, 200)}`);
+        if (attempt < retries) {
+          const waitMs = 1500 * (attempt + 1);
+          console.warn(`[Gemini retry ${attempt + 1}/${retries}] HTTP ${res.status}, waiting ${waitMs}ms...`);
+          await sleep(waitMs);
+          continue;
+        }
+        throw lastErr;
+      }
+      if (!res.ok) {
+        const errBody = await res.text().catch(() => "");
+        throw new Error(`Gemini HTTP ${res.status}: ${errBody.slice(0, 300)}`);
+      }
+      const data = await res.json();
+      const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "{}";
+      return JSON.parse(rawText);
+    } catch (err) {
+      lastErr = err;
+      if (attempt < retries && /503|429|timeout/i.test(String(err?.message || ""))) {
+        const waitMs = 1500 * (attempt + 1);
+        console.warn(`[Gemini retry ${attempt + 1}/${retries}] ${err.message}, waiting ${waitMs}ms...`);
+        await sleep(waitMs);
+        continue;
+      }
+      throw err;
+    }
+  }
+  throw lastErr;
+}
+
+export async function resolveTitleKo(rawTitle, cache = null) {
+  const clean = stripTitleDecorations(rawTitle);
+  if (!clean) return null;
+  if (/[가-힣]/.test(clean)) return clean;
+
+  const store = cache || loadTitleKoCache();
+  if (store[clean]) return store[clean];
+
+  if (!process.env.GEMINI_API_KEY) return null;
+  try {
+    const parsed = await callGeminiJson(
+      `다음 PC/콘솔 게임명의 한국 게이머들이 통용하는 한글 제목을 JSON {"title_ko": "..."} 형식으로만 답해. 번역하기 애매한 고유명사면 자연스러운 한글 음차(예: Graveyard Keeper -> 그레이브야드 키퍼)로 작성해.\n게임명: ${clean}`,
+      { retries: 1, timeoutMs: 12000, temperature: 0.1 }
+    );
+    const ko = String(parsed?.title_ko || "").trim();
+    if (ko && /[가-힣]/.test(ko)) {
+      store[clean] = ko;
+      saveTitleKoCache(store);
+      return ko;
+    }
+  } catch (err) {
+    console.warn(`[resolveTitleKo] failed for "${clean}": ${err.message}`);
+  }
+  return null;
+}
+
 export async function discoverAndExtractWithGemini(candidates, games, { isFlash = false } = {}) {
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) {
@@ -220,24 +415,8 @@ ${JSON.stringify(validGames)}
 ${JSON.stringify(candidates.slice(0, 12))}`;
 
   try {
-    const model = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
-    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
-    const res = await fetch(endpoint, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        contents: [{ parts: [{ text: prompt }] }],
-        generationConfig: { responseMimeType: "application/json", temperature: 0.1 },
-      }),
-      signal: AbortSignal.timeout(25000),
-    });
-    if (!res.ok) {
-      const errBody = await res.text().catch(() => "");
-      throw new Error(`Gemini HTTP ${res.status}: ${errBody.slice(0, 300)}`);
-    }
-    const data = await res.json();
-    const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "{}";
-    const parsed = JSON.parse(rawText);
+    const parsed = await callGeminiJson(prompt, { retries: 2, timeoutMs: 25000, temperature: 0.1 });
+    if (!parsed) return { newGames: [], coupons: [] };
 
     const validCategories = new Set(["mobile-game", "pc-game", "free-game"]);
     const existingIds = new Set(games.map((g) => g.id));
@@ -372,9 +551,10 @@ export async function syncEpicFreeGames(coupons, nowMs = Date.now()) {
       ? `PC 본편 무료 영구 소장 (정가 ${rawOrigFmt} → ₩0)`
       : "PC 본편 무료 영구 소장 (기간 한정 ₩0)";
     const id = `epic-${(cleanSlug || el.id).replace(/[^a-z0-9-]/gi, "").toLowerCase()}-${activeOffer.endDate.slice(0, 10)}`;
+    const titleKo = await resolveTitleKo(el.title);
 
     activeEpicIds.add(id);
-    syncedTitles.push({ title: el.title, endDate: activeOffer.endDate, claimUrl });
+    syncedTitles.push({ title: el.title, titleKo, endDate: activeOffer.endDate, claimUrl });
 
     upsertCoupon(coupons, {
       id,
@@ -383,6 +563,7 @@ export async function syncEpicFreeGames(coupons, nowMs = Date.now()) {
       code: null,
       offer_type: "free_claim",
       title: `에픽 무료 배포 - ${el.title}`,
+      ...(titleKo ? { title_ko: titleKo } : {}),
       reward_summary: rewardSummary,
       note: isMystery24h
         ? "홀리데이 24시간 한정 무료 배포 · 마감 전 수령 필수"
@@ -422,7 +603,7 @@ export async function syncSteamFreeGames(coupons, nowMs = Date.now()) {
     const appId = appMatch[1];
 
     try {
-      const detailUrl = `https://store.steampowered.com/api/appdetails?appids=${appId}&cc=kr&l=koreana&filters=price_overview,basic`;
+      const detailUrl = `https://store.steampowered.com/api/appdetails?appids=${appId}&cc=kr&l=korean&filters=price_overview,basic`;
       const detailPayload = await fetchJson(detailUrl);
       const data = detailPayload?.[appId]?.data;
       if (!data || data?.price_overview?.discount_percent !== 100) continue;
@@ -431,9 +612,10 @@ export async function syncSteamFreeGames(coupons, nowMs = Date.now()) {
       const origFmt = data.price_overview.initial_formatted || "유료";
       const id = `steam-${appId}`;
       const claimUrl = `https://store.steampowered.com/app/${appId}/`;
+      const titleKo = await resolveTitleKo(data.name);
 
       activeSteamIds.add(id);
-      syncedTitles.push({ title: data.name, type: data.type, origFmt, claimUrl });
+      syncedTitles.push({ title: data.name, titleKo, type: data.type, origFmt, claimUrl });
 
       upsertCoupon(coupons, {
         id,
@@ -442,6 +624,7 @@ export async function syncSteamFreeGames(coupons, nowMs = Date.now()) {
         code: null,
         offer_type: "free_claim",
         title: isDlc ? `스팀 100% 무료 DLC - ${data.name}` : `스팀 무료 배포 - ${data.name}`,
+        ...(titleKo ? { title_ko: titleKo } : {}),
         reward_summary: `100% 할인 영구 소장 (정가 ${origFmt} → ₩0)`,
         note: isDlc
           ? "스팀 본편 보유 시 '계정에 추가'로 무료 영구 소장"

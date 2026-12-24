@@ -26,6 +26,7 @@
     <div class="section-head">
       <h2 id="active-coupons-title">{{ACTIVE_COUPONS_TITLE}}</h2>
       <div class="mini-status-tabs" id="detailStatusTabs">
+        <button type="button" class="btn btn-secondary btn-sm" id="shareCopyGuideBtn">📋 진행 중 목록 복사</button>
         <button type="button" class="chip active" data-filter="available">진행 중</button>
         <button type="button" class="chip" data-filter="all">만료 포함 전체</button>
       </div>
@@ -66,6 +67,12 @@
     <div class="faq-list">
       {{FAQ_ITEMS_HTML}}
     </div>
+  </section>
+
+  <section id="expired-archive" class="detail-section card" aria-labelledby="expired-archive-title">
+    <h2 id="expired-archive-title">만료 코드 · 지난 무료 배포 아카이브</h2>
+    <p class="section-desc">과거에 종료된 {{SHORT_NAME}} 코드 및 무료 배포 기록입니다.</p>
+    {{EXPIRED_ARCHIVE_HTML}}
   </section>
 
   <section class="detail-section back-bar">

@@ -5,6 +5,8 @@
   </div>
 </section>
 
+<section id="expiringWidget" class="container expiring-widget" aria-label="오늘 및 곧 마감 혜택" hidden></section>
+
 <section class="filter-bar-sticky" aria-label="검색 및 필터">
   <div class="container">
     <div class="search-wrap">
@@ -36,7 +38,10 @@
 <section class="container content-section">
   <div class="section-head">
     <h2 id="listHeading">전체 쿠폰 및 배포 (<span id="resultCount">0</span>)</h2>
-    <span class="sync-badge" id="lastSyncText">실시간 카운트다운 적용 중</span>
+    <div class="section-head-actions">
+      <button type="button" class="btn btn-secondary btn-sm" id="shareCopyHubBtn">📋 진행 중 목록 복사</button>
+      <span class="sync-badge" id="lastSyncText">실시간 카운트다운 적용 중</span>
+    </div>
   </div>
 
   <div id="couponGrid" class="coupon-grid">
