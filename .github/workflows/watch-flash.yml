@@ -33,5 +33,6 @@ jobs:
         run: |
           git config user.name "codedrop-flash-bot"
           git config user.email "flash-bot@codedrop.local"
-          git add data/coupons.json
-          git diff --cached --quiet || (git commit -m "feat: add flash livestream coupon" && git pull --rebase origin main && git push)
+          git status --short
+          git add data/
+          git diff --cached --quiet || (git commit -m "feat: add flash livestream coupon" && git pull --rebase --autostash origin main && git push)

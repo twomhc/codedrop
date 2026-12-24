@@ -13,8 +13,6 @@ import {
 } from "./lib/coupon-sync.mjs";
 
 const CODE_KEYWORDS = /\b(redeem|code|codes|coupon|coupons|free|100%|giveaway)\b|쿠폰|리딤|교환\s*코드|무료\s*배포/i;
-const REDDIT_GACHA_KEYWORDS = /\b(redeem|code|codes|coupon|coupons|gift\s*code|promo\s*code)\b|쿠폰|리딤|교환\s*코드/i;
-const REDDIT_GAMEDEALS_KEYWORDS = /\b(100%\s*off|100%\s*free|free\s*to\s*keep|free\s*game|giveaway|free\s*on\s*epic|free\s*on\s*steam)\b|100%\s*할인|무료\s*배포/i;
 
 const REGULAR_RSS_FEEDS = [
   {
@@ -48,16 +46,6 @@ const REGULAR_RSS_FEEDS = [
   {
     name: "Steam Official News RSS",
     url: "https://store.steampowered.com/feeds/news.xml",
-  },
-  {
-    name: "Reddit r/gachagaming RSS",
-    url: "https://www.reddit.com/r/gachagaming/.rss",
-    keywords: REDDIT_GACHA_KEYWORDS,
-  },
-  {
-    name: "Reddit r/GameDeals RSS",
-    url: "https://www.reddit.com/r/GameDeals/.rss",
-    keywords: REDDIT_GAMEDEALS_KEYWORDS,
   },
 ];
 

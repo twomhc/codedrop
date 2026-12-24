@@ -33,5 +33,6 @@ jobs:
         run: |
           git config user.name "codedrop-bot"
           git config user.email "bot@codedrop.local"
-          git add data/coupons.json data/games.json
-          git diff --cached --quiet || (git commit -m "chore: regular coupon sync" && git pull --rebase origin main && git push)
+          git status --short
+          git add data/
+          git diff --cached --quiet || (git commit -m "chore: regular coupon sync" && git pull --rebase --autostash origin main && git push)

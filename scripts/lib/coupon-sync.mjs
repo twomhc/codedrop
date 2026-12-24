@@ -519,7 +519,10 @@ export async function fetchRssNewsCandidates(feeds, keywordsRegex, maxAgeHours =
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-export async function callGeminiJson(prompt, { retries = 2, timeoutMs = 25000, temperature = 0.1 } = {}) {
+export async function callGeminiJson(
+  prompt,
+  { retries = 2, timeoutMs = 25000, temperature = 0.1, label = "" } = {}
+) {
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) return null;
   const model = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
@@ -527,6 +530,7 @@ export async function callGeminiJson(prompt, { retries = 2, timeoutMs = 25000, t
 
   let lastErr = null;
   for (let attempt = 0; attempt <= retries; attempt += 1) {
+    const startMs = Date.now();
     try {
       const res = await fetch(endpoint, {
         method: "POST",
@@ -539,10 +543,10 @@ export async function callGeminiJson(prompt, { retries = 2, timeoutMs = 25000, t
       });
       if (res.status === 503 || res.status === 429) {
         const errBody = await res.text().catch(() => "");
-        lastErr = new Error(`Gemini HTTP ${res.status}: ${errBody.slice(0, 200)}`);
+        lastErr = new Error(`Gemini HTTP ${res.status} (model=${model}): ${errBody.slice(0, 200)}`);
         if (attempt < retries) {
           const waitMs = 1500 * (attempt + 1);
-          console.warn(`[Gemini retry ${attempt + 1}/${retries}] HTTP ${res.status}, waiting ${waitMs}ms...`);
+          console.warn(`[Gemini retry ${attempt + 1}/${retries}] HTTP ${res.status} (model=${model}), waiting ${waitMs}ms...`);
           await sleep(waitMs);
           continue;
         }
@@ -550,16 +554,20 @@ export async function callGeminiJson(prompt, { retries = 2, timeoutMs = 25000, t
       }
       if (!res.ok) {
         const errBody = await res.text().catch(() => "");
-        throw new Error(`Gemini HTTP ${res.status}: ${errBody.slice(0, 300)}`);
+        throw new Error(`Gemini HTTP ${res.status} (model=${model}): ${errBody.slice(0, 300)}`);
       }
       const data = await res.json();
       const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "{}";
-      return JSON.parse(rawText);
+      const parsed = JSON.parse(rawText);
+      if (label) {
+        console.log(`[Gemini ${label}] HTTP ${res.status} OK (model=${model}, ${Date.now() - startMs}ms)`);
+      }
+      return parsed;
     } catch (err) {
       lastErr = err;
       if (attempt < retries && /503|429|timeout/i.test(String(err?.message || ""))) {
         const waitMs = 1500 * (attempt + 1);
-        console.warn(`[Gemini retry ${attempt + 1}/${retries}] ${err.message}, waiting ${waitMs}ms...`);
+        console.warn(`[Gemini retry ${attempt + 1}/${retries}] (model=${model}) ${err.message}, waiting ${waitMs}ms...`);
         await sleep(waitMs);
         continue;
       }
@@ -597,12 +605,17 @@ export async function resolveTitleKo(rawTitle, cache = null) {
 
 export async function discoverAndExtractWithGemini(candidates, games, { isFlash = false } = {}) {
   const apiKey = process.env.GEMINI_API_KEY;
+  const model = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
   if (!apiKey) {
-    console.log("GEMINI_API_KEY not set; skipping AI code extraction & auto-discovery.");
+    console.log("[Gemini Extract] GEMINI_API_KEY not set; skipping AI code extraction & auto-discovery.");
     return { newGames: [], coupons: [] };
   }
-  if (!candidates.length) return { newGames: [], coupons: [] };
+  if (!candidates.length) {
+    console.log("[Gemini Extract] 0 candidates; skipping AI call.");
+    return { newGames: [], coupons: [] };
+  }
 
+  const batch = candidates.slice(0, 30);
   const nowIso = new Date().toISOString();
   const validGames = games.map((g) => ({ id: g.id, name: g.short_name, category: g.category }));
   const prompt = `다음 공식 채널/뉴스/커뮤니티 RSS 항목에서 실제 확인된 게임 리딤코드나 무료 배포 정보를 추출해 줘.
@@ -655,23 +668,43 @@ ${JSON.stringify(validGames)}
 }
 
 항목 목록:
-${JSON.stringify(candidates.slice(0, 30))}`;
+${JSON.stringify(batch)}`;
+
+  console.log(
+    `[Gemini Extract] sending ${batch.length}/${candidates.length} candidate(s) (model=${model}, mode=${isFlash ? "flash" : "regular"})`
+  );
 
   try {
-    const parsed = await callGeminiJson(prompt, { retries: 2, timeoutMs: 25000, temperature: 0.1 });
+    const parsed = await callGeminiJson(prompt, {
+      retries: 2,
+      timeoutMs: 25000,
+      temperature: 0.1,
+      label: "Extract",
+    });
     if (!parsed) return { newGames: [], coupons: [] };
 
     const validCategories = new Set(["mobile-game", "pc-game", "free-game"]);
     const existingIds = new Set(games.map((g) => g.id));
     const nowMs = Date.now();
+    const rawNewGames = Array.isArray(parsed?.new_games) ? parsed.new_games : [];
     const rawCoupons = Array.isArray(parsed?.coupons) ? parsed.coupons : [];
+
+    const skippedGames = { alreadyExists: 0, remappedFreeHub: 0, invalidSchema: 0 };
+    const skippedCoupons = { missingFields: 0, unknownGameId: 0, expired: 0 };
 
     // 에픽/스팀 무료배포로 보이는 new_games는 개별 게임으로 생성하지 않고 공식 허브 game_id로 리매핑
     const remappedFreeGameIds = new Map();
     const newGames = [];
-    for (const g of Array.isArray(parsed?.new_games) ? parsed.new_games : []) {
+    for (const g of rawNewGames) {
       const sanitizedId = String(g?.id || "").toLowerCase().replace(/[^a-z0-9-]/g, "");
-      if (!sanitizedId || existingIds.has(sanitizedId)) continue;
+      if (!sanitizedId) {
+        skippedGames.invalidSchema += 1;
+        continue;
+      }
+      if (existingIds.has(sanitizedId)) {
+        skippedGames.alreadyExists += 1;
+        continue;
+      }
 
       if (g.category === "free-game") {
         const relatedText = [
@@ -686,11 +719,13 @@ ${JSON.stringify(candidates.slice(0, 30))}`;
         if (/에픽|epic\s*games|store\.epicgames\.com/i.test(relatedText)) {
           remappedFreeGameIds.set(g.id, "epic-games-store");
           remappedFreeGameIds.set(sanitizedId, "epic-games-store");
+          skippedGames.remappedFreeHub += 1;
           continue;
         }
         if (/스팀|steam|store\.steampowered\.com/i.test(relatedText)) {
           remappedFreeGameIds.set(g.id, "steam-free-games");
           remappedFreeGameIds.set(sanitizedId, "steam-free-games");
+          skippedGames.remappedFreeHub += 1;
           continue;
         }
       }
@@ -729,49 +764,63 @@ ${JSON.stringify(candidates.slice(0, 30))}`;
         };
         existingIds.add(sanitized.id);
         newGames.push(sanitized);
+      } else {
+        skippedGames.invalidSchema += 1;
       }
     }
 
     const combinedMap = new Map([...games, ...newGames].map((g) => [g.id, g]));
-    const coupons = rawCoupons
-      .map((item) => {
-        if (!item) return null;
-        const resolvedGameId = remappedFreeGameIds.get(item.game_id) || item.game_id;
-        return { ...item, game_id: resolvedGameId };
-      })
-      .filter((item) => {
-        if (!item || !combinedMap.has(item.game_id) || !item.title || !item.reward_summary) return false;
-        if (item.expires_at) {
-          const expMs = Date.parse(item.expires_at);
-          if (!Number.isNaN(expMs) && expMs <= nowMs) return false;
+    const coupons = [];
+    for (const rawItem of rawCoupons) {
+      if (!rawItem || !rawItem.title || !rawItem.reward_summary) {
+        skippedCoupons.missingFields += 1;
+        continue;
+      }
+      const resolvedGameId = remappedFreeGameIds.get(rawItem.game_id) || rawItem.game_id;
+      if (!combinedMap.has(resolvedGameId)) {
+        skippedCoupons.unknownGameId += 1;
+        continue;
+      }
+      if (rawItem.expires_at) {
+        const expMs = Date.parse(rawItem.expires_at);
+        if (!Number.isNaN(expMs) && expMs <= nowMs) {
+          skippedCoupons.expired += 1;
+          continue;
         }
-        return true;
-      })
-      .map((item) => {
-        const game = combinedMap.get(item.game_id);
-        const safeCode = item.code ? String(item.code).trim() : null;
-        return {
-          id: `${item.game_id}-${safeCode ? safeCode.toLowerCase() : Date.now()}`,
-          game_id: item.game_id,
-          category: game.category,
-          code: safeCode,
-          offer_type: safeCode ? "redeem_code" : "free_claim",
-          title: String(item.title).trim(),
-          reward_summary: String(item.reward_summary).trim(),
-          note: item.note ? String(item.note).trim() : "",
-          starts_at: nowIso,
-          expires_at: item.expires_at && !Number.isNaN(Date.parse(item.expires_at)) ? item.expires_at : null,
-          is_flash: Boolean(item.is_flash ?? isFlash),
-          status: "active",
-          source_track: isFlash ? "flash_watcher" : "regular_scan",
-          source_url: item.source_url || game.official_url,
-          verified_at: nowIso,
-        };
+      }
+      const game = combinedMap.get(resolvedGameId);
+      const safeCode = rawItem.code ? String(rawItem.code).trim() : null;
+      coupons.push({
+        id: `${resolvedGameId}-${safeCode ? safeCode.toLowerCase() : Date.now()}`,
+        game_id: resolvedGameId,
+        category: game.category,
+        code: safeCode,
+        offer_type: safeCode ? "redeem_code" : "free_claim",
+        title: String(rawItem.title).trim(),
+        reward_summary: String(rawItem.reward_summary).trim(),
+        note: rawItem.note ? String(rawItem.note).trim() : "",
+        starts_at: nowIso,
+        expires_at: rawItem.expires_at && !Number.isNaN(Date.parse(rawItem.expires_at)) ? rawItem.expires_at : null,
+        is_flash: Boolean(rawItem.is_flash ?? isFlash),
+        status: "active",
+        source_track: isFlash ? "flash_watcher" : "regular_scan",
+        source_url: rawItem.source_url || game.official_url,
+        verified_at: nowIso,
       });
+    }
+
+    console.log(
+      `[Gemini Extract] raw=(new_games:${rawNewGames.length}, coupons:${rawCoupons.length}) -> accepted=(newGames:${newGames.length}, coupons:${coupons.length}) | skippedGames=${JSON.stringify(skippedGames)} skippedCoupons=${JSON.stringify(skippedCoupons)}`
+    );
+    if (rawCoupons.length === 0) {
+      console.log(
+        `[Gemini Extract] 0 coupons returned from ${batch.length} candidate(s) (RSS 제목·요약에 실제 코드 미포함 또는 유효 코드 없음)`
+      );
+    }
 
     return { newGames, coupons };
   } catch (err) {
-    console.warn(`[Gemini extraction] failed: ${err.message}`);
+    console.warn(`[Gemini Extract] API failed (model=${model}): ${err.message}`);
     return { newGames: [], coupons: [] };
   }
 }
