@@ -1,4 +1,5 @@
 import {
+  dedupeCoupons,
   expireOldCoupons,
   extractCouponsWithGemini,
   fetchYouTubeRssCandidates,
@@ -43,8 +44,9 @@ async function main() {
     console.log(`[Flash AI Extract] ${action}: ${item.game_id} / ${item.code || item.title}`);
   }
 
-  saveCoupons(coupons);
-  console.log(`Flash watcher complete. Expired updated: ${expiredCount}, Total coupons: ${coupons.length}`);
+  const dedupedCoupons = dedupeCoupons(coupons);
+  saveCoupons(dedupedCoupons);
+  console.log(`Flash watcher complete. Expired updated: ${expiredCount}, Total coupons: ${dedupedCoupons.length}`);
 }
 
 main();

@@ -1,4 +1,5 @@
 import {
+  dedupeCoupons,
   discoverAndExtractWithGemini,
   expireOldCoupons,
   fetchRssNewsCandidates,
@@ -11,6 +12,10 @@ import {
   upsertCoupon,
 } from "./lib/coupon-sync.mjs";
 
+const CODE_KEYWORDS = /\b(redeem|code|codes|coupon|coupons|free|100%|giveaway)\b|쿠폰|리딤|교환\s*코드|무료\s*배포/i;
+const REDDIT_GACHA_KEYWORDS = /\b(redeem|code|codes|coupon|coupons|gift\s*code|promo\s*code)\b|쿠폰|리딤|교환\s*코드/i;
+const REDDIT_GAMEDEALS_KEYWORDS = /\b(100%\s*off|100%\s*free|free\s*to\s*keep|free\s*game|giveaway|free\s*on\s*epic|free\s*on\s*steam)\b|100%\s*할인|무료\s*배포/i;
+
 const REGULAR_RSS_FEEDS = [
   {
     name: "Google News - 게임 리딤코드·쿠폰",
@@ -21,6 +26,22 @@ const REGULAR_RSS_FEEDS = [
     url: `https://news.google.com/rss/search?q=${encodeURIComponent("모바일 게임 쿠폰 OR 신작 쿠폰")}&hl=ko&gl=KR&ceid=KR:ko`,
   },
   {
+    name: "Google News - 네이버 게임 라운지 쿠폰",
+    url: `https://news.google.com/rss/search?q=${encodeURIComponent("site:game.naver.com (쿠폰 OR 리딤코드 OR 교환코드)")}&hl=ko&gl=KR&ceid=KR:ko`,
+  },
+  {
+    name: "Google News - 개발자노트·생방송·쇼케이스 쿠폰",
+    url: `https://news.google.com/rss/search?q=${encodeURIComponent('("개발자 노트" OR "생방송" OR "라이브" OR "쇼케이스") (쿠폰 OR 리딤코드 OR 교환코드)')}&hl=ko&gl=KR&ceid=KR:ko`,
+  },
+  {
+    name: "Google News - 국내 게임 매체·커뮤니티 쿠폰",
+    url: `https://news.google.com/rss/search?q=${encodeURIComponent("(쿠폰 OR 교환코드 OR 리딤) (인벤 OR 루리웹 OR 디스이즈게임 OR 게임조선)")}&hl=ko&gl=KR&ceid=KR:ko`,
+  },
+  {
+    name: "Google News (EN) - Global Redeem & Coupon Codes",
+    url: `https://news.google.com/rss/search?q=${encodeURIComponent('("redeem code" OR "redeem codes" OR "coupon code") (mobile OR RPG OR gacha)')}&hl=en-US&gl=US&ceid=US:en`,
+  },
+  {
     name: "Google News - 무료 배포",
     url: `https://news.google.com/rss/search?q=${encodeURIComponent("에픽게임즈 OR 스팀 무료 배포")}&hl=ko&gl=KR&ceid=KR:ko`,
   },
@@ -28,9 +49,17 @@ const REGULAR_RSS_FEEDS = [
     name: "Steam Official News RSS",
     url: "https://store.steampowered.com/feeds/news.xml",
   },
+  {
+    name: "Reddit r/gachagaming RSS",
+    url: "https://www.reddit.com/r/gachagaming/.rss",
+    keywords: REDDIT_GACHA_KEYWORDS,
+  },
+  {
+    name: "Reddit r/GameDeals RSS",
+    url: "https://www.reddit.com/r/GameDeals/.rss",
+    keywords: REDDIT_GAMEDEALS_KEYWORDS,
+  },
 ];
-
-const CODE_KEYWORDS = /\b(redeem|code|codes|free|100%|giveaway)\b|쿠폰|리딤|교환\s*코드|무료\s*배포/i;
 
 async function main() {
   const games = loadGames();
@@ -59,8 +88,11 @@ async function main() {
     console.error(`[Steam Free Games] fetch failed: ${err.message}`);
   }
 
-  const candidates = await fetchRssNewsCandidates(REGULAR_RSS_FEEDS, CODE_KEYWORDS, 72);
-  console.log(`[Regular RSS Scan] found ${candidates.length} candidate item(s).`);
+  const candidates = await fetchRssNewsCandidates(REGULAR_RSS_FEEDS, CODE_KEYWORDS, 168);
+  console.log(`[Regular RSS Scan] found ${candidates.length} deduplicated candidate item(s):`);
+  for (const [i, c] of candidates.slice(0, 30).entries()) {
+    console.log(`  ${i + 1}. [${c.source}] ${c.title}`);
+  }
 
   const { newGames, coupons: extracted } = await discoverAndExtractWithGemini(candidates, games, {
     isFlash: false,
@@ -79,8 +111,9 @@ async function main() {
     console.log(`[AI Extract] ${action}: ${item.game_id} / ${item.code || item.title}`);
   }
 
-  saveCoupons(coupons);
-  console.log(`Done. Expired updated: ${expiredCount}, Total games: ${games.length}, Total coupons: ${coupons.length}`);
+  const dedupedCoupons = dedupeCoupons(coupons);
+  saveCoupons(dedupedCoupons);
+  console.log(`Done. Expired updated: ${expiredCount}, Total games: ${games.length}, Total coupons: ${dedupedCoupons.length}`);
 }
 
 main();
