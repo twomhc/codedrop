@@ -4,10 +4,20 @@
     "slug": "genshin-impact",
     "entity_type": "game",
     "category": "mobile-game",
-    "platforms": ["PC", "iOS", "Android", "PS5"],
+    "platforms": [
+      "PC",
+      "iOS",
+      "Android",
+      "PS5"
+    ],
     "name": "원신 (Genshin Impact)",
     "short_name": "원신",
-    "seo_keywords": ["원신 쿠폰", "원신 리딤코드", "원신 특별방송 코드", "원신 원석 코드"],
+    "seo_keywords": [
+      "원신 쿠폰",
+      "원신 리딤코드",
+      "원신 특별방송 코드",
+      "원신 원석 코드"
+    ],
     "developer": "HoYoverse",
     "official_url": "https://genshin.hoyoverse.com/ko",
     "redeem_url": "https://genshin.hoyoverse.com/ko/gift",
@@ -15,9 +25,21 @@
     "summary": "티바트 대륙 오픈월드 RPG 원신의 공식 리딤코드·특별 방송 한정 쿠폰 및 입력 가이드입니다.",
     "description": "원신은 버전 업데이트 특별 방송, 웹 이벤트, 콜라보레이션 등을 통해 원석·모라·영웅의 경험 등을 지급하는 리딤코드를 자주 배포합니다. 특히 특별 방송 코드는 방송 종료 후 12~24시간 내에 만료되므로 빠른 입력이 필요합니다.",
     "reward_table": [
-      { "item": "원석", "typical_amount": "60 ~ 300개", "usage": "캐릭터 및 무기 기원(뽑기) 핵심 재화" },
-      { "item": "모라", "typical_amount": "10,000 ~ 50,000", "usage": "캐릭터, 무기, 성유물 강화 화폐" },
-      { "item": "영웅의 경험", "typical_amount": "5 ~ 10개", "usage": "캐릭터 레벨업 경험치 소재" }
+      {
+        "item": "원석",
+        "typical_amount": "60 ~ 300개",
+        "usage": "캐릭터 및 무기 기원(뽑기) 핵심 재화"
+      },
+      {
+        "item": "모라",
+        "typical_amount": "10,000 ~ 50,000",
+        "usage": "캐릭터, 무기, 성유물 강화 화폐"
+      },
+      {
+        "item": "영웅의 경험",
+        "typical_amount": "5 ~ 10개",
+        "usage": "캐릭터 레벨업 경험치 소재"
+      }
     ],
     "redeem_steps": [
       "아래 '바로 입력하기' 버튼을 누르거나 공식 리딤 페이지(genshin.hoyoverse.com/ko/gift)에 접속합니다.",
@@ -42,10 +64,20 @@
     "slug": "honkai-star-rail",
     "entity_type": "game",
     "category": "mobile-game",
-    "platforms": ["PC", "iOS", "Android", "PS5"],
+    "platforms": [
+      "PC",
+      "iOS",
+      "Android",
+      "PS5"
+    ],
     "name": "붕괴: 스타레일 (Honkai: Star Rail)",
     "short_name": "붕괴: 스타레일",
-    "seo_keywords": ["붕스 쿠폰", "붕괴 스타레일 리딤코드", "스타레일 성옥 코드", "붕스 특별방송 코드"],
+    "seo_keywords": [
+      "붕스 쿠폰",
+      "붕괴 스타레일 리딤코드",
+      "스타레일 성옥 코드",
+      "붕스 특별방송 코드"
+    ],
     "developer": "HoYoverse",
     "official_url": "https://hsr.hoyoverse.com/ko-kr",
     "redeem_url": "https://hsr.hoyoverse.com/gift",
@@ -53,9 +85,21 @@
     "summary": "은하 판타지 턴제 RPG 붕괴: 스타레일의 성옥 리딤코드와 공식 입력 가이드입니다.",
     "description": "붕괴: 스타레일은 매 버전 프리뷰 스페셜 프로그램과 공식 SNS 이벤트를 통해 성옥·신용 포인트·여행 가이드 등을 받을 수 있는 리딤코드를 배포합니다. 웹 리딤 페이지에서 코드 파라미터 자동 입력을 지원합니다.",
     "reward_table": [
-      { "item": "성옥", "typical_amount": "50 ~ 300개", "usage": "별의 궤도 티켓 구매 및 워프(뽑기)" },
-      { "item": "신용 포인트", "typical_amount": "10,000 ~ 50,000", "usage": "캐릭터·광추·유물 육성 화폐" },
-      { "item": "여행 가이드", "typical_amount": "3 ~ 5개", "usage": "캐릭터 경험치 소재" }
+      {
+        "item": "성옥",
+        "typical_amount": "50 ~ 300개",
+        "usage": "별의 궤도 티켓 구매 및 워프(뽑기)"
+      },
+      {
+        "item": "신용 포인트",
+        "typical_amount": "10,000 ~ 50,000",
+        "usage": "캐릭터·광추·유물 육성 화폐"
+      },
+      {
+        "item": "여행 가이드",
+        "typical_amount": "3 ~ 5개",
+        "usage": "캐릭터 경험치 소재"
+      }
     ],
     "redeem_steps": [
       "'바로 입력하기' 버튼을 클릭해 공식 리딤 페이지(hsr.hoyoverse.com/gift)로 이동합니다.",
@@ -80,10 +124,20 @@
     "slug": "zenless-zone-zero",
     "entity_type": "game",
     "category": "mobile-game",
-    "platforms": ["PC", "iOS", "Android", "PS5"],
+    "platforms": [
+      "PC",
+      "iOS",
+      "Android",
+      "PS5"
+    ],
     "name": "젠레스 존 제로 (Zenless Zone Zero)",
     "short_name": "젠레스 존 제로",
-    "seo_keywords": ["젠존제 쿠폰", "젠레스 존 제로 리딤코드", "젠존제 폴리크롬 코드", "젠존제 방송 코드"],
+    "seo_keywords": [
+      "젠존제 쿠폰",
+      "젠레스 존 제로 리딤코드",
+      "젠존제 폴리크롬 코드",
+      "젠존제 방송 코드"
+    ],
     "developer": "HoYoverse",
     "official_url": "https://zenless.hoyoverse.com/ko-kr",
     "redeem_url": "https://zenless.hoyoverse.com/redemption",
@@ -91,9 +145,21 @@
     "summary": "어반 판타지 액션 RPG 젠레스 존 제로의 폴리크롬 리딤코드 및 입력 안내입니다.",
     "description": "젠레스 존 제로는 버전 특별 방송, 신규 에이전트 출시 기념, 공식 커뮤니티 이벤트를 통해 폴리크롬과 데니, 선임 조사원 기록 등을 제공하는 리딤코드를 공개합니다.",
     "reward_table": [
-      { "item": "폴리크롬", "typical_amount": "50 ~ 300개", "usage": "기밀 마스터 테이프 교환(변조 재화)" },
-      { "item": "데니", "typical_amount": "10,000 ~ 30,000", "usage": "에이전트·W-엔진·디스크 강화 화폐" },
-      { "item": "선임 조사원 기록", "typical_amount": "2 ~ 5개", "usage": "에이전트 레벨업 경험치 소재" }
+      {
+        "item": "폴리크롬",
+        "typical_amount": "50 ~ 300개",
+        "usage": "기밀 마스터 테이프 교환(변조 재화)"
+      },
+      {
+        "item": "데니",
+        "typical_amount": "10,000 ~ 30,000",
+        "usage": "에이전트·W-엔진·디스크 강화 화폐"
+      },
+      {
+        "item": "선임 조사원 기록",
+        "typical_amount": "2 ~ 5개",
+        "usage": "에이전트 레벨업 경험치 소재"
+      }
     ],
     "redeem_steps": [
       "'바로 입력하기' 버튼을 눌러 공식 리딤 페이지(zenless.hoyoverse.com/redemption)로 이동합니다.",
@@ -114,10 +180,20 @@
     "slug": "wuthering-waves",
     "entity_type": "game",
     "category": "mobile-game",
-    "platforms": ["PC", "iOS", "Android", "PS5"],
+    "platforms": [
+      "PC",
+      "iOS",
+      "Android",
+      "PS5"
+    ],
     "name": "명조: 워더링 웨이브 (Wuthering Waves)",
     "short_name": "명조",
-    "seo_keywords": ["명조 쿠폰", "명조 리딤코드", "명조 교환코드", "명조 별의 소리 코드"],
+    "seo_keywords": [
+      "명조 쿠폰",
+      "명조 리딤코드",
+      "명조 교환코드",
+      "명조 별의 소리 코드"
+    ],
     "developer": "KURO GAMES",
     "official_url": "https://wutheringwaves.kurogames.com/kr",
     "redeem_url": null,
@@ -125,9 +201,21 @@
     "summary": "오픈월드 액션 RPG 명조의 별의 소리 리딤코드 및 인게임 입력 방법 가이드입니다.",
     "description": "명조: 워더링 웨이브는 별도 웹 리딤 페이지 없이 게임 내 설정 메뉴에서 직접 교환 코드를 입력하는 방식을 사용합니다. 공식 프리뷰 방송과 업데이트 기념 코드가 수시로 배포됩니다.",
     "reward_table": [
-      { "item": "별의 소리", "typical_amount": "50 ~ 300개", "usage": "울림 조율(뽑기) 핵심 재화" },
-      { "item": "클램 코인", "typical_amount": "10,000 ~ 50,000", "usage": "공명자·무기·에코 강화 화폐" },
-      { "item": "고급 공명 촉진제", "typical_amount": "2 ~ 5개", "usage": "공명자 경험치 소재" }
+      {
+        "item": "별의 소리",
+        "typical_amount": "50 ~ 300개",
+        "usage": "울림 조율(뽑기) 핵심 재화"
+      },
+      {
+        "item": "클램 코인",
+        "typical_amount": "10,000 ~ 50,000",
+        "usage": "공명자·무기·에코 강화 화폐"
+      },
+      {
+        "item": "고급 공명 촉진제",
+        "typical_amount": "2 ~ 5개",
+        "usage": "공명자 경험치 소재"
+      }
     ],
     "redeem_steps": [
       "먼저 위 쿠폰 카드에서 '코드 복사' 버튼을 눌러 코드를 복사합니다.",
@@ -152,10 +240,17 @@
     "slug": "lost-ark",
     "entity_type": "game",
     "category": "pc-game",
-    "platforms": ["PC"],
+    "platforms": [
+      "PC"
+    ],
     "name": "로스트아크 (LOST ARK)",
     "short_name": "로스트아크",
-    "seo_keywords": ["로아 쿠폰", "로스트아크 쿠폰번호", "로아 쇼케이스 쿠폰", "로아온 쿠폰"],
+    "seo_keywords": [
+      "로아 쿠폰",
+      "로스트아크 쿠폰번호",
+      "로아 쇼케이스 쿠폰",
+      "로아온 쿠폰"
+    ],
     "developer": "Smilegate RPG",
     "official_url": "https://lostark.game.onstove.com",
     "redeem_url": "https://lostark.game.onstove.com/Coupon/Available",
@@ -163,9 +258,21 @@
     "summary": "대한민국 대표 MMORPG 로스트아크의 로아온·감사제 쿠폰 번호 및 등록 방법 안내입니다.",
     "description": "로스트아크는 로아온(LOA ON) 쇼케이스, PC방/콜라보 이벤트, 디렉터 감사 인사 등을 통해 아바타·탈것·전설 카드 팩·재련 재료 등이 포함된 쿠폰을 배포합니다. 웹 쿠폰함 또는 게임 내 좌측 상단 '쿠폰' 아이콘에서 등록할 수 있습니다.",
     "reward_table": [
-      { "item": "전설 카드 팩 / 선택 상자", "typical_amount": "1 ~ 3개", "usage": "세구빛·암구빛 등 핵심 카드 도감 세팅" },
-      { "item": "페온 / 크리스탈", "typical_amount": "50 ~ 100개", "usage": "경매장 악세서리·어빌리티 스톤 거래 재화" },
-      { "item": "재련 지원 상자 · 도약의 정수", "typical_amount": "1 ~ 5상자", "usage": "장비 재련 돌파석·파괴석·수호석 보충" }
+      {
+        "item": "전설 카드 팩 / 선택 상자",
+        "typical_amount": "1 ~ 3개",
+        "usage": "세구빛·암구빛 등 핵심 카드 도감 세팅"
+      },
+      {
+        "item": "페온 / 크리스탈",
+        "typical_amount": "50 ~ 100개",
+        "usage": "경매장 악세서리·어빌리티 스톤 거래 재화"
+      },
+      {
+        "item": "재련 지원 상자 · 도약의 정수",
+        "typical_amount": "1 ~ 5상자",
+        "usage": "장비 재련 돌파석·파괴석·수호석 보충"
+      }
     ],
     "redeem_steps": [
       "'코드 복사' 버튼으로 쿠폰 번호를 복사한 뒤 '바로 입력하기'를 눌러 스토브 공식 쿠폰 페이지로 이동합니다.",
@@ -190,10 +297,18 @@
     "slug": "epic-games-store",
     "entity_type": "store",
     "category": "free-game",
-    "platforms": ["PC", "Mac"],
+    "platforms": [
+      "PC",
+      "Mac"
+    ],
     "name": "에픽게임즈 스토어 무료 배포",
     "short_name": "에픽 무료배포",
-    "seo_keywords": ["에픽 무료게임", "이번주 무료게임", "에픽게임즈 무료배포", "에픽 미스터리 게임"],
+    "seo_keywords": [
+      "에픽 무료게임",
+      "이번주 무료게임",
+      "에픽게임즈 무료배포",
+      "에픽 미스터리 게임"
+    ],
     "developer": "Epic Games",
     "official_url": "https://store.epicgames.com/ko/",
     "redeem_url": "https://store.epicgames.com/ko/free-games",
@@ -201,8 +316,16 @@
     "summary": "매주 금요일 새벽 및 연말 미스터리 게임 기간에 진행되는 에픽게임즈 무료 배포 소식입니다.",
     "description": "에픽게임즈 스토어는 매주 1~2종의 유료 PC 게임을 기간 한정 0원에 배포하며, 연말 홀리데이 시즌에는 매일 1개씩 24시간 한정 '미스터리 무료 게임'을 공개합니다. 배포 기간 안에 라이브러리 등록만 완료하면 영구 소장됩니다.",
     "reward_table": [
-      { "item": "주간 무료 게임", "typical_amount": "매주 1~2종", "usage": "목요일 밤/금요일 새벽 01시(KST) 갱신, 7일간 무료" },
-      { "item": "연말 미스터리 게임", "typical_amount": "매일 1종", "usage": "24시간 한정 0원 배포 (즉시 수령 필수)" }
+      {
+        "item": "주간 무료 게임",
+        "typical_amount": "매주 1~2종",
+        "usage": "목요일 밤/금요일 새벽 01시(KST) 갱신, 7일간 무료"
+      },
+      {
+        "item": "연말 미스터리 게임",
+        "typical_amount": "매일 1종",
+        "usage": "24시간 한정 0원 배포 (즉시 수령 필수)"
+      }
     ],
     "redeem_steps": [
       "'바로 받기' 버튼을 눌러 에픽게임즈 스토어 해당 게임 페이지로 이동합니다.",
@@ -227,10 +350,19 @@
     "slug": "nikke",
     "entity_type": "game",
     "category": "mobile-game",
-    "platforms": ["iOS", "Android", "PC"],
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
     "name": "승리의 여신: 니케 (NIKKE)",
     "short_name": "니케",
-    "seo_keywords": ["니케 쿠폰", "승리의 여신 니케 리딤코드", "니케 CD키", "니케 쥬얼 코드"],
+    "seo_keywords": [
+      "니케 쿠폰",
+      "승리의 여신 니케 리딤코드",
+      "니케 CD키",
+      "니케 쥬얼 코드"
+    ],
     "developer": "SHIFT UP / Level Infinite",
     "official_url": "https://nikke-kr.com",
     "redeem_url": null,
@@ -238,8 +370,16 @@
     "summary": "건슈팅 RPG 승리의 여신: 니케의 CD-KEY 교환 코드 및 인게임 입력 방법 안내입니다.",
     "description": "승리의 여신: 니케는 공식 방송, 주년 이벤트, 라운지 공지를 통해 쥬얼·모집 티켓·성장 재화를 얻을 수 있는 CD-KEY를 배포합니다. 한국 서버는 게임 내 공지사항 메뉴의 CD-KEY 교환 포털에서 바로 입력합니다.",
     "reward_table": [
-      { "item": "쥬얼 / 고급 모집 티켓", "typical_amount": "100 ~ 300쥬얼", "usage": "니케 특수/일반 모집(뽑기)" },
-      { "item": "성장 재화 상자 (크레딧·배틀 데이터)", "typical_amount": "1 ~ 24H 상자", "usage": "전초기지 방어 레벨 및 니케 레벨업" }
+      {
+        "item": "쥬얼 / 고급 모집 티켓",
+        "typical_amount": "100 ~ 300쥬얼",
+        "usage": "니케 특수/일반 모집(뽑기)"
+      },
+      {
+        "item": "성장 재화 상자 (크레딧·배틀 데이터)",
+        "typical_amount": "1 ~ 24H 상자",
+        "usage": "전초기지 방어 레벨 및 니케 레벨업"
+      }
     ],
     "redeem_steps": [
       "쿠폰 카드에서 '코드 복사' 버튼으로 CD-KEY를 복사합니다.",
@@ -260,10 +400,18 @@
     "slug": "blue-archive",
     "entity_type": "game",
     "category": "mobile-game",
-    "platforms": ["iOS", "Android"],
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
     "name": "블루 아카이브 (Blue Archive)",
     "short_name": "블루 아카이브",
-    "seo_keywords": ["블아 쿠폰", "블루 아카이브 쿠폰번호", "블루아카 청휘석 쿠폰", "블아 방송 쿠폰"],
+    "seo_keywords": [
+      "블아 쿠폰",
+      "블루 아카이브 쿠폰번호",
+      "블루아카 청휘석 쿠폰",
+      "블아 방송 쿠폰"
+    ],
     "developer": "넥슨게임즈 / 넥슨",
     "official_url": "https://bluearchive.nexon.com",
     "redeem_url": "https://mcoupon.nexon.com/bluearchive",
@@ -271,8 +419,16 @@
     "summary": "학원 청춘 RPG 블루 아카이브의 넥슨 공식 쿠폰 등록 페이지 및 입력 가이드입니다.",
     "description": "블루 아카이브는 키보토스 라이브 방송, 굿즈·콜라보 이벤트 등을 통해 청휘석·AP·활동 보고서 등을 지급하는 쿠폰 번호를 배포합니다. iOS/안드로이드 모두 넥슨 웹 쿠폰 페이지를 통해 간편하게 등록할 수 있습니다.",
     "reward_table": [
-      { "item": "청휘석", "typical_amount": "200 ~ 1,200개", "usage": "학생 모집(뽑기) 및 AP 충전" },
-      { "item": "최상급 활동 보고서 · 크레딧", "typical_amount": "10 ~ 30개", "usage": "학생 레벨업 및 스킬 강화" }
+      {
+        "item": "청휘석",
+        "typical_amount": "200 ~ 1,200개",
+        "usage": "학생 모집(뽑기) 및 AP 충전"
+      },
+      {
+        "item": "최상급 활동 보고서 · 크레딧",
+        "typical_amount": "10 ~ 30개",
+        "usage": "학생 레벨업 및 스킬 강화"
+      }
     ],
     "redeem_steps": [
       "게임 내 우측 상단 메뉴(탭) → '계정'에서 본인의 6~7자리 회원코드를 복사해 둡니다.",
@@ -293,10 +449,19 @@
     "slug": "dnf-mobile",
     "entity_type": "game",
     "category": "mobile-game",
-    "platforms": ["iOS", "Android", "PC"],
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
     "name": "던전앤파이터 모바일 (던파 모바일)",
     "short_name": "던파 모바일",
-    "seo_keywords": ["던파 모바일 쿠폰", "던모 쿠폰번호", "던전앤파이터 모바일 쿠폰", "던모 쇼케이스 쿠폰"],
+    "seo_keywords": [
+      "던파 모바일 쿠폰",
+      "던모 쿠폰번호",
+      "던전앤파이터 모바일 쿠폰",
+      "던모 쇼케이스 쿠폰"
+    ],
     "developer": "네오플 / 넥슨",
     "official_url": "https://dnfm.nexon.com",
     "redeem_url": "https://mcoupon.nexon.com/dnfm",
@@ -304,8 +469,16 @@
     "summary": "액션 RPG 던전앤파이터 모바일의 공식 쿠폰 등록 방법과 회원코드 확인 가이드입니다.",
     "description": "던전앤파이터 모바일은 디렉터 쇼케이스(DM), 시즌 업데이트, 제휴 이벤트를 통해 라이언 코크스·테라·아바타·피로도 회복의 비약 등을 받을 수 있는 쿠폰을 발행합니다.",
     "reward_table": [
-      { "item": "라이언 코크스 / 촉매제", "typical_amount": "100 ~ 500개", "usage": "장비 강화 핵심 재료" },
-      { "item": "피로도 회복의 비약 · 테라", "typical_amount": "1 ~ 5개", "usage": "던전 추가 입장 및 경매장 거래" }
+      {
+        "item": "라이언 코크스 / 촉매제",
+        "typical_amount": "100 ~ 500개",
+        "usage": "장비 강화 핵심 재료"
+      },
+      {
+        "item": "피로도 회복의 비약 · 테라",
+        "typical_amount": "1 ~ 5개",
+        "usage": "던전 추가 입장 및 경매장 거래"
+      }
     ],
     "redeem_steps": [
       "게임 내 우측 상단 메뉴 → 설정 → '개인정보'에서 회원코드를 확인·복사합니다.",
@@ -326,10 +499,19 @@
     "slug": "brown-dust-2",
     "entity_type": "game",
     "category": "mobile-game",
-    "platforms": ["iOS", "Android", "PC"],
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
     "name": "브라운더스트2 (Brown Dust 2)",
     "short_name": "브라운더스트2",
-    "seo_keywords": ["쁘더 쿠폰", "브라운더스트2 쿠폰", "브더2 리딤코드", "브라운더스트2 뽑기권 코드"],
+    "seo_keywords": [
+      "쁘더 쿠폰",
+      "브라운더스트2 쿠폰",
+      "브더2 리딤코드",
+      "브라운더스트2 뽑기권 코드"
+    ],
     "developer": "GAMFS N / 네오위즈",
     "official_url": "https://www.browndust2.com/ko-kr",
     "redeem_url": "https://redeem.bd2.pmang.cloud/BD2/index.html",
@@ -337,8 +519,16 @@
     "summary": "하이엔드 2D RPG 브라운더스트2의 뽑기권·다이아 쿠폰 및 웹 교환 가이드입니다.",
     "description": "브라운더스트2는 하프 애니버서리, 주년 방송, 개발자 노트를 통해 뽑기권과 다이아를 아낌없이 배포하는 것으로 유명합니다. 닉네임만 입력하면 웹 쿠폰 페이지에서 바로 수령할 수 있습니다.",
     "reward_table": [
-      { "item": "뽑기권 (코스튬/장비)", "typical_amount": "2 ~ 10장", "usage": "픽업 및 일반 코스튬 뽑기" },
-      { "item": "무료 다이아 / 쌀밥", "typical_amount": "300 ~ 1,000개", "usage": "스태미나 충전 및 상점 패키지 구매" }
+      {
+        "item": "뽑기권 (코스튬/장비)",
+        "typical_amount": "2 ~ 10장",
+        "usage": "픽업 및 일반 코스튬 뽑기"
+      },
+      {
+        "item": "무료 다이아 / 쌀밥",
+        "typical_amount": "300 ~ 1,000개",
+        "usage": "스태미나 충전 및 상점 패키지 구매"
+      }
     ],
     "redeem_steps": [
       "'바로 입력하기' 버튼을 눌러 브라운더스트2 공식 웹 쿠폰 페이지로 이동합니다.",
@@ -358,10 +548,19 @@
     "slug": "reverse-1999",
     "entity_type": "game",
     "category": "mobile-game",
-    "platforms": ["iOS", "Android", "PC"],
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
     "name": "리버스: 1999 (Reverse: 1999)",
     "short_name": "리버스 1999",
-    "seo_keywords": ["리버스 1999 쿠폰", "리버스1999 리딤코드", "리버스 순수한 빗방울 코드", "리1999 교환코드"],
+    "seo_keywords": [
+      "리버스 1999 쿠폰",
+      "리버스1999 리딤코드",
+      "리버스 순수한 빗방울 코드",
+      "리1999 교환코드"
+    ],
     "developer": "BLUEPOCH",
     "official_url": "https://re1999.bluepoch.com/kr",
     "redeem_url": null,
@@ -369,8 +568,16 @@
     "summary": "세기말 타임슬립 RPG 리버스: 1999의 순수한 빗방울 교환 코드 및 인게임 입력 방법입니다.",
     "description": "리버스: 1999는 버전 업데이트 특별 방송과 캐릭터 출시 이벤트마다 순수한 빗방울, 톱니 동전, 미세먼지 등을 주는 교환 코드를 공개합니다. 별도 웹 페이지 없이 게임 내 설정 메뉴에서 입력합니다.",
     "reward_table": [
-      { "item": "순수한 빗방울", "typical_amount": "30 ~ 180개", "usage": "모노로그 구매 및 소환(뽑기)" },
-      { "item": "미세먼지 · 톱니 동전", "typical_amount": "10,000 ~ 30,000", "usage": "마도학자 레벨업 및 통찰 재료" }
+      {
+        "item": "순수한 빗방울",
+        "typical_amount": "30 ~ 180개",
+        "usage": "모노로그 구매 및 소환(뽑기)"
+      },
+      {
+        "item": "미세먼지 · 톱니 동전",
+        "typical_amount": "10,000 ~ 30,000",
+        "usage": "마도학자 레벨업 및 통찰 재료"
+      }
     ],
     "redeem_steps": [
       "쿠폰 카드에서 '코드 복사' 버튼을 눌러 교환 코드를 복사합니다.",
@@ -391,10 +598,19 @@
     "slug": "mabinogi-mobile",
     "entity_type": "game",
     "category": "mobile-game",
-    "platforms": ["iOS", "Android", "PC"],
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
     "name": "마비노기 모바일 (Mabinogi Mobile)",
     "short_name": "마비노기 모바일",
-    "seo_keywords": ["마비노기 모바일 쿠폰", "마비모 쿠폰번호", "마비노기 모바일 리딤코드", "마비모 보상 쿠폰"],
+    "seo_keywords": [
+      "마비노기 모바일 쿠폰",
+      "마비모 쿠폰번호",
+      "마비노기 모바일 리딤코드",
+      "마비모 보상 쿠폰"
+    ],
     "developer": "데브캣 / 넥슨",
     "official_url": "https://mabinogimobile.nexon.com",
     "redeem_url": "https://mcoupon.nexon.com/mabinogim",
@@ -402,8 +618,16 @@
     "summary": "판타지 라이프 MMORPG 마비노기 모바일의 공식 쿠폰 등록 페이지 및 수령 가이드입니다.",
     "description": "마비노기 모바일은 론칭 기념, 쇼케이스, 제휴 프로모션을 통해 패션 장비·염색 앰플·성장 지원 상자 등을 제공하는 쿠폰을 배포합니다. 넥슨 통합 쿠폰 페이지를 통해 등록할 수 있습니다.",
     "reward_table": [
-      { "item": "성장 지원 상자 · 골드", "typical_amount": "1 ~ 3상자", "usage": "초반 장비 강화 및 생활 스킬 육성" },
-      { "item": "염색 앰플 · 패션 티켓", "typical_amount": "1 ~ 5개", "usage": "의상 커스터마이징" }
+      {
+        "item": "성장 지원 상자 · 골드",
+        "typical_amount": "1 ~ 3상자",
+        "usage": "초반 장비 강화 및 생활 스킬 육성"
+      },
+      {
+        "item": "염색 앰플 · 패션 티켓",
+        "typical_amount": "1 ~ 5개",
+        "usage": "의상 커스터마이징"
+      }
     ],
     "redeem_steps": [
       "게임 내 설정 → 계정 정보에서 본인의 회원코드를 복사합니다.",
@@ -423,10 +647,19 @@
     "slug": "seven-knights-rebirth",
     "entity_type": "game",
     "category": "mobile-game",
-    "platforms": ["iOS", "Android", "PC"],
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
     "name": "세븐나이츠 리버스 (Seven Knights Re:BIRTH)",
     "short_name": "세븐나이츠 리버스",
-    "seo_keywords": ["세나 리버스 쿠폰", "세븐나이츠 리버스 쿠폰번호", "세나 쿠폰", "세븐나이츠 리딤코드"],
+    "seo_keywords": [
+      "세나 리버스 쿠폰",
+      "세븐나이츠 리버스 쿠폰번호",
+      "세나 쿠폰",
+      "세븐나이츠 리딤코드"
+    ],
     "developer": "넷마블넥서스 / 넷마블",
     "official_url": "https://sena.netmarble.com",
     "redeem_url": "https://coupon.netmarble.com/tskgb",
@@ -434,8 +667,16 @@
     "summary": "수집형 RPG 세븐나이츠 리버스의 넷마블 공식 쿠폰 입력 페이지 및 가이드입니다.",
     "description": "세븐나이츠 리버스는 공식 방송, 커뮤니티 이벤트, 업데이트 기념으로 루비·영웅 소환권·열쇠 등을 지급하는 쿠폰을 배포합니다. 넷마블 웹 쿠폰 페이지에서 PID 입력으로 등록 가능합니다.",
     "reward_table": [
-      { "item": "루비 / 영웅 소환 이용권", "typical_amount": "500 ~ 1,500루비", "usage": "영웅 소환 및 열쇠 구매" },
-      { "item": "열쇠 · 골드 상자", "typical_amount": "100 ~ 500개", "usage": "모험 및 성장 던전 반복 파밍" }
+      {
+        "item": "루비 / 영웅 소환 이용권",
+        "typical_amount": "500 ~ 1,500루비",
+        "usage": "영웅 소환 및 열쇠 구매"
+      },
+      {
+        "item": "열쇠 · 골드 상자",
+        "typical_amount": "100 ~ 500개",
+        "usage": "모험 및 성장 던전 반복 파밍"
+      }
     ],
     "redeem_steps": [
       "게임 내 설정 → 계정 정보에서 본인의 회원번호(PID)를 복사합니다.",
@@ -456,10 +697,19 @@
     "slug": "cookie-run-kingdom",
     "entity_type": "game",
     "category": "mobile-game",
-    "platforms": ["iOS", "Android", "PC"],
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
     "name": "쿠키런: 킹덤 (CookieRun: Kingdom)",
     "short_name": "쿠키런: 킹덤",
-    "seo_keywords": ["쿠킹덤 쿠폰", "쿠키런 킹덤 쿠폰번호", "쿠킹덤 크리스탈 쿠폰", "쿠키런 리딤코드"],
+    "seo_keywords": [
+      "쿠킹덤 쿠폰",
+      "쿠키런 킹덤 쿠폰번호",
+      "쿠킹덤 크리스탈 쿠폰",
+      "쿠키런 리딤코드"
+    ],
     "developer": "데브시스터즈",
     "official_url": "https://www.cookierun-kingdom.com/ko",
     "redeem_url": "https://coupon.devplay.com/coupon/ck/ko",
@@ -467,8 +717,16 @@
     "summary": "소셜 RPG 쿠키런: 킹덤의 크리스탈·무지개 큐브 쿠폰 및 데브플레이 입력 가이드입니다.",
     "description": "쿠키런: 킹덤은 대규모 업데이트, 주년 페스티벌, 유튜브 공식 영상 이벤트를 통해 크리스탈·무지개 큐브·마법 쿠키커터 등을 받을 수 있는 쿠폰을 활발하게 배포합니다.",
     "reward_table": [
-      { "item": "크리스탈", "typical_amount": "1,000 ~ 3,000개", "usage": "쿠키 뽑기 및 왕국 랜드마크 구매" },
-      { "item": "무지개 큐브 · 쿠키커터", "typical_amount": "500 ~ 1,500개", "usage": "스킨 뽑기 및 스페셜 쿠키 뽑기" }
+      {
+        "item": "크리스탈",
+        "typical_amount": "1,000 ~ 3,000개",
+        "usage": "쿠키 뽑기 및 왕국 랜드마크 구매"
+      },
+      {
+        "item": "무지개 큐브 · 쿠키커터",
+        "typical_amount": "500 ~ 1,500개",
+        "usage": "스킨 뽑기 및 스페셜 쿠키 뽑기"
+      }
     ],
     "redeem_steps": [
       "게임 내 우측 상단 메뉴 → 환경설정 → '정보' 탭에서 DevPlay 계정(이메일 또는 MID)을 확인합니다.",
@@ -489,10 +747,19 @@
     "slug": "chaos-zero-nightmare",
     "entity_type": "game",
     "category": "mobile-game",
-    "platforms": ["iOS", "Android", "PC"],
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
     "name": "카오스 제로 나이트메어 (Chaos Zero Nightmare)",
     "short_name": "카제나",
-    "seo_keywords": ["카제나 쿠폰", "카오스 제로 나이트메어 쿠폰", "카제나 리딤코드", "카오스 제로 쿠폰번호"],
+    "seo_keywords": [
+      "카제나 쿠폰",
+      "카오스 제로 나이트메어 쿠폰",
+      "카제나 리딤코드",
+      "카오스 제로 쿠폰번호"
+    ],
     "developer": "슈퍼크리에이티브 / 스마일게이트",
     "official_url": "https://page.onstove.com",
     "redeem_url": "https://event.onstove.com",
@@ -500,8 +767,16 @@
     "summary": "로그라이크 덱빌딩 RPG 카오스 제로 나이트메어의 스토브 쿠폰 등록 및 보상 안내입니다.",
     "description": "카오스 제로 나이트메어는 공식 라운지 이벤트, 쇼케이스, 업데이트 기념으로 소환 재화와 육성 재료를 제공하는 쿠폰을 배포합니다. 스마일게이트 스토브 계정 연동 후 웹 또는 인게임에서 등록할 수 있습니다.",
     "reward_table": [
-      { "item": "소환 재화 / 크리스탈", "typical_amount": "300 ~ 1,000개", "usage": "요원 영입 및 스태미나 충전" },
-      { "item": "육성 재료 상자", "typical_amount": "1 ~ 5개", "usage": "요원 및 파트너 강화" }
+      {
+        "item": "소환 재화 / 크리스탈",
+        "typical_amount": "300 ~ 1,000개",
+        "usage": "요원 영입 및 스태미나 충전"
+      },
+      {
+        "item": "육성 재료 상자",
+        "typical_amount": "1 ~ 5개",
+        "usage": "요원 및 파트너 강화"
+      }
     ],
     "redeem_steps": [
       "쿠폰 카드에서 '코드 복사' 버튼을 눌러 쿠폰 번호를 복사합니다.",
@@ -521,10 +796,19 @@
     "slug": "steam-free-games",
     "entity_type": "store",
     "category": "free-game",
-    "platforms": ["PC", "Mac", "Steam Deck"],
+    "platforms": [
+      "PC",
+      "Mac",
+      "Steam Deck"
+    ],
     "name": "스팀 (Steam) 무료 배포 · 기간 한정 0원",
     "short_name": "스팀 무료배포",
-    "seo_keywords": ["스팀 무료게임", "스팀 무료배포", "스팀 100% 할인", "스팀 주말 무료"],
+    "seo_keywords": [
+      "스팀 무료게임",
+      "스팀 무료배포",
+      "스팀 100% 할인",
+      "스팀 주말 무료"
+    ],
     "developer": "Valve",
     "official_url": "https://store.steampowered.com/?l=koreana",
     "redeem_url": "https://store.steampowered.com/search/?maxprice=free&specials=1",
@@ -532,8 +816,16 @@
     "summary": "스팀 100% 할인 영구 소장 무료 배포 게임 및 주말 무료 플레이 이벤트 모음입니다.",
     "description": "스팀(Steam)에서는 퍼블리셔 프로모션이나 기념일마다 유료 게임을 100% 할인(영구 소장)으로 풀거나, 주말 무료 플레이(Free Weekend) 이벤트를 진행합니다. '계정에 추가'를 누르면 라이브러리에 영구 등록됩니다.",
     "reward_table": [
-      { "item": "100% 할인 영구 소장", "typical_amount": "비정기 수시 배포", "usage": "기간 내 '계정에 추가' 시 영구 소장" },
-      { "item": "주말 무료 플레이", "typical_amount": "매주 목~월", "usage": "지정 기간 동안 본편 무료 체험 및 할인" }
+      {
+        "item": "100% 할인 영구 소장",
+        "typical_amount": "비정기 수시 배포",
+        "usage": "기간 내 '계정에 추가' 시 영구 소장"
+      },
+      {
+        "item": "주말 무료 플레이",
+        "typical_amount": "매주 목~월",
+        "usage": "지정 기간 동안 본편 무료 체험 및 할인"
+      }
     ],
     "redeem_steps": [
       "'무료 받기 바로가기' 버튼을 눌러 스팀 상점 페이지로 이동합니다.",
@@ -553,10 +845,19 @@
     "slug": "lineage-m",
     "entity_type": "game",
     "category": "mobile-game",
-    "platforms": ["iOS", "Android", "PC"],
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
     "name": "리니지M (Lineage M)",
     "short_name": "리니지M",
-    "seo_keywords": ["리니지M 쿠폰", "리니지M TJ쿠폰", "리니지M 생방송 쿠폰", "린엠 쿠폰번호"],
+    "seo_keywords": [
+      "리니지M 쿠폰",
+      "리니지M TJ쿠폰",
+      "리니지M 생방송 쿠폰",
+      "린엠 쿠폰번호"
+    ],
     "developer": "엔씨소프트 (NCSOFT)",
     "official_url": "https://lineagem.plaync.com",
     "redeem_url": "https://lineagem.plaync.com",
@@ -564,8 +865,16 @@
     "summary": "MMORPG 리니지M의 TJ 쿠폰·인사이드M 생방송 쿠폰 등록 및 수령 방법 안내입니다.",
     "description": "리니지M은 대규모 에피소드 업데이트, 인사이드M 생방송, TJ 쿠폰 시즌마다 변신/마법인형 카드팩, 아인하사드의 축복, 성물 뽑기권 등을 지급하는 쿠폰을 발행합니다.",
     "reward_table": [
-      { "item": "TJ 쿠폰 (복구/강화)", "typical_amount": "시즌별 1~3종", "usage": "실패한 장비·변신·성물 재도전" },
-      { "item": "상급 뽑기팩 · 드래곤의 다이아몬드", "typical_amount": "1 ~ 11회권", "usage": "변신/인형 뽑기 및 아인하사드 충전" }
+      {
+        "item": "TJ 쿠폰 (복구/강화)",
+        "typical_amount": "시즌별 1~3종",
+        "usage": "실패한 장비·변신·성물 재도전"
+      },
+      {
+        "item": "상급 뽑기팩 · 드래곤의 다이아몬드",
+        "typical_amount": "1 ~ 11회권",
+        "usage": "변신/인형 뽑기 및 아인하사드 충전"
+      }
     ],
     "redeem_steps": [
       "쿠폰 번호를 복사한 뒤 리니지M 게임 내 상점/설정 → '쿠폰 입력' 또는 공식 홈페이지 쿠폰 등록 페이지로 이동합니다.",
@@ -585,10 +894,19 @@
     "slug": "odin-valhalla-rising",
     "entity_type": "game",
     "category": "mobile-game",
-    "platforms": ["iOS", "Android", "PC"],
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
     "name": "오딘: 발할라 라이징",
     "short_name": "오딘",
-    "seo_keywords": ["오딘 쿠폰", "오딘 발할라 라이징 쿠폰번호", "오딘 소환권 쿠폰", "오딘 감사 쿠폰"],
+    "seo_keywords": [
+      "오딘 쿠폰",
+      "오딘 발할라 라이징 쿠폰번호",
+      "오딘 소환권 쿠폰",
+      "오딘 감사 쿠폰"
+    ],
     "developer": "라이온하트 스튜디오 / 카카오게임즈",
     "official_url": "https://odin.game.daum.net",
     "redeem_url": "https://odin.game.daum.net/odin/coupon",
@@ -596,8 +914,16 @@
     "summary": "북유럽 신화 MMORPG 오딘: 발할라 라이징의 공식 쿠폰 등록 페이지 및 입력 가이드입니다.",
     "description": "오딘: 발할라 라이징은 주년 기념, 발할라 리그, 공식 카페 이벤트를 통해 아바타·탈것·무기 형상 소환권 및 오딘의 복구 쿠폰을 지급합니다. 카카오게임즈 웹 쿠폰 페이지에서 회원번호로 등록할 수 있습니다.",
     "reward_table": [
-      { "item": "아바타/탈것 소환권", "typical_amount": "11회권 1 ~ 3장", "usage": "영웅/전설 등급 아바타·탈것 합성 도전" },
-      { "item": "신성의 소환 선택권 · 골드", "typical_amount": "1 ~ 2장", "usage": "캐릭터 전투력 성장" }
+      {
+        "item": "아바타/탈것 소환권",
+        "typical_amount": "11회권 1 ~ 3장",
+        "usage": "영웅/전설 등급 아바타·탈것 합성 도전"
+      },
+      {
+        "item": "신성의 소환 선택권 · 골드",
+        "typical_amount": "1 ~ 2장",
+        "usage": "캐릭터 전투력 성장"
+      }
     ],
     "redeem_steps": [
       "게임 내 설정 → 계정 탭에서 본인의 회원번호(숫자)를 확인해 복사합니다.",
@@ -617,10 +943,19 @@
     "slug": "solo-leveling-arise",
     "entity_type": "game",
     "category": "mobile-game",
-    "platforms": ["iOS", "Android", "PC"],
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
     "name": "나 혼자만 레벨업: 어라이즈",
     "short_name": "나혼렙 어라이즈",
-    "seo_keywords": ["나혼렙 쿠폰", "나 혼자만 레벨업 어라이즈 쿠폰", "나혼렙 리딤코드", "나혼렙 마정석 쿠폰"],
+    "seo_keywords": [
+      "나혼렙 쿠폰",
+      "나 혼자만 레벨업 어라이즈 쿠폰",
+      "나혼렙 리딤코드",
+      "나혼렙 마정석 쿠폰"
+    ],
     "developer": "넷마블네오 / 넷마블",
     "official_url": "https://sololeveling.netmarble.com",
     "redeem_url": "https://coupon.netmarble.com/sololv",
@@ -628,8 +963,16 @@
     "summary": "액션 RPG 나 혼자만 레벨업: 어라이즈의 마정석·모집 티켓 리딤코드 및 입력 안내입니다.",
     "description": "나 혼자만 레벨업: 어라이즈는 SLC 대회, 개발자 라이브, 업데이트마다 마정석·커스텀 모집 티켓·골드를 지급하는 리딤코드를 자주 공개합니다. 넷마블 웹 쿠폰 페이지에서 회원번호 입력으로 수령합니다.",
     "reward_table": [
-      { "item": "마정석 / 커스텀 모집 티켓", "typical_amount": "500 ~ 1,000개", "usage": "헌터·성진우 무기 모집" },
-      { "item": "골드 · 아티팩트 강화 칩", "typical_amount": "100,000골드", "usage": "장비 및 스킬 강화" }
+      {
+        "item": "마정석 / 커스텀 모집 티켓",
+        "typical_amount": "500 ~ 1,000개",
+        "usage": "헌터·성진우 무기 모집"
+      },
+      {
+        "item": "골드 · 아티팩트 강화 칩",
+        "typical_amount": "100,000골드",
+        "usage": "장비 및 스킬 강화"
+      }
     ],
     "redeem_steps": [
       "게임 내 옵션(톱니바퀴) → 계정 설정에서 본인의 회원번호를 복사합니다.",
@@ -649,10 +992,19 @@
     "slug": "afk-journey",
     "entity_type": "game",
     "category": "mobile-game",
-    "platforms": ["iOS", "Android", "PC"],
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
     "name": "AFK: 새로운 여정 (AFK Journey)",
     "short_name": "AFK 새로운 여정",
-    "seo_keywords": ["AFK 새로운 여정 쿠폰", "AFK 저니 리딤코드", "에이엪케이 쿠폰", "AFK 다이아 코드"],
+    "seo_keywords": [
+      "AFK 새로운 여정 쿠폰",
+      "AFK 저니 리딤코드",
+      "에이엪케이 쿠폰",
+      "AFK 다이아 코드"
+    ],
     "developer": "Farlight Games",
     "official_url": "https://afkjourney.farlightgames.com/kr",
     "redeem_url": null,
@@ -660,8 +1012,16 @@
     "summary": "오픈필드 방치형 RPG AFK: 새로운 여정의 다이아·모집 초대장 교환 코드 및 입력 가이드입니다.",
     "description": "AFK: 새로운 여정은 시즌 개막, 공식 커뮤니티 달성 이벤트, 크리에이터 프로모션을 통해 다이아와 영웅 모집 초대장을 얻을 수 있는 교환 코드를 상시 배포합니다.",
     "reward_table": [
-      { "item": "다이아", "typical_amount": "100 ~ 1,000개", "usage": "영웅 모집 및 일일 상점 구매" },
-      { "item": "전체 영웅 모집 초대장 · 골드", "typical_amount": "3 ~ 10장", "usage": "영웅 소환 및 장비 레벨업" }
+      {
+        "item": "다이아",
+        "typical_amount": "100 ~ 1,000개",
+        "usage": "영웅 모집 및 일일 상점 구매"
+      },
+      {
+        "item": "전체 영웅 모집 초대장 · 골드",
+        "typical_amount": "3 ~ 10장",
+        "usage": "영웅 소환 및 장비 레벨업"
+      }
     ],
     "redeem_steps": [
       "쿠폰 카드에서 '코드 복사' 버튼을 눌러 교환 코드를 복사합니다.",
@@ -681,10 +1041,17 @@
     "slug": "maplestory",
     "entity_type": "game",
     "category": "pc-game",
-    "platforms": ["PC"],
+    "platforms": [
+      "PC"
+    ],
     "name": "메이플스토리 (MapleStory)",
     "short_name": "메이플스토리",
-    "seo_keywords": ["메이플 쿠폰", "메이플스토리 쿠폰번호", "메이플 쇼케이스 쿠폰", "메이플 넥슨 쿠폰"],
+    "seo_keywords": [
+      "메이플 쿠폰",
+      "메이플스토리 쿠폰번호",
+      "메이플 쇼케이스 쿠폰",
+      "메이플 넥슨 쿠폰"
+    ],
     "developer": "넥슨 (NEXON)",
     "official_url": "https://maplestory.nexon.com",
     "redeem_url": null,
@@ -692,8 +1059,16 @@
     "summary": "대한민국 대표 PC RPG 메이플스토리의 쇼케이스·이벤트 쿠폰 번호 및 캐시샵 등록 가이드입니다.",
     "description": "메이플스토리는 여름/겨울 쇼케이스, 굿즈 콜라보, 공식 방송 이벤트를 통해 극한 성장의 비약·솔 에르다·치장 아이템 등을 받을 수 있는 쿠폰을 발행합니다. 게임 내 캐시샵 우측 상단 쿠폰 메뉴에서 등록합니다.",
     "reward_table": [
-      { "item": "솔 에르다 / 성장의 비약", "typical_amount": "1 ~ 3개", "usage": "6차 전직 코어 강화 및 캐릭터 레벨업" },
-      { "item": "치장/펫 패키지 · 메이플포인트", "typical_amount": "이벤트별 상이", "usage": "캐시 아이템 및 코디" }
+      {
+        "item": "솔 에르다 / 성장의 비약",
+        "typical_amount": "1 ~ 3개",
+        "usage": "6차 전직 코어 강화 및 캐릭터 레벨업"
+      },
+      {
+        "item": "치장/펫 패키지 · 메이플포인트",
+        "typical_amount": "이벤트별 상이",
+        "usage": "캐시 아이템 및 코디"
+      }
     ],
     "redeem_steps": [
       "쿠폰 카드에서 '코드 복사' 버튼을 눌러 쿠폰 번호를 복사합니다.",
@@ -714,10 +1089,21 @@
     "slug": "chatgpt",
     "entity_type": "subscription",
     "category": "ai-subscription",
-    "platforms": ["Web", "iOS", "Android", "macOS", "Windows"],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android",
+      "macOS",
+      "Windows"
+    ],
     "name": "ChatGPT (OpenAI)",
     "short_name": "ChatGPT",
-    "seo_keywords": ["ChatGPT 무료 플랜", "ChatGPT Plus 요금제", "OpenAI 공식 혜택", "챗GPT 무료 이용"],
+    "seo_keywords": [
+      "ChatGPT 무료 플랜",
+      "ChatGPT Plus 요금제",
+      "OpenAI 공식 혜택",
+      "챗GPT 무료 이용"
+    ],
     "developer": "OpenAI",
     "official_url": "https://chatgpt.com/",
     "redeem_url": "https://chatgpt.com/pricing",
@@ -725,9 +1111,21 @@
     "summary": "OpenAI ChatGPT의 공식 무료 플랜 기능과 Plus·Team 요금제 비교, 공식 프로모션 확인 가이드입니다. (2026-12-24 공식 출처 확인)",
     "description": "ChatGPT는 별도 유료 결제 없이도 공식 무료 계정으로 웹 검색, 파일 업로드, 이미지 생성 및 기본 모델을 일정 한도 내에서 사용할 수 있습니다. 비공식 할인코드 대신 OpenAI 공식 요금제 페이지와 교육·스타트업 제휴 경로를 통해 안전하게 혜택을 확인하세요.",
     "reward_table": [
-      { "item": "Free 무료 플랜", "typical_amount": "월 0원 (상시)", "usage": "웹 검색·파일 분석·기본 모델 제한적 무료 이용" },
-      { "item": "Plus / Pro 요금제", "typical_amount": "공식 페이지 기준", "usage": "상위 추론 모델·음성·고급 데이터 분석 확장" },
-      { "item": "ChatGPT Edu / Enterprise", "typical_amount": "기관·대학 제휴", "usage": "협약 대학·기업 구성원 공식 지원" }
+      {
+        "item": "Free 무료 플랜",
+        "typical_amount": "월 0원 (상시)",
+        "usage": "웹 검색·파일 분석·기본 모델 제한적 무료 이용"
+      },
+      {
+        "item": "Plus / Pro 요금제",
+        "typical_amount": "공식 페이지 기준",
+        "usage": "상위 추론 모델·음성·고급 데이터 분석 확장"
+      },
+      {
+        "item": "ChatGPT Edu / Enterprise",
+        "typical_amount": "기관·대학 제휴",
+        "usage": "협약 대학·기업 구성원 공식 지원"
+      }
     ],
     "redeem_steps": [
       "OpenAI 공식 사이트(chatgpt.com)에 접속해 무료 계정으로 로그인하면 별도 카드 등록 없이 Free 플랜을 바로 사용할 수 있습니다.",
@@ -751,10 +1149,21 @@
     "slug": "claude",
     "entity_type": "subscription",
     "category": "ai-subscription",
-    "platforms": ["Web", "iOS", "Android", "macOS", "Windows"],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android",
+      "macOS",
+      "Windows"
+    ],
     "name": "Claude (Anthropic)",
     "short_name": "Claude",
-    "seo_keywords": ["Claude 무료 플랜", "클로드 Pro 요금제", "Anthropic 공식 혜택", "클로드 AI 무료"],
+    "seo_keywords": [
+      "Claude 무료 플랜",
+      "클로드 Pro 요금제",
+      "Anthropic 공식 혜택",
+      "클로드 AI 무료"
+    ],
     "developer": "Anthropic",
     "official_url": "https://claude.ai/",
     "redeem_url": "https://www.anthropic.com/pricing",
@@ -762,9 +1171,21 @@
     "summary": "Anthropic Claude의 공식 무료 플랜과 Pro·Team 요금제, 공식 이용 한도 확인 가이드입니다. (2026-12-24 공식 출처 확인)",
     "description": "Claude는 Anthropic 공식 계정만 생성하면 별도 비용 없이 문서 요약, 코드 작성, 아티팩트(Artifacts) 기능을 제한 시간당 한도 내에서 무료로 이용할 수 있습니다. 공식 요금제 페이지를 통해 개인·팀 플랜과 대학/비영리 프로그램을 확인하세요.",
     "reward_table": [
-      { "item": "Free 무료 플랜", "typical_amount": "월 0원 (상시)", "usage": "Claude 기본 모델·아티팩트·문서 요약 무료 이용" },
-      { "item": "Claude Pro / Max", "typical_amount": "공식 페이지 기준", "usage": "세션 사용량 확대 및 Claude Code 등 고급 기능" },
-      { "item": "Claude for Education", "typical_amount": "캠퍼스 제휴", "usage": "협약 대학 대상 공식 캠퍼스 플랜" }
+      {
+        "item": "Free 무료 플랜",
+        "typical_amount": "월 0원 (상시)",
+        "usage": "Claude 기본 모델·아티팩트·문서 요약 무료 이용"
+      },
+      {
+        "item": "Claude Pro / Max",
+        "typical_amount": "공식 페이지 기준",
+        "usage": "세션 사용량 확대 및 Claude Code 등 고급 기능"
+      },
+      {
+        "item": "Claude for Education",
+        "typical_amount": "캠퍼스 제휴",
+        "usage": "협약 대학 대상 공식 캠퍼스 플랜"
+      }
     ],
     "redeem_steps": [
       "공식 사이트(claude.ai)에서 이메일 또는 Google 계정으로 가입하면 무료 플랜이 즉시 활성화됩니다.",
@@ -788,10 +1209,21 @@
     "slug": "perplexity",
     "entity_type": "subscription",
     "category": "ai-subscription",
-    "platforms": ["Web", "iOS", "Android", "macOS", "Windows"],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android",
+      "macOS",
+      "Windows"
+    ],
     "name": "Perplexity AI",
     "short_name": "Perplexity",
-    "seo_keywords": ["퍼플렉시티 Pro 혜택", "Perplexity 무료", "퍼플렉시티 제휴 프로모션", "퍼플렉시티 학생"],
+    "seo_keywords": [
+      "퍼플렉시티 Pro 혜택",
+      "Perplexity 무료",
+      "퍼플렉시티 제휴 프로모션",
+      "퍼플렉시티 학생"
+    ],
     "developer": "Perplexity AI",
     "official_url": "https://www.perplexity.ai/",
     "redeem_url": "https://www.perplexity.ai/pro",
@@ -799,9 +1231,21 @@
     "summary": "실시간 출처 기반 AI 검색 Perplexity의 무료 플랜 및 통신사·학생 공식 제휴 확인 가이드입니다. (2026-12-24 공식 출처 확인)",
     "description": "Perplexity AI는 회원가입 없이도 기본 웹 검색을 제공하며, 로그인 시 Pro Search 무료 횟수를 지원합니다. 국내 통신사(SKT 에이닷/T우주 등)·제휴사 및 대학생 인증(SheerID 등)을 통한 공식 Pro 프로모션 진행 여부를 공식 채널에서 확인하세요.",
     "reward_table": [
-      { "item": "Standard 무료 플랜", "typical_amount": "월 0원 (상시)", "usage": "무제한 기본 검색 및 제한적 Pro Search 제공" },
-      { "item": "공식 제휴 프로모션", "typical_amount": "제휴사별 상이", "usage": "통신사·카드사·디바이스 제조사 공식 제휴 혜택" },
-      { "item": "학생 / 교육 혜택", "typical_amount": "공식 인증 기준", "usage": "학교 이메일 인증 시 공식 학생 할인/체험 제공" }
+      {
+        "item": "Standard 무료 플랜",
+        "typical_amount": "월 0원 (상시)",
+        "usage": "무제한 기본 검색 및 제한적 Pro Search 제공"
+      },
+      {
+        "item": "공식 제휴 프로모션",
+        "typical_amount": "제휴사별 상이",
+        "usage": "통신사·카드사·디바이스 제조사 공식 제휴 혜택"
+      },
+      {
+        "item": "학생 / 교육 혜택",
+        "typical_amount": "공식 인증 기준",
+        "usage": "학교 이메일 인증 시 공식 학생 할인/체험 제공"
+      }
     ],
     "redeem_steps": [
       "Perplexity 공식 사이트(perplexity.ai)에 로그인하면 기본 무료 검색과 일일 Pro Search를 이용할 수 있습니다.",
@@ -825,10 +1269,20 @@
     "slug": "ai-coding",
     "entity_type": "subscription",
     "category": "ai-subscription",
-    "platforms": ["Windows", "macOS", "Linux", "VS Code"],
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "VS Code"
+    ],
     "name": "Cursor · GitHub Copilot",
     "short_name": "Cursor · Copilot",
-    "seo_keywords": ["Cursor 무료 체험", "GitHub Copilot 무료", "깃허브 학생팩", "AI 코딩 툴 혜택"],
+    "seo_keywords": [
+      "Cursor 무료 체험",
+      "GitHub Copilot 무료",
+      "깃허브 학생팩",
+      "AI 코딩 툴 혜택"
+    ],
     "developer": "Anysphere · GitHub",
     "official_url": "https://www.cursor.com/",
     "redeem_url": "https://education.github.com/pack",
@@ -836,9 +1290,21 @@
     "summary": "AI 코드 에디터 Cursor의 무료 Hobby·체험과 GitHub Copilot Free 및 학생 인증(Education Pack) 공식 가이드입니다. (2026-12-24 공식 출처 확인)",
     "description": "Cursor는 가입 시 Hobby 무료 플랜 및 Pro 14일 무료 체험을 공식 제공하며, GitHub Copilot은 VS Code 등에서 월간 제한량 내 Copilot Free를 무료로 지원합니다. 특히 대학생·교원이라면 GitHub Education 공식 인증으로 Copilot Pro를 무료로 이용할 수 있습니다.",
     "reward_table": [
-      { "item": "Cursor Hobby / Pro 체험", "typical_amount": "무료 플랜 · 14일 체험", "usage": "AI 자동완성 및 채팅 기본 제공" },
-      { "item": "GitHub Copilot Free", "typical_amount": "월 0원 (상시)", "usage": "VS Code·GitHub에서 월간 무료 코드 완성·채팅" },
-      { "item": "GitHub Education (학생)", "typical_amount": "재학 중 무료", "usage": "학생 인증 시 Copilot Pro 및 개발자 팩 무료" }
+      {
+        "item": "Cursor Hobby / Pro 체험",
+        "typical_amount": "무료 플랜 · 14일 체험",
+        "usage": "AI 자동완성 및 채팅 기본 제공"
+      },
+      {
+        "item": "GitHub Copilot Free",
+        "typical_amount": "월 0원 (상시)",
+        "usage": "VS Code·GitHub에서 월간 무료 코드 완성·채팅"
+      },
+      {
+        "item": "GitHub Education (학생)",
+        "typical_amount": "재학 중 무료",
+        "usage": "학생 인증 시 Copilot Pro 및 개발자 팩 무료"
+      }
     ],
     "redeem_steps": [
       "Cursor 공식 사이트(cursor.com)에서 에디터를 설치하고 로그인하면 Hobby 무료 플랜과 신규 Pro 체험 상태를 확인할 수 있습니다.",
@@ -862,10 +1328,20 @@
     "slug": "youtube-premium",
     "entity_type": "subscription",
     "category": "ai-subscription",
-    "platforms": ["Web", "iOS", "Android", "Smart TV"],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android",
+      "Smart TV"
+    ],
     "name": "유튜브 프리미엄 (YouTube Premium)",
     "short_name": "유튜브 프리미엄",
-    "seo_keywords": ["유튜브 프리미엄 무료체험", "유튜브 프리미엄 통신사 할인", "YouTube Premium 공식 혜택", "유튜브 뮤직 포함"],
+    "seo_keywords": [
+      "유튜브 프리미엄 무료체험",
+      "유튜브 프리미엄 통신사 할인",
+      "YouTube Premium 공식 혜택",
+      "유튜브 뮤직 포함"
+    ],
     "developer": "Google LLC",
     "official_url": "https://www.youtube.com/premium",
     "redeem_url": "https://www.youtube.com/premium",
@@ -873,9 +1349,21 @@
     "summary": "YouTube Premium 공식 무료 체험 확인 방법과 국내 통신사(KT·SKT·LG U+) 공식 제휴 부가서비스 안내입니다. (2026-12-24 공식 출처 확인)",
     "description": "유튜브 프리미엄은 공식 홈페이지에서 계정별 신규 무료 체험 대상 여부를 확인할 수 있으며, 국내 이동통신사(KT·SKT·LG U+) 요금제·부가서비스 및 삼성 갤럭시 등 제조사 기기 프로모션을 통해 공식 할인 혜택을 받을 수 있습니다.",
     "reward_table": [
-      { "item": "공식 무료 체험", "typical_amount": "계정별 상이 (보통 1개월)", "usage": "광고 제거 · 백그라운드 재생 · YouTube Music 포함" },
-      { "item": "통신사 제휴 부가/요금제", "typical_amount": "통신사별 할인팩", "usage": "KT 초이스 · SKT 우주패스 · LG U+ 유독 등 공식 결합" },
-      { "item": "기기 구매 프로모션", "typical_amount": "행사별 2~3개월", "usage": "신규 스마트폰·태블릿 구매 시 공식 번들 제공" }
+      {
+        "item": "공식 무료 체험",
+        "typical_amount": "계정별 상이 (보통 1개월)",
+        "usage": "광고 제거 · 백그라운드 재생 · YouTube Music 포함"
+      },
+      {
+        "item": "통신사 제휴 부가/요금제",
+        "typical_amount": "통신사별 할인팩",
+        "usage": "KT 초이스 · SKT 우주패스 · LG U+ 유독 등 공식 결합"
+      },
+      {
+        "item": "기기 구매 프로모션",
+        "typical_amount": "행사별 2~3개월",
+        "usage": "신규 스마트폰·태블릿 구매 시 공식 번들 제공"
+      }
     ],
     "redeem_steps": [
       "공식 안내 페이지(youtube.com/premium)에 로그인해 현재 계정에 적용되는 무료 체험 기간이 있는지 먼저 확인합니다.",
@@ -899,10 +1387,20 @@
     "slug": "ott-deals",
     "entity_type": "subscription",
     "category": "ai-subscription",
-    "platforms": ["Web", "iOS", "Android", "Smart TV"],
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android",
+      "Smart TV"
+    ],
     "name": "넷플릭스 · 디즈니+ (Netflix · Disney+)",
     "short_name": "넷플릭스 · 디즈니+",
-    "seo_keywords": ["넷플릭스 요금제 할인", "디즈니플러스 제휴", "OTT 통신사 결합", "네이버플러스 넷플릭스"],
+    "seo_keywords": [
+      "넷플릭스 요금제 할인",
+      "디즈니플러스 제휴",
+      "OTT 통신사 결합",
+      "네이버플러스 넷플릭스"
+    ],
     "developer": "Netflix · Disney",
     "official_url": "https://www.netflix.com/kr/",
     "redeem_url": "https://www.disneyplus.com/ko-kr",
@@ -910,9 +1408,21 @@
     "summary": "넷플릭스·디즈니+ 공식 요금제 비교와 통신사(KT·SKT·LG U+) 및 네이버플러스 멤버십 공식 제휴 확인 가이드입니다. (2026-12-24 공식 출처 확인)",
     "description": "넷플릭스와 디즈니+는 단독 할인코드 대신 공식 광고형 스탠다드 요금제, 통신사 요금제/부가서비스(KT 초이스·SKT 우주패스·LG U+ 유독), 네이버플러스 멤버십 등 공식 제휴 채널을 통해 합리적인 비용으로 이용할 수 있습니다.",
     "reward_table": [
-      { "item": "넷플릭스 광고형 스탠다드", "typical_amount": "공식 최저가 요금제", "usage": "1080p 화질 · 2인 동시 시청(광고 포함)" },
-      { "item": "네이버플러스 멤버십 제휴", "typical_amount": "멤버십 디지털 혜택 선택", "usage": "멤버십 구독 시 넷플릭스 광고형 스탠다드 선택 가능" },
-      { "item": "통신사 OTT 결합/연간권", "typical_amount": "통신사·연간 할인", "usage": "KT·SKT·LG U+ 부가팩 및 디즈니+ 연간 결제 할인" }
+      {
+        "item": "넷플릭스 광고형 스탠다드",
+        "typical_amount": "공식 최저가 요금제",
+        "usage": "1080p 화질 · 2인 동시 시청(광고 포함)"
+      },
+      {
+        "item": "네이버플러스 멤버십 제휴",
+        "typical_amount": "멤버십 디지털 혜택 선택",
+        "usage": "멤버십 구독 시 넷플릭스 광고형 스탠다드 선택 가능"
+      },
+      {
+        "item": "통신사 OTT 결합/연간권",
+        "typical_amount": "통신사·연간 할인",
+        "usage": "KT·SKT·LG U+ 부가팩 및 디즈니+ 연간 결제 할인"
+      }
     ],
     "redeem_steps": [
       "넷플릭스(netflix.com/kr) 및 디즈니+(disneyplus.com/ko-kr) 공식 사이트에서 최신 국내 요금제와 화질·동시 접속 기준을 확인합니다.",
@@ -930,5 +1440,46 @@
       }
     ],
     "updated_at": "2026-12-24T11:30:00+09:00"
+  },
+  {
+    "id": "dungeon-crawler",
+    "slug": "dungeon-crawler",
+    "entity_type": "game",
+    "category": "free-game",
+    "platforms": [
+      "PC"
+    ],
+    "name": "던전 클로울러",
+    "short_name": "던전 클로울러",
+    "seo_keywords": [
+      "던전 클로울러",
+      "에픽게임즈 무료배포",
+      "던전 클로울러 무료"
+    ],
+    "developer": "에픽게임즈 스토어",
+    "official_url": "https://store.epicgames.com",
+    "redeem_url": "https://store.epicgames.com",
+    "redeem_url_template": null,
+    "summary": "에픽게임즈 스토어 인형뽑기 '던전 클로울러' 24시간 무료 배포",
+    "description": "에픽게임즈 스토어에서 인형뽑기 장르의 인디 게임 '던전 클로울러'를 24시간 동안 무료로 배포합니다. 기간 내 에픽게임즈 스토어에서 라이브러리에 영구 소장할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "던전 클로울러 PC 게임 본편",
+        "typical_amount": "1개",
+        "usage": "게임 플레이 및 영구 소장"
+      }
+    ],
+    "redeem_steps": [
+      "에픽게임즈 스토어 공식 홈페이지 또는 런처에 접속합니다.",
+      "로그인 후 '던전 클로울러' 무료 배포 이벤트 페이지로 이동합니다.",
+      "받기 버튼을 눌러 계정에 무료로 게임을 등록합니다."
+    ],
+    "faqs": [
+      {
+        "q": "무료 배포 기간은 얼마나 되나요?",
+        "a": "기사 기준 24시간 동안 진행됩니다."
+      }
+    ],
+    "updated_at": "2026-12-24T06:42:06.739Z"
   }
 ]
