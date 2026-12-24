@@ -916,11 +916,20 @@ a:hover {
   }
   .main-nav {
     width: 100%;
-    gap: 16px;
+    gap: 14px;
     padding-bottom: 2px;
   }
   .main-nav a {
-    font-size: 0.86rem;
+    font-size: 0.84rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .main-nav {
+    gap: 12px;
+  }
+  .main-nav a {
+    font-size: 0.8rem;
   }
 }
 
