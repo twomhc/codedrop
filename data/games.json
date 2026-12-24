@@ -1481,5 +1481,46 @@
       }
     ],
     "updated_at": "2026-12-24T06:42:06.739Z"
+  },
+  {
+    "id": "fortune-seller",
+    "slug": "fortune-seller",
+    "entity_type": "game",
+    "category": "free-game",
+    "platforms": [
+      "PC"
+    ],
+    "name": "포춘 셀러",
+    "short_name": "포춘 셀러",
+    "seo_keywords": [
+      "포춘 셀러",
+      "포춘 셀러 무료",
+      "에픽게임즈 무료배포"
+    ],
+    "developer": "Unknown",
+    "official_url": "https://store.epicgames.com",
+    "redeem_url": "https://store.epicgames.com",
+    "redeem_url_template": null,
+    "summary": "로그라이크 전당포 '포춘 셀러' 에픽게임즈 스토어 24시간 무료 배포",
+    "description": "로그라이크 전당포 게임 '포춘 셀러'가 에픽게임즈 스토어를 통해 24시간 동안 무료로 배포됩니다. 기간 내 에픽게임즈 스토어에서 계정으로 라이브러리에 영구 소장할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "포춘 셀러 본편",
+        "typical_amount": "1개",
+        "usage": "PC 게임 플레이"
+      }
+    ],
+    "redeem_steps": [
+      "에픽게임즈 스토어 공식 홈페이지 또는 런처 접속",
+      "로그인 후 '포춘 셀러' 무료 배포 이벤트 페이지 이동",
+      "받기 버튼을 눌러 계정에 무료로 등록"
+    ],
+    "faqs": [
+      {
+        "q": "무료 배포 기간은 언제까지인가요?",
+        "a": "기사 보도 시점 기준 24시간 동안 진행됩니다."
+      }
+    ],
+    "updated_at": "2026-12-24T12:36:17.462Z"
   }
 ]
