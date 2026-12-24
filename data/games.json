@@ -708,5 +708,227 @@
       }
     ],
     "updated_at": "2026-12-21T22:00:00+09:00"
+  },
+  {
+    "id": "chatgpt",
+    "slug": "chatgpt",
+    "entity_type": "subscription",
+    "category": "ai-subscription",
+    "platforms": ["Web", "iOS", "Android", "macOS", "Windows"],
+    "name": "ChatGPT (OpenAI)",
+    "short_name": "ChatGPT",
+    "seo_keywords": ["ChatGPT 무료 플랜", "ChatGPT Plus 요금제", "OpenAI 공식 혜택", "챗GPT 무료 이용"],
+    "developer": "OpenAI",
+    "official_url": "https://chatgpt.com/",
+    "redeem_url": "https://chatgpt.com/pricing",
+    "redeem_url_template": null,
+    "summary": "OpenAI ChatGPT의 공식 무료 플랜 기능과 Plus·Team 요금제 비교, 공식 프로모션 확인 가이드입니다. (2026-12-24 공식 출처 확인)",
+    "description": "ChatGPT는 별도 유료 결제 없이도 공식 무료 계정으로 웹 검색, 파일 업로드, 이미지 생성 및 기본 모델을 일정 한도 내에서 사용할 수 있습니다. 비공식 할인코드 대신 OpenAI 공식 요금제 페이지와 교육·스타트업 제휴 경로를 통해 안전하게 혜택을 확인하세요.",
+    "reward_table": [
+      { "item": "Free 무료 플랜", "typical_amount": "월 0원 (상시)", "usage": "웹 검색·파일 분석·기본 모델 제한적 무료 이용" },
+      { "item": "Plus / Pro 요금제", "typical_amount": "공식 페이지 기준", "usage": "상위 추론 모델·음성·고급 데이터 분석 확장" },
+      { "item": "ChatGPT Edu / Enterprise", "typical_amount": "기관·대학 제휴", "usage": "협약 대학·기업 구성원 공식 지원" }
+    ],
+    "redeem_steps": [
+      "OpenAI 공식 사이트(chatgpt.com)에 접속해 무료 계정으로 로그인하면 별도 카드 등록 없이 Free 플랜을 바로 사용할 수 있습니다.",
+      "상위 플랜이나 프로모션 적용 여부는 공식 요금제 페이지(chatgpt.com/pricing)에서 계정 로그인 후 직접 확인하세요.",
+      "학교 이메일(.ac.kr 등)을 보유한 경우 소속 대학의 ChatGPT Edu 도입 여부를 함께 확인해 보세요."
+    ],
+    "faqs": [
+      {
+        "q": "ChatGPT Plus 공식 할인코드가 있나요?",
+        "a": "OpenAI는 일반 사용자 대상 상시 쿠폰 코드를 배포하지 않습니다. 무료 플랜 또는 공식 요금제 페이지·소속 대학/기업 제휴 여부만 공식 경로로 확인하시기 바랍니다."
+      },
+      {
+        "q": "무료 플랜에서도 최신 기능을 쓸 수 있나요?",
+        "a": "네, 공식 Free 플랜에서도 일일 사용량 한도 내에서 웹 검색과 파일 업로드 등 주요 기능을 이용할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-24T11:30:00+09:00"
+  },
+  {
+    "id": "claude",
+    "slug": "claude",
+    "entity_type": "subscription",
+    "category": "ai-subscription",
+    "platforms": ["Web", "iOS", "Android", "macOS", "Windows"],
+    "name": "Claude (Anthropic)",
+    "short_name": "Claude",
+    "seo_keywords": ["Claude 무료 플랜", "클로드 Pro 요금제", "Anthropic 공식 혜택", "클로드 AI 무료"],
+    "developer": "Anthropic",
+    "official_url": "https://claude.ai/",
+    "redeem_url": "https://www.anthropic.com/pricing",
+    "redeem_url_template": null,
+    "summary": "Anthropic Claude의 공식 무료 플랜과 Pro·Team 요금제, 공식 이용 한도 확인 가이드입니다. (2026-12-24 공식 출처 확인)",
+    "description": "Claude는 Anthropic 공식 계정만 생성하면 별도 비용 없이 문서 요약, 코드 작성, 아티팩트(Artifacts) 기능을 제한 시간당 한도 내에서 무료로 이용할 수 있습니다. 공식 요금제 페이지를 통해 개인·팀 플랜과 대학/비영리 프로그램을 확인하세요.",
+    "reward_table": [
+      { "item": "Free 무료 플랜", "typical_amount": "월 0원 (상시)", "usage": "Claude 기본 모델·아티팩트·문서 요약 무료 이용" },
+      { "item": "Claude Pro / Max", "typical_amount": "공식 페이지 기준", "usage": "세션 사용량 확대 및 Claude Code 등 고급 기능" },
+      { "item": "Claude for Education", "typical_amount": "캠퍼스 제휴", "usage": "협약 대학 대상 공식 캠퍼스 플랜" }
+    ],
+    "redeem_steps": [
+      "공식 사이트(claude.ai)에서 이메일 또는 Google 계정으로 가입하면 무료 플랜이 즉시 활성화됩니다.",
+      "연간 결제 할인이나 플랜별 사용량 비교는 Anthropic 공식 요금제 페이지(anthropic.com/pricing)에서 확인하세요.",
+      "API 개발자 크레딧이 필요한 경우 Anthropic Console(console.anthropic.com)의 공식 요금 안내를 참고하세요."
+    ],
+    "faqs": [
+      {
+        "q": "Claude Pro를 저렴하게 이용하는 공식 방법이 있나요?",
+        "a": "Anthropic 공식 요금제 페이지에서 연간 결제 시 월간 결제 대비 할인된 단가가 적용되며, 별도 제3자 할인코드는 공식 지원되지 않습니다."
+      },
+      {
+        "q": "무료 플랜 사용량 제한은 어떻게 초기화되나요?",
+        "a": "무료 플랜은 일정 시간(보통 몇 시간 단위)마다 메시지 한도가 자동 초기화됩니다."
+      }
+    ],
+    "updated_at": "2026-12-24T11:30:00+09:00"
+  },
+  {
+    "id": "perplexity",
+    "slug": "perplexity",
+    "entity_type": "subscription",
+    "category": "ai-subscription",
+    "platforms": ["Web", "iOS", "Android", "macOS", "Windows"],
+    "name": "Perplexity AI",
+    "short_name": "Perplexity",
+    "seo_keywords": ["퍼플렉시티 Pro 혜택", "Perplexity 무료", "퍼플렉시티 제휴 프로모션", "퍼플렉시티 학생"],
+    "developer": "Perplexity AI",
+    "official_url": "https://www.perplexity.ai/",
+    "redeem_url": "https://www.perplexity.ai/pro",
+    "redeem_url_template": null,
+    "summary": "실시간 출처 기반 AI 검색 Perplexity의 무료 플랜 및 통신사·학생 공식 제휴 확인 가이드입니다. (2026-12-24 공식 출처 확인)",
+    "description": "Perplexity AI는 회원가입 없이도 기본 웹 검색을 제공하며, 로그인 시 Pro Search 무료 횟수를 지원합니다. 국내 통신사(SKT 에이닷/T우주 등)·제휴사 및 대학생 인증(SheerID 등)을 통한 공식 Pro 프로모션 진행 여부를 공식 채널에서 확인하세요.",
+    "reward_table": [
+      { "item": "Standard 무료 플랜", "typical_amount": "월 0원 (상시)", "usage": "무제한 기본 검색 및 제한적 Pro Search 제공" },
+      { "item": "공식 제휴 프로모션", "typical_amount": "제휴사별 상이", "usage": "통신사·카드사·디바이스 제조사 공식 제휴 혜택" },
+      { "item": "학생 / 교육 혜택", "typical_amount": "공식 인증 기준", "usage": "학교 이메일 인증 시 공식 학생 할인/체험 제공" }
+    ],
+    "redeem_steps": [
+      "Perplexity 공식 사이트(perplexity.ai)에 로그인하면 기본 무료 검색과 일일 Pro Search를 이용할 수 있습니다.",
+      "보유 중인 통신사 멤버십 앱(SKT T멤버십·에이닷 등)이나 노트북/기기 제조사 이벤트 페이지에 Perplexity Pro 제휴가 있는지 확인하세요.",
+      "대학생인 경우 Perplexity 공식 Pro 페이지 또는 학생 인증 안내를 통해 학교 이메일(.edu / .ac.kr) 적용 가능 여부를 확인합니다."
+    ],
+    "faqs": [
+      {
+        "q": "제휴 프로모션 기간이 끝나면 자동 결제되나요?",
+        "a": "제휴 무료 이용권 등록 시 결제 수단 입력이 요구될 수 있으므로, 등록 직후 계정 설정에서 다음 결제일과 해지 일정을 꼭 확인하세요."
+      },
+      {
+        "q": "비공식 사이트에서 판매하는 초대 링크를 써도 되나요?",
+        "a": "약관 위반으로 계정이 정지될 위험이 있으므로 반드시 Perplexity 공식 페이지나 공식 통신사·제휴사 앱을 통해서만 등록하세요."
+      }
+    ],
+    "updated_at": "2026-12-24T11:30:00+09:00"
+  },
+  {
+    "id": "ai-coding",
+    "slug": "ai-coding",
+    "entity_type": "subscription",
+    "category": "ai-subscription",
+    "platforms": ["Windows", "macOS", "Linux", "VS Code"],
+    "name": "Cursor · GitHub Copilot",
+    "short_name": "Cursor · Copilot",
+    "seo_keywords": ["Cursor 무료 체험", "GitHub Copilot 무료", "깃허브 학생팩", "AI 코딩 툴 혜택"],
+    "developer": "Anysphere · GitHub",
+    "official_url": "https://www.cursor.com/",
+    "redeem_url": "https://education.github.com/pack",
+    "redeem_url_template": null,
+    "summary": "AI 코드 에디터 Cursor의 무료 Hobby·체험과 GitHub Copilot Free 및 학생 인증(Education Pack) 공식 가이드입니다. (2026-12-24 공식 출처 확인)",
+    "description": "Cursor는 가입 시 Hobby 무료 플랜 및 Pro 14일 무료 체험을 공식 제공하며, GitHub Copilot은 VS Code 등에서 월간 제한량 내 Copilot Free를 무료로 지원합니다. 특히 대학생·교원이라면 GitHub Education 공식 인증으로 Copilot Pro를 무료로 이용할 수 있습니다.",
+    "reward_table": [
+      { "item": "Cursor Hobby / Pro 체험", "typical_amount": "무료 플랜 · 14일 체험", "usage": "AI 자동완성 및 채팅 기본 제공" },
+      { "item": "GitHub Copilot Free", "typical_amount": "월 0원 (상시)", "usage": "VS Code·GitHub에서 월간 무료 코드 완성·채팅" },
+      { "item": "GitHub Education (학생)", "typical_amount": "재학 중 무료", "usage": "학생 인증 시 Copilot Pro 및 개발자 팩 무료" }
+    ],
+    "redeem_steps": [
+      "Cursor 공식 사이트(cursor.com)에서 에디터를 설치하고 로그인하면 Hobby 무료 플랜과 신규 Pro 체험 상태를 확인할 수 있습니다.",
+      "GitHub 계정이 있다면 VS Code에서 GitHub Copilot 확장을 설치해 별도 결제 없이 Copilot Free를 활성화하세요.",
+      "대학생·교원은 GitHub Education(education.github.com/pack)에서 재학증명서 또는 학교 이메일로 인증하면 Copilot Pro 혜택을 신청할 수 있습니다."
+    ],
+    "faqs": [
+      {
+        "q": "GitHub Copilot Free만으로도 코딩 보조가 가능한가요?",
+        "a": "네, 가벼운 개인 프로젝트나 학습 용도는 Copilot Free의 월간 기본 한도만으로도 충분히 체험하고 활용할 수 있습니다."
+      },
+      {
+        "q": "GitHub 학생 인증에 필요한 서류는 무엇인가요?",
+        "a": "학교 공식 이메일(.ac.kr / .edu)과 재학증명서 또는 학생증 사진이 필요하며, 보통 수일 내 승인됩니다."
+      }
+    ],
+    "updated_at": "2026-12-24T11:30:00+09:00"
+  },
+  {
+    "id": "youtube-premium",
+    "slug": "youtube-premium",
+    "entity_type": "subscription",
+    "category": "ai-subscription",
+    "platforms": ["Web", "iOS", "Android", "Smart TV"],
+    "name": "유튜브 프리미엄 (YouTube Premium)",
+    "short_name": "유튜브 프리미엄",
+    "seo_keywords": ["유튜브 프리미엄 무료체험", "유튜브 프리미엄 통신사 할인", "YouTube Premium 공식 혜택", "유튜브 뮤직 포함"],
+    "developer": "Google LLC",
+    "official_url": "https://www.youtube.com/premium",
+    "redeem_url": "https://www.youtube.com/premium",
+    "redeem_url_template": null,
+    "summary": "YouTube Premium 공식 무료 체험 확인 방법과 국내 통신사(KT·SKT·LG U+) 공식 제휴 부가서비스 안내입니다. (2026-12-24 공식 출처 확인)",
+    "description": "유튜브 프리미엄은 공식 홈페이지에서 계정별 신규 무료 체험 대상 여부를 확인할 수 있으며, 국내 이동통신사(KT·SKT·LG U+) 요금제·부가서비스 및 삼성 갤럭시 등 제조사 기기 프로모션을 통해 공식 할인 혜택을 받을 수 있습니다.",
+    "reward_table": [
+      { "item": "공식 무료 체험", "typical_amount": "계정별 상이 (보통 1개월)", "usage": "광고 제거 · 백그라운드 재생 · YouTube Music 포함" },
+      { "item": "통신사 제휴 부가/요금제", "typical_amount": "통신사별 할인팩", "usage": "KT 초이스 · SKT 우주패스 · LG U+ 유독 등 공식 결합" },
+      { "item": "기기 구매 프로모션", "typical_amount": "행사별 2~3개월", "usage": "신규 스마트폰·태블릿 구매 시 공식 번들 제공" }
+    ],
+    "redeem_steps": [
+      "공식 안내 페이지(youtube.com/premium)에 로그인해 현재 계정에 적용되는 무료 체험 기간이 있는지 먼저 확인합니다.",
+      "iOS 앱 내 결제는 애플 수수료가 반영될 수 있으므로, 공식 웹 브라우저에서 요금제를 비교하는 것이 유리합니다.",
+      "사용 중인 통신사(KT·SKT·LG U+) 앱의 '구독/부가서비스' 메뉴에서 유튜브 프리미엄 결합 할인 상품이 있는지 확인하세요."
+    ],
+    "faqs": [
+      {
+        "q": "이전에 무료 체험을 썼는데 다시 받을 수 있나요?",
+        "a": "동일 Google 계정은 원칙적으로 1회만 제공되지만, 프로모션 기간에 따라 재가입 대상 혜택이 표시되는 경우가 있으니 공식 페이지에서 로그인 후 직접 확인하세요."
+      },
+      {
+        "q": "우회 결제(VPN)를 이용해도 괜찮나요?",
+        "a": "최근 결제 국가 불일치 계정에 대한 멤버십 정지·해지 조치가 강화되었으므로, 공식 국내 요금제나 통신사·카드사 제휴 할인을 이용하는 것이 안전합니다."
+      }
+    ],
+    "updated_at": "2026-12-24T11:30:00+09:00"
+  },
+  {
+    "id": "ott-deals",
+    "slug": "ott-deals",
+    "entity_type": "subscription",
+    "category": "ai-subscription",
+    "platforms": ["Web", "iOS", "Android", "Smart TV"],
+    "name": "넷플릭스 · 디즈니+ (Netflix · Disney+)",
+    "short_name": "넷플릭스 · 디즈니+",
+    "seo_keywords": ["넷플릭스 요금제 할인", "디즈니플러스 제휴", "OTT 통신사 결합", "네이버플러스 넷플릭스"],
+    "developer": "Netflix · Disney",
+    "official_url": "https://www.netflix.com/kr/",
+    "redeem_url": "https://www.disneyplus.com/ko-kr",
+    "redeem_url_template": null,
+    "summary": "넷플릭스·디즈니+ 공식 요금제 비교와 통신사(KT·SKT·LG U+) 및 네이버플러스 멤버십 공식 제휴 확인 가이드입니다. (2026-12-24 공식 출처 확인)",
+    "description": "넷플릭스와 디즈니+는 단독 할인코드 대신 공식 광고형 스탠다드 요금제, 통신사 요금제/부가서비스(KT 초이스·SKT 우주패스·LG U+ 유독), 네이버플러스 멤버십 등 공식 제휴 채널을 통해 합리적인 비용으로 이용할 수 있습니다.",
+    "reward_table": [
+      { "item": "넷플릭스 광고형 스탠다드", "typical_amount": "공식 최저가 요금제", "usage": "1080p 화질 · 2인 동시 시청(광고 포함)" },
+      { "item": "네이버플러스 멤버십 제휴", "typical_amount": "멤버십 디지털 혜택 선택", "usage": "멤버십 구독 시 넷플릭스 광고형 스탠다드 선택 가능" },
+      { "item": "통신사 OTT 결합/연간권", "typical_amount": "통신사·연간 할인", "usage": "KT·SKT·LG U+ 부가팩 및 디즈니+ 연간 결제 할인" }
+    ],
+    "redeem_steps": [
+      "넷플릭스(netflix.com/kr) 및 디즈니+(disneyplus.com/ko-kr) 공식 사이트에서 최신 국내 요금제와 화질·동시 접속 기준을 확인합니다.",
+      "네이버플러스 멤버십을 이미 구독 중이라면 디지털 콘텐츠 혜택으로 넷플릭스(광고형 스탠다드) 연동이 가능한지 확인하세요.",
+      "통신사 모바일/인터넷 결합(초이스 요금제, 우주패스, 유독 등)을 이용 중이면 OTT 번들 할인이 더 저렴한지 비교해 보세요."
+    ],
+    "faqs": [
+      {
+        "q": "넷플릭스·디즈니+ 무료 체험이나 할인코드가 있나요?",
+        "a": "두 플랫폼 모두 현재 공식 상시 무료 체험이나 일반 쿠폰 코드를 제공하지 않으며, 공식 제휴 멤버십·통신사 결합·연간 결제 할인을 통해서만 혜택을 받을 수 있습니다."
+      },
+      {
+        "q": "제휴로 이용하던 OTT를 해지하면 기존 시청 기록이 사라지나요?",
+        "a": "동일한 이메일 계정을 연동했다면 해지 후 재구독 시에도 기존 프로필과 시청 기록이 유지됩니다."
+      }
+    ],
+    "updated_at": "2026-12-24T11:30:00+09:00"
   }
 ]

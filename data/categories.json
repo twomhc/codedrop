@@ -21,17 +21,24 @@
     "order": 3
   },
   {
+    "id": "ai-subscription",
+    "label": "AI·구독 혜택",
+    "group": "lifestyle",
+    "enabled": true,
+    "order": 4
+  },
+  {
     "id": "ai-tool",
     "label": "AI·생산성",
     "group": "lifestyle",
     "enabled": false,
-    "order": 4
+    "order": 5
   },
   {
     "id": "subscription",
     "label": "구독·생활 할인",
     "group": "lifestyle",
     "enabled": false,
-    "order": 5
+    "order": 6
   }
 ]

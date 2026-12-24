@@ -77,7 +77,7 @@ function buildAction(coupon, game) {
   if (coupon.offer_type === "free_claim") {
     return {
       href: coupon.claim_url || game?.redeem_url || game?.official_url || "#",
-      label: "무료 받기 바로가기",
+      label: game?.category === "ai-subscription" ? "공식 혜택 확인하기" : "무료 받기 바로가기",
       external: true,
     };
   }
@@ -318,7 +318,7 @@ function buildRelatedPerksHtml(currentGame, { coupons, games, gameMap }) {
         </div>
         <strong class="perk-title">${escapeHtml(top.title_ko || formatDisplayTitle(top))}</strong>
         <p class="perk-reward">${escapeHtml(top.reward_summary)}</p>
-        <span class="perk-cta">${escapeHtml(game.short_name)} 쿠폰·입력 방법 &rarr;</span>
+        <span class="perk-cta">${escapeHtml(game.short_name)} ${game.category === "ai-subscription" ? "공식 혜택·이용 방법" : "쿠폰·입력 방법"} &rarr;</span>
       </a>
     `);
   }
