@@ -1440,5 +1440,859 @@
       }
     ],
     "updated_at": "2026-12-24T11:30:00+09:00"
+  },
+  {
+    "id": "mabinogi-heroes",
+    "slug": "mabinogi-heroes",
+    "entity_type": "game",
+    "category": "pc-game",
+    "platforms": [
+      "PC"
+    ],
+    "name": "마비노기 영웅전",
+    "short_name": "마영전",
+    "seo_keywords": [
+      "마비노기 영웅전 쿠폰",
+      "마영전 리딤코드",
+      "마영전 쿠폰번호"
+    ],
+    "developer": "넥슨",
+    "official_url": "https://blog.naver.com/gametory_kr",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "마비노기 영웅전 최신 공용 쿠폰 및 입력 방법 안내",
+    "description": "액션 RPG 마비노기 영웅전의 사용 가능한 공용 쿠폰 코드와 보상 정보를 확인하세요.",
+    "reward_table": [
+      {
+        "item": "VVIP 서비스",
+        "typical_amount": "15일",
+        "usage": "기간제 버프"
+      },
+      {
+        "item": "강화의 룬",
+        "typical_amount": "1개",
+        "usage": "장비 강화"
+      },
+      {
+        "item": "인챈트의 룬",
+        "typical_amount": "1개",
+        "usage": "장비 인챈트"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 캐시샵에서 [쿠폰 입력] 선택 (또는 홈페이지 오른쪽 위 쿠폰함 → +쿠폰등록)",
+      "쿠폰 코드 입력",
+      "소지품함(B) → 임시 소지품함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "마비노기 영웅전 쿠폰은 어디에 입력하나요?",
+        "a": "게임 내 캐시샵 또는 공식 홈페이지 쿠폰함에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-24T22:56:41.244Z"
+  },
+  {
+    "id": "lunar-eversoul",
+    "slug": "lunar-eversoul",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "LUNAR: 에버소울",
+    "short_name": "에버소울",
+    "seo_keywords": [
+      "LUNAR 에버소울 쿠폰",
+      "에버소울 리딤코드",
+      "에버소울 쿠폰번호"
+    ],
+    "developer": "카카오게임즈",
+    "official_url": "https://blog.naver.com/gametory_kr",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "LUNAR: 에버소울 최신 공용 쿠폰 및 입력 방법 안내",
+    "description": "수집형 RPG LUNAR: 에버소울의 사용 가능한 공용 쿠폰 코드와 보상 정보를 확인하세요.",
+    "reward_table": [
+      {
+        "item": "게임 내 재화",
+        "typical_amount": "다수",
+        "usage": "캐릭터 소환 및 성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정(또는 프로필) 메뉴에서 '쿠폰' 선택",
+      "쿠폰 코드 입력",
+      "우편함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "에버소울 쿠폰은 어디에 입력하나요?",
+        "a": "게임 내 설정 메뉴의 쿠폰 입력창에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-24T22:56:41.244Z"
+  },
+  {
+    "id": "samgukji-paeeop",
+    "slug": "samgukji-paeeop",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "삼국지: 패업",
+    "short_name": "삼국지패업",
+    "seo_keywords": [
+      "삼국지 패업 쿠폰",
+      "삼국지패업 리딤코드",
+      "삼국지패업 쿠폰번호"
+    ],
+    "developer": "퍼블리셔",
+    "official_url": "https://blog.naver.com/gametory_kr",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "삼국지: 패업 최신 공용 쿠폰 및 입력 방법 안내",
+    "description": "전략 시뮬레이션 삼국지: 패업의 사용 가능한 공용 쿠폰 코드와 보상 정보를 확인하세요.",
+    "reward_table": [
+      {
+        "item": "게임 내 자원",
+        "typical_amount": "다수",
+        "usage": "영지 발전 및 전투"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정(또는 프로필) 메뉴에서 '쿠폰' 선택",
+      "쿠폰 코드 입력",
+      "우편함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "삼국지 패업 쿠폰은 어디에 입력하나요?",
+        "a": "게임 설정 메뉴 내 쿠폰 입력란에서 등록 가능합니다."
+      }
+    ],
+    "updated_at": "2026-12-24T22:56:41.244Z"
+  },
+  {
+    "id": "heroes-raising",
+    "slug": "heroes-raising",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "히어로즈 키우기",
+    "short_name": "히어로즈키우기",
+    "seo_keywords": [
+      "히어로즈 키우기 쿠폰",
+      "히어로즈키우기 리딤코드",
+      "히어로즈키우기 쿠폰번호"
+    ],
+    "developer": "퍼블리셔",
+    "official_url": "https://blog.naver.com/gametory_kr",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "히어로즈 키우기 최신 공용 쿠폰 및 입력 방법 안내",
+    "description": "방치형 RPG 히어로즈 키우기의 사용 가능한 공용 쿠폰 코드와 보상 정보를 확인하세요.",
+    "reward_table": [
+      {
+        "item": "성장 재화",
+        "typical_amount": "다수",
+        "usage": "영웅 강화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정(또는 프로필) 메뉴에서 '쿠폰' 선택",
+      "쿠폰 코드 입력",
+      "우편함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "히어로즈 키우기 쿠폰은 어디에 입력하나요?",
+        "a": "게임 설정 내 쿠폰 메뉴에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-24T22:56:41.244Z"
+  },
+  {
+    "id": "one-punch-man-road-to-hero",
+    "slug": "one-punch-man-road-to-hero",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "원펀맨: 영웅의 길",
+    "short_name": "원펀맨영웅의길",
+    "seo_keywords": [
+      "원펀맨 영웅의 길 쿠폰",
+      "원펀맨 리딤코드",
+      "원펀맨 쿠폰번호"
+    ],
+    "developer": "오아시스 게임즈",
+    "official_url": "https://blog.naver.com/gametory_kr",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "원펀맨: 영웅의 길 최신 공용 쿠폰 및 입력 방법 안내",
+    "description": "수집형 RPG 원펀맨: 영웅의 길의 사용 가능한 공용 쿠폰 코드와 보상 정보를 확인하세요.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "1,225",
+        "usage": "캐릭터 소환"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 왼쪽 위 [프로필] 선택",
+      "[쿠폰 코드] 선택 후 코드 입력",
+      "우편함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "원펀맨 영웅의 길 쿠폰은 어디에 입력하나요?",
+        "a": "프로필 메뉴 내 쿠폰 코드 입력란에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-24T22:56:41.244Z"
+  },
+  {
+    "id": "nyangjjik-heroes",
+    "slug": "nyangjjik-heroes",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "냥찍 히어로즈",
+    "short_name": "냥찍 히어로즈",
+    "seo_keywords": [
+      "냥찍 히어로즈 쿠폰",
+      "냥찍 히어로즈 리딤코드",
+      "냥찍 히어로즈 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": "https://blog.naver.com/gametory_kr",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "냥찍 히어로즈 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "냥찍 히어로즈에서 사용할 수 있는 유효한 공용 쿠폰 번호와 보상 목록을 제공합니다. 게임 내 설정에서 코드를 입력하여 보상을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "보석",
+        "typical_amount": "10,000",
+        "usage": "재화"
+      },
+      {
+        "item": "일반 진화의 결정",
+        "typical_amount": "3",
+        "usage": "성장 재료"
+      },
+      {
+        "item": "일반 동료 소환 열쇠",
+        "typical_amount": "10",
+        "usage": "소환"
+      },
+      {
+        "item": "동료 던전 티켓",
+        "typical_amount": "2",
+        "usage": "입장권"
+      }
+    ],
+    "redeem_steps": [
+      "게임 안 설정 또는 프로필 메뉴로 이동합니다.",
+      "'쿠폰' 메뉴를 선택합니다.",
+      "쿠폰 코드를 입력하고 우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "냥찍 히어로즈 쿠폰은 어디에 입력하나요?",
+        "a": "게임 내 설정 또는 프로필 메뉴의 쿠폰 입력란에 코드를 입력하면 우편함으로 보상이 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-24T22:56:52.456Z"
+  },
+  {
+    "id": "samgukji-origin-2",
+    "slug": "samgukji-origin-2",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "삼국지 오리진2: 적벽대전",
+    "short_name": "삼국지 오리진2",
+    "seo_keywords": [
+      "삼국지 오리진2 쿠폰",
+      "삼국지 오리진2 리딤코드",
+      "삼국지 오리진2 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": "https://blog.naver.com/gametory_kr",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "삼국지 오리진2: 적벽대전 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "삼국지 오리진2: 적벽대전에서 사용 가능한 유효한 공용 쿠폰 번호와 보상 정보를 안내합니다.",
+    "reward_table": [
+      {
+        "item": "군수령",
+        "typical_amount": "10",
+        "usage": "재화"
+      },
+      {
+        "item": "황금 가속령",
+        "typical_amount": "15",
+        "usage": "가속"
+      },
+      {
+        "item": "참모부 보물상자",
+        "typical_amount": "10",
+        "usage": "아이템"
+      },
+      {
+        "item": "식량",
+        "typical_amount": "10만",
+        "usage": "자원"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 프로필 메뉴를 엽니다.",
+      "쿠폰 입력 메뉴를 선택합니다.",
+      "코드를 입력한 후 우편함에서 보상을 확인합니다."
+    ],
+    "faqs": [
+      {
+        "q": "삼국지 오리진2 쿠폰 입력 방법은 무엇인가요?",
+        "a": "설정 메뉴의 쿠폰 입력란에 코드를 입력하면 우편함으로 보상을 받을 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-24T22:56:52.456Z"
+  },
+  {
+    "id": "evernight-reverse",
+    "slug": "evernight-reverse",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "에버나이트: 리버스",
+    "short_name": "에버나이트",
+    "seo_keywords": [
+      "에버나이트 리버스 쿠폰",
+      "에버나이트 리버스 리딤코드",
+      "에버나이트 리버스 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": "https://blog.naver.com/gametory_kr",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "에버나이트: 리버스 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "에버나이트: 리버스 게임 내에서 사용 가능한 유효한 공용 쿠폰 코드 목록을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "출시 기념 보상",
+        "typical_amount": "종합",
+        "usage": "성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 프로필 메뉴로 이동합니다.",
+      "쿠폰 입력 옵션을 선택합니다.",
+      "코드를 입력하고 우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "에버나이트 리버스 쿠폰은 어디서 등록하나요?",
+        "a": "게임 내 설정 메뉴의 쿠폰 입력 기능을 통해 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-24T22:56:52.456Z"
+  },
+  {
+    "id": "lord-nine",
+    "slug": "lord-nine",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
+    "name": "로드나인",
+    "short_name": "로드나인",
+    "seo_keywords": [
+      "로드나인 쿠폰",
+      "로드나인 리딤코드",
+      "로드나인 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": "https://blog.naver.com/gametory_kr",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "로드나인 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "로드나인에서 사용 가능한 유효한 공용 쿠폰 코드와 입력 방법을 안내합니다.",
+    "reward_table": [
+      {
+        "item": "게임 보상",
+        "typical_amount": "종합",
+        "usage": "성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 프로필 메뉴를 엽니다.",
+      "쿠폰 코드를 입력합니다.",
+      "우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "로드나인 쿠폰 코드는 어디에 입력하나요?",
+        "a": "설정 메뉴 내 쿠폰 입력창을 통해 등록이 가능합니다."
+      }
+    ],
+    "updated_at": "2026-12-24T22:56:52.456Z"
+  },
+  {
+    "id": "girls-frontline-2",
+    "slug": "girls-frontline-2",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
+    "name": "소녀전선2: 망명",
+    "short_name": "소녀전선2",
+    "seo_keywords": [
+      "소녀전선2 망명 쿠폰",
+      "소녀전선2 리딤코드",
+      "소녀전선2 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": "https://blog.naver.com/gametory_kr",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "소녀전선2: 망명 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "소녀전선2: 망명에서 사용할 수 있는 유효한 공용 쿠폰 번호와 보상 목록을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "샤드",
+        "typical_amount": "100",
+        "usage": "재화"
+      },
+      {
+        "item": "골드",
+        "typical_amount": "2,222",
+        "usage": "화폐"
+      },
+      {
+        "item": "전장 보고",
+        "typical_amount": "2,222",
+        "usage": "경험치"
+      },
+      {
+        "item": "해석 도면",
+        "typical_amount": "2,222",
+        "usage": "성장 재료"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 프로필 메뉴를 엽니다.",
+      "쿠폰 입력란에 코드를 입력합니다.",
+      "우편함에서 보상을 확인합니다."
+    ],
+    "faqs": [
+      {
+        "q": "소녀전선2 쿠폰은 어디에 입력하나요?",
+        "a": "게임 안 설정 메뉴의 쿠폰 입력 옵션에서 코드를 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-24T22:56:52.456Z"
+  },
+  {
+    "id": "unpar-jonman-game",
+    "slug": "unpar-jonman-game",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "운빨존많겜",
+    "short_name": "운빨존많겜",
+    "seo_keywords": [
+      "운빨존많겜 쿠폰",
+      "운빨존많겜 리딤코드",
+      "운빨존많겜 쿠폰번호"
+    ],
+    "developer": "111%",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "운빨존많겜 최신 공용 쿠폰 코드와 보상 정리",
+    "description": "운빨존많겜에서 사용할 수 있는 유효한 공용 쿠폰 번호와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "보석",
+        "typical_amount": "3000",
+        "usage": "인게임 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 메인 화면 우측 상단 메뉴를 누릅니다.",
+      "[설정]으로 이동합니다.",
+      "[쿠폰 등록]을 선택하고 코드를 입력합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력은 어디서 하나요?",
+        "a": "게임 내 설정 메뉴의 쿠폰 등록란에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-24T22:57:05.707Z"
+  },
+  {
+    "id": "dragon-w",
+    "slug": "dragon-w",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "드래곤W: 금기의 마법",
+    "short_name": "드래곤W",
+    "seo_keywords": [
+      "드래곤W 쿠폰",
+      "드래곤W 리딤코드",
+      "드래곤W 쿠폰번호"
+    ],
+    "developer": "개발사 미공개",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "드래곤W: 금기의 마법 최신 공용 쿠폰 코드와 보상 정리",
+    "description": "드래곤W: 금기의 마법에서 사용할 수 있는 유효한 공용 쿠폰 번호와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "보석",
+        "typical_amount": "1개",
+        "usage": "성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 쿠폰 입력 메뉴로 이동합니다.",
+      "쿠폰 코드를 입력하고 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 방법은 어떻게 되나요?",
+        "a": "게임 내 설정 및 쿠폰 메뉴를 통해 코드를 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-24T22:57:05.707Z"
+  },
+  {
+    "id": "butcher-hero",
+    "slug": "butcher-hero",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "Butcher Hero: 몬스터 방치형 RPG",
+    "short_name": "Butcher Hero",
+    "seo_keywords": [
+      "Butcher Hero 쿠폰",
+      "Butcher Hero 리딤코드",
+      "Butcher Hero 쿠폰번호"
+    ],
+    "developer": "MULTICAST GAMES",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "Butcher Hero: 몬스터 방치형 RPG 최신 공용 쿠폰 코드와 보상 정리",
+    "description": "Butcher Hero: 몬스터 방치형 RPG에서 사용할 수 있는 유효한 공용 쿠폰 번호와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "보상",
+        "typical_amount": "미공개",
+        "usage": "성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 실행 후 메인 화면의 설정(톱니바퀴 아이콘) 메뉴로 들어갑니다.",
+      "'프로모션 입력' 항목을 선택합니다.",
+      "쿠폰 코드를 입력하고 확인을 누릅니다."
+    ],
+    "faqs": [
+      {
+        "q": "프로모션 입력은 어디서 하나요?",
+        "a": "설정 메뉴의 프로모션 입력 항목에서 코드를 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-24T22:57:05.707Z"
+  },
+  {
+    "id": "z-route-redemption",
+    "slug": "z-route-redemption",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "Z 루트: 리뎀션",
+    "short_name": "Z 루트",
+    "seo_keywords": [
+      "Z 루트 리뎀션 쿠폰",
+      "Z 루트 리딤코드",
+      "Z 루트 쿠폰번호"
+    ],
+    "developer": "37GAMES GLOBAL",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "Z 루트: 리뎀션 최신 공용 쿠폰 코드와 보상 정리",
+    "description": "Z 루트: 리뎀션에서 사용할 수 있는 유효한 공용 쿠폰 번호와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "1,000개",
+        "usage": "인게임 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 좌측 상단 프로필 아이콘을 터치합니다.",
+      "설정 메뉴의 쿠폰 항목으로 이동합니다.",
+      "코드를 입력하여 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰은 어디서 입력하나요?",
+        "a": "프로필 아이콘을 터치한 뒤 설정 내 쿠폰 메뉴에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-24T22:57:05.707Z"
+  },
+  {
+    "id": "neverness-to-everness",
+    "slug": "neverness-to-everness",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "이환 (Neverness to Everness)",
+    "short_name": "이환",
+    "seo_keywords": [
+      "이환 쿠폰",
+      "Neverness to Everness 쿠폰",
+      "이환 리딤코드"
+    ],
+    "developer": "Hotta Studio",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "이환 (Neverness to Everness) 최신 공용 쿠폰 코드와 보상 정리",
+    "description": "이환 (Neverness to Everness)에서 사용할 수 있는 유효한 공용 쿠폰 번호와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "환석",
+        "typical_amount": "30개",
+        "usage": "인게임 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 정식 출시 후 메뉴 내 시스템 설정 화면의 쿠폰 교환란을 이용합니다.",
+      "또는 공식 사이트의 쿠폰 교환 메뉴에서 계정 정보와 코드를 연동합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력은 어떻게 하나요?",
+        "a": "시스템 설정 화면의 쿠폰 교환란 또는 공식 사이트에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-24T22:57:05.707Z"
+  },
+  {
+    "id": "log-w",
+    "slug": "log-w",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "로그W : 리메인즈 오브 갓",
+    "short_name": "로그W",
+    "seo_keywords": [
+      "로그W 쿠폰",
+      "로그W 리딤코드",
+      "로그W 쿠폰번호"
+    ],
+    "developer": "Efun Company",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "로그W : 리메인즈 오브 갓 최신 공용 쿠폰 및 보상 정리",
+    "description": "모바일 방치형 RPG 로그W : 리메인즈 오브 갓의 사용 가능한 최신 쿠폰 코드와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "100+",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 좌측 상단 프로필 아이콘 터치",
+      "코드 보상 메뉴 이동",
+      "쿠폰 코드 입력 후 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 후 보상이 안 들어오나요?",
+        "a": "우편함이나 가방을 확인해 보세요."
+      }
+    ],
+    "updated_at": "2026-12-24T22:57:14.003Z"
+  },
+  {
+    "id": "merge-defense-mercenary",
+    "slug": "merge-defense-mercenary",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "이 용병단 머지: 디펜스",
+    "short_name": "이 용병단",
+    "seo_keywords": [
+      "이 용병단 쿠폰",
+      "이 용병단 디펜스 코드",
+      "이 용병단 머지 쿠폰번호"
+    ],
+    "developer": "DREAMCASTLELIMITED",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "이 용병단 머지: 디펜스 최신 공용 쿠폰 및 보상 정리",
+    "description": "디펜스 RPG 이 용병단 머지: 디펜스의 사용 가능한 최신 쿠폰 코드와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "골드",
+        "typical_amount": "1,000+",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속 후 메인 화면 왼쪽 상단 [프로필] 아이콘 터치",
+      "[교환 코드] 메뉴 선택",
+      "쿠폰 코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰이 등록되지 않나요?",
+        "a": "게임 버전 및 운영 정책에 따른 입력 위치를 확인하세요."
+      }
+    ],
+    "updated_at": "2026-12-24T22:57:14.003Z"
+  },
+  {
+    "id": "rf-online-next",
+    "slug": "rf-online-next",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
+    "name": "RF 온라인 넥스트",
+    "short_name": "RF넥스트",
+    "seo_keywords": [
+      "RF 온라인 넥스트 쿠폰",
+      "RF넥스트 코드",
+      "RF 온라인 넥스트 쿠폰번호"
+    ],
+    "developer": "Netmarble",
+    "official_url": "https://coupon.netmarble.com/rfnext",
+    "redeem_url": "https://coupon.netmarble.com/rfnext",
+    "redeem_url_template": null,
+    "summary": "RF 온라인 넥스트 공식 쿠폰 및 최신 보상 정리",
+    "description": "SF 판타지 MMORPG RF 온라인 넥스트의 유효한 공용 쿠폰 코드와 등록 방법을 안내합니다.",
+    "reward_table": [
+      {
+        "item": "테크 링크 강화키트",
+        "typical_amount": "20+",
+        "usage": "성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정의 쿠폰 메뉴 이용 또는 넷마블 공식 쿠폰 등록 페이지 접속",
+      "계정 로그인 및 쿠폰 번호 입력",
+      "보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "공식 페이지에서 등록이 안 되나요?",
+        "a": "게임 계정 로그인이 올바르게 되었는지 확인하세요."
+      }
+    ],
+    "updated_at": "2026-12-24T22:57:14.003Z"
+  },
+  {
+    "id": "vampir",
+    "slug": "vampir",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
+    "name": "뱀피르",
+    "short_name": "뱀피르",
+    "seo_keywords": [
+      "뱀피르 쿠폰",
+      "뱀피르 리딤코드",
+      "뱀피르 쿠폰번호"
+    ],
+    "developer": "Netmarble",
+    "official_url": "https://coupon.netmarble.com/thered",
+    "redeem_url": "https://coupon.netmarble.com/thered",
+    "redeem_url_template": null,
+    "summary": "뱀피르 공식 쿠폰 및 최신 보상 정리",
+    "description": "넷마블 뱀피르의 사용 가능한 최신 공용 쿠폰 코드와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "소환권",
+        "typical_amount": "다수",
+        "usage": "소환"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정의 쿠폰 메뉴 이용 또는 넷마블 공식 쿠폰 등록 페이지 접속",
+      "계정 로그인 및 쿠폰 번호 입력",
+      "보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 위치는 어디인가요?",
+        "a": "게임 내 설정 혹은 공식 쿠폰 등록 페이지를 이용할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-24T22:57:14.003Z"
   }
 ]
