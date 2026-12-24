@@ -187,6 +187,301 @@ function buildSeoCopy(game, gameCoupons = []) {
   };
 }
 
+const KST_DATE_FMT = new Intl.DateTimeFormat("en-CA", {
+  timeZone: "Asia/Seoul",
+  year: "numeric",
+  month: "2-digit",
+  day: "2-digit",
+});
+const KST_TIME_FMT = new Intl.DateTimeFormat("ko-KR", {
+  timeZone: "Asia/Seoul",
+  hour: "2-digit",
+  minute: "2-digit",
+  hour12: false,
+});
+const KST_WEEKDAYS = ["일", "월", "화", "수", "목", "금", "토"];
+
+function kstDateKey(ms) {
+  return KST_DATE_FMT.format(new Date(ms));
+}
+
+function kstWeekday(dateKey) {
+  const [y, m, d] = dateKey.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d)).getUTCDay();
+}
+
+function kstDayDiff(targetMs, nowMs = Date.now()) {
+  const a = Date.parse(`${kstDateKey(targetMs)}T00:00:00+09:00`);
+  const b = Date.parse(`${kstDateKey(nowMs)}T00:00:00+09:00`);
+  return Math.round((a - b) / 86400000);
+}
+
+function ddayLabel(targetMs, nowMs = Date.now()) {
+  const diff = kstDayDiff(targetMs, nowMs);
+  if (diff < 0) return "마감됨";
+  if (diff === 0) return "오늘 마감";
+  return `D-${diff}`;
+}
+
+function kstDateLabel(dateKey) {
+  const [y, m, d] = dateKey.split("-").map(Number);
+  return `${y}년 ${m}월 ${d}일 (${KST_WEEKDAYS[kstWeekday(dateKey)]})`;
+}
+
+function kstTimeLabel(ms) {
+  return KST_TIME_FMT.format(new Date(ms));
+}
+
+const FREE_STORE_IDS = ["epic-games-store", "steam-free-games"];
+const POPULAR_GAME_ORDER = ["genshin-impact", "honkai-star-rail", "zenless-zone-zero", "wuthering-waves", "lost-ark"];
+
+function sortByExpiry(list) {
+  return [...list].sort((a, b) => {
+    const ae = a.expires_at ? Date.parse(a.expires_at) : Number.POSITIVE_INFINITY;
+    const be = b.expires_at ? Date.parse(b.expires_at) : Number.POSITIVE_INFINITY;
+    return ae - be;
+  });
+}
+
+function buildRelatedPerksHtml(currentGame, { coupons, games, gameMap }) {
+  const nowMs = Date.now();
+  const activeByGame = new Map();
+  for (const c of coupons) {
+    if (getStatus(c, nowMs) === "expired") continue;
+    if (!activeByGame.has(c.game_id)) activeByGame.set(c.game_id, []);
+    activeByGame.get(c.game_id).push(c);
+  }
+
+  const cards = [];
+
+  // 1) 진행 중인 스팀·에픽 무료 배포 (현재 페이지의 스토어는 제외)
+  for (const storeId of FREE_STORE_IDS) {
+    if (storeId === currentGame.id) continue;
+    const store = gameMap.get(storeId);
+    const list = activeByGame.get(storeId) || [];
+    if (!store || list.length === 0) continue;
+    const top = sortByExpiry(list)[0];
+    const expMs = top.expires_at ? Date.parse(top.expires_at) : NaN;
+    const hasExpiry = !Number.isNaN(expMs);
+    const ddayHtml = hasExpiry
+      ? `<span class="perk-dday ${kstDayDiff(expMs, nowMs) <= 1 ? "is-urgent" : ""}">${escapeHtml(ddayLabel(expMs, nowMs))}</span>`
+      : "";
+    cards.push(`
+      <a class="perk-card perk-card-free" href="/guide/${escapeHtml(store.slug)}/" data-related="free-store">
+        <div class="perk-top">
+          <span class="perk-game">${escapeHtml(store.short_name)}</span>
+          <span class="perk-badges">${ddayHtml}<span class="badge badge-active">진행 중 ${list.length}건</span></span>
+        </div>
+        <strong class="perk-title">${escapeHtml(top.title_ko || formatDisplayTitle(top))}</strong>
+        <p class="perk-reward">${escapeHtml(top.reward_summary)}</p>
+        <span class="perk-cta">무료 배포 전체 보기 &rarr;</span>
+      </a>
+    `);
+  }
+
+  // 2) 진행 중 쿠폰이 있는 다른 게임 최대 3개 (7일 내 임박 → 인기 순 → 마감 임박 순)
+  const HOT_WINDOW = 7 * 86400000;
+  const others = games
+    .filter((g) => g.id !== currentGame.id && !FREE_STORE_IDS.includes(g.id) && (activeByGame.get(g.id) || []).length > 0)
+    .map((g) => {
+      const list = activeByGame.get(g.id);
+      const expiries = list
+        .filter((c) => c.expires_at)
+        .map((c) => Date.parse(c.expires_at))
+        .filter((n) => !Number.isNaN(n));
+      const soonest = expiries.length ? Math.min(...expiries) : Number.POSITIVE_INFINITY;
+      const popIdx = POPULAR_GAME_ORDER.indexOf(g.id);
+      return { game: g, list, soonest, popIdx: popIdx === -1 ? 99 : popIdx };
+    })
+    .sort((a, b) => {
+      const aHot = a.soonest !== Number.POSITIVE_INFINITY && a.soonest - nowMs <= HOT_WINDOW;
+      const bHot = b.soonest !== Number.POSITIVE_INFINITY && b.soonest - nowMs <= HOT_WINDOW;
+      if (aHot !== bHot) return aHot ? -1 : 1;
+      if (aHot && bHot && a.soonest !== b.soonest) return a.soonest - b.soonest;
+      if (a.popIdx !== b.popIdx) return a.popIdx - b.popIdx;
+      if (a.soonest !== b.soonest) return a.soonest - b.soonest;
+      return b.list.length - a.list.length;
+    })
+    .slice(0, 3);
+
+  for (const { game, list, soonest } of others) {
+    const top = sortByExpiry(list)[0];
+    const ddayHtml =
+      soonest !== Number.POSITIVE_INFINITY
+        ? `<span class="perk-dday ${kstDayDiff(soonest, nowMs) <= 3 ? "is-urgent" : ""}">${escapeHtml(ddayLabel(soonest, nowMs))}</span>`
+        : "";
+    cards.push(`
+      <a class="perk-card" href="/guide/${escapeHtml(game.slug)}/" data-related="game">
+        <div class="perk-top">
+          <span class="perk-game">${escapeHtml(game.short_name)}</span>
+          <span class="perk-badges">${ddayHtml}<span class="badge badge-active">진행 중 ${list.length}건</span></span>
+        </div>
+        <strong class="perk-title">${escapeHtml(top.title_ko || formatDisplayTitle(top))}</strong>
+        <p class="perk-reward">${escapeHtml(top.reward_summary)}</p>
+        <span class="perk-cta">${escapeHtml(game.short_name)} 쿠폰·입력 방법 &rarr;</span>
+      </a>
+    `);
+  }
+
+  if (cards.length === 0) return "";
+
+  return `
+    <section id="related-perks" class="detail-section card related-perks" aria-labelledby="related-perks-title">
+      <div class="section-head">
+        <h2 id="related-perks-title">🔥 지금 바로 챙길 다른 혜택</h2>
+        <a class="perk-cal-link" href="/calendar/">📅 쿠폰 마감 캘린더 &rarr;</a>
+      </div>
+      <div class="perk-grid">
+        ${cards.join("\n")}
+      </div>
+    </section>
+  `;
+}
+
+function renderCalendarItem(coupon, expMs, game) {
+  const slug = game?.slug || coupon.game_id;
+  const isCode = coupon.offer_type === "redeem_code" && Boolean(coupon.code);
+  const copyVal = isCode ? coupon.code : coupon.claim_url || `${SITE_URL}/guide/${slug}/`;
+  const copyLabel = isCode ? "코드 복사" : "링크 복사";
+  const status = getStatus(coupon);
+  return `
+    <article class="cal-item ${status === "expiring" ? "is-expiring" : ""}">
+      <div class="cal-item-main">
+        <div class="cal-item-top">
+          <a class="cal-game-link" href="/guide/${escapeHtml(slug)}/">${escapeHtml(game?.short_name || coupon.game_id)}</a>
+          <span class="cal-time">${escapeHtml(kstTimeLabel(expMs))} 마감</span>
+        </div>
+        <strong class="cal-item-title">${escapeHtml(formatDisplayTitle(coupon))}</strong>
+        <p class="cal-item-reward">${escapeHtml(coupon.reward_summary)}</p>
+        ${isCode ? `<span class="cal-code">${escapeHtml(coupon.code)}</span>` : ""}
+      </div>
+      <div class="cal-item-actions">
+        <button type="button" class="btn btn-secondary btn-sm js-copy-btn" data-code="${escapeHtml(copyVal)}">📋 ${copyLabel}</button>
+        <a class="btn btn-primary btn-sm" href="/guide/${escapeHtml(slug)}/">가이드 보기</a>
+      </div>
+    </article>
+  `;
+}
+
+function buildCalendarContent(coupons, gameMap) {
+  const nowMs = Date.now();
+  const todayKey = kstDateKey(nowMs);
+  const active = coupons.filter((c) => getStatus(c, nowMs) !== "expired");
+  const dated = active
+    .filter((c) => c.expires_at && !Number.isNaN(Date.parse(c.expires_at)))
+    .map((c) => ({ coupon: c, expMs: Date.parse(c.expires_at) }))
+    .sort((a, b) => a.expMs - b.expMs);
+  const always = active.filter((c) => !c.expires_at || Number.isNaN(Date.parse(c.expires_at)));
+
+  const withinDays = (maxDays) =>
+    dated.filter(({ expMs }) => {
+      const d = kstDayDiff(expMs, nowMs);
+      return d >= 0 && d <= maxDays;
+    }).length;
+
+  const stats = [
+    { label: "오늘 마감", value: withinDays(0), cls: "urgent" },
+    { label: "3일 내 마감", value: withinDays(3), cls: "warn" },
+    { label: "7일 내 마감", value: withinDays(7), cls: "soon" },
+    { label: "진행 중 전체", value: active.length, cls: "total" },
+  ];
+  const statsHtml = stats
+    .map(
+      (s) => `<div class="cal-stat cal-stat-${s.cls}"><span class="cal-stat-label">${escapeHtml(s.label)}</span><strong>${s.value}</strong></div>`
+    )
+    .join("\n");
+
+  // 날짜(KST)별 그룹
+  const groups = new Map();
+  for (const item of dated) {
+    const key = kstDateKey(item.expMs);
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(item);
+  }
+  const groupKeys = [...groups.keys()].sort();
+  const countsByDate = new Map(groupKeys.map((k) => [k, groups.get(k).length]));
+
+  // 월간 달력 (마감 항목이 있는 월만)
+  const monthKeys = [...new Set(groupKeys.map((k) => k.slice(0, 7)))];
+  const monthsHtml = monthKeys
+    .map((ym) => {
+      const [y, m] = ym.split("-").map(Number);
+      const firstWd = new Date(Date.UTC(y, m - 1, 1)).getUTCDay();
+      const daysInMonth = new Date(Date.UTC(y, m, 0)).getUTCDate();
+      const cells = [];
+      for (let i = 0; i < firstWd; i++) cells.push(`<span class="cal-cell is-empty" aria-hidden="true"></span>`);
+      for (let d = 1; d <= daysInMonth; d++) {
+        const dateKey = `${ym}-${String(d).padStart(2, "0")}`;
+        const count = countsByDate.get(dateKey) || 0;
+        const todayCls = dateKey === todayKey ? " is-today" : "";
+        if (count > 0) {
+          cells.push(
+            `<button type="button" class="cal-cell has-expiry${todayCls}" data-cal-date="${dateKey}" aria-label="${m}월 ${d}일 마감 ${count}건, 목록으로 이동">${d}<span class="cal-count">${count}</span></button>`
+          );
+        } else {
+          cells.push(`<span class="cal-cell${todayCls}">${d}</span>`);
+        }
+      }
+      while (cells.length % 7 !== 0) cells.push(`<span class="cal-cell is-empty" aria-hidden="true"></span>`);
+      return `
+        <div class="cal-month" data-month="${ym}">
+          <div class="cal-month-title">${y}년 ${m}월</div>
+          <div class="cal-weekdays">${KST_WEEKDAYS.map((w) => `<span>${w}</span>`).join("")}</div>
+          <div class="cal-grid">${cells.join("")}</div>
+        </div>
+      `;
+    })
+    .join("\n");
+
+  const timelineHtml = groupKeys.length
+    ? groupKeys
+        .map((key) => {
+          const items = groups
+            .get(key)
+            .map(({ coupon, expMs }) => renderCalendarItem(coupon, expMs, gameMap.get(coupon.game_id)))
+            .join("\n");
+          const dayNoonMs = Date.parse(`${key}T12:00:00+09:00`);
+          return `
+            <section class="cal-day-group" id="day-${key}" data-cal-day="${key}">
+              <div class="cal-day-head">
+                <h3>${escapeHtml(kstDateLabel(key))}</h3>
+                <span class="cal-dday js-cal-dday" data-cal-day="${key}">${escapeHtml(ddayLabel(dayNoonMs, nowMs))}</span>
+              </div>
+              ${items}
+            </section>
+          `;
+        })
+        .join("\n")
+    : `<p class="muted">현재 마감일이 정해진 진행 중 쿠폰이 없습니다. 새 소식이 올라오면 자동으로 표시됩니다.</p>`;
+
+  const alwaysHtml = always.length
+    ? always
+        .map((c) => {
+          const game = gameMap.get(c.game_id);
+          const slug = game?.slug || c.game_id;
+          const isCode = c.offer_type === "redeem_code" && Boolean(c.code);
+          const copyVal = isCode ? c.code : c.claim_url || `${SITE_URL}/guide/${slug}/`;
+          const copyLabel = isCode ? "코드 복사" : "링크 복사";
+          return `
+            <article class="cal-always-item">
+              <div class="cal-item-main">
+                <a class="cal-game-link" href="/guide/${escapeHtml(slug)}/">${escapeHtml(game?.short_name || c.game_id)}</a>
+                <strong>${escapeHtml(formatDisplayTitle(c))}</strong>
+                <p>${escapeHtml(c.reward_summary)}</p>
+              </div>
+              <div class="cal-item-actions">
+                <button type="button" class="btn btn-secondary btn-sm js-copy-btn" data-code="${escapeHtml(copyVal)}">📋 ${copyLabel}</button>
+                <a class="btn btn-primary btn-sm" href="/guide/${escapeHtml(slug)}/">가이드 보기</a>
+              </div>
+            </article>
+          `;
+        })
+        .join("\n")
+    : `<p class="muted">현재 등록된 상시 쿠폰이 없습니다.</p>`;
+
+  return { statsHtml, monthsHtml, timelineHtml, alwaysHtml };
+}
+
 function renderLayout(layout, vars) {
   let html = layout;
   const defaults = {
@@ -219,6 +514,7 @@ function main() {
   const layout = readText("src/templates/layout.html");
   const indexTpl = readText("src/templates/index.html");
   const detailTpl = readText("src/templates/guide-detail.html");
+  const calendarTpl = readText("src/templates/calendar.html");
 
   const sitemapUrls = [`${SITE_URL}/`];
 
@@ -345,6 +641,8 @@ function main() {
         </div>`
       : `<p class="muted">아직 만료된 코드나 지난 무료 배포 기록이 없습니다.</p>`;
 
+    const relatedPerksHtml = buildRelatedPerksHtml(game, { coupons, games, gameMap });
+
     let detailContent = detailTpl
       .replaceAll("{{GAME_ID}}", escapeHtml(game.id))
       .replaceAll("{{CATEGORY_LABEL}}", escapeHtml(catLabel))
@@ -361,6 +659,7 @@ function main() {
       .replaceAll("{{REDEEM_SECTION_TITLE}}", escapeHtml(seo.redeemSectionTitle))
       .replaceAll("{{FAQ_SECTION_TITLE}}", escapeHtml(seo.faqSectionTitle))
       .replaceAll("{{DETAIL_COUPON_CARDS}}", detailCards)
+      .replaceAll("{{RELATED_PERKS_HTML}}", relatedPerksHtml)
       .replaceAll("{{REDEEM_STEPS_HTML}}", stepsHtml)
       .replaceAll("{{REWARD_TABLE_ROWS}}", rewardRows)
       .replaceAll("{{FAQ_ITEMS_HTML}}", faqHtml)
@@ -380,6 +679,25 @@ function main() {
 
     writeOut(`guide/${game.slug}/index.html`, detailHtml);
   }
+
+  // 2.5 Coupon Expiry Calendar (/calendar/)
+  const calendar = buildCalendarContent(coupons, gameMap);
+  const calendarContent = calendarTpl
+    .replaceAll("{{CAL_STATS}}", calendar.statsHtml)
+    .replaceAll("{{CAL_MONTHS}}", calendar.monthsHtml)
+    .replaceAll("{{CAL_TIMELINE}}", calendar.timelineHtml)
+    .replaceAll("{{CAL_ALWAYS}}", calendar.alwaysHtml);
+  const calendarUrl = `${SITE_URL}/calendar/`;
+  sitemapUrls.push(calendarUrl);
+  const calendarHtml = renderLayout(layout, {
+    TITLE: "게임 쿠폰·리딤코드 마감 캘린더 | CodeDrop (코드드랍)",
+    DESCRIPTION:
+      "원신, 붕괴: 스타레일, 젠레스 존 제로, 명조, 로스트아크 리딤코드와 에픽·스팀 무료 배포의 마감일을 월간 캘린더와 타임라인으로 한눈에 확인하세요.",
+    CANONICAL: calendarUrl,
+    CONTENT: calendarContent,
+    SCRIPTS: `<script src="/assets/js/calendar.js" defer></script>`,
+  });
+  writeOut("calendar/index.html", calendarHtml);
 
   // 3. AdSense Static Pages
   const staticPages = [
@@ -410,7 +728,7 @@ ${sitemapUrls.map((u) => `  <url><loc>${escapeHtml(u)}</loc></url>`).join("\n")}
 `;
   writeOut("sitemap.xml", sitemap);
 
-  console.log(`Built ${games.length} guide pages and ${coupons.length} coupons into dist/`);
+  console.log(`Built ${games.length} guide pages, /calendar/ page and ${coupons.length} coupons into dist/`);
 }
 
 main();

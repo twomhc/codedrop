@@ -1,0 +1,40 @@
+<section class="hero-compact">
+  <div class="container">
+    <h1>📅 쿠폰 마감 캘린더</h1>
+    <p class="hero-sub">리딤코드와 무료 배포의 마감일을 한눈에. 날짜를 누르면 그날 마감되는 혜택으로 바로 이동합니다.</p>
+  </div>
+</section>
+
+<article class="container calendar-page">
+  <div class="cal-stats" aria-label="마감 요약">
+    {{CAL_STATS}}
+  </div>
+
+  <section class="detail-section card" aria-labelledby="cal-month-title">
+    <h2 id="cal-month-title">월간 마감 달력</h2>
+    <p class="section-desc">마감되는 혜택이 있는 날짜에 표시가 나타납니다. 날짜를 클릭하면 아래 타임라인의 해당 날짜로 이동합니다.</p>
+    <div class="cal-months">
+      {{CAL_MONTHS}}
+    </div>
+  </section>
+
+  <section class="detail-section card" aria-labelledby="cal-timeline-title">
+    <h2 id="cal-timeline-title">마감일 순 타임라인</h2>
+    <p class="section-desc">마감 임박 순으로 정렬했습니다. 코드나 링크는 복사 버튼으로 한 번에 복사하세요.</p>
+    <div class="cal-timeline">
+      {{CAL_TIMELINE}}
+    </div>
+  </section>
+
+  <section class="detail-section card" aria-labelledby="cal-always-title">
+    <h2 id="cal-always-title">상시 · 기간 미정</h2>
+    <p class="section-desc">별도 마감일이 공지되지 않은 상시 혜택입니다. 언제든 종료될 수 있으니 미리 챙겨 두세요.</p>
+    <div class="cal-always">
+      {{CAL_ALWAYS}}
+    </div>
+  </section>
+
+  <section class="detail-section back-bar">
+    <a href="/" class="btn btn-secondary">&larr; 전체 쿠폰 허브로 돌아가기</a>
+  </section>
+</article>
