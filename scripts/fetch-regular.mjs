@@ -1,9 +1,11 @@
 import {
+  DEFAULT_RADAR_SOURCES,
   dedupeCoupons,
   discoverAndExtractWithGemini,
-  discoverCouponsWithGoogleSearch,
   enrichRssCandidatesWithArticleText,
   expireOldCoupons,
+  extractCouponsFromRadarPages,
+  fetchCouponRadarPages,
   fetchRssNewsCandidates,
   loadCoupons,
   loadGames,
@@ -80,26 +82,40 @@ async function main() {
     console.error(`[Steam Free Games] fetch failed: ${err.message}`);
   }
 
-  // Pass 1: Gemini Google Search Grounding (실시간 웹 검색 기반 공용 코드 자동 발견)
-  const searchResult = await discoverCouponsWithGoogleSearch(games, { isFlash: false });
-  if (searchResult.newGames.length > 0) {
-    const existingGameIds = new Set(games.map((g) => g.id));
-    for (const g of searchResult.newGames) {
-      if (!existingGameIds.has(g.id)) {
-        existingGameIds.add(g.id);
-        games.push(g);
-        addedGamesLog.push(`${g.id} (${g.name})`);
-        console.log(`[Auto-Discovery:Search] added new game guide: ${g.id} (${g.name})`);
+  // Pass 1: 공개 쿠폰 레이더 (gametory.kr, couponquest.net — robots.txt 준수, 사실 정보만 추출)
+  try {
+    const radarPages = await fetchCouponRadarPages(DEFAULT_RADAR_SOURCES, {
+      perSiteLimit: 10,
+      delayMs: 1500,
+      timeoutMs: 8000,
+      maxChars: 4000,
+    });
+    const radarResult = await extractCouponsFromRadarPages(radarPages, games, {
+      isFlash: false,
+      batchSize: 5,
+    });
+
+    if (radarResult.newGames.length > 0) {
+      const existingGameIds = new Set(games.map((g) => g.id));
+      for (const g of radarResult.newGames) {
+        if (!existingGameIds.has(g.id)) {
+          existingGameIds.add(g.id);
+          games.push(g);
+          addedGamesLog.push(`${g.id} (${g.name})`);
+          console.log(`[Auto-Discovery:Radar] added new game guide: ${g.id} (${g.name})`);
+        }
+      }
+      saveGames(games);
+    }
+    for (const item of radarResult.coupons) {
+      const action = upsertCoupon(coupons, item);
+      console.log(`[Radar Upsert] ${action}: ${item.game_id} / ${item.code || item.title}`);
+      if (action === "added") {
+        addedCouponsLog.push(`${item.game_id}: ${item.code || item.title}`);
       }
     }
-    saveGames(games);
-  }
-  for (const item of searchResult.coupons) {
-    const action = upsertCoupon(coupons, item);
-    console.log(`[Search Grounding] ${action}: ${item.game_id} / ${item.code || item.title}`);
-    if (action === "added") {
-      addedCouponsLog.push(`${item.game_id}: ${item.code || item.title}`);
-    }
+  } catch (err) {
+    console.warn(`[Radar] skipped: ${err.message}`);
   }
 
   // Pass 2: RSS 스캔 + 상위 후보 원문 텍스트 보강 + Gemini 추출

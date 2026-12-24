@@ -5,6 +5,7 @@ const ROOT = process.cwd();
 const COUPONS_PATH = path.join(ROOT, "data/coupons.json");
 const GAMES_PATH = path.join(ROOT, "data/games.json");
 const TITLE_KO_CACHE_PATH = path.join(ROOT, "data/title-ko-cache.json");
+const RADAR_CACHE_PATH = path.join(ROOT, "data/radar-cache.json");
 const USER_AGENT = "CodeDropBot/1.0 (+https://codedropkr.com)";
 
 const GAME_NAME_ALIASES = {
@@ -580,131 +581,248 @@ export async function enrichRssCandidatesWithArticleText(
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-function parseJsonFromText(rawText) {
-  const trimmed = String(rawText || "").trim();
-  if (!trimmed) throw new Error("empty response text");
-
+export function loadRadarCache() {
   try {
-    return JSON.parse(trimmed);
+    if (fs.existsSync(RADAR_CACHE_PATH)) {
+      return JSON.parse(fs.readFileSync(RADAR_CACHE_PATH, "utf8"));
+    }
   } catch {}
-
-  const fenced = trimmed.match(/```(?:json)?\s*([\s\S]*?)```/i);
-  if (fenced) {
-    try {
-      return JSON.parse(fenced[1].trim());
-    } catch {}
-  }
-
-  const firstBrace = trimmed.indexOf("{");
-  const lastBrace = trimmed.lastIndexOf("}");
-  if (firstBrace >= 0 && lastBrace > firstBrace) {
-    try {
-      return JSON.parse(trimmed.slice(firstBrace, lastBrace + 1));
-    } catch {}
-  }
-
-  const firstBracket = trimmed.indexOf("[");
-  const lastBracket = trimmed.lastIndexOf("]");
-  if (firstBracket >= 0 && lastBracket > firstBracket) {
-    try {
-      return JSON.parse(trimmed.slice(firstBracket, lastBracket + 1));
-    } catch {}
-  }
-
-  throw new Error(`invalid JSON | raw=${trimmed.slice(0, 300)}`);
+  return {};
 }
 
-export async function callGeminiWithGoogleSearch(
-  prompt,
-  {
-    model = process.env.GEMINI_SEARCH_MODEL || "gemini-2.5-flash-lite",
-    retries = 2,
-    timeoutMs = 30000,
-    temperature = 0.1,
-    label = "Search",
-  } = {}
-) {
-  const apiKey = process.env.GEMINI_API_KEY;
-  if (!apiKey) return { parsed: null, groundingUrls: [] };
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
+export function saveRadarCache(cache) {
+  fs.writeFileSync(RADAR_CACHE_PATH, JSON.stringify(cache, null, 2) + "\n", "utf8");
+}
 
-  let lastErr = null;
-  for (let attempt = 0; attempt <= retries; attempt += 1) {
-    const startMs = Date.now();
+function parseSitemapUrlBlocks(xml) {
+  const blocks = String(xml || "").match(/<url\b[\s\S]*?<\/url>/gi) || [];
+  const entries = [];
+  for (const block of blocks) {
+    const loc = extractTag(block, "loc");
+    if (!loc) continue;
+    const lastmod = extractTag(block, "lastmod");
+    const lastmodMs = lastmod ? Date.parse(lastmod) : NaN;
+    entries.push({
+      loc: loc.trim(),
+      lastmod: lastmod || "",
+      lastmodMs: Number.isNaN(lastmodMs) ? 0 : lastmodMs,
+    });
+  }
+  return entries;
+}
+
+function parseSitemapIndexLocs(xml) {
+  const blocks = String(xml || "").match(/<sitemap\b[\s\S]*?<\/sitemap>/gi) || [];
+  return blocks.map((b) => extractTag(b, "loc")).filter(Boolean);
+}
+
+function extractOfficialLinksFromHtml(html, radarHost) {
+  const links = [];
+  const seen = new Set();
+  const ignoreHostRe =
+    /(google|gstatic|googleapis|googletagmanager|googlesyndication|doubleclick|facebook|twitter|x\.com|instagram|youtube|youtu\.be|tiktok|discord|kakao|cloudfront|cloudflare|jsdelivr|unpkg|w3\.org|schema\.org)/i;
+
+  for (const m of String(html || "").matchAll(/<a\b[^>]+href=["'](https?:\/\/[^"'\s<>]+)["']/gi)) {
+    const raw = m[1].replace(/&amp;/g, "&").trim();
     try {
-      const res = await fetch(endpoint, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          contents: [{ parts: [{ text: prompt }] }],
-          tools: [{ google_search: {} }],
-          generationConfig: { temperature },
-        }),
-        signal: AbortSignal.timeout(timeoutMs),
-      });
-      if (res.status === 503 || res.status === 429) {
-        const errBody = await res.text().catch(() => "");
-        lastErr = new Error(`Gemini HTTP ${res.status} (model=${model}): ${errBody.slice(0, 300)}`);
-        if (attempt < retries) {
-          const waitMs = 1500 * (attempt + 1);
-          console.warn(
-            `[Gemini Search:${label} retry ${attempt + 1}/${retries}] HTTP ${res.status} (model=${model}), waiting ${waitMs}ms...`
-          );
-          await sleep(waitMs);
-          continue;
-        }
-        throw lastErr;
-      }
-      if (!res.ok) {
-        const errBody = await res.text().catch(() => "");
-        throw new Error(`Gemini HTTP ${res.status} (model=${model}): ${errBody.slice(0, 300)}`);
-      }
+      const u = new URL(raw);
+      const host = u.hostname.toLowerCase();
+      if (host === radarHost || host.endsWith(`.${radarHost}`)) continue;
+      if (ignoreHostRe.test(host)) continue;
+      const normalized = `${u.origin}${u.pathname}${u.search}`;
+      if (seen.has(normalized)) continue;
+      seen.add(normalized);
+      links.push(normalized);
+      if (links.length >= 5) break;
+    } catch {}
+  }
+  return links;
+}
 
-      const data = await res.json();
-      const cand = data?.candidates?.[0] || {};
-      const parts = cand?.content?.parts || [];
-      const rawText = parts.map((p) => p?.text || "").join("\n").trim();
+async function fetchHtmlWithTimeout(url, timeoutMs = 8000) {
+  const res = await fetch(url, {
+    headers: {
+      "User-Agent": USER_AGENT,
+      Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+      "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+    },
+    redirect: "follow",
+    signal: AbortSignal.timeout(timeoutMs),
+  });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.text();
+}
 
-      const chunks = cand?.groundingMetadata?.groundingChunks || [];
-      const seenUris = new Set();
-      const groundingSources = [];
-      for (const ch of chunks) {
-        const uri = ch?.web?.uri;
-        if (uri && !seenUris.has(uri)) {
-          seenUris.add(uri);
-          groundingSources.push({ title: ch?.web?.title || "", uri });
-        }
-      }
-      const groundingUrls = groundingSources.map((s) => s.uri);
-
-      console.log(
-        `[Gemini Search:${label}] HTTP ${res.status} OK (model=${model}, ${Date.now() - startMs}ms, groundingChunks=${groundingSources.length})`
-      );
-      for (const src of groundingSources.slice(0, 8)) {
-        console.log(`  [Grounding Source] ${src.title ? `${src.title} -> ` : ""}${src.uri}`);
-      }
-
+export const DEFAULT_RADAR_SOURCES = [
+  {
+    name: "gametory.kr",
+    host: "gametory.kr",
+    sitemapUrl: "https://gametory.kr/sitemap.xml",
+    fallbackListUrl: "https://gametory.kr/coupon/",
+    isAllowedUrl: (url) => {
       try {
-        const parsed = parseJsonFromText(rawText);
-        return { parsed, groundingUrls };
-      } catch (parseErr) {
-        console.warn(`[Gemini Search:${label}] parse failed (model=${model}): ${parseErr.message}`);
-        return { parsed: null, groundingUrls };
+        const u = new URL(url);
+        if (!/(^|\.)gametory\.kr$/i.test(u.hostname)) return false;
+        const p = u.pathname;
+        if (/^\/(admin|api|cdn-cgi)(\/|$)/i.test(p)) return false;
+        return /^\/coupon\/[^/]+/i.test(p);
+      } catch {
+        return false;
+      }
+    },
+  },
+  {
+    name: "couponquest.net",
+    host: "couponquest.net",
+    sitemapUrl: "https://couponquest.net/sitemap.xml",
+    fallbackListUrl: null,
+    isAllowedUrl: (url) => {
+      try {
+        const u = new URL(url);
+        if (!/(^|\.)couponquest\.net$/i.test(u.hostname)) return false;
+        const p = u.pathname;
+        if (/^\/admin(\/|$)/i.test(p)) return false;
+        if (/^\/coupons\/submit(\/|$)/i.test(p)) return false;
+        if (/^\/games\/[^/]+\/coupons\/submit(\/|$)/i.test(p)) return false;
+        return /^\/games\/[^/]+/i.test(p);
+      } catch {
+        return false;
+      }
+    },
+  },
+];
+
+export async function fetchCouponRadarPages(
+  sources = DEFAULT_RADAR_SOURCES,
+  { perSiteLimit = 10, delayMs = 1500, timeoutMs = 8000, maxChars = 4000, cacheTtlHours = 12 } = {}
+) {
+  const cache = loadRadarCache();
+  const pages = [];
+  const nowMs = Date.now();
+  const ttlMs = cacheTtlHours * 3600 * 1000;
+  let cacheDirty = false;
+
+  for (const src of sources) {
+    let rawEntries = [];
+    try {
+      const sitemapXml = await fetchHtmlWithTimeout(src.sitemapUrl, timeoutMs);
+      const childSitemaps = parseSitemapIndexLocs(sitemapXml);
+      if (childSitemaps.length > 0) {
+        const prioritized = [
+          ...childSitemaps.filter((u) => /coupon|game/i.test(u)),
+          ...childSitemaps.filter((u) => !/coupon|game/i.test(u)),
+        ].slice(0, 3);
+        for (const childUrl of prioritized) {
+          await sleep(delayMs);
+          try {
+            const childXml = await fetchHtmlWithTimeout(childUrl, timeoutMs);
+            rawEntries.push(...parseSitemapUrlBlocks(childXml));
+          } catch {}
+        }
+      } else {
+        rawEntries = parseSitemapUrlBlocks(sitemapXml);
       }
     } catch (err) {
-      lastErr = err;
-      if (attempt < retries && /503|429|timeout/i.test(String(err?.message || ""))) {
-        const waitMs = 1500 * (attempt + 1);
-        console.warn(
-          `[Gemini Search:${label} retry ${attempt + 1}/${retries}] (model=${model}) ${err.message}, waiting ${waitMs}ms...`
-        );
-        await sleep(waitMs);
-        continue;
-      }
-      throw err;
+      console.warn(`[Radar ${src.name}] sitemap fetch failed: ${err.message}`);
     }
+
+    // Fallback: sitemap에서 대상 URL을 못 찾으면 공개 목록 페이지에서 허용 링크 추출
+    let matched = rawEntries.filter((e) => src.isAllowedUrl(e.loc));
+    if (matched.length === 0 && src.fallbackListUrl) {
+      try {
+        await sleep(delayMs);
+        const listHtml = await fetchHtmlWithTimeout(src.fallbackListUrl, timeoutMs);
+        const seen = new Set();
+        for (const m of listHtml.matchAll(/href=["']([^"']+)["']/gi)) {
+          try {
+            const abs = new URL(m[1], src.fallbackListUrl).href.split("#")[0];
+            if (src.isAllowedUrl(abs) && !seen.has(abs)) {
+              seen.add(abs);
+              matched.push({ loc: abs, lastmod: "", lastmodMs: 0 });
+            }
+          } catch {}
+        }
+      } catch (err) {
+        console.warn(`[Radar ${src.name}] fallback list fetch failed: ${err.message}`);
+      }
+    }
+
+    // URL 중복 제거 + lastmod 최신순 정렬
+    const dedupMap = new Map();
+    for (const entry of matched) {
+      const prev = dedupMap.get(entry.loc);
+      if (!prev || entry.lastmodMs > prev.lastmodMs) {
+        dedupMap.set(entry.loc, entry);
+      }
+    }
+    const sorted = [...dedupMap.values()].sort((a, b) => b.lastmodMs - a.lastmodMs);
+
+    let cacheSkipped = 0;
+    const toFetch = [];
+    for (const entry of sorted) {
+      if (toFetch.length >= perSiteLimit) break;
+      const cached = cache[entry.loc];
+      if (cached) {
+        if (entry.lastmod && cached.lastmod === entry.lastmod) {
+          cacheSkipped += 1;
+          continue;
+        }
+        if (!entry.lastmod && cached.checked_at) {
+          const checkedMs = Date.parse(cached.checked_at);
+          if (!Number.isNaN(checkedMs) && nowMs - checkedMs < ttlMs) {
+            cacheSkipped += 1;
+            continue;
+          }
+        }
+      }
+      toFetch.push(entry);
+    }
+
+    let okCount = 0;
+    let failedCount = 0;
+
+    for (let i = 0; i < toFetch.length; i += 1) {
+      const entry = toFetch[i];
+      if (i > 0 || rawEntries.length > 0) {
+        await sleep(delayMs);
+      }
+      try {
+        const html = await fetchHtmlWithTimeout(entry.loc, timeoutMs);
+        const plainText = htmlToPlainText(html, maxChars);
+        const officialLinks = extractOfficialLinksFromHtml(html, src.host);
+
+        cache[entry.loc] = {
+          lastmod: entry.lastmod || "",
+          checked_at: new Date().toISOString(),
+        };
+        cacheDirty = true;
+
+        if (plainText.length >= 80) {
+          pages.push({
+            radar_source: src.name,
+            page_url: entry.loc,
+            lastmod: entry.lastmod || null,
+            official_links: officialLinks,
+            text: plainText,
+          });
+          okCount += 1;
+        } else {
+          failedCount += 1;
+        }
+      } catch {
+        failedCount += 1;
+      }
+    }
+
+    console.log(
+      `[Radar ${src.name}] sitemapUrls=${rawEntries.length}, matched=${sorted.length}, cacheSkipped=${cacheSkipped}, fetched=${toFetch.length}, ok=${okCount}, failed=${failedCount}`
+    );
   }
-  throw lastErr;
+
+  if (cacheDirty) {
+    saveRadarCache(cache);
+  }
+  return pages;
 }
 
 export async function callGeminiJson(
@@ -1098,40 +1216,31 @@ ${JSON.stringify(batch)}`;
   }
 }
 
-export async function discoverCouponsWithGoogleSearch(games, { isFlash = false } = {}) {
+export async function extractCouponsFromRadarPages(
+  pages,
+  games,
+  { isFlash = false, batchSize = 5 } = {}
+) {
   const apiKey = process.env.GEMINI_API_KEY;
-  const model = process.env.GEMINI_SEARCH_MODEL || "gemini-2.5-flash-lite";
+  const model = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
   if (!apiKey) {
-    console.log("[Gemini Search] GEMINI_API_KEY not set; skipping Google Search Grounding pass.");
+    console.log("[Radar Extract] GEMINI_API_KEY not set; skipping radar extraction.");
+    return { newGames: [], coupons: [] };
+  }
+  if (!Array.isArray(pages) || !pages.length) {
+    console.log("[Radar Extract] 0 radar pages fetched; skipping AI call.");
     return { newGames: [], coupons: [] };
   }
 
   const nowIso = new Date().toISOString();
   const todayKst = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
-
-  const searchPasses = [
-    {
-      label: "kr-lounge-devnote",
-      topic:
-        `오늘(${todayKst}) 기준 최근 7일 이내 국내 모바일·PC 게임의 공식 네이버 게임 라운지(game.naver.com), 개발자 노트, 쇼케이스/생방송, 공식 공지에서 새로 공개되어 현재 사용 가능한 공용 쿠폰·리딤코드·교환코드를 구글 검색으로 찾아 추출해 줘.`,
-    },
-    {
-      label: "kr-mobile-pc",
-      topic:
-        `오늘(${todayKst}) 기준 최근 7일 이내 국내에서 인기 있는 모바일 RPG·서브컬처·MMORPG·PC 게임에서 배포된 최신 공용 쿠폰번호·리딤코드(공식 커뮤니티, 게임 매체 등에서 확인된 현재 유효 공용 코드)를 구글 검색으로 찾아 추출해 줘.`,
-    },
-    {
-      label: "global-subculture-rpg",
-      topic:
-        `As of ${todayKst}, search Google for newly released (within the last 7 days) and currently active public redeem codes / gift codes for popular global mobile, gacha, subculture, and RPG games from official livestreams, developer notes, or trusted gaming media. Return Korean titles and reward summaries.`,
-    },
-  ];
-
   const allNewGames = [];
   const allCoupons = [];
   const seenCouponKeys = new Set();
 
-  for (const pass of searchPasses) {
+  const totalBatches = Math.ceil(pages.length / batchSize);
+  for (let b = 0; b < totalBatches; b += 1) {
+    const batch = pages.slice(b * batchSize, (b + 1) * batchSize);
     const currentGames = [...games, ...allNewGames];
     const validGames = currentGames.map((g) => ({
       id: g.id,
@@ -1139,20 +1248,26 @@ export async function discoverCouponsWithGoogleSearch(games, { isFlash = false }
       category: g.category,
     }));
 
-    const prompt = `${pass.topic}
+    const batchPayload = batch.map((p) => ({
+      radar_source: p.radar_source,
+      official_links: p.official_links,
+      text: p.text,
+    }));
+
+    const prompt = `다음 공개 쿠폰 인덱스 페이지 텍스트에서 객관적 사실 정보(게임명, 현재 유효한 공용 쿠폰 코드, 보상, 만료일, 공식 출처 URL)만 추출해 줘.
 현재 시각(UTC): ${nowIso} / 한국 날짜: ${todayKst}
 
-[엄격한 검증·환각 방지 규칙]
-1. 반드시 Google Search 결과에서 실제로 확인된 공용 리딤코드(code), 보상(reward_summary), 출처 URL(source_url)이 모두 확인된 항목만 반환해. 코드를 추측·변형·생성하는 것은 절대 금지.
-2. 사전예약 1회용 코드, 개인별 난수 코드, 이미 만료된 과거 코드는 반드시 제외해.
-3. 에픽게임즈 스토어 및 스팀 무료 배포 게임은 공식 API로 별도 수집하므로 new_games와 coupons에서 모두 제외해.
-4. [기존 등록 게임 목록]에 없는 처음 보는 게임이라도 공식/신뢰 출처에서 유효한 공용 코드가 확인되면 new_games에 가이드 정보를 함께 생성(Auto-Discovery)해 줘(category는 "mobile-game" 또는 "pc-game").
-5. 설명 문장 없이 아래 JSON 객체 형식만 순수 JSON으로 출력해. 확인된 유효 코드가 없으면 {"new_games": [], "coupons": []}를 반환해.
+[필수 추출·저작권 준수 규칙]
+1. 상대 페이지의 설명 문장·가이드 글·FAQ 문구를 절대 복사하거나 그대로 옮기지 마. 사실 정보(게임명, 코드, 보상, 만료일, 공식 링크)만 추출하고, title·note 및 신규 게임 가이드 문구(summary, description, redeem_steps, faqs)는 모두 CodeDrop 자체의 간결한 한국어 문구로 새로 작성해.
+2. 현재 사용 가능하며 만료일이 지나지 않은 공용 코드(code)만 추출해. 만료됨/종료됨 표기 코드, 과거 만료일 코드, 사전예약 1회용 코드, 개인 난수 코드는 반드시 제외해.
+3. official_links나 본문에 게임사 공식 라운지·공식 공지·공식 사이트 URL이 있으면 source_url로 우선 채택해. 없으면 null로 둬.
+4. 에픽게임즈 스토어 및 스팀 무료 배포 항목은 공식 API로 별도 수집하므로 new_games와 coupons에서 모두 제외해.
+5. [기존 등록 게임 목록]에 없는 처음 보는 게임이라도 유효한 공용 코드가 확인되면 new_games에 CodeDrop 자체 템플릿 가이드 정보를 생성(Auto-Discovery)해 줘(category는 "mobile-game" 또는 "pc-game").
 
 [기존 등록 게임 목록]
 ${JSON.stringify(validGames)}
 
-반환 JSON 스키마:
+반환 JSON 스키마(객체):
 {
   "new_games": [
     {
@@ -1165,46 +1280,50 @@ ${JSON.stringify(validGames)}
       "short_name": "짧은 게임명",
       "seo_keywords": ["게임명 쿠폰", "게임명 리딤코드", "게임명 쿠폰번호"],
       "developer": "개발사/퍼블리셔",
-      "official_url": "공식 사이트 URL",
+      "official_url": "공식 사이트 URL 또는 https://codedropkr.com",
       "redeem_url": "웹 쿠폰 URL 또는 null",
       "redeem_url_template": null,
-      "summary": "한 줄 요약",
-      "description": "게임 및 쿠폰 배포 소개 2문장",
+      "summary": "CodeDrop 자체 한 줄 요약",
+      "description": "CodeDrop 자체 간결한 소개 2문장",
       "reward_table": [{"item": "주요 재화", "typical_amount": "수량", "usage": "용도"}],
       "redeem_steps": ["1단계", "2단계", "3단계"],
-      "faqs": [{"q": "자주 묻는 질문", "a": "답변"}]
+      "faqs": [{"q": "자주 묻는 질문", "a": "간결한 답변"}]
     }
   ],
   "coupons": [
     {
       "game_id": "기존 또는 new_games에 추가한 id",
       "code": "실제 확인된 공용 리딤코드 (필수)",
-      "title": "짧은 한국어 제목",
+      "title": "짧은 한국어 제목 (새로 작성)",
       "reward_summary": "보상 요약 (한국어)",
-      "expires_at": "ISO 8601 +09:00 형식 또는 null (출처에 명시된 경우만)",
+      "expires_at": "ISO 8601 +09:00 형식 또는 null (명시된 경우만)",
       "is_flash": ${isFlash ? "true" : "false"},
-      "note": "사용 조건 한 줄 요약",
-      "source_url": "실제 검색 출처 URL"
+      "note": "사용 조건 한 줄 요약 (새로 작성)",
+      "source_url": "공식 출처 URL 또는 null"
     }
   ]
-}`;
+}
+
+페이지 목록:
+${JSON.stringify(batchPayload)}`;
+
+    const label = `Radar Extract ${b + 1}/${totalBatches}`;
+    console.log(`[${label}] sending ${batch.length} page(s) (model=${model})`);
 
     try {
-      const { parsed, groundingUrls } = await callGeminiWithGoogleSearch(prompt, {
-        model,
+      const parsed = await callGeminiJson(prompt, {
         retries: 2,
         timeoutMs: 30000,
         temperature: 0.1,
-        label: pass.label,
+        label,
       });
       if (!parsed) continue;
 
       const { newGames, coupons } = processGeminiDiscoveryPayload(parsed, currentGames, {
         isFlash,
-        label: `Gemini Search:${pass.label}`,
+        label,
         requireCode: true,
         blockFreeGames: true,
-        groundingUrls,
       });
 
       const existingNewIds = new Set(allNewGames.map((g) => g.id));
@@ -1222,13 +1341,20 @@ ${JSON.stringify(validGames)}
         allCoupons.push(c);
       }
     } catch (err) {
-      console.warn(`[Gemini Search:${pass.label}] API failed (model=${model}): ${err.message}`);
+      console.warn(`[${label}] API failed (model=${model}): ${err.message}`);
     }
   }
 
   console.log(
-    `[Gemini Search] total across ${searchPasses.length} pass(es): newGames=${allNewGames.length}, coupons=${allCoupons.length}`
+    `[Radar Extract] total across ${pages.length} page(s): newGames=${allNewGames.length}, coupons=${allCoupons.length}`
   );
+  for (const ng of allNewGames) {
+    console.log(`  [Radar New Game] ${ng.id} (${ng.name})`);
+  }
+  for (const c of allCoupons) {
+    console.log(`  [Radar Coupon] ${c.game_id} / ${c.code} (${c.reward_summary})`);
+  }
+
   return { newGames: allNewGames, coupons: allCoupons };
 }
 
