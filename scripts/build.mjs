@@ -32,6 +32,15 @@ function copyDir(srcRel, destRel) {
   }
 }
 
+function josa(word, withBatchim, withoutBatchim) {
+  const str = String(word ?? "").trim();
+  const code = str.charCodeAt(str.length - 1);
+  if (code >= 0xac00 && code <= 0xd7a3) {
+    return (code - 0xac00) % 28 !== 0 ? withBatchim : withoutBatchim;
+  }
+  return withBatchim;
+}
+
 function escapeHtml(str) {
   return String(str ?? "")
     .replace(/&/g, "&amp;")
@@ -164,7 +173,7 @@ function buildSeoCopy(game, gameCoupons = []) {
 
   const description = `${game.summary} ${koTitles.length ? `${koTitles.join(", ")} 등 ` : ""}${kw0}, ${kw2} 확인부터 보상 수령 방법까지 한눈에 정리했습니다.`;
   const activeCouponsTitle = `사용 가능한 ${kw1} · ${kw0}`;
-  const seoIntroHtml = `<p class="section-desc">최신 <strong>${escapeHtml(kw2)}</strong>과 <strong>${escapeHtml(kw3)}</strong> 등 현재 적용 가능한 혜택을 실시간 남은 시간과 함께 확인하세요.</p>`;
+  const seoIntroHtml = `<p class="section-desc">최신 <strong>${escapeHtml(kw2)}</strong>${josa(kw2, "과", "와")} <strong>${escapeHtml(kw3)}</strong> 등 현재 적용 가능한 혜택을 실시간 남은 시간과 함께 확인하세요.</p>`;
   const redeemSectionTitle = `${game.short_name} 입력 방법 (${kw0} 등록 가이드)`;
   const faqSectionTitle = `${game.short_name} 자주 묻는 질문 · ${kw1} 수령 팁`;
 
@@ -382,7 +391,7 @@ function main() {
 
   for (const page of staticPages) {
     const content = readText(`src/pages/${page.file}`);
-    const pageUrl = `${SITE_URL}/${page.file}`;
+    const pageUrl = `${SITE_URL}/${page.file.replace(/\.html$/, "")}`;
     sitemapUrls.push(pageUrl);
     const html = renderLayout(layout, {
       TITLE: page.title,
