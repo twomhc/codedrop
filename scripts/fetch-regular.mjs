@@ -1,6 +1,8 @@
 import {
   dedupeCoupons,
   discoverAndExtractWithGemini,
+  discoverCouponsWithGoogleSearch,
+  enrichRssCandidatesWithArticleText,
   expireOldCoupons,
   fetchRssNewsCandidates,
   loadCoupons,
@@ -53,6 +55,8 @@ async function main() {
   const games = loadGames();
   const coupons = loadCoupons();
   const nowMs = Date.now();
+  const addedGamesLog = [];
+  const addedCouponsLog = [];
 
   const expiredCount = expireOldCoupons(coupons, nowMs);
 
@@ -76,32 +80,74 @@ async function main() {
     console.error(`[Steam Free Games] fetch failed: ${err.message}`);
   }
 
+  // Pass 1: Gemini Google Search Grounding (실시간 웹 검색 기반 공용 코드 자동 발견)
+  const searchResult = await discoverCouponsWithGoogleSearch(games, { isFlash: false });
+  if (searchResult.newGames.length > 0) {
+    const existingGameIds = new Set(games.map((g) => g.id));
+    for (const g of searchResult.newGames) {
+      if (!existingGameIds.has(g.id)) {
+        existingGameIds.add(g.id);
+        games.push(g);
+        addedGamesLog.push(`${g.id} (${g.name})`);
+        console.log(`[Auto-Discovery:Search] added new game guide: ${g.id} (${g.name})`);
+      }
+    }
+    saveGames(games);
+  }
+  for (const item of searchResult.coupons) {
+    const action = upsertCoupon(coupons, item);
+    console.log(`[Search Grounding] ${action}: ${item.game_id} / ${item.code || item.title}`);
+    if (action === "added") {
+      addedCouponsLog.push(`${item.game_id}: ${item.code || item.title}`);
+    }
+  }
+
+  // Pass 2: RSS 스캔 + 상위 후보 원문 텍스트 보강 + Gemini 추출
   const candidates = await fetchRssNewsCandidates(REGULAR_RSS_FEEDS, CODE_KEYWORDS, 168);
   console.log(`[Regular RSS Scan] found ${candidates.length} deduplicated candidate item(s):`);
   for (const [i, c] of candidates.slice(0, 30).entries()) {
     console.log(`  ${i + 1}. [${c.source}] ${c.title}`);
   }
 
+  await enrichRssCandidatesWithArticleText(candidates, { maxCount: 10, timeoutMs: 5000, maxChars: 2000 });
+
   const { newGames, coupons: extracted } = await discoverAndExtractWithGemini(candidates, games, {
     isFlash: false,
   });
 
   if (newGames.length > 0) {
-    games.push(...newGames);
-    saveGames(games);
+    const existingGameIds = new Set(games.map((g) => g.id));
     for (const g of newGames) {
-      console.log(`[Auto-Discovery] added new game guide: ${g.id} (${g.name})`);
+      if (!existingGameIds.has(g.id)) {
+        existingGameIds.add(g.id);
+        games.push(g);
+        addedGamesLog.push(`${g.id} (${g.name})`);
+        console.log(`[Auto-Discovery:RSS] added new game guide: ${g.id} (${g.name})`);
+      }
     }
+    saveGames(games);
   }
 
   for (const item of extracted) {
     const action = upsertCoupon(coupons, item);
     console.log(`[AI Extract] ${action}: ${item.game_id} / ${item.code || item.title}`);
+    if (action === "added") {
+      addedCouponsLog.push(`${item.game_id}: ${item.code || item.title}`);
+    }
   }
 
   const dedupedCoupons = dedupeCoupons(coupons);
   saveCoupons(dedupedCoupons);
-  console.log(`Done. Expired updated: ${expiredCount}, Total games: ${games.length}, Total coupons: ${dedupedCoupons.length}`);
+
+  if (addedGamesLog.length > 0) {
+    console.log(`[Summary] newly added games (${addedGamesLog.length}): ${addedGamesLog.join(", ")}`);
+  }
+  if (addedCouponsLog.length > 0) {
+    console.log(`[Summary] newly added coupons (${addedCouponsLog.length}): ${addedCouponsLog.join(" | ")}`);
+  }
+  console.log(
+    `Done. Expired updated: ${expiredCount}, Added games: ${addedGamesLog.length}, Added coupons: ${addedCouponsLog.length}, Total games: ${games.length}, Total coupons: ${dedupedCoupons.length}`
+  );
 }
 
 main();

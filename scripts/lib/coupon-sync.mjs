@@ -517,7 +517,195 @@ export async function fetchRssNewsCandidates(feeds, keywordsRegex, maxAgeHours =
   return candidates.map(({ _pubMs, ...rest }) => rest);
 }
 
+function htmlToPlainText(html, maxChars = 2000) {
+  return String(html || "")
+    .replace(/<!--[\s\S]*?-->/g, " ")
+    .replace(/<(script|style|noscript|svg|iframe|header|footer|nav)\b[\s\S]*?<\/\1>/gi, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;/gi, " ")
+    .replace(/&amp;/gi, "&")
+    .replace(/&lt;/gi, "<")
+    .replace(/&gt;/gi, ">")
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;/gi, "'")
+    .replace(/\s+/g, " ")
+    .trim()
+    .slice(0, maxChars);
+}
+
+export async function enrichRssCandidatesWithArticleText(
+  candidates,
+  { maxCount = 10, timeoutMs = 5000, maxChars = 2000 } = {}
+) {
+  if (!Array.isArray(candidates) || !candidates.length) return candidates;
+
+  // 직접 URL이 있는 후보를 우선 선택하고, 부족하면 상위 후보까지 최대 maxCount건 시도
+  const direct = candidates.filter((c) => c?.url && !/^https?:\/\/news\.google\.com\//i.test(c.url));
+  const others = candidates.filter((c) => c?.url && /^https?:\/\/news\.google\.com\//i.test(c.url));
+  const targets = [...direct, ...others].slice(0, maxCount);
+
+  let enrichedCount = 0;
+  for (const cand of targets) {
+    try {
+      const res = await fetch(cand.url, {
+        headers: {
+          "User-Agent": USER_AGENT,
+          Accept: "text/html,application/xhtml+xml;q=0.9,*/*;q=0.8",
+          "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+        },
+        redirect: "follow",
+        signal: AbortSignal.timeout(timeoutMs),
+      });
+      if (!res.ok) continue;
+      const finalUrl = res.url || cand.url;
+      if (/^https?:\/\/(news|consent)\.google\.com\//i.test(finalUrl)) continue;
+      const contentType = String(res.headers.get("content-type") || "");
+      if (!/text\/html|application\/xhtml|text\/plain/i.test(contentType)) continue;
+
+      const html = await res.text();
+      const plain = htmlToPlainText(html, maxChars);
+      if (plain.length >= 120 && plain.length > String(cand.body || "").length) {
+        cand.body = plain;
+        cand.url = finalUrl;
+        enrichedCount += 1;
+      }
+    } catch {
+      // 타임아웃·차단·네트워크 실패 시 조용히 스킵
+    }
+  }
+
+  console.log(`[RSS Enrich] enriched ${enrichedCount}/${targets.length} candidate(s) with article text.`);
+  return candidates;
+}
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+function parseJsonFromText(rawText) {
+  const trimmed = String(rawText || "").trim();
+  if (!trimmed) throw new Error("empty response text");
+
+  try {
+    return JSON.parse(trimmed);
+  } catch {}
+
+  const fenced = trimmed.match(/```(?:json)?\s*([\s\S]*?)```/i);
+  if (fenced) {
+    try {
+      return JSON.parse(fenced[1].trim());
+    } catch {}
+  }
+
+  const firstBrace = trimmed.indexOf("{");
+  const lastBrace = trimmed.lastIndexOf("}");
+  if (firstBrace >= 0 && lastBrace > firstBrace) {
+    try {
+      return JSON.parse(trimmed.slice(firstBrace, lastBrace + 1));
+    } catch {}
+  }
+
+  const firstBracket = trimmed.indexOf("[");
+  const lastBracket = trimmed.lastIndexOf("]");
+  if (firstBracket >= 0 && lastBracket > firstBracket) {
+    try {
+      return JSON.parse(trimmed.slice(firstBracket, lastBracket + 1));
+    } catch {}
+  }
+
+  throw new Error(`invalid JSON | raw=${trimmed.slice(0, 300)}`);
+}
+
+export async function callGeminiWithGoogleSearch(
+  prompt,
+  {
+    model = process.env.GEMINI_SEARCH_MODEL || "gemini-2.5-flash-lite",
+    retries = 2,
+    timeoutMs = 30000,
+    temperature = 0.1,
+    label = "Search",
+  } = {}
+) {
+  const apiKey = process.env.GEMINI_API_KEY;
+  if (!apiKey) return { parsed: null, groundingUrls: [] };
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
+
+  let lastErr = null;
+  for (let attempt = 0; attempt <= retries; attempt += 1) {
+    const startMs = Date.now();
+    try {
+      const res = await fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: prompt }] }],
+          tools: [{ google_search: {} }],
+          generationConfig: { temperature },
+        }),
+        signal: AbortSignal.timeout(timeoutMs),
+      });
+      if (res.status === 503 || res.status === 429) {
+        const errBody = await res.text().catch(() => "");
+        lastErr = new Error(`Gemini HTTP ${res.status} (model=${model}): ${errBody.slice(0, 300)}`);
+        if (attempt < retries) {
+          const waitMs = 1500 * (attempt + 1);
+          console.warn(
+            `[Gemini Search:${label} retry ${attempt + 1}/${retries}] HTTP ${res.status} (model=${model}), waiting ${waitMs}ms...`
+          );
+          await sleep(waitMs);
+          continue;
+        }
+        throw lastErr;
+      }
+      if (!res.ok) {
+        const errBody = await res.text().catch(() => "");
+        throw new Error(`Gemini HTTP ${res.status} (model=${model}): ${errBody.slice(0, 300)}`);
+      }
+
+      const data = await res.json();
+      const cand = data?.candidates?.[0] || {};
+      const parts = cand?.content?.parts || [];
+      const rawText = parts.map((p) => p?.text || "").join("\n").trim();
+
+      const chunks = cand?.groundingMetadata?.groundingChunks || [];
+      const seenUris = new Set();
+      const groundingSources = [];
+      for (const ch of chunks) {
+        const uri = ch?.web?.uri;
+        if (uri && !seenUris.has(uri)) {
+          seenUris.add(uri);
+          groundingSources.push({ title: ch?.web?.title || "", uri });
+        }
+      }
+      const groundingUrls = groundingSources.map((s) => s.uri);
+
+      console.log(
+        `[Gemini Search:${label}] HTTP ${res.status} OK (model=${model}, ${Date.now() - startMs}ms, groundingChunks=${groundingSources.length})`
+      );
+      for (const src of groundingSources.slice(0, 8)) {
+        console.log(`  [Grounding Source] ${src.title ? `${src.title} -> ` : ""}${src.uri}`);
+      }
+
+      try {
+        const parsed = parseJsonFromText(rawText);
+        return { parsed, groundingUrls };
+      } catch (parseErr) {
+        console.warn(`[Gemini Search:${label}] parse failed (model=${model}): ${parseErr.message}`);
+        return { parsed: null, groundingUrls };
+      }
+    } catch (err) {
+      lastErr = err;
+      if (attempt < retries && /503|429|timeout/i.test(String(err?.message || ""))) {
+        const waitMs = 1500 * (attempt + 1);
+        console.warn(
+          `[Gemini Search:${label} retry ${attempt + 1}/${retries}] (model=${model}) ${err.message}, waiting ${waitMs}ms...`
+        );
+        await sleep(waitMs);
+        continue;
+      }
+      throw err;
+    }
+  }
+  throw lastErr;
+}
 
 export async function callGeminiJson(
   prompt,
@@ -603,6 +791,215 @@ export async function resolveTitleKo(rawTitle, cache = null) {
   return null;
 }
 
+const INVALID_CODE_PLACEHOLDERS = new Set([
+  "null",
+  "none",
+  "n/a",
+  "na",
+  "tbd",
+  "없음",
+  "코드없음",
+  "미공개",
+]);
+
+function isValidPublicCode(code) {
+  if (!code) return false;
+  const s = String(code).trim();
+  if (s.length < 3 || s.length > 64) return false;
+  if (INVALID_CODE_PLACEHOLDERS.has(s.toLowerCase())) return false;
+  if (/\s{2,}/.test(s)) return false;
+  return true;
+}
+
+function processGeminiDiscoveryPayload(
+  parsed,
+  games,
+  {
+    isFlash = false,
+    label = "Gemini Extract",
+    requireCode = false,
+    blockFreeGames = false,
+    groundingUrls = [],
+  } = {}
+) {
+  const validCategories = new Set(["mobile-game", "pc-game", "free-game"]);
+  const existingIds = new Set(games.map((g) => g.id));
+  const nowIso = new Date().toISOString();
+  const nowMs = Date.now();
+  const rawNewGames = Array.isArray(parsed?.new_games) ? parsed.new_games : [];
+  const rawCoupons = Array.isArray(parsed?.coupons) ? parsed.coupons : [];
+
+  const skippedGames = { alreadyExists: 0, remappedFreeHub: 0, invalidSchema: 0, orphanNewGame: 0 };
+  const skippedCoupons = {
+    missingFields: 0,
+    missingCode: 0,
+    blockedFreeGame: 0,
+    unknownGameId: 0,
+    expired: 0,
+  };
+
+  // 에픽/스팀 무료배포로 보이는 new_games는 개별 게임으로 생성하지 않고 공식 허브 game_id로 리매핑
+  const remappedFreeGameIds = new Map();
+  const candidateNewGames = [];
+  for (const g of rawNewGames) {
+    const sanitizedId = String(g?.id || "").toLowerCase().replace(/[^a-z0-9-]/g, "");
+    if (!sanitizedId) {
+      skippedGames.invalidSchema += 1;
+      continue;
+    }
+    if (existingIds.has(sanitizedId)) {
+      skippedGames.alreadyExists += 1;
+      continue;
+    }
+
+    if (g.category === "free-game") {
+      const relatedText = [
+        g.name,
+        g.summary,
+        g.description,
+        g.official_url,
+        ...rawCoupons
+          .filter((c) => c?.game_id === g.id || c?.game_id === sanitizedId)
+          .map((c) => `${c.title || ""} ${c.note || ""} ${c.source_url || ""}`),
+      ].join(" ");
+      if (blockFreeGames || /에픽|epic\s*games|store\.epicgames\.com/i.test(relatedText)) {
+        remappedFreeGameIds.set(g.id, "epic-games-store");
+        remappedFreeGameIds.set(sanitizedId, "epic-games-store");
+        skippedGames.remappedFreeHub += 1;
+        continue;
+      }
+      if (/스팀|steam|store\.steampowered\.com/i.test(relatedText)) {
+        remappedFreeGameIds.set(g.id, "steam-free-games");
+        remappedFreeGameIds.set(sanitizedId, "steam-free-games");
+        skippedGames.remappedFreeHub += 1;
+        continue;
+      }
+    }
+
+    if (
+      g &&
+      validCategories.has(g.category) &&
+      g.name &&
+      g.short_name &&
+      Array.isArray(g.seo_keywords) &&
+      g.seo_keywords.length > 0 &&
+      Array.isArray(g.redeem_steps) &&
+      g.redeem_steps.length > 0 &&
+      Array.isArray(g.faqs) &&
+      g.faqs.length > 0
+    ) {
+      const sanitized = {
+        id: sanitizedId,
+        slug: String(g.slug || sanitizedId).toLowerCase().replace(/[^a-z0-9-]/g, ""),
+        entity_type: g.entity_type || "game",
+        category: g.category,
+        platforms: Array.isArray(g.platforms) && g.platforms.length ? g.platforms : ["iOS", "Android"],
+        name: String(g.name).trim(),
+        short_name: String(g.short_name).trim(),
+        seo_keywords: g.seo_keywords.map((k) => String(k).trim()).filter(Boolean),
+        developer: String(g.developer || "Official").trim(),
+        official_url: g.official_url || "https://codedrop.pages.dev",
+        redeem_url: g.redeem_url || null,
+        redeem_url_template: g.redeem_url_template || null,
+        summary: String(g.summary || `${g.short_name} 공식 쿠폰 및 입력 가이드입니다.`).trim(),
+        description: String(g.description || `${g.name}의 최신 쿠폰 번호와 입력 방법을 안내합니다.`).trim(),
+        reward_table: Array.isArray(g.reward_table) ? g.reward_table : [],
+        redeem_steps: g.redeem_steps.map((s) => String(s).trim()),
+        faqs: g.faqs.filter((f) => f?.q && f?.a),
+        updated_at: nowIso,
+      };
+      existingIds.add(sanitized.id);
+      candidateNewGames.push(sanitized);
+    } else {
+      skippedGames.invalidSchema += 1;
+    }
+  }
+
+  const combinedMap = new Map([...games, ...candidateNewGames].map((g) => [g.id, g]));
+  const coupons = [];
+  const usedNewGameIds = new Set();
+
+  for (const rawItem of rawCoupons) {
+    if (!rawItem || !rawItem.title || !rawItem.reward_summary) {
+      skippedCoupons.missingFields += 1;
+      continue;
+    }
+    const rawGid = String(rawItem.game_id || "").toLowerCase().replace(/[^a-z0-9-]/g, "");
+    const resolvedGameId =
+      remappedFreeGameIds.get(rawItem.game_id) ||
+      remappedFreeGameIds.get(rawGid) ||
+      (combinedMap.has(rawItem.game_id) ? rawItem.game_id : rawGid);
+
+    if (!combinedMap.has(resolvedGameId)) {
+      skippedCoupons.unknownGameId += 1;
+      continue;
+    }
+    const game = combinedMap.get(resolvedGameId);
+    if (blockFreeGames && (game.category === "free-game" || resolvedGameId === "epic-games-store" || resolvedGameId === "steam-free-games")) {
+      skippedCoupons.blockedFreeGame += 1;
+      continue;
+    }
+
+    const safeCode = rawItem.code ? String(rawItem.code).trim() : null;
+    if (requireCode && !isValidPublicCode(safeCode)) {
+      skippedCoupons.missingCode += 1;
+      continue;
+    }
+
+    if (rawItem.expires_at) {
+      const expMs = Date.parse(rawItem.expires_at);
+      if (!Number.isNaN(expMs) && expMs <= nowMs) {
+        skippedCoupons.expired += 1;
+        continue;
+      }
+    }
+
+    const rawUrl = String(rawItem.source_url || "").trim();
+    const validSourceUrl = /^https?:\/\//i.test(rawUrl)
+      ? rawUrl
+      : groundingUrls[0] || game.official_url;
+
+    const cleanCodeSlug = safeCode
+      ? safeCode.toLowerCase().replace(/[^a-z0-9가-힣_-]/g, "")
+      : String(Date.now());
+
+    coupons.push({
+      id: `${resolvedGameId}-${cleanCodeSlug || Date.now()}`,
+      game_id: resolvedGameId,
+      category: game.category,
+      code: safeCode,
+      offer_type: safeCode ? "redeem_code" : "free_claim",
+      title: String(rawItem.title).trim(),
+      reward_summary: String(rawItem.reward_summary).trim(),
+      note: rawItem.note ? String(rawItem.note).trim() : "",
+      starts_at: nowIso,
+      expires_at: rawItem.expires_at && !Number.isNaN(Date.parse(rawItem.expires_at)) ? rawItem.expires_at : null,
+      is_flash: Boolean(rawItem.is_flash ?? isFlash),
+      status: "active",
+      source_track: isFlash ? "flash_watcher" : "regular_scan",
+      source_url: validSourceUrl,
+      verified_at: nowIso,
+    });
+    usedNewGameIds.add(resolvedGameId);
+  }
+
+  // 유효한 쿠폰이 1건도 연결되지 않은 orphan new_games는 제외
+  const newGames = [];
+  for (const ng of candidateNewGames) {
+    if (usedNewGameIds.has(ng.id)) {
+      newGames.push(ng);
+    } else {
+      skippedGames.orphanNewGame += 1;
+    }
+  }
+
+  console.log(
+    `[${label}] raw=(new_games:${rawNewGames.length}, coupons:${rawCoupons.length}) -> accepted=(newGames:${newGames.length}, coupons:${coupons.length}) | skippedGames=${JSON.stringify(skippedGames)} skippedCoupons=${JSON.stringify(skippedCoupons)}`
+  );
+
+  return { newGames, coupons, rawCouponsCount: rawCoupons.length };
+}
+
 export async function discoverAndExtractWithGemini(candidates, games, { isFlash = false } = {}) {
   const apiKey = process.env.GEMINI_API_KEY;
   const model = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
@@ -624,7 +1021,7 @@ export async function discoverAndExtractWithGemini(candidates, games, { isFlash 
 [필수 추출 규칙]
 1. 추측하거나 가짜 코드를 만들지 말고, 본문에 명확한 공용 리딤코드나 무료 배포 사실이 있을 때만 추출해.
 2. 사전예약 1회용 코드, 개인별 난수 코드, 이미 만료된 과거 코드는 반드시 제외해.
-3. [기존 등록 게임 목록]에 없는 처음 보는 국내/글로벌 게임이라도 공식 라운지·개발자 노트·생방송·쇼케이스·신뢰 게임 매체·Reddit 등에서 유효한 공용 코드가 확인되면, new_games 배열에 해당 게임의 가이드 정보를 함께 생성(Auto-Discovery)해 줘(category는 "mobile-game", "pc-game", "free-game" 중 택1).
+3. [기존 등록 게임 목록]에 없는 처음 보는 국내/글로벌 게임이라도 공식 라운지·개발자 노트·생방송·쇼케이스·신뢰 게임 매체 등에서 유효한 공용 코드가 확인되면, new_games 배열에 해당 게임의 가이드 정보를 함께 생성(Auto-Discovery)해 줘(category는 "mobile-game", "pc-game", "free-game" 중 택1).
 4. 단, 에픽게임즈 스토어 또는 스팀 100% 무료 배포 게임은 절대로 new_games에 별도 free-game 항목으로 생성하지 말고, 기존 "epic-games-store" 또는 "steam-free-games"로만 매핑해 줘(공식 스토어 API로 이미 자동 수집되므로 중복 생성 금지).
 
 [기존 등록 게임 목록]
@@ -683,146 +1080,156 @@ ${JSON.stringify(batch)}`;
     });
     if (!parsed) return { newGames: [], coupons: [] };
 
-    const validCategories = new Set(["mobile-game", "pc-game", "free-game"]);
-    const existingIds = new Set(games.map((g) => g.id));
-    const nowMs = Date.now();
-    const rawNewGames = Array.isArray(parsed?.new_games) ? parsed.new_games : [];
-    const rawCoupons = Array.isArray(parsed?.coupons) ? parsed.coupons : [];
-
-    const skippedGames = { alreadyExists: 0, remappedFreeHub: 0, invalidSchema: 0 };
-    const skippedCoupons = { missingFields: 0, unknownGameId: 0, expired: 0 };
-
-    // 에픽/스팀 무료배포로 보이는 new_games는 개별 게임으로 생성하지 않고 공식 허브 game_id로 리매핑
-    const remappedFreeGameIds = new Map();
-    const newGames = [];
-    for (const g of rawNewGames) {
-      const sanitizedId = String(g?.id || "").toLowerCase().replace(/[^a-z0-9-]/g, "");
-      if (!sanitizedId) {
-        skippedGames.invalidSchema += 1;
-        continue;
-      }
-      if (existingIds.has(sanitizedId)) {
-        skippedGames.alreadyExists += 1;
-        continue;
-      }
-
-      if (g.category === "free-game") {
-        const relatedText = [
-          g.name,
-          g.summary,
-          g.description,
-          g.official_url,
-          ...rawCoupons
-            .filter((c) => c?.game_id === g.id || c?.game_id === sanitizedId)
-            .map((c) => `${c.title || ""} ${c.note || ""} ${c.source_url || ""}`),
-        ].join(" ");
-        if (/에픽|epic\s*games|store\.epicgames\.com/i.test(relatedText)) {
-          remappedFreeGameIds.set(g.id, "epic-games-store");
-          remappedFreeGameIds.set(sanitizedId, "epic-games-store");
-          skippedGames.remappedFreeHub += 1;
-          continue;
-        }
-        if (/스팀|steam|store\.steampowered\.com/i.test(relatedText)) {
-          remappedFreeGameIds.set(g.id, "steam-free-games");
-          remappedFreeGameIds.set(sanitizedId, "steam-free-games");
-          skippedGames.remappedFreeHub += 1;
-          continue;
-        }
-      }
-
-      if (
-        g &&
-        validCategories.has(g.category) &&
-        g.name &&
-        g.short_name &&
-        Array.isArray(g.seo_keywords) &&
-        g.seo_keywords.length > 0 &&
-        Array.isArray(g.redeem_steps) &&
-        g.redeem_steps.length > 0 &&
-        Array.isArray(g.faqs) &&
-        g.faqs.length > 0
-      ) {
-        const sanitized = {
-          id: sanitizedId,
-          slug: String(g.slug || sanitizedId).toLowerCase().replace(/[^a-z0-9-]/g, ""),
-          entity_type: g.entity_type || "game",
-          category: g.category,
-          platforms: Array.isArray(g.platforms) && g.platforms.length ? g.platforms : ["iOS", "Android"],
-          name: String(g.name).trim(),
-          short_name: String(g.short_name).trim(),
-          seo_keywords: g.seo_keywords.map((k) => String(k).trim()).filter(Boolean),
-          developer: String(g.developer || "Official").trim(),
-          official_url: g.official_url || "https://codedrop.pages.dev",
-          redeem_url: g.redeem_url || null,
-          redeem_url_template: g.redeem_url_template || null,
-          summary: String(g.summary || `${g.short_name} 공식 쿠폰 및 입력 가이드입니다.`).trim(),
-          description: String(g.description || `${g.name}의 최신 쿠폰 번호와 입력 방법을 안내합니다.`).trim(),
-          reward_table: Array.isArray(g.reward_table) ? g.reward_table : [],
-          redeem_steps: g.redeem_steps.map((s) => String(s).trim()),
-          faqs: g.faqs.filter((f) => f?.q && f?.a),
-          updated_at: nowIso,
-        };
-        existingIds.add(sanitized.id);
-        newGames.push(sanitized);
-      } else {
-        skippedGames.invalidSchema += 1;
-      }
-    }
-
-    const combinedMap = new Map([...games, ...newGames].map((g) => [g.id, g]));
-    const coupons = [];
-    for (const rawItem of rawCoupons) {
-      if (!rawItem || !rawItem.title || !rawItem.reward_summary) {
-        skippedCoupons.missingFields += 1;
-        continue;
-      }
-      const resolvedGameId = remappedFreeGameIds.get(rawItem.game_id) || rawItem.game_id;
-      if (!combinedMap.has(resolvedGameId)) {
-        skippedCoupons.unknownGameId += 1;
-        continue;
-      }
-      if (rawItem.expires_at) {
-        const expMs = Date.parse(rawItem.expires_at);
-        if (!Number.isNaN(expMs) && expMs <= nowMs) {
-          skippedCoupons.expired += 1;
-          continue;
-        }
-      }
-      const game = combinedMap.get(resolvedGameId);
-      const safeCode = rawItem.code ? String(rawItem.code).trim() : null;
-      coupons.push({
-        id: `${resolvedGameId}-${safeCode ? safeCode.toLowerCase() : Date.now()}`,
-        game_id: resolvedGameId,
-        category: game.category,
-        code: safeCode,
-        offer_type: safeCode ? "redeem_code" : "free_claim",
-        title: String(rawItem.title).trim(),
-        reward_summary: String(rawItem.reward_summary).trim(),
-        note: rawItem.note ? String(rawItem.note).trim() : "",
-        starts_at: nowIso,
-        expires_at: rawItem.expires_at && !Number.isNaN(Date.parse(rawItem.expires_at)) ? rawItem.expires_at : null,
-        is_flash: Boolean(rawItem.is_flash ?? isFlash),
-        status: "active",
-        source_track: isFlash ? "flash_watcher" : "regular_scan",
-        source_url: rawItem.source_url || game.official_url,
-        verified_at: nowIso,
-      });
-    }
-
-    console.log(
-      `[Gemini Extract] raw=(new_games:${rawNewGames.length}, coupons:${rawCoupons.length}) -> accepted=(newGames:${newGames.length}, coupons:${coupons.length}) | skippedGames=${JSON.stringify(skippedGames)} skippedCoupons=${JSON.stringify(skippedCoupons)}`
-    );
-    if (rawCoupons.length === 0) {
+    const { newGames, coupons, rawCouponsCount } = processGeminiDiscoveryPayload(parsed, games, {
+      isFlash,
+      label: "Gemini Extract",
+      requireCode: false,
+      blockFreeGames: false,
+    });
+    if (rawCouponsCount === 0) {
       console.log(
         `[Gemini Extract] 0 coupons returned from ${batch.length} candidate(s) (RSS 제목·요약에 실제 코드 미포함 또는 유효 코드 없음)`
       );
     }
-
     return { newGames, coupons };
   } catch (err) {
     console.warn(`[Gemini Extract] API failed (model=${model}): ${err.message}`);
     return { newGames: [], coupons: [] };
   }
+}
+
+export async function discoverCouponsWithGoogleSearch(games, { isFlash = false } = {}) {
+  const apiKey = process.env.GEMINI_API_KEY;
+  const model = process.env.GEMINI_SEARCH_MODEL || "gemini-2.5-flash-lite";
+  if (!apiKey) {
+    console.log("[Gemini Search] GEMINI_API_KEY not set; skipping Google Search Grounding pass.");
+    return { newGames: [], coupons: [] };
+  }
+
+  const nowIso = new Date().toISOString();
+  const todayKst = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+
+  const searchPasses = [
+    {
+      label: "kr-lounge-devnote",
+      topic:
+        `오늘(${todayKst}) 기준 최근 7일 이내 국내 모바일·PC 게임의 공식 네이버 게임 라운지(game.naver.com), 개발자 노트, 쇼케이스/생방송, 공식 공지에서 새로 공개되어 현재 사용 가능한 공용 쿠폰·리딤코드·교환코드를 구글 검색으로 찾아 추출해 줘.`,
+    },
+    {
+      label: "kr-mobile-pc",
+      topic:
+        `오늘(${todayKst}) 기준 최근 7일 이내 국내에서 인기 있는 모바일 RPG·서브컬처·MMORPG·PC 게임에서 배포된 최신 공용 쿠폰번호·리딤코드(공식 커뮤니티, 게임 매체 등에서 확인된 현재 유효 공용 코드)를 구글 검색으로 찾아 추출해 줘.`,
+    },
+    {
+      label: "global-subculture-rpg",
+      topic:
+        `As of ${todayKst}, search Google for newly released (within the last 7 days) and currently active public redeem codes / gift codes for popular global mobile, gacha, subculture, and RPG games from official livestreams, developer notes, or trusted gaming media. Return Korean titles and reward summaries.`,
+    },
+  ];
+
+  const allNewGames = [];
+  const allCoupons = [];
+  const seenCouponKeys = new Set();
+
+  for (const pass of searchPasses) {
+    const currentGames = [...games, ...allNewGames];
+    const validGames = currentGames.map((g) => ({
+      id: g.id,
+      name: g.short_name,
+      category: g.category,
+    }));
+
+    const prompt = `${pass.topic}
+현재 시각(UTC): ${nowIso} / 한국 날짜: ${todayKst}
+
+[엄격한 검증·환각 방지 규칙]
+1. 반드시 Google Search 결과에서 실제로 확인된 공용 리딤코드(code), 보상(reward_summary), 출처 URL(source_url)이 모두 확인된 항목만 반환해. 코드를 추측·변형·생성하는 것은 절대 금지.
+2. 사전예약 1회용 코드, 개인별 난수 코드, 이미 만료된 과거 코드는 반드시 제외해.
+3. 에픽게임즈 스토어 및 스팀 무료 배포 게임은 공식 API로 별도 수집하므로 new_games와 coupons에서 모두 제외해.
+4. [기존 등록 게임 목록]에 없는 처음 보는 게임이라도 공식/신뢰 출처에서 유효한 공용 코드가 확인되면 new_games에 가이드 정보를 함께 생성(Auto-Discovery)해 줘(category는 "mobile-game" 또는 "pc-game").
+5. 설명 문장 없이 아래 JSON 객체 형식만 순수 JSON으로 출력해. 확인된 유효 코드가 없으면 {"new_games": [], "coupons": []}를 반환해.
+
+[기존 등록 게임 목록]
+${JSON.stringify(validGames)}
+
+반환 JSON 스키마:
+{
+  "new_games": [
+    {
+      "id": "kebab-case-id",
+      "slug": "kebab-case-id",
+      "entity_type": "game",
+      "category": "mobile-game",
+      "platforms": ["iOS", "Android"],
+      "name": "정식 게임명",
+      "short_name": "짧은 게임명",
+      "seo_keywords": ["게임명 쿠폰", "게임명 리딤코드", "게임명 쿠폰번호"],
+      "developer": "개발사/퍼블리셔",
+      "official_url": "공식 사이트 URL",
+      "redeem_url": "웹 쿠폰 URL 또는 null",
+      "redeem_url_template": null,
+      "summary": "한 줄 요약",
+      "description": "게임 및 쿠폰 배포 소개 2문장",
+      "reward_table": [{"item": "주요 재화", "typical_amount": "수량", "usage": "용도"}],
+      "redeem_steps": ["1단계", "2단계", "3단계"],
+      "faqs": [{"q": "자주 묻는 질문", "a": "답변"}]
+    }
+  ],
+  "coupons": [
+    {
+      "game_id": "기존 또는 new_games에 추가한 id",
+      "code": "실제 확인된 공용 리딤코드 (필수)",
+      "title": "짧은 한국어 제목",
+      "reward_summary": "보상 요약 (한국어)",
+      "expires_at": "ISO 8601 +09:00 형식 또는 null (출처에 명시된 경우만)",
+      "is_flash": ${isFlash ? "true" : "false"},
+      "note": "사용 조건 한 줄 요약",
+      "source_url": "실제 검색 출처 URL"
+    }
+  ]
+}`;
+
+    try {
+      const { parsed, groundingUrls } = await callGeminiWithGoogleSearch(prompt, {
+        model,
+        retries: 2,
+        timeoutMs: 30000,
+        temperature: 0.1,
+        label: pass.label,
+      });
+      if (!parsed) continue;
+
+      const { newGames, coupons } = processGeminiDiscoveryPayload(parsed, currentGames, {
+        isFlash,
+        label: `Gemini Search:${pass.label}`,
+        requireCode: true,
+        blockFreeGames: true,
+        groundingUrls,
+      });
+
+      const existingNewIds = new Set(allNewGames.map((g) => g.id));
+      for (const ng of newGames) {
+        if (!existingNewIds.has(ng.id)) {
+          existingNewIds.add(ng.id);
+          allNewGames.push(ng);
+        }
+      }
+
+      for (const c of coupons) {
+        const dedupKey = `${c.game_id}::${String(c.code || "").toUpperCase()}`;
+        if (seenCouponKeys.has(dedupKey)) continue;
+        seenCouponKeys.add(dedupKey);
+        allCoupons.push(c);
+      }
+    } catch (err) {
+      console.warn(`[Gemini Search:${pass.label}] API failed (model=${model}): ${err.message}`);
+    }
+  }
+
+  console.log(
+    `[Gemini Search] total across ${searchPasses.length} pass(es): newGames=${allNewGames.length}, coupons=${allCoupons.length}`
+  );
+  return { newGames: allNewGames, coupons: allCoupons };
 }
 
 export async function extractCouponsWithGemini(candidates, games, opts = {}) {
