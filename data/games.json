@@ -3523,5 +3523,652 @@
       }
     ],
     "updated_at": "2026-12-25T03:07:10.514Z"
+  },
+  {
+    "id": "gwi-pan-o-bun-jeon",
+    "slug": "gwi-pan-o-bun-jeon",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "귀판오분전",
+    "short_name": "귀판오분전",
+    "seo_keywords": [
+      "귀판오분전 쿠폰",
+      "귀판오분전 리딤코드",
+      "귀판오분전 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "귀판오분전 모바일 게임 공용 쿠폰 정보",
+    "description": "귀판오분전의 최신 공용 쿠폰 번호와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "특별 보상",
+        "typical_amount": "1개",
+        "usage": "성장 지원"
+      }
+    ],
+    "redeem_steps": [
+      "메인 화면 왼쪽 위 프로필 메뉴 선택",
+      "설정 화면 이동",
+      "교환 코드 입력창에 쿠폰 번호 입력"
+    ],
+    "faqs": [
+      {
+        "q": "귀판오분전 쿠폰은 어디에 입력하나요?",
+        "a": "메인 화면 프로필 및 설정 메뉴에서 교환 코드 입력창을 통해 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T05:38:46.906Z"
+  },
+  {
+    "id": "god-kkaebi-raising",
+    "slug": "god-kkaebi-raising",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "갓깨비 키우기",
+    "short_name": "갓깨비키우기",
+    "seo_keywords": [
+      "갓깨비 키우기 쿠폰",
+      "갓깨비 키우기 리딤코드",
+      "갓깨비 키우기 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "갓깨비 키우기 모바일 게임 공용 쿠폰 정보",
+    "description": "갓깨비 키우기의 최신 공용 쿠폰 번호와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "이벤트 보상",
+        "typical_amount": "1개",
+        "usage": "성장 지원"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 프로필 메뉴 이동",
+      "쿠폰 메뉴 선택",
+      "쿠폰 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "갓깨비 키우기 쿠폰은 어디에 입력하나요?",
+        "a": "게임 내 설정이나 프로필 메뉴의 쿠폰 항목에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T05:38:46.906Z"
+  },
+  {
+    "id": "i9-inferno-nine",
+    "slug": "i9-inferno-nine",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "I9: 인페르노 나인",
+    "short_name": "인페르노나인",
+    "seo_keywords": [
+      "I9 인페르노 나인 쿠폰",
+      "인페르노 나인 리딤코드",
+      "인페르노 나인 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "I9: 인페르노 나인 모바일 게임 공용 쿠폰 정보",
+    "description": "I9: 인페르노 나인의 최신 공용 쿠폰 번호와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "특별 선물",
+        "typical_amount": "1개",
+        "usage": "성장 지원"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 프로필 메뉴 이동",
+      "쿠폰 입력 메뉴 선택",
+      "코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "I9: 인페르노 나인 쿠폰은 어디에 입력하나요?",
+        "a": "게임 안 설정 및 프로필 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T05:38:46.906Z"
+  },
+  {
+    "id": "gungs-idle-rpg",
+    "slug": "gungs-idle-rpg",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "궁신: 방치형 RPG",
+    "short_name": "궁신방치형",
+    "seo_keywords": [
+      "궁신 방치형 RPG 쿠폰",
+      "궁신 리딤코드",
+      "궁신 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "궁신: 방치형 RPG 모바일 게임 공용 쿠폰 정보",
+    "description": "궁신: 방치형 RPG의 최신 공용 쿠폰 번호와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "게임 보상",
+        "typical_amount": "1개",
+        "usage": "성장 지원"
+      }
+    ],
+    "redeem_steps": [
+      "게임 안 좌측 상단 프로필 선택",
+      "교환 코드 메뉴 선택",
+      "코드 입력 후 교환하기"
+    ],
+    "faqs": [
+      {
+        "q": "궁신: 방치형 RPG 쿠폰은 어디에 입력하나요?",
+        "a": "좌측 상단 프로필 내 교환 코드 메뉴에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T05:38:46.906Z"
+  },
+  {
+    "id": "z-mergency-zombie-survivors",
+    "slug": "z-mergency-zombie-survivors",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "Android"
+    ],
+    "name": "Z-mergency: Zombie Survivors",
+    "short_name": "Z머전시",
+    "seo_keywords": [
+      "Z-mergency 쿠폰",
+      "Z머전시 리딤코드",
+      "Zombie Survivors 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "Z-mergency: Zombie Survivors 모바일 게임 공용 쿠폰 정보",
+    "description": "Z-mergency: Zombie Survivors의 최신 공용 쿠폰 번호와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "정찰대원 영입",
+        "typical_amount": "1명",
+        "usage": "캐릭터 영입"
+      }
+    ],
+    "redeem_steps": [
+      "게임 안 설정 또는 프로필 메뉴 이동",
+      "쿠폰 입력 메뉴 선택",
+      "코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "Z-mergency 쿠폰은 어디에 입력하나요?",
+        "a": "게임 내 설정이나 프로필 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T05:38:46.906Z"
+  },
+  {
+    "id": "soul-hunter-raising",
+    "slug": "soul-hunter-raising",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "소울 헌터 키우기",
+    "short_name": "소울헌터키우기",
+    "seo_keywords": [
+      "소울 헌터 키우기 쿠폰",
+      "소울 헌터 키우기 리딤코드",
+      "소울 헌터 키우기 쿠폰번호"
+    ],
+    "developer": "개발사 미상",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "소울 헌터 키우기 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "소울 헌터 키우기의 사용 가능한 공용 쿠폰 번호와 입력 방법을 안내합니다.",
+    "reward_table": [],
+    "redeem_steps": [
+      "게임 안 설정 → 계정 → 쿠폰 메뉴 선택(아이폰은 채팅창에 /coupon 코드 입력)",
+      "쿠폰 코드 입력",
+      "우편함에서 보상 받기"
+    ],
+    "faqs": [
+      {
+        "q": "소울 헌터 키우기 쿠폰은 어디에 입력하나요?",
+        "a": "게임 내 설정의 계정 메뉴 또는 아이폰 채팅창 명령어를 통해 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T05:38:58.395Z"
+  },
+  {
+    "id": "soul-guide-god",
+    "slug": "soul-guide-god",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "영혼 인도자: 신의 이름으로",
+    "short_name": "영혼인도자",
+    "seo_keywords": [
+      "영혼 인도자 쿠폰",
+      "영혼 인도자 리딤코드",
+      "영혼 인도자 쿠폰번호"
+    ],
+    "developer": "개발사 미상",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "영혼 인도자: 신의 이름으로 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "영혼 인도자: 신의 이름으로의 사용 가능한 공용 쿠폰 번호와 입력 방법을 안내합니다.",
+    "reward_table": [],
+    "redeem_steps": [
+      "메인 화면 오른쪽 위 [혜택] → [활성화 코드]",
+      "쿠폰 코드 입력 후 [패키지 수령]",
+      "가방에서 보상 확인"
+    ],
+    "faqs": [
+      {
+        "q": "영혼 인도자 쿠폰은 어디에 입력하나요?",
+        "a": "메인 화면 우측 상단의 혜택 메뉴 내 활성화 코드 입력란에서 사용할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T05:38:58.395Z"
+  },
+  {
+    "id": "epic-seven",
+    "slug": "epic-seven",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "에픽세븐",
+    "short_name": "에픽세븐",
+    "seo_keywords": [
+      "에픽세븐 쿠폰",
+      "에픽세븐 리딤코드",
+      "에픽세븐 쿠폰번호"
+    ],
+    "developer": "SG-Dynamic / Smilegate",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "에픽세븐 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "에픽세븐의 사용 가능한 공용 쿠폰 번호와 입력 방법을 안내합니다.",
+    "reward_table": [],
+    "redeem_steps": [
+      "공식 쿠폰 입력 페이지 열기",
+      "쿠폰 코드 입력",
+      "게임 안 우편함에서 보상 받기"
+    ],
+    "faqs": [
+      {
+        "q": "에픽세븐 쿠폰은 어디에 입력하나요?",
+        "a": "공식 쿠폰 입력 페이지를 통해 코드를 등록하고 우편함에서 보상을 받을 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T05:38:58.395Z"
+  },
+  {
+    "id": "toy-samguk",
+    "slug": "toy-samguk",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "토이 삼국",
+    "short_name": "토이삼국",
+    "seo_keywords": [
+      "토이 삼국 쿠폰",
+      "토이 삼국 리딤코드",
+      "토이 삼국 쿠폰번호"
+    ],
+    "developer": "개발사 미상",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "토이 삼국 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "토이 삼국의 사용 가능한 공용 쿠폰 번호와 입력 방법을 안내합니다.",
+    "reward_table": [],
+    "redeem_steps": [
+      "왼쪽 위 프로필 누르기",
+      "아래쪽 [교환코드] 선택 후 코드 입력",
+      "우편함에서 보상 받기"
+    ],
+    "faqs": [
+      {
+        "q": "토이 삼국 쿠폰은 어디에 입력하나요?",
+        "a": "좌측 상단 프로필 내 교환코드 메뉴에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T05:38:58.395Z"
+  },
+  {
+    "id": "trickcal-revive",
+    "slug": "trickcal-revive",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "트릭컬 리바이브",
+    "short_name": "트릭컬",
+    "seo_keywords": [
+      "트릭컬 리바이브 쿠폰",
+      "트릭컬 리코드",
+      "트릭컬 리바이브 쿠폰번호"
+    ],
+    "developer": "EPIDGames",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "트릭컬 리바이브 최신 공용 쿠폰 코드와 보상 정보",
+    "description": "트릭컬 리바이브에서 사용할 수 있는 유효한 공용 쿠폰 코드 모음입니다. 게임 내 설정 메뉴에서 코드를 입력하여 보상을 수령할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "엘리프 / 사도 모집 티켓",
+        "typical_amount": "다량",
+        "usage": "캐릭터 소환 및 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임에 접속합니다.",
+      "설정 메뉴로 이동합니다.",
+      "쿠폰 입력란에 코드를 입력하고 보상을 받습니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 후 보상이 안 들어와요",
+        "a": "우편함 또는 게임 재접속 후 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T05:39:05.899Z"
+  },
+  {
+    "id": "warline-sniper",
+    "slug": "warline-sniper",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "워라인: 스나이퍼",
+    "short_name": "워라인",
+    "seo_keywords": [
+      "워라인 스나이퍼 쿠폰",
+      "워라인 코드",
+      "워라인 스나이퍼 쿠폰번호"
+    ],
+    "developer": "Powerfantasy HK Limited",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "워라인: 스나이퍼 최신 공용 쿠폰 코드와 보상 정보",
+    "description": "워라인: 스나이퍼에서 사용 가능한 유효한 공용 쿠폰 코드 모음입니다. 초반 튜토리얼 완료 후 프로필 메뉴에서 등록할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "Recruit Order / Steel / Energy",
+        "typical_amount": "다량",
+        "usage": "성장 및 자원"
+      }
+    ],
+    "redeem_steps": [
+      "초반 튜토리얼의 알렉시스 구출 임무를 완료합니다.",
+      "화면 좌측 상단의 프로필 아이콘을 누릅니다.",
+      "메뉴 하단의 기프트 코드 버튼에서 코드를 입력합니다."
+    ],
+    "faqs": [
+      {
+        "q": "코드가 등록되지 않아요",
+        "a": "만료된 코드이거나 대소문자 입력 오류인지 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T05:39:05.899Z"
+  },
+  {
+    "id": "samgukji-go-idle",
+    "slug": "samgukji-go-idle",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "삼국지 GO! : 방치형 키우기 RPG",
+    "short_name": "삼국지GO",
+    "seo_keywords": [
+      "삼국지 GO 쿠폰",
+      "삼국지GO 방치형 쿠폰",
+      "삼국지GO 코드"
+    ],
+    "developer": "highbrow",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "삼국지 GO! : 방치형 키우기 RPG 최신 공용 쿠폰 코드와 보상 정보",
+    "description": "삼국지 GO! : 방치형 키우기 RPG에서 사용 가능한 유효한 공용 쿠폰 코드 모음입니다. 설정 메뉴에서 간편하게 등록할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "장수 소환권",
+        "typical_amount": "다량",
+        "usage": "장수 획득"
+      }
+    ],
+    "redeem_steps": [
+      "게임에 접속합니다.",
+      "설정 메뉴를 엽니다.",
+      "쿠폰 입력란에 코드를 입력하고 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력은 어디서 하나요?",
+        "a": "게임 내 설정 메뉴에서 쿠폰 코드를 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T05:39:05.899Z"
+  },
+  {
+    "id": "bleach-soul-resonance",
+    "slug": "bleach-soul-resonance",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "블리치: 소울 레조넌스",
+    "short_name": "블리치",
+    "seo_keywords": [
+      "블리치 소울 레조넌스 쿠폰",
+      "블리치 소울 레조넌스 코드",
+      "블리치 게임 쿠폰"
+    ],
+    "developer": "Nuverse Games",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "블리치: 소울 레조넌스 최신 공용 쿠폰 코드와 보상 정보",
+    "description": "블리치: 소울 레조넌스에서 사용할 수 있는 유효한 공용 쿠폰 코드 모음입니다. 메인 화면의 이벤트 메뉴에서 입력할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "영옥 / 가챠 티켓",
+        "typical_amount": "다량",
+        "usage": "캐릭터 및 아이템 소환"
+      }
+    ],
+    "redeem_steps": [
+      "메인 화면의 이벤트 메뉴로 이동합니다.",
+      "보물 교환 탭을 선택합니다.",
+      "쿠폰 코드를 입력하고 우편함에서 보상을 확인합니다."
+    ],
+    "faqs": [
+      {
+        "q": "보물 교환 메뉴가 안 보여요",
+        "a": "튜토리얼 진행도에 따라 메뉴가 해금될 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T05:39:05.899Z"
+  },
+  {
+    "id": "mir-2-revolution",
+    "slug": "mir-2-revolution",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "미르의 전설2: 레볼루션",
+    "short_name": "미르의 전설2 레볼루션",
+    "seo_keywords": [
+      "미르의 전설2 레볼루션 쿠폰",
+      "미르의 전설2 레볼루션 리딤코드",
+      "미르의 전설2 레볼루션 쿠폰번호"
+    ],
+    "developer": "Xsoga Game",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "미르의 전설2 IP 기반 신작 모바일 MMORPG",
+    "description": "미르의 전설2: 레볼루션은 원작의 감성을 살린 모바일 MMORPG입니다. 게임 내 설정을 통해 다양한 성장 아이템과 보상을 교환할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "원보 및 다이아",
+        "typical_amount": "각종 수량",
+        "usage": "성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 [설정] 메뉴 선택",
+      "[선물 코드 교환] 메뉴 이동",
+      "쿠폰 코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 후 보상이 안 들어와요",
+        "a": "우편함 보관 기간이나 계정 연동 상태를 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T05:39:21.755Z"
+  },
+  {
+    "id": "kingshot",
+    "slug": "kingshot",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "킹샷",
+    "short_name": "킹샷",
+    "seo_keywords": [
+      "킹샷 쿠폰",
+      "킹샷 리딤코드",
+      "킹샷 쿠폰번호"
+    ],
+    "developer": "Century Games",
+    "official_url": "https://ks-giftcode.centurygame.com/",
+    "redeem_url": "https://ks-giftcode.centurygame.com/",
+    "redeem_url_template": null,
+    "summary": "센추리게임즈의 모바일 전략 게임 킹샷",
+    "description": "킹샷은 다양한 영웅과 전략을 활용하는 모바일 게임입니다. 게임 내 설정 또는 공식 기프트 코드 센터에서 쿠폰을 사용할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "보석",
+        "typical_amount": "각종 수량",
+        "usage": "성장 및 소환 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 프로필 설정 또는 공식 기프트 코드 센터 접속",
+      "플레이어 ID 및 쿠폰 번호 입력",
+      "우편함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "아이폰도 쿠폰을 쓸 수 있나요?",
+        "a": "공식 웹 기프트 코드 센터를 통해 플레이어 ID로 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T05:39:21.755Z"
+  },
+  {
+    "id": "that-guy-is-a-dragon",
+    "slug": "that-guy-is-a-dragon",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "그놈은 드래곤",
+    "short_name": "그놈은 드래곤",
+    "seo_keywords": [
+      "그놈은 드래곤 쿠폰",
+      "그놈은 드래곤 리딤코드",
+      "그놈은 드래곤 쿠폰번호"
+    ],
+    "developer": "HongKong GameTree Limited",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "독특한 감성의 모바일 RPG 그놈은 드래곤",
+    "description": "그놈은 드래곤은 다양한 환령과 드래곤을 수집하고 육성하는 RPG입니다. 게임 내 교환코드 메뉴를 통해 다양한 보상을 받을 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "각종 수량",
+        "usage": "소환 및 성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "메인 화면 좌측 상단 프로필 아이콘 선택",
+      "[교환코드] 메뉴 이동",
+      "쿠폰 번호 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 메뉴가 안 보여요",
+        "a": "튜토리얼 진행도에 따라 메뉴가 해금될 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T05:39:21.755Z"
   }
 ]
