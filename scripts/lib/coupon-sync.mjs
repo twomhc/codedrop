@@ -470,7 +470,8 @@ function extractNaverSmartEditorText(rawContents, maxChars = 2500) {
       const chunks = [];
       const walk = (node) => {
         if (!node || typeof node !== "object") return;
-        if (typeof node.value === "string" && node.value.trim()) {
+        const isTextNode = node["@ctype"] === "textNode" || node.type === "text";
+        if (isTextNode && typeof node.value === "string" && node.value.trim()) {
           chunks.push(node.value.trim());
         }
         for (const v of Object.values(node)) {
@@ -1160,7 +1161,7 @@ function processGeminiDiscoveryPayload(
         short_name: String(g.short_name).trim(),
         seo_keywords: g.seo_keywords.map((k) => String(k).trim()).filter(Boolean),
         developer: String(g.developer || "Official").trim(),
-        official_url: g.official_url || "https://codedrop.pages.dev",
+        official_url: g.official_url || "https://codedropkr.com",
         redeem_url: g.redeem_url || null,
         redeem_url_template: g.redeem_url_template || null,
         ...(extractNaverLoungeId(g.official_url) || extractNaverLoungeId(g.redeem_url)
@@ -1265,7 +1266,11 @@ function processGeminiDiscoveryPayload(
   return { newGames, coupons, rawCouponsCount: rawCoupons.length };
 }
 
-export async function discoverAndExtractWithGemini(candidates, games, { isFlash = false } = {}) {
+export async function discoverAndExtractWithGemini(
+  candidates,
+  games,
+  { isFlash = false, batchSize = 30, maxCandidates = 30 } = {}
+) {
   const apiKey = process.env.GEMINI_API_KEY;
   const model = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
   if (!apiKey) {
@@ -1277,10 +1282,18 @@ export async function discoverAndExtractWithGemini(candidates, games, { isFlash 
     return { newGames: [], coupons: [] };
   }
 
-  const batch = candidates.slice(0, 30);
-  const nowIso = new Date().toISOString();
-  const validGames = games.map((g) => ({ id: g.id, name: g.short_name, category: g.category }));
-  const prompt = `다음 공식 채널/뉴스/커뮤니티 RSS 항목에서 실제 확인된 게임 리딤코드나 무료 배포 정보를 추출해 줘.
+  const targetCandidates = maxCandidates > 0 ? candidates.slice(0, maxCandidates) : candidates;
+  const allNewGames = [];
+  const allCoupons = [];
+  const seenCouponKeys = new Set();
+  const totalBatches = Math.ceil(targetCandidates.length / batchSize);
+
+  for (let b = 0; b < totalBatches; b += 1) {
+    const batch = targetCandidates.slice(b * batchSize, (b + 1) * batchSize);
+    const nowIso = new Date().toISOString();
+    const currentGames = [...games, ...allNewGames];
+    const validGames = currentGames.map((g) => ({ id: g.id, name: g.short_name, category: g.category }));
+    const prompt = `다음 공식 채널/뉴스/커뮤니티 RSS 항목에서 실제 확인된 게임 리딤코드나 무료 배포 정보를 추출해 줘.
 현재 시각(UTC): ${nowIso}
 
 [필수 추출 규칙]
@@ -1332,35 +1345,50 @@ ${JSON.stringify(validGames)}
 항목 목록:
 ${JSON.stringify(batch)}`;
 
-  console.log(
-    `[Gemini Extract] sending ${batch.length}/${candidates.length} candidate(s) (model=${model}, mode=${isFlash ? "flash" : "regular"})`
-  );
+    const batchLabel = totalBatches > 1 ? `Gemini Extract ${b + 1}/${totalBatches}` : "Gemini Extract";
+    console.log(
+      `[${batchLabel}] sending ${batch.length}/${targetCandidates.length} candidate(s) (model=${model}, mode=${isFlash ? "flash" : "regular"})`
+    );
 
-  try {
-    const parsed = await callGeminiJson(prompt, {
-      retries: 2,
-      timeoutMs: 25000,
-      temperature: 0.1,
-      label: "Extract",
-    });
-    if (!parsed) return { newGames: [], coupons: [] };
+    try {
+      const parsed = await callGeminiJson(prompt, {
+        retries: 2,
+        timeoutMs: 25000,
+        temperature: 0.1,
+        label: totalBatches > 1 ? `Extract ${b + 1}/${totalBatches}` : "Extract",
+      });
+      if (!parsed) continue;
 
-    const { newGames, coupons, rawCouponsCount } = processGeminiDiscoveryPayload(parsed, games, {
-      isFlash,
-      label: "Gemini Extract",
-      requireCode: false,
-      blockFreeGames: false,
-    });
-    if (rawCouponsCount === 0) {
-      console.log(
-        `[Gemini Extract] 0 coupons returned from ${batch.length} candidate(s) (RSS 제목·요약에 실제 코드 미포함 또는 유효 코드 없음)`
-      );
+      const { newGames, coupons, rawCouponsCount } = processGeminiDiscoveryPayload(parsed, currentGames, {
+        isFlash,
+        label: batchLabel,
+        requireCode: false,
+        blockFreeGames: false,
+      });
+      if (rawCouponsCount === 0) {
+        console.log(
+          `[${batchLabel}] 0 coupons returned from ${batch.length} candidate(s) (RSS 제목·요약에 실제 코드 미포함 또는 유효 코드 없음)`
+        );
+      }
+      const existingNewIds = new Set(allNewGames.map((g) => g.id));
+      for (const ng of newGames) {
+        if (!existingNewIds.has(ng.id)) {
+          existingNewIds.add(ng.id);
+          allNewGames.push(ng);
+        }
+      }
+      for (const c of coupons) {
+        const dedupKey = `${c.game_id}::${String(c.code || "").toUpperCase()}`;
+        if (seenCouponKeys.has(dedupKey)) continue;
+        seenCouponKeys.add(dedupKey);
+        allCoupons.push(c);
+      }
+    } catch (err) {
+      console.warn(`[${batchLabel}] API failed (model=${model}): ${err.message}`);
     }
-    return { newGames, coupons };
-  } catch (err) {
-    console.warn(`[Gemini Extract] API failed (model=${model}): ${err.message}`);
-    return { newGames: [], coupons: [] };
   }
+
+  return { newGames: allNewGames, coupons: allCoupons };
 }
 
 export async function extractCouponsFromRadarPages(

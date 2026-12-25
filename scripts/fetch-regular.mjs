@@ -118,7 +118,7 @@ async function main() {
       const { newGames, coupons: loungeCoupons } = await discoverAndExtractWithGemini(
         loungeCandidates,
         games,
-        { isFlash: false }
+        { isFlash: false, batchSize: 15, maxCandidates: 0 }
       );
       mergeDiscovery("NaverLounge", newGames, loungeCoupons);
     }
