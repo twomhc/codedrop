@@ -100,36 +100,21 @@ a:hover {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  flex-shrink: 0;
   color: #fff;
-  font-weight: 800;
-  font-size: 1.12rem;
   text-decoration: none;
-  letter-spacing: -0.02em;
+  line-height: 0;
 }
 
 .brand:hover {
   text-decoration: none;
 }
 
-.brand-badge {
-  display: inline-grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
-  border-radius: 9px;
-  background: linear-gradient(135deg, #38bdf8, #6366f1);
-  color: #fff;
-  font-size: 0.85rem;
-  font-weight: 900;
-  box-shadow: 0 0 18px rgba(56, 189, 248, 0.35);
-}
-
-.brand-text small {
-  font-weight: 500;
-  font-size: 0.78rem;
-  color: var(--text-muted);
-  margin-left: 3px;
+.brand-logo {
+  display: block;
+  height: 42px;
+  width: auto;
+  max-width: none;
 }
 
 .main-nav {
@@ -2127,6 +2112,18 @@ a:hover {
 }
 
 @media (max-width: 640px) {
+  .site-header {
+    padding: 10px 0;
+  }
+
+  .header-inner {
+    gap: 10px;
+  }
+
+  .brand-logo {
+    height: 34px;
+  }
+
   .hero-stats {
     flex: 1 1 100%;
   }

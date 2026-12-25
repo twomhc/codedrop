@@ -18,7 +18,11 @@
   <meta name="twitter:image" content="https://codedropkr.com/og-image.jpg">
   <meta name="theme-color" content="#090d16">
   <meta name="naver-site-verification" content="95cfd0ff35b47556df93277235a26b514ff19311" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v={{BUILD_VER}}">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png?v={{BUILD_VER}}">
+  <link rel="icon" href="/favicon.ico?v={{BUILD_VER}}" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v={{BUILD_VER}}">
+  <link rel="manifest" href="/site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
@@ -30,8 +34,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="brand" aria-label="CodeDrop 홈">
-        <span class="brand-badge">CD</span>
-        <span class="brand-text">CodeDrop <small>코드드랍</small></span>
+        <img class="brand-logo" src="/assets/brand/codedrop-logo.png?v={{BUILD_VER}}" alt="CodeDrop" width="512" height="158" decoding="async">
       </a>
       <nav class="main-nav" aria-label="주요 메뉴">
         <a href="/">쿠폰 허브</a>
