@@ -180,7 +180,9 @@ function buildSeoCopy(game, gameCoupons = []) {
 
   const description = `${game.summary} ${koTitles.length ? `${koTitles.join(", ")} 등 ` : ""}${kw0}, ${kw2} 확인부터 보상 수령 방법까지 한눈에 정리했습니다.`;
   const activeCouponsTitle = `사용 가능한 ${kw1} · ${kw0}`;
-  const seoIntroHtml = `<p class="section-desc">최신 <strong>${escapeHtml(kw2)}</strong>${josa(kw2, "과", "와")} <strong>${escapeHtml(kw3)}</strong> 등 현재 적용 가능한 혜택을 실시간 남은 시간과 함께 확인하세요.</p>`;
+  const activeCnt = gameCoupons.filter((c) => getStatus(c) !== "expired").length;
+  const expiredCnt = gameCoupons.length - activeCnt;
+  const seoIntroHtml = `<div class="seo-intro"><p>최신 <strong>${escapeHtml(kw2)}</strong>${josa(kw2, "과", "와")} <strong>${escapeHtml(kw3)}</strong> 등 현재 적용 가능한 ${escapeHtml(game.short_name)} 혜택을 실시간 남은 시간과 함께 확인하세요. 현재 진행 중인 혜택은 <strong>${activeCnt}건</strong>(만료 기록 ${expiredCnt}건)이며, 모든 코드는 공식 공지·방송·스토어 API 기준으로 검증됩니다. 입력 시 대소문자 구분 및 계정당 1회 제한·서버 조건을 함께 확인해 주세요.</p></div>`;
   const redeemSectionTitle = `${game.short_name} 입력 방법 (${kw0} 등록 가이드)`;
   const faqSectionTitle = `${game.short_name} 자주 묻는 질문 · ${kw1} 수령 팁`;
 
@@ -526,7 +528,11 @@ function main() {
   const sitemapUrls = [`${SITE_URL}/`];
 
   // 1. Index Page
-  const initialCards = coupons
+  const activeCoupons = coupons.filter((c) => getStatus(c) !== "expired");
+  const expiringCoupons = coupons.filter((c) => getStatus(c) === "expiring");
+
+  const initialCards = activeCoupons
+    .slice(0, 24)
     .map((c) => {
       const g = gameMap.get(c.game_id);
       const catLabel = catMap.get(c.category)?.label || c.category;
@@ -542,9 +548,15 @@ function main() {
     }))
     .sort((a, b) => b.activeCount - a.activeCount || a.idx - b.idx)
     .map(({ game: g, activeCount }) => {
+      const iconHtml = g.image
+        ? `<img class="guide-card-icon" src="${escapeHtml(g.image)}" alt="" loading="lazy" onerror="this.remove()">`
+        : "";
       return `
         <a class="guide-card" href="/guide/${escapeHtml(g.slug)}/">
-          <strong>${escapeHtml(g.name)}</strong>
+          <div class="guide-card-top">
+            ${iconHtml}
+            <strong>${escapeHtml(g.name)}</strong>
+          </div>
           <p>${escapeHtml(g.summary)}</p>
           <span class="guide-card-meta">진행 중 ${activeCount}건 · 가이드 보기 &rarr;</span>
         </a>
@@ -553,6 +565,9 @@ function main() {
     .join("\n");
 
   const indexContent = indexTpl
+    .replaceAll("{{STAT_ACTIVE_COUNT}}", String(activeCoupons.length))
+    .replaceAll("{{STAT_EXPIRING_COUNT}}", String(expiringCoupons.length))
+    .replaceAll("{{STAT_GAME_COUNT}}", String(games.length))
     .replaceAll("{{INITIAL_COUPON_CARDS}}", initialCards)
     .replaceAll("{{GUIDE_DIRECTORY_CARDS}}", guideCards);
 

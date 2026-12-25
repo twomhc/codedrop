@@ -1,7 +1,49 @@
-<section class="hero-compact">
-  <div class="container">
-    <h1>실시간 리딤코드 &amp; 무료 배포 허브</h1>
-    <p class="hero-sub">공식 방송 긴급 쿠폰부터 주간 무료 게임까지, 복사 한 번으로 바로 입력하세요.</p>
+<section class="hero-bento">
+  <div class="container bento-grid">
+    <div class="bento-main">
+      <div class="bento-bg" style="background-image: url('/og-image.jpg');" aria-hidden="true"></div>
+      <div class="bento-overlay" aria-hidden="true"></div>
+      <div class="bento-content">
+        <span class="hero-eyebrow"><span class="live-pulse"></span> LIVE REDEEM &amp; FREE GAME HUB</span>
+        <h1>한눈에 보는 게임 쿠폰 &amp; 무료 배포</h1>
+        <p class="hero-sub">공식 방송 긴급 리딤코드, 스팀·에픽 100% 무료 게임, AI 구독 혜택을 게임별로 모아 복사 한 번에 바로 입력하세요.</p>
+        <div class="bento-kpis" aria-label="실시간 현황 요약">
+          <div class="kpi-chip is-active">
+            <span class="kpi-dot"></span>
+            <span>진행 중</span>
+            <strong id="statActiveCount">{{STAT_ACTIVE_COUNT}}</strong>
+          </div>
+          <div class="kpi-chip is-urgent">
+            <span class="kpi-dot"></span>
+            <span>마감 임박</span>
+            <strong id="statExpiringCount">{{STAT_EXPIRING_COUNT}}</strong>
+          </div>
+          <div class="kpi-chip is-games">
+            <span>지원 게임·서비스</span>
+            <strong id="statGameCount">{{STAT_GAME_COUNT}}</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bento-side">
+      <a href="#couponGrid" class="bento-promo is-free" data-quick-cat="free-game">
+        <div class="bento-promo-bg is-free-art" aria-hidden="true"></div>
+        <div class="bento-promo-body">
+          <span class="promo-tag">100% FREE</span>
+          <strong>스팀 · 에픽 무료배포</strong>
+          <span>기간 한정 영구 소장 게임 &rarr;</span>
+        </div>
+      </a>
+      <a href="/calendar/" class="bento-promo is-cal">
+        <div class="bento-promo-bg is-cal-art" aria-hidden="true"></div>
+        <div class="bento-promo-body">
+          <span class="promo-tag is-warn">TIMELINE</span>
+          <strong>마감 임박 캘린더</strong>
+          <span>오늘·이번 주 종료 혜택 확인 &rarr;</span>
+        </div>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -9,16 +51,37 @@
 
 <section class="filter-bar-sticky" aria-label="검색 및 필터">
   <div class="container">
-    <div class="search-wrap">
-      <input
-        type="search"
-        id="searchInput"
-        class="search-input"
-        placeholder="게임명, 쿠폰 코드, 보상 검색 (예: 원신, 원석, 에픽)"
-        autocomplete="off"
-        aria-label="쿠폰 검색"
-      >
-      <button type="button" id="clearSearch" class="search-clear" aria-label="검색어 지우기" hidden>&times;</button>
+    <div class="filter-top-row">
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="게임명, 쿠폰 코드, 보상 검색 (예: 원신, 원석, 에픽, ChatGPT)"
+          autocomplete="off"
+          aria-label="쿠폰 검색"
+        >
+        <button type="button" id="clearSearch" class="search-clear" aria-label="검색어 지우기" hidden>&times;</button>
+      </div>
+      <div class="view-toggle" role="group" aria-label="보기 방식">
+        <button type="button" class="view-btn active" data-view="grouped" title="게임별로 묶어서 보기">게임별 보기</button>
+        <button type="button" class="view-btn" data-view="cards" title="쿠폰 낱장 카드로 보기">카드 보기</button>
+      </div>
+    </div>
+
+    <div class="quick-jump-row" aria-label="인기 게임 빠른 필터">
+      <span class="quick-label">인기 바로가기</span>
+      <div class="quick-pills">
+        <button type="button" class="quick-pill" data-quick-search="원신">원신</button>
+        <button type="button" class="quick-pill" data-quick-search="스타레일">붕괴: 스타레일</button>
+        <button type="button" class="quick-pill" data-quick-search="젠레스">젠레스 존 제로</button>
+        <button type="button" class="quick-pill" data-quick-search="명조">명조</button>
+        <button type="button" class="quick-pill" data-quick-search="로스트아크">로스트아크</button>
+        <button type="button" class="quick-pill" data-quick-search="니케">니케</button>
+        <button type="button" class="quick-pill" data-quick-search="블루 아카이브">블루 아카이브</button>
+        <button type="button" class="quick-pill" data-quick-search="창세기전">창세기전 모바일</button>
+      </div>
     </div>
 
     <div class="filter-rows">
@@ -26,9 +89,9 @@
         <!-- JS/빌드에서 동적 생성 -->
       </div>
       <div id="statusFilters" class="chip-scroll status-chips" role="tablist" aria-label="상태 필터">
-        <button type="button" class="chip active" data-status="all">전체</button>
-        <button type="button" class="chip" data-status="active">진행 중</button>
+        <button type="button" class="chip active" data-status="active">진행 중만</button>
         <button type="button" class="chip chip-flash" data-status="expiring">긴급 마감 임박</button>
+        <button type="button" class="chip" data-status="all">만료 포함 전체</button>
         <button type="button" class="chip" data-status="expired">만료됨</button>
       </div>
     </div>
@@ -37,14 +100,14 @@
 
 <section class="container content-section">
   <div class="section-head">
-    <h2 id="listHeading">전체 쿠폰 및 배포 (<span id="resultCount">0</span>)</h2>
+    <h2 id="listHeading">진행 중 쿠폰 &amp; 무료 배포 (<span id="resultCount">0</span>)</h2>
     <div class="section-head-actions">
       <button type="button" class="btn btn-secondary btn-sm" id="shareCopyHubBtn">📋 진행 중 목록 복사</button>
-      <span class="sync-badge" id="lastSyncText">실시간 카운트다운 적용 중</span>
+      <span class="sync-badge" id="lastSyncText">실시간 카운트다운</span>
     </div>
   </div>
 
-  <div id="couponGrid" class="coupon-grid">
+  <div id="couponGrid" class="hub-grid">
     {{INITIAL_COUPON_CARDS}}
   </div>
 
@@ -56,10 +119,13 @@
 
 <section id="guides" class="container content-section guides-section">
   <div class="section-head">
-    <h2>게임·스토어별 입력 가이드 &amp; 보상표</h2>
+    <div>
+      <h2>게임·스토어별 입력 가이드 &amp; 보상표</h2>
+      <p class="section-desc">각 항목을 누르면 보상 표, 단계별 입력 방법, 자주 묻는 질문(FAQ)과 전체 만료 이력을 확인할 수 있습니다.</p>
+    </div>
+    <button type="button" class="btn btn-secondary btn-sm" id="toggleAllGuidesBtn">전체 가이드 펼치기</button>
   </div>
-  <p class="section-desc">각 항목을 누르면 보상 표, 단계별 입력 방법, 자주 묻는 질문(FAQ)과 전체 쿠폰 이력을 확인할 수 있습니다.</p>
-  <div class="guide-grid">
+  <div id="guideGrid" class="guide-grid is-collapsed">
     {{GUIDE_DIRECTORY_CARDS}}
   </div>
 </section>

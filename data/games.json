@@ -57,7 +57,9 @@
         "a": "리딤코드는 계정당 1회만 사용할 수 있으며, 동일 버전 내 중복 사용은 불가합니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/14/5a/61145a81-aa5b-4976-ad4a-1e2c686f4925/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/81/5d/1d815d93-3e0b-b285-c243-892c85bc3d3e/ko-1-7.3.jpg/320x480bb.jpg"
   },
   {
     "id": "honkai-star-rail",
@@ -117,7 +119,9 @@
         "a": "튜토리얼 구간을 지나 우편함 기능이 해금되면 바로 수령할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/a1/68/aca16826-6fa8-ecca-3730-5ea4578e35b4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4b/05/48/4b0548cc-22c8-8bad-1bb8-8d04d5ab2974/KO-2622_U00d71206-0-_U9996_U56fe.jpg/320x480bb.jpg"
   },
   {
     "id": "zenless-zone-zero",
@@ -173,7 +177,9 @@
         "a": "로프넷 레벨 5 이상을 달성해 우편함 기능이 열려 있어야 정상적으로 수령됩니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/ae/db/eeaedbac-7857-3798-b6ff-de536ff16c77/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/5a/84/605a8443-a256-8838-10cc-a1bcd79883ba/KO-2868-KV.jpg/320x480bb.jpg"
   },
   {
     "id": "wuthering-waves",
@@ -233,7 +239,9 @@
         "a": "네, PC·안드로이드·iOS 모두 동일하게 게임 내 설정 → 기타 설정 → 교환 코드 메뉴에서 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/2e/7c/0a2e7c43-24ce-d8b3-ad4c-cb238014a9e4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/d2/44/ded244eb-f877-4635-d0dc-ca2d1e8085f4/_U97e9_U8bed.jpg/320x480bb.jpg"
   },
   {
     "id": "lost-ark",
@@ -290,7 +298,8 @@
         "a": "대부분의 감사제·쇼케이스 쿠폰은 원정대(계정)당 1회만 등록 가능하며, 서버 간 중복 수령은 불가합니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599340/header.jpg"
   },
   {
     "id": "epic-games-store",
@@ -343,7 +352,8 @@
         "a": "홀리데이 세일 기간에는 매일 새벽 1시마다 새로운 게임으로 교체되므로 다음 날 새벽 1시 전에 꼭 수령해야 합니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://www.google.com/s2/favicons?domain=store.epicgames.com&sz=128"
   },
   {
     "id": "nikke",
@@ -393,7 +403,9 @@
         "a": "니케 CD-KEY 중 일부는 선착순 수량 제한이 있어 유효기간이 남았더라도 조기 마감될 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/f1/f9/55f1f9a2-6d2a-6702-9521-3e55226df1d7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/9f/d3/c79fd36f-d6c6-347e-0f36-df922f427f5a/KR-1206_U00d72622.jpg/320x480bb.jpg"
   },
   {
     "id": "blue-archive",
@@ -442,7 +454,9 @@
         "a": "로비 우측 상단 점 세 개 메뉴 → 계정 → '회원코드 복사' 버튼으로 바로 복사할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/be/b7/56beb7f8-3f84-e4e7-56cc-7fe0302d6dfa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/7d/f2/2b7df298-b513-2b51-b6cb-fa78babff505/BA__Ub9c8_Ucf13_Uc2a4_Ud06c_Ub9b0_Uc0f701_KR_2208x1242.png/406x228bb.png"
   },
   {
     "id": "dnf-mobile",
@@ -492,7 +506,9 @@
         "a": "네, 안드로이드 및 PC 버전에서는 설정 → 개인정보 → 쿠폰 입력 메뉴에서도 바로 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/f3/62/8ef36249-e106-598b-6dae-d957c1d20087/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/0f/de/7d0fde19-9780-b624-fcb6-8c2e8e53b68c/V57_2208x1242_1.png/406x228bb.png"
   },
   {
     "id": "brown-dust-2",
@@ -541,7 +557,9 @@
         "a": "보통 대문자로 입력하는 것이 안전하므로 '코드 복사' 버튼으로 그대로 붙여넣는 것을 권장합니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/50/dc/1f50dc12-47f3-f3f2-3aa0-13acfcbc0d95/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/60/a6/7c60a6ae-68ac-b222-40a7-58d0bf70204a/1_U0029__Uce90_Ub9ad_Ud130__Uc77c_Ub7ec_Uc2a4_Ud2b8__Uac15_Uc870.jpg/406x228bb.jpg"
   },
   {
     "id": "reverse-1999",
@@ -591,7 +609,9 @@
         "a": "대부분의 공식 방송 코드는 글로벌/한국 서버 공통으로 적용되지만, 일부 지역 이벤트 코드는 서버가 제한될 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/cb/fa/29cbfaf5-d407-e7bd-f3f5-4c751631e16d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/9f/41/859f4108-90d0-2b15-3f18-e506f243bb21/1.jpg/320x480bb.jpg"
   },
   {
     "id": "mabinogi-mobile",
@@ -640,7 +660,9 @@
         "a": "대부분의 쿠폰 보상은 수령한 캐릭터의 우편함으로 지급되므로 주력 캐릭터로 접속해 수령하는 것이 좋습니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/ce/2d/f4ce2dab-5ec5-3a18-d33f-5fdd198b08d7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/1c/08/b21c0894-dd52-3c4e-d0ce-59794481bd8b/01_2208x1242.png/406x228bb.png"
   },
   {
     "id": "seven-knights-rebirth",
@@ -690,7 +712,9 @@
         "a": "네, 인게임 쿠폰 메뉴가 보이지 않는 iOS 환경에서는 반드시 넷마블 웹 쿠폰 페이지를 통해 등록해야 합니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/0e/79/ed0e79e0-79e4-aacc-7df8-02f38f904bc0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/2c/3d/e42c3dcb-af08-8f15-0040-6bb86fd977c6/SKRE_PRE_3_2796x1290.jpg/320x480bb.jpg"
   },
   {
     "id": "cookie-run-kingdom",
@@ -740,7 +764,9 @@
         "a": "쿠폰 등록 완료 후 게임을 완전히 종료했다가 다시 접속하면 우편함에 정상 도착합니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/6f/a6/096fa651-4017-15e5-f4e8-fd3343ba8631/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/7e/cc/e07eccaf-0fdf-cf49-2ff0-18dfdfd111ab/3.png/406x228bb.png"
   },
   {
     "id": "chaos-zero-nightmare",
@@ -789,7 +815,9 @@
         "a": "스토브 계정 연동이 되어 있어야 웹 쿠폰 등록 및 보상 복구가 안전하게 지원됩니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/c3/06/60c3065f-bac2-c859-c5fd-6f203abbaed1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/2e/dc/7f2edc11-f97e-e928-9ca7-0d61724bcb5a/2556x1179_kr3.jpg/320x480bb.jpg"
   },
   {
     "id": "steam-free-games",
@@ -838,7 +866,8 @@
         "a": "'100% 할인'은 기간이 끝나도 라이브러리에 영구 소장되지만, '주말 무료 플레이'는 이벤트 종료 후 플레이 권한이 회수됩니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=128"
   },
   {
     "id": "lineage-m",
@@ -887,7 +916,9 @@
         "a": "생방송 기념 우편이나 쿠폰 보상은 수령 기한(보통 3~7일)이 짧을 수 있으므로 등록 직후 바로 수령해야 합니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/53/b7/cb53b71b-dceb-98c9-c0fb-2ff686d27323/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/6c/9a/1a6c9a57-a503-8407-b481-77380ad31cfa/LM_4Q__Uc0ac_Uc8042_Ucc28__Ub9c8_Ucf13_Ubc30_Ub108__Uc560_Ud50c_Uc571_Uc2a4_Ud1a0_Uc5b4_2208x1242.jpg/406x228bb.jpg"
   },
   {
     "id": "odin-valhalla-rising",
@@ -936,7 +967,9 @@
         "a": "네, 플랫폼과 무관하게 공식 웹 쿠폰 페이지에서 서버와 회원번호를 입력하면 게임 우편함으로 지급됩니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/48/1a/0b481a9a-f6e7-9709-abe5-35db26a03454/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/d3/ec/45d3ecf0-fb66-8a29-a3ca-864cc38c23e1/_Uc571_Uc2a4_Ud1a0_Uc5b4_2208x1242__U00281_U0029.jpg/406x228bb.jpg"
   },
   {
     "id": "solo-leveling-arise",
@@ -985,7 +1018,9 @@
         "a": "로비에서 우편함 창을 닫았다가 다시 열거나 게임을 재접속하면 즉시 반영됩니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/45/16/c845167d-82bb-5c4e-cc5c-b88e5499d8da/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/ce/39/d1ce3908-c0ea-9f24-985a-9d73d98c5400/8a5f8d54-a394-4bd1-8f5e-8d0198afd9d1_IOS_2208x1242_2_KR.jpg/406x228bb.jpg"
   },
   {
     "id": "afk-journey",
@@ -1034,7 +1069,9 @@
         "a": "일부 코드는 대소문자를 구분하므로 그대로 복사해서 붙여넣는 것이 가장 정확합니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/27/68/472768e8-7e20-c1bf-7d0f-9cb2609a1f7a/AppIcon-Global-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/2f/ff/712fff62-c265-e3f1-eb32-58147fa12991/KO_iOS__U6a2a_2688x1242.jpg/320x480bb.jpg"
   },
   {
     "id": "maplestory",
@@ -1082,7 +1119,8 @@
         "a": "메이플스토리 일반 이벤트/상품 쿠폰은 게임 내 캐시샵 우측 상단 [쿠폰] 메뉴에서 직접 입력해야 합니다."
       }
     ],
-    "updated_at": "2026-12-21T22:00:00+09:00"
+    "updated_at": "2026-12-21T22:00:00+09:00",
+    "image": "https://www.google.com/s2/favicons?domain=maplestory.nexon.com&sz=128"
   },
   {
     "id": "chatgpt",
@@ -1142,7 +1180,8 @@
         "a": "네, 공식 Free 플랜에서도 일일 사용량 한도 내에서 웹 검색과 파일 업로드 등 주요 기능을 이용할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-24T11:30:00+09:00"
+    "updated_at": "2026-12-24T11:30:00+09:00",
+    "image": "https://www.google.com/s2/favicons?domain=chatgpt.com&sz=128"
   },
   {
     "id": "claude",
@@ -1202,7 +1241,8 @@
         "a": "무료 플랜은 일정 시간(보통 몇 시간 단위)마다 메시지 한도가 자동 초기화됩니다."
       }
     ],
-    "updated_at": "2026-12-24T11:30:00+09:00"
+    "updated_at": "2026-12-24T11:30:00+09:00",
+    "image": "https://www.google.com/s2/favicons?domain=claude.ai&sz=128"
   },
   {
     "id": "perplexity",
@@ -1262,7 +1302,8 @@
         "a": "약관 위반으로 계정이 정지될 위험이 있으므로 반드시 Perplexity 공식 페이지나 공식 통신사·제휴사 앱을 통해서만 등록하세요."
       }
     ],
-    "updated_at": "2026-12-24T11:30:00+09:00"
+    "updated_at": "2026-12-24T11:30:00+09:00",
+    "image": "https://www.google.com/s2/favicons?domain=perplexity.ai&sz=128"
   },
   {
     "id": "ai-coding",
@@ -1321,7 +1362,8 @@
         "a": "학교 공식 이메일(.ac.kr / .edu)과 재학증명서 또는 학생증 사진이 필요하며, 보통 수일 내 승인됩니다."
       }
     ],
-    "updated_at": "2026-12-24T11:30:00+09:00"
+    "updated_at": "2026-12-24T11:30:00+09:00",
+    "image": "https://www.google.com/s2/favicons?domain=cursor.com&sz=128"
   },
   {
     "id": "youtube-premium",
@@ -1380,7 +1422,8 @@
         "a": "최근 결제 국가 불일치 계정에 대한 멤버십 정지·해지 조치가 강화되었으므로, 공식 국내 요금제나 통신사·카드사 제휴 할인을 이용하는 것이 안전합니다."
       }
     ],
-    "updated_at": "2026-12-24T11:30:00+09:00"
+    "updated_at": "2026-12-24T11:30:00+09:00",
+    "image": "https://www.google.com/s2/favicons?domain=youtube.com&sz=128"
   },
   {
     "id": "ott-deals",
@@ -1439,7 +1482,8 @@
         "a": "동일한 이메일 계정을 연동했다면 해지 후 재구독 시에도 기존 프로필과 시청 기록이 유지됩니다."
       }
     ],
-    "updated_at": "2026-12-24T11:30:00+09:00"
+    "updated_at": "2026-12-24T11:30:00+09:00",
+    "image": "https://www.google.com/s2/favicons?domain=netflix.com&sz=128"
   },
   {
     "id": "mabinogi-heroes",
@@ -1490,7 +1534,8 @@
         "a": "게임 내 캐시샵 또는 공식 홈페이지 쿠폰함에서 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-24T22:56:41.244Z"
+    "updated_at": "2026-12-24T22:56:41.244Z",
+    "image": "https://www.google.com/s2/favicons?domain=heroes.nexon.com&sz=128"
   },
   {
     "id": "lunar-eversoul",
@@ -1532,7 +1577,9 @@
         "a": "게임 내 설정 메뉴의 쿠폰 입력창에서 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-24T22:56:41.244Z"
+    "updated_at": "2026-12-24T22:56:41.244Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/d1/d0/00d1d0c2-1599-de6c-f593-554a76dd9f05/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/9e/14/e39e1400-ad07-4ad7-7ddd-565b5b789309/0KV_U53cc_U4eba-2688x1242.jpg/320x480bb.jpg"
   },
   {
     "id": "samgukji-paeeop",
@@ -1574,7 +1621,9 @@
         "a": "게임 설정 메뉴 내 쿠폰 입력란에서 등록 가능합니다."
       }
     ],
-    "updated_at": "2026-12-24T22:56:41.244Z"
+    "updated_at": "2026-12-24T22:56:41.244Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/27/c4/1127c4c9-7086-15de-d2c2-75a7ed1acdcc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/71/ea/6e71ea7f-cc04-bac4-446b-164862b7dfd5/01.jpg/320x480bb.jpg"
   },
   {
     "id": "heroes-raising",
@@ -1616,7 +1665,9 @@
         "a": "게임 설정 내 쿠폰 메뉴에서 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-24T22:56:41.244Z"
+    "updated_at": "2026-12-24T22:56:41.244Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/1d/13/da1d137e-ad86-d178-ce50-24c47f09bea6/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/9f/ed/b29fed2b-d9bd-c862-e7fa-24790c94bc26/f5e6b04a-869e-4733-b75b-bb8895da101c_pk2_2208x1242_2.jpg/406x228bb.jpg"
   },
   {
     "id": "one-punch-man-road-to-hero",
@@ -1658,7 +1709,9 @@
         "a": "프로필 메뉴 내 쿠폰 코드 입력란에서 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-24T22:56:41.244Z"
+    "updated_at": "2026-12-24T22:56:41.244Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/2e/e0/d02ee040-9e9f-71bc-042b-1f900e3369ac/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/9b/57/3c/9b573c36-0ae1-1991-2dc1-2fa7c0763125/ce416b01-337e-453c-b815-e05a43045c02__Uc6d0_Ud380_Ub9e8__Ub9c8_Ucf13_01_U002b_U002b_U002b_U002b.jpg/406x228bb.jpg"
   },
   {
     "id": "nyangjjik-heroes",
@@ -1715,7 +1768,9 @@
         "a": "게임 내 설정 또는 프로필 메뉴의 쿠폰 입력란에 코드를 입력하면 우편함으로 보상이 지급됩니다."
       }
     ],
-    "updated_at": "2026-12-24T22:56:52.456Z"
+    "updated_at": "2026-12-24T22:56:52.456Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/48/66/ec486686-027d-3b32-9d8c-a9311cd6b1a0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f1/ea/b7/f1eab73c-7f5e-bf8f-d533-497ebdca3d2a/112_U1161_U1103_U1173_U1105_U1165_U11ab_U110e_U1175_U11bc__U1107_U116e_U1109_U1173_U1110_U1175_U11bc_U110c_U1165_U11ab_ASO__U00281320x2868_U0029_1.png/320x480bb.jpg"
   },
   {
     "id": "samgukji-origin-2",
@@ -1772,7 +1827,9 @@
         "a": "설정 메뉴의 쿠폰 입력란에 코드를 입력하면 우편함으로 보상을 받을 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-24T22:56:52.456Z"
+    "updated_at": "2026-12-24T22:56:52.456Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/61/c7/6161c784-5f21-8d92-1e55-bb4af3be9586/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/e2/39/74e23941-3cb9-613f-ddff-05c70730811d/_U002811.8_U007e_U00292688x1242-1.jpg/320x480bb.jpg"
   },
   {
     "id": "evernight-reverse",
@@ -1814,7 +1871,9 @@
         "a": "게임 내 설정 메뉴의 쿠폰 입력 기능을 통해 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-24T22:56:52.456Z"
+    "updated_at": "2026-12-24T22:56:52.456Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/6d/3e/476d3eee-f6c3-72e2-b0c8-b3a0586b8401/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/b9/ef/3eb9ef9a-6b0a-46a1-9b86-df3dd7039366/1284x2778-1.jpg/320x480bb.jpg"
   },
   {
     "id": "lord-nine",
@@ -1857,7 +1916,9 @@
         "a": "설정 메뉴 내 쿠폰 입력창을 통해 등록이 가능합니다."
       }
     ],
-    "updated_at": "2026-12-24T22:56:52.456Z"
+    "updated_at": "2026-12-24T22:56:52.456Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/9b/69/a29b695e-4864-6022-b8aa-ead777908d46/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/10/ce/5310ce85-9a93-d5fe-7de0-e28344fdc7b0/_Ubcc4_Uc744_Ud488_Uc740_Uc18c_Ub4dc__Ucf5c_Ub77c_Ubcf4__Ub9c8_Ucf13_Uc774_Ubbf8_Uc9c0_2208x1242_1_kr.jpg/406x228bb.jpg"
   },
   {
     "id": "girls-frontline-2",
@@ -1915,7 +1976,9 @@
         "a": "게임 안 설정 메뉴의 쿠폰 입력 옵션에서 코드를 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-24T22:56:52.456Z"
+    "updated_at": "2026-12-24T22:56:52.456Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/fc/9d/9bfc9d72-5fef-88fc-68c6-c52b48d1541c/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/26/55/e926555f-2308-300d-6cdd-b7ca5389def4/1.jpg/320x480bb.jpg"
   },
   {
     "id": "unpar-jonman-game",
@@ -1957,7 +2020,9 @@
         "a": "게임 내 설정 메뉴의 쿠폰 등록란에서 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-24T22:57:05.707Z"
+    "updated_at": "2026-12-24T22:57:05.707Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/06/9f/69069f99-e32b-82b2-9b56-e0662db63a29/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/89/40/c38940be-5c9a-3846-91db-469f9f6cc737/241022__Uc6b4_Ube68_Uc874_Ub9ce_Uac9c__Ub9c8_Ucf13_Uc2a4_Ud06c_Ub9b0_Uc0f7_1242x2208_P1_KR.jpg/392x696bb.jpg"
   },
   {
     "id": "dragon-w",
@@ -1998,7 +2063,9 @@
         "a": "게임 내 설정 및 쿠폰 메뉴를 통해 코드를 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-24T22:57:05.707Z"
+    "updated_at": "2026-12-24T22:57:05.707Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/cf/31/3ecf31f7-2234-aca5-e31c-3aa109268dc0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/77/f6/2377f6ba-4071-d493-221e-afa4688dbc95/kv-2622_U00d71206.jpg/320x480bb.jpg"
   },
   {
     "id": "butcher-hero",
@@ -2040,7 +2107,9 @@
         "a": "설정 메뉴의 프로모션 입력 항목에서 코드를 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-24T22:57:05.707Z"
+    "updated_at": "2026-12-24T22:57:05.707Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/71/1c/a6711ca5-b357-c711-c956-fe39c54427ae/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/81/64/2781647d-8ef3-5865-694a-501bbcf3231f/1.jpg/320x480bb.jpg"
   },
   {
     "id": "z-route-redemption",
@@ -2082,7 +2151,9 @@
         "a": "프로필 아이콘을 터치한 뒤 설정 내 쿠폰 메뉴에서 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-24T22:57:05.707Z"
+    "updated_at": "2026-12-24T22:57:05.707Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/5a/97/cd5a97c2-9c75-fb17-27eb-49b12de5ef69/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/9b/ec/f29bec1a-30d7-cebb-32fb-c7ba78d93023/1242x2688_0002_3.jpg/320x480bb.jpg"
   },
   {
     "id": "neverness-to-everness",
@@ -2123,7 +2194,9 @@
         "a": "시스템 설정 화면의 쿠폰 교환란 또는 공식 사이트에서 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-24T22:57:05.707Z"
+    "updated_at": "2026-12-24T22:57:05.707Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/72/8a/db728a5e-5a09-58e4-2bd7-d8b6dab0cb01/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/bd/47/f1bd47b6-d3a0-0a6e-1d45-1fc549412971/2208x1242-01.jpg/406x228bb.jpg"
   },
   {
     "id": "log-w",
@@ -2165,7 +2238,9 @@
         "a": "우편함이나 가방을 확인해 보세요."
       }
     ],
-    "updated_at": "2026-12-24T22:57:14.003Z"
+    "updated_at": "2026-12-24T22:57:14.003Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/9d/fd/c39dfd17-d99d-1a99-54e7-bdee0b1cbea9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/86/ce/1086ce2c-57d7-6917-f2ec-01034aa9dae6/_U96f7_U795e-2622x1206.jpg/320x480bb.jpg"
   },
   {
     "id": "merge-defense-mercenary",
@@ -2207,7 +2282,9 @@
         "a": "게임 버전 및 운영 정책에 따른 입력 위치를 확인하세요."
       }
     ],
-    "updated_at": "2026-12-24T22:57:14.003Z"
+    "updated_at": "2026-12-24T22:57:14.003Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/57/50/045750af-0982-a2f7-916e-4b532aaec097/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/90/b2/9490b297-c866-31cc-707d-f576adaedfc3/2688-1242.jpg/320x480bb.jpg"
   },
   {
     "id": "rf-online-next",
@@ -2250,7 +2327,9 @@
         "a": "게임 계정 로그인이 올바르게 되었는지 확인하세요."
       }
     ],
-    "updated_at": "2026-12-24T22:57:14.003Z"
+    "updated_at": "2026-12-24T22:57:14.003Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/64/2b/f8642b29-bbd3-188a-94e3-ad951c539581/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/e9/9b/bbe99b0b-a813-c6f4-0169-6ba291fbdf8d/260827_RF__Ucf54_Uc5b4_Uc6d4_Ub4dc__Uba54_Ud0c0_Ub370_Uc774_Ud130_2208x1242.jpg/406x228bb.jpg"
   },
   {
     "id": "vampir",
@@ -2293,7 +2372,9 @@
         "a": "게임 내 설정 혹은 공식 쿠폰 등록 페이지를 이용할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-24T22:57:14.003Z"
+    "updated_at": "2026-12-24T22:57:14.003Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/f5/4a/2af54a7b-9352-96e8-46bc-1b1bc9dfb047/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/2b/45/332b457a-2807-53a1-a1f9-f87b5962e9db/260306__Ubc40_Ud53c_Ub974__Ud55c_Uad6d_Ub9c8_Ucf13_IOS_Uba54_Ud0c0_Ub370_Uc774_Ud130_2796x1290_KR.jpg/320x480bb.jpg"
   },
   {
     "id": "wooparoo-odyssey",
@@ -2340,7 +2421,9 @@
         "a": "공식 쿠폰 입력 페이지에서 닉네임 입력 후 쿠폰 코드를 등록하면 우편함으로 지급됩니다."
       }
     ],
-    "updated_at": "2026-12-25T00:30:52.760Z"
+    "updated_at": "2026-12-25T00:30:52.760Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/df/09/fcdf096d-8191-f9c5-7c79-ace7145b29f6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/9d/39/3f9d3900-a29d-e858-c2fa-24049b832534/b4d5a1ad-da0b-4541-b0a7-855a231696d0_02_Uc18c_Ud658_2208x1242.png/406x228bb.png"
   },
   {
     "id": "samgukji-jehu",
@@ -2387,7 +2470,9 @@
         "a": "게임 내 설정 또는 프로필 메뉴의 쿠폰 입력란에 코드를 입력하면 됩니다."
       }
     ],
-    "updated_at": "2026-12-25T00:30:52.760Z"
+    "updated_at": "2026-12-25T00:30:52.760Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/ef/94/e4ef946a-a7b0-8cac-c8ab-d5cd15e80992/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/f5/fe/65f5fef1-0261-6764-fc54-e21a08b6de09/1179x2556-1.jpg/320x480bb.jpg"
   },
   {
     "id": "elancia-mobile",
@@ -2434,7 +2519,9 @@
         "a": "공식 게임허브 내 코드 교환 메뉴에서 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T00:30:52.760Z"
+    "updated_at": "2026-12-25T00:30:52.760Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/71/ac/7571ac82-eb71-2a66-9f55-f39b30aadb70/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/aa/6b/19aa6baa-1fe4-d263-4923-5606a7b19771/el_1001_kr_2556x1179_ios15.9_hms_261119-1.jpg/320x480bb.jpg"
   },
   {
     "id": "aion-2",
@@ -2476,7 +2563,9 @@
         "a": "게임 내 설정 또는 프로필 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T00:31:01.287Z"
+    "updated_at": "2026-12-25T00:31:01.287Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/3e/53/333e5339-cb40-8ed9-2e7e-a312f015e782/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/df/87/a8df876e-aae8-8a02-997b-9ffb5e63ceba/apple_2868x1320.png/320x480bb.jpg"
   },
   {
     "id": "freezborn-growing",
@@ -2518,7 +2607,9 @@
         "a": "설정 메뉴의 쿠폰 입력란에 코드를 입력하면 우편함으로 지급됩니다."
       }
     ],
-    "updated_at": "2026-12-25T00:31:01.287Z"
+    "updated_at": "2026-12-25T00:31:01.287Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/17/43/ce1743ea-358b-c6d1-09b1-3320d36cf203/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/c8/36/8cc83665-3855-d41c-4d98-f34e6b3fe888/_Uc571_Uc2a4_Ud1a0_Uc5b4__Uc544_Uc774_Ud3f0_DynamicIsland__Uc911_Ud615_01__Ubc29_Uce58__Uc804_Ud22c_KO_2622x1206.png/320x480bb.jpg"
   },
   {
     "id": "devil-2m",
@@ -2560,7 +2651,9 @@
         "a": "공식 라운지 안내에 적힌 쿠폰 입력 메뉴에서 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T00:31:01.287Z"
+    "updated_at": "2026-12-25T00:31:01.287Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/0f/07/400f07c2-3dab-6761-c051-00cbdd6b9025/Kokr2Icon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/0d/17/d80d17d7-4c58-ab63-b330-cce2452b02cb/KV__U514b_U9c81_U65af_U548c_U674e_U821c_U81e3-2622x1026.jpg/320x480bb.jpg"
   },
   {
     "id": "dungeon-hunter-6",
@@ -2602,7 +2695,9 @@
         "a": "게임 내 설정 및 프로필 메뉴의 쿠폰 입력란을 통해 등록 가능합니다."
       }
     ],
-    "updated_at": "2026-12-25T00:31:01.287Z"
+    "updated_at": "2026-12-25T00:31:01.287Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/61/2d/55612d62-c28c-9f8c-c1e8-c6f51b4aa33b/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/b8/ec/dbb8ec42-439a-bfe9-a946-1dd0734d543b/2796x1290.jpg/320x480bb.jpg"
   },
   {
     "id": "undead-war-pang",
@@ -2644,7 +2739,9 @@
         "a": "게임 내 설정 메뉴의 쿠폰 입력란에 코드를 입력하여 받을 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T00:31:01.287Z"
+    "updated_at": "2026-12-25T00:31:01.287Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/5a/1d/a85a1d45-0930-0a7f-ec03-80efe0f32fb7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/16/a9/fd16a966-be88-1f8a-a30c-219fa182c8d4/kv.jpg/320x480bb.jpg"
   },
   {
     "id": "fc-mobile",
@@ -2691,7 +2788,9 @@
         "a": "게임 내 우편함이나 아이템 보관함을 다시 확인해 주세요."
       }
     ],
-    "updated_at": "2026-12-25T00:31:21.072Z"
+    "updated_at": "2026-12-25T00:31:21.072Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/d5/7c/57d57c6f-f0bf-8c20-d02c-b34cd4d5fdfc/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8a/51/f0/8a51f09c-a51a-9c11-31ae-b332c4afd0da/SET2__Uc544_Uc774_Ud3f0XSMax_2688x1242.png/320x480bb.jpg"
   },
   {
     "id": "dark-eden-r",
@@ -2732,7 +2831,9 @@
         "a": "만료일이 지났거나 대소문자 오타가 없는지 확인해 주세요."
       }
     ],
-    "updated_at": "2026-12-25T00:31:21.072Z"
+    "updated_at": "2026-12-25T00:31:21.072Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/60/90/8d6090b2-f6df-0ac7-ade8-85fe2df1f0cd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/ff/9d/e9ff9d0f-830d-4448-098e-cae9cf7cbc75/Main_Title_img_BI_2796x1290.png/320x480bb.jpg"
   },
   {
     "id": "sword-x-staff",
@@ -2773,7 +2874,9 @@
         "a": "재접속 후 우편함을 다시 확인해 주세요."
       }
     ],
-    "updated_at": "2026-12-25T00:31:21.072Z"
+    "updated_at": "2026-12-25T00:31:21.072Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/81/c3/7e81c3fb-f6af-ee6b-2fab-b6d5b90056b4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/61/41/cf6141b8-2ccc-8e4e-3566-2c4036960c28/1.jpg/320x480bb.jpg"
   },
   {
     "id": "last-asylum-pest",
@@ -2814,7 +2917,9 @@
         "a": "만료된 코드는 등록되지 않습니다."
       }
     ],
-    "updated_at": "2026-12-25T00:31:21.072Z"
+    "updated_at": "2026-12-25T00:31:21.072Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/64/d2/8164d277-8029-1670-0eef-44f16482936b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/59/5c/53595c53-fbc4-da14-a498-e531e1784cf5/2622-1206-_U9996_U56fe.jpg/320x480bb.jpg"
   },
   {
     "id": "lordrush",
@@ -2855,7 +2960,9 @@
         "a": "플레이어 ID와 코드를 입력해 웹에서도 보상을 받을 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T00:31:21.072Z"
+    "updated_at": "2026-12-25T00:31:21.072Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/6b/42/b06b42eb-6a4d-ce5d-c422-f57137484de0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/18/81/d1188114-9231-2c47-f1b0-d3502db6bea0/A-1179x2556.jpg/320x480bb.jpg"
   },
   {
     "id": "silver-palace",
@@ -2897,7 +3004,9 @@
         "a": "대소문자 및 만료일 여부를 확인해 보세요."
       }
     ],
-    "updated_at": "2026-12-25T00:31:34.225Z"
+    "updated_at": "2026-12-25T00:31:34.225Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/00/01/55000199-78a7-d1a0-4aa8-9a237718a615/shot_2622.png/320x480bb.jpg"
   },
   {
     "id": "last-z-survival-shooter",
@@ -2939,7 +3048,9 @@
         "a": "게임 내 우편함으로 즉시 지급됩니다."
       }
     ],
-    "updated_at": "2026-12-25T00:31:34.225Z"
+    "updated_at": "2026-12-25T00:31:34.225Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/15/0a/8d150a20-f7d4-7a1e-39bc-5ce86c69612e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/3b/f3/ca3bf3c3-4eba-3428-69ad-3a2d544af539/8d9e0f92-1beb-4a8c-a2a0-c8f25766c012_1.jpg/406x228bb.jpg"
   },
   {
     "id": "tembrawl-overgeared",
@@ -2981,7 +3092,9 @@
         "a": "환경설정의 계정 탭에서 쿠폰 등록 메뉴를 확인할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T00:31:34.225Z"
+    "updated_at": "2026-12-25T00:31:34.225Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/5c/10/c05c1098-6fed-07aa-5a3b-597aed862ac6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/75/0c/38/750c389c-f786-efc2-b032-0320a34fe9a7/TP__Ub9c8_Ucf13_Uc5b4_Uc14b1_2208x1242.png/406x228bb.png"
   },
   {
     "id": "dugeundugun-town",
@@ -3023,7 +3136,9 @@
         "a": "초반 튜토리얼을 모두 완료해야 메뉴가 열립니다."
       }
     ],
-    "updated_at": "2026-12-25T00:31:34.225Z"
+    "updated_at": "2026-12-25T00:31:34.225Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/8b/e4/348be4c2-b208-594d-8559-b70acf6b40a0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/e1/8c/e4e18cd2-464d-5630-0704-e1ce9ab5080b/8-2796x1290.jpg/320x480bb.jpg"
   },
   {
     "id": "acheron-end-of-prelude",
@@ -3065,7 +3180,9 @@
         "a": "설정 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T03:06:33.760Z"
+    "updated_at": "2026-12-25T03:06:33.760Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/1f/26/ca1f26dd-49b3-c7f4-2505-5ab3f3f6ceda/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/55/71/275571fc-5431-4a75-327a-1818326ff5f1/ACHERON-01_2688x1242.png/320x480bb.jpg"
   },
   {
     "id": "elpis",
@@ -3107,7 +3224,9 @@
         "a": "설정 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T03:06:33.760Z"
+    "updated_at": "2026-12-25T03:06:33.760Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/10/31/591031b4-b23d-e203-7448-93f8af3a7641/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/e3/ee/a3e3ee5b-b88c-250c-06f6-499040d24e93/1_6.9_Main_KR.jpg/320x480bb.jpg"
   },
   {
     "id": "mongil-star-dive",
@@ -3149,7 +3268,9 @@
         "a": "설정 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T03:06:33.760Z"
+    "updated_at": "2026-12-25T03:06:33.760Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/84/00/e9840095-f775-c372-e76f-4dbbf030ac5a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/f0/6e/0cf06e69-a18d-c0f3-04cd-1d257720c846/261215__Ub370_Uc774_Uc9c0__Ub9c8_Ucf13_Uc774_Ubbf8_Uc9c0_2796x1290_KR.jpg/320x480bb.jpg"
   },
   {
     "id": "baseball-go-2026",
@@ -3359,7 +3480,9 @@
         "a": "만료된 코드이거나 이미 사용한 코드일 수 있습니다. 대소문자와 띄어쓰기를 정확히 확인해 주세요."
       }
     ],
-    "updated_at": "2026-12-25T03:06:46.287Z"
+    "updated_at": "2026-12-25T03:06:46.287Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/92/08/dd92089c-1330-2719-179f-7e87d93d2a9d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/a5/a3/2ea5a3da-3b7c-3c4a-66b8-442f46ddbb11/2622x1206.jpg/320x480bb.jpg"
   },
   {
     "id": "sword-and-frontier",
@@ -3437,7 +3560,9 @@
         "a": "만료된 코드이거나 대소문자 오타가 없는지 확인해 보세요."
       }
     ],
-    "updated_at": "2026-12-25T03:07:10.514Z"
+    "updated_at": "2026-12-25T03:07:10.514Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/f6/31/09f63116-76ce-de1a-aa94-d251a327adc8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/ee/65/adee65e6-af3a-82ec-feaf-379dc6e28a95/KV-1.jpg/320x480bb.jpg"
   },
   {
     "id": "the-war-of-genesis-mobile",
@@ -3480,7 +3605,9 @@
       }
     ],
     "updated_at": "2026-12-25T03:07:10.514Z",
-    "naver_lounge_id": "theplayofgenesis"
+    "naver_lounge_id": "theplayofgenesis",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/62/ed/5962ed6e-f1a7-1b4e-09d2-95d07409959d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6e/5e/94/6e5e94c4-62b1-80ab-927b-8e88692d33df/lilith_2556x1179.png/320x480bb.jpg"
   },
   {
     "id": "com2us-pro-baseball-v26",
@@ -3522,7 +3649,9 @@
         "a": "우편함을 재접속하거나 입력한 코드가 정확한지 확인해 주세요."
       }
     ],
-    "updated_at": "2026-12-25T03:07:10.514Z"
+    "updated_at": "2026-12-25T03:07:10.514Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/20/d4/dc20d40b-f632-07e7-ab80-115d27cb796f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/e5/69/19e569c3-cf74-bb4e-55a5-1a6447e27974/1290x2796_1.jpg/320x480bb.jpg"
   },
   {
     "id": "gwi-pan-o-bun-jeon",
@@ -3564,7 +3693,9 @@
         "a": "메인 화면 프로필 및 설정 메뉴에서 교환 코드 입력창을 통해 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T05:38:46.906Z"
+    "updated_at": "2026-12-25T05:38:46.906Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/28/88/3728881e-3188-90b9-9d2e-40c694016ae9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/70/9a/ef709ad0-fdd4-9457-5876-47c0b904e96b/0-2688x1242.jpg/320x480bb.jpg"
   },
   {
     "id": "god-kkaebi-raising",
@@ -3606,7 +3737,9 @@
         "a": "게임 내 설정이나 프로필 메뉴의 쿠폰 항목에서 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T05:38:46.906Z"
+    "updated_at": "2026-12-25T05:38:46.906Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/46/a9/e146a9f0-11eb-d87a-c627-22de91f7ea55/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/4a/ab/9e4aabd2-81cd-5bef-6c7c-5b2f8af15561/0.jpg/320x480bb.jpg"
   },
   {
     "id": "i9-inferno-nine",
@@ -3839,7 +3972,9 @@
         "a": "공식 쿠폰 입력 페이지를 통해 코드를 등록하고 우편함에서 보상을 받을 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T05:38:58.395Z"
+    "updated_at": "2026-12-25T05:38:58.395Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/3d/d9/723dd945-132d-4e91-d89c-92edcfea0171/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/ca/04/61ca04d9-1221-f5ad-b32c-bd7ca5489e4b/iOS_EP_2556_U00d71179_KR1.jpg/320x480bb.jpg"
   },
   {
     "id": "toy-samguk",
@@ -3917,7 +4052,9 @@
         "a": "우편함 또는 게임 재접속 후 확인해 주세요."
       }
     ],
-    "updated_at": "2026-12-25T05:39:05.899Z"
+    "updated_at": "2026-12-25T05:39:05.899Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/20/d2/3220d2e1-639f-f579-7a56-ca1f09e603f4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/bf/7f/78bf7f74-dead-ce15-cbff-92b21d5c4908/4ea68288-3f25-4c77-98d0-1316650d007b__Uc571_Uc2a45.png/406x228bb.png"
   },
   {
     "id": "warline-sniper",
@@ -4043,7 +4180,9 @@
         "a": "튜토리얼 진행도에 따라 메뉴가 해금될 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T05:39:05.899Z"
+    "updated_at": "2026-12-25T05:39:05.899Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/a9/29/0fa929d5-f978-ea11-074d-e8576cf91d77/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/b9/4a/62b94ab7-a2bd-1cc1-3c1d-597c53c0f5cf/2778-1284-0.jpg/320x480bb.jpg"
   },
   {
     "id": "mir-2-revolution",
@@ -4505,7 +4644,9 @@
         "a": "우편함이나 가방을 확인해 보세요."
       }
     ],
-    "updated_at": "2026-12-25T06:43:26.787Z"
+    "updated_at": "2026-12-25T06:43:26.787Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/9d/fd/c39dfd17-d99d-1a99-54e7-bdee0b1cbea9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/86/ce/1086ce2c-57d7-6917-f2ec-01034aa9dae6/_U96f7_U795e-2622x1206.jpg/320x480bb.jpg"
   },
   {
     "id": "lost-sword",
@@ -4547,7 +4688,9 @@
         "a": "게임 내 설정 메뉴에서 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T06:43:26.787Z"
+    "updated_at": "2026-12-25T06:43:26.787Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/69/56/7c69563c-66b1-f2a5-ad72-38158ba2f719/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/70/32/f67032c9-431f-9b71-d9d7-ab0e94794ebc/Screenshot_20250709-071939.png/320x480bb.jpg"
   },
   {
     "id": "heroes-tales-2",
@@ -5235,7 +5378,9 @@
         "a": "게임 내 우편함으로 지급됩니다."
       }
     ],
-    "updated_at": "2026-12-25T12:30:48.819Z"
+    "updated_at": "2026-12-25T12:30:48.819Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/e5/54/45e554be-134d-15f1-d155-bc246ddd2494/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/a2/ab/b6a2ab66-01bc-b130-7dd2-a0ce6f9833fd/_Uba54_Uc774_Ud50c_Ud0a4_Uc6b0_Uae30__Ub9c8_Ucf13_Uc2a4_Ud06c_Ub9b0_Uc0f7__U00282208x1242_U0029_2__Uac8c_Uc784_Uc131_Uc18c_Uac1c_KR.png/406x228bb.png"
   },
   {
     "id": "summoners-war",
@@ -5320,7 +5465,9 @@
         "a": "게임 내 설정 > 계정 > 넥슨 쿠폰 메뉴 또는 공식 홈페이지에서 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T12:30:59.768Z"
+    "updated_at": "2026-12-25T12:30:59.768Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/46/ee/b146ee5d-03be-78d3-b02e-4fbd32b1e053/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/80/29/1480297b-600b-f996-ab8f-7e7a87cc5c2f/02_2208x1242.png/406x228bb.png"
   },
   {
     "id": "dragon-knight-raising",
@@ -5404,6 +5551,7 @@
         "a": "공식 페이지에서 올바른 캐릭터 ID를 입력했는지 확인 후 우편함 재접속을 시도해 보세요."
       }
     ],
-    "updated_at": "2026-12-25T12:30:59.768Z"
+    "updated_at": "2026-12-25T12:30:59.768Z",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/header.jpg"
   }
 ]

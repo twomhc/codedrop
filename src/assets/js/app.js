@@ -25,8 +25,10 @@
     coupons: [],
     pinnedGames: loadPinnedGames(),
     selectedCategory: "all",
-    selectedStatus: "all",
+    selectedStatus: "active",
+    viewMode: "grouped",
     searchQuery: "",
+    expandedGroups: new Set(),
   };
 
   const els = {
@@ -34,14 +36,72 @@
     clearSearch: document.getElementById("clearSearch"),
     categoryFilters: document.getElementById("categoryFilters"),
     statusFilters: document.getElementById("statusFilters"),
+    viewToggle: document.querySelector(".view-toggle"),
     couponGrid: document.getElementById("couponGrid"),
+    listHeading: document.getElementById("listHeading"),
     resultCount: document.getElementById("resultCount"),
     emptyState: document.getElementById("emptyState"),
     resetFiltersBtn: document.getElementById("resetFiltersBtn"),
     expiringWidget: document.getElementById("expiringWidget"),
     shareCopyHubBtn: document.getElementById("shareCopyHubBtn"),
+    statActiveCount: document.getElementById("statActiveCount"),
+    statExpiringCount: document.getElementById("statExpiringCount"),
+    statGameCount: document.getElementById("statGameCount"),
+    guideGrid: document.getElementById("guideGrid"),
+    toggleAllGuidesBtn: document.getElementById("toggleAllGuidesBtn"),
     toast: document.getElementById("toast"),
   };
+
+  const AVATAR_PALETTES = [
+    ["#38bdf8", "#3b82f6"],
+    ["#818cf8", "#6366f1"],
+    ["#34d399", "#059669"],
+    ["#f472b6", "#db2777"],
+    ["#fbbf24", "#d97706"],
+    ["#a78bfa", "#7c3aed"],
+    ["#22d3ee", "#0891b2"],
+    ["#fb7185", "#e11d48"],
+  ];
+
+  function hashString(str) {
+    let h = 0;
+    for (let i = 0; i < str.length; i += 1) {
+      h = (h * 31 + str.charCodeAt(i)) >>> 0;
+    }
+    return h;
+  }
+
+  function extractSteamAppId(url) {
+    const match = String(url || "").match(/store\.steampowered\.com\/app\/(\d+)/i);
+    return match ? match[1] : null;
+  }
+
+  function gameInitials(name) {
+    const clean = String(name || "?").trim();
+    if (!clean) return "?";
+    return clean.slice(0, 2);
+  }
+
+  function renderGameAvatar(game, gameId, size = "md") {
+    const name = game?.short_name || game?.name || gameId || "?";
+    const [c1, c2] = AVATAR_PALETTES[hashString(gameId || name) % AVATAR_PALETTES.length];
+    const initials = escapeHtml(gameInitials(name));
+    const imgUrl = game?.image || "";
+    const cls = `game-avatar game-avatar-${size}`;
+    if (imgUrl) {
+      return `
+        <span class="${cls}" style="--av-c1:${c1};--av-c2:${c2};">
+          <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(name)}" loading="lazy" onerror="this.remove()">
+          <span class="game-avatar-fallback">${initials}</span>
+        </span>
+      `;
+    }
+    return `
+      <span class="${cls}" style="--av-c1:${c1};--av-c2:${c2};">
+        <span class="game-avatar-fallback">${initials}</span>
+      </span>
+    `;
+  }
 
   function formatDisplayTitle(coupon) {
     const rawTitle = String(coupon?.title || "").trim();
@@ -76,7 +136,7 @@
   }
 
   function formatCountdown(expiresAt, nowMs = Date.now()) {
-    if (!expiresAt) return "상시 / 별도 공지 시까지";
+    if (!expiresAt) return "상시";
     const expMs = Date.parse(expiresAt);
     if (Number.isNaN(expMs)) return "-";
     const diff = expMs - nowMs;
@@ -89,8 +149,8 @@
     const secs = totalSec % 60;
     const pad = (n) => String(n).padStart(2, "0");
 
-    if (days > 0) return `D-${days} ${pad(hours)}:${pad(mins)}:${pad(secs)} 남음`;
-    return `${pad(hours)}:${pad(mins)}:${pad(secs)} 남음`;
+    if (days > 0) return `D-${days} ${pad(hours)}:${pad(mins)}`;
+    return `${pad(hours)}:${pad(mins)}:${pad(secs)}`;
   }
 
   function isExternalOfficialUrl(url) {
@@ -104,27 +164,27 @@
       const safeOfficial = isExternalOfficialUrl(game?.official_url) ? game.official_url : null;
       return {
         href: coupon.claim_url || game?.redeem_url || safeOfficial || "#",
-        label: "무료 받기 바로가기",
+        label: game?.category === "ai-subscription" ? "혜택 확인" : "무료 받기",
         external: true,
       };
     }
     if (game?.redeem_url_template && coupon.code) {
       return {
         href: game.redeem_url_template.replace("{code}", encodeURIComponent(coupon.code)),
-        label: "바로 입력하기",
+        label: "바로 입력",
         external: true,
       };
     }
     if (game?.redeem_url) {
       return {
         href: game.redeem_url,
-        label: "바로 입력하기",
+        label: "바로 입력",
         external: true,
       };
     }
     return {
       href: `/guide/${game?.slug || coupon.game_id}/#redeem-guide`,
-      label: "입력 방법 보기",
+      label: "입력 방법",
       external: false,
     };
   }
@@ -143,22 +203,44 @@
       .filter((c) => c.enabled)
       .sort((a, b) => (a.order || 99) - (b.order || 99));
 
+    const nowMs = Date.now();
+    const activeByCat = new Map();
+    for (const c of state.coupons) {
+      if (getCouponStatus(c, nowMs) !== "expired") {
+        activeByCat.set(c.category, (activeByCat.get(c.category) || 0) + 1);
+      }
+    }
+    const totalActive = [...activeByCat.values()].reduce((a, b) => a + b, 0);
+
     const chips = [
-      `<button type="button" class="chip ${state.selectedCategory === "all" ? "active" : ""}" data-category="all">전체</button>`,
+      `<button type="button" class="chip ${state.selectedCategory === "all" ? "active" : ""}" data-category="all">전체 <span class="chip-count">${totalActive}</span></button>`,
       ...enabled.map(
         (cat) =>
-          `<button type="button" class="chip ${state.selectedCategory === cat.id ? "active" : ""}" data-category="${escapeHtml(cat.id)}">${escapeHtml(cat.label)}</button>`
+          `<button type="button" class="chip ${state.selectedCategory === cat.id ? "active" : ""}" data-category="${escapeHtml(cat.id)}">${escapeHtml(cat.label)} <span class="chip-count">${activeByCat.get(cat.id) || 0}</span></button>`
       ),
     ];
     els.categoryFilters.innerHTML = chips.join("");
   }
 
-  function renderCoupons() {
-    if (!els.couponGrid) return;
+  function updateHeroStats() {
     const nowMs = Date.now();
-    const q = state.searchQuery.trim().toLowerCase();
+    let activeCount = 0;
+    let expiringCount = 0;
+    for (const c of state.coupons) {
+      const st = getCouponStatus(c, nowMs);
+      if (st !== "expired") activeCount += 1;
+      if (st === "expiring") expiringCount += 1;
+    }
+    if (els.statActiveCount) els.statActiveCount.textContent = String(activeCount);
+    if (els.statExpiringCount) els.statExpiringCount.textContent = String(expiringCount);
+    if (els.statGameCount) els.statGameCount.textContent = String(state.gamesMap.size);
+  }
 
-    const filtered = state.coupons
+  function getFilteredCoupons(nowMs) {
+    const q = state.searchQuery.trim().toLowerCase();
+    const rank = { expiring: 0, active: 1, expired: 2 };
+
+    return state.coupons
       .map((c) => ({ coupon: c, computedStatus: getCouponStatus(c, nowMs) }))
       .filter(({ coupon, computedStatus }) => {
         if (state.selectedCategory !== "all" && coupon.category !== state.selectedCategory) {
@@ -192,29 +274,155 @@
         const pinA = state.pinnedGames.has(a.coupon.game_id) ? 0 : 1;
         const pinB = state.pinnedGames.has(b.coupon.game_id) ? 0 : 1;
         if (pinA !== pinB) return pinA - pinB;
-
-        const rank = { expiring: 0, active: 1, expired: 2 };
         if (rank[a.computedStatus] !== rank[b.computedStatus]) {
           return rank[a.computedStatus] - rank[b.computedStatus];
         }
         return Date.parse(b.coupon.verified_at || 0) - Date.parse(a.coupon.verified_at || 0);
       });
+  }
 
-    if (els.resultCount) els.resultCount.textContent = String(filtered.length);
-
-    if (filtered.length === 0) {
-      els.couponGrid.innerHTML = "";
-      if (els.emptyState) els.emptyState.hidden = false;
-      return;
+  function renderGroupedHub(filtered, nowMs) {
+    els.couponGrid.className = "hub-grid";
+    const groups = new Map();
+    for (const item of filtered) {
+      const gid = item.coupon.game_id;
+      if (!groups.has(gid)) groups.set(gid, []);
+      groups.get(gid).push(item);
     }
 
-    if (els.emptyState) els.emptyState.hidden = true;
+    const sortedGroups = [...groups.entries()].sort((a, b) => {
+      const pinA = state.pinnedGames.has(a[0]) ? 0 : 1;
+      const pinB = state.pinnedGames.has(b[0]) ? 0 : 1;
+      if (pinA !== pinB) return pinA - pinB;
 
+      const hasFlashA = a[1].some((x) => x.computedStatus === "expiring") ? 0 : 1;
+      const hasFlashB = b[1].some((x) => x.computedStatus === "expiring") ? 0 : 1;
+      if (hasFlashA !== hasFlashB) return hasFlashA - hasFlashB;
+
+      const activeA = a[1].filter((x) => x.computedStatus !== "expired").length;
+      const activeB = b[1].filter((x) => x.computedStatus !== "expired").length;
+      if (activeA !== activeB) return activeB - activeA;
+      return b[1].length - a[1].length;
+    });
+
+    const MAX_VISIBLE_ROWS = 3;
+
+    els.couponGrid.innerHTML = sortedGroups
+      .map(([gameId, items]) => {
+        const game = state.gamesMap.get(gameId);
+        const catObj = state.categories.find((c) => c.id === (game?.category || items[0].coupon.category));
+        const isPinned = state.pinnedGames.has(gameId);
+        const activeCount = items.filter((x) => x.computedStatus !== "expired").length;
+        const hasExpiring = items.some((x) => x.computedStatus === "expiring");
+        const isExpanded = state.expandedGroups.has(gameId);
+        const visibleItems = isExpanded ? items : items.slice(0, MAX_VISIBLE_ROWS);
+        const hiddenCount = items.length - visibleItems.length;
+
+        const steamBannerItem = items.find((x) => extractSteamAppId(x.coupon.claim_url));
+        const steamAppId = steamBannerItem ? extractSteamAppId(steamBannerItem.coupon.claim_url) : null;
+        const steamBannerHtml = steamAppId
+          ? `<div class="hub-steam-banner"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${steamAppId}/header.jpg" alt="${escapeHtml(game?.short_name || gameId)}" loading="lazy" onerror="this.parentElement.remove()"></div>`
+          : "";
+
+        const rowsHtml = visibleItems
+          .map(({ coupon, computedStatus }) => {
+            const action = buildRedeemHref(coupon, game);
+            const isCode = coupon.offer_type === "redeem_code" && Boolean(coupon.code);
+            const statusDot =
+              computedStatus === "expiring"
+                ? `<span class="status-dot is-expiring" title="긴급 마감 임박"></span>`
+                : computedStatus === "expired"
+                  ? `<span class="status-dot is-expired" title="만료됨"></span>`
+                  : `<span class="status-dot is-active" title="진행 중"></span>`;
+
+            const isNew = coupon.verified_at && (nowMs - Date.parse(coupon.verified_at)) <= 48 * 3600 * 1000;
+            const newBadge = isNew ? `<span class="hub-new-badge">NEW</span>` : "";
+
+            const mainLabel = isCode
+              ? `<button type="button" class="hub-code-pill js-copy-btn" data-code="${escapeHtml(coupon.code)}" title="클릭하여 코드 복사">${escapeHtml(coupon.code)}</button>`
+              : `<span class="hub-offer-title">${escapeHtml(formatDisplayTitle(coupon))}</span>`;
+
+            const rowActions = isCode
+              ? `
+                <button type="button" class="btn btn-secondary btn-xs js-copy-btn" data-code="${escapeHtml(coupon.code)}">복사</button>
+                <a class="btn btn-primary btn-xs${action.external ? " js-copy-go-btn" : ""}" ${action.external ? `data-code="${escapeHtml(coupon.code)}" ` : ""}href="${escapeHtml(action.href)}" ${action.external ? 'target="_blank" rel="noopener noreferrer"' : ""}>${escapeHtml(action.label)}</a>
+              `
+              : `
+                <a class="btn btn-primary btn-xs" href="${escapeHtml(action.href)}" ${action.external ? 'target="_blank" rel="noopener noreferrer"' : ""}>${escapeHtml(action.label)}</a>
+              `;
+
+            return `
+              <div class="hub-row is-${computedStatus}">
+                <div class="hub-row-main">
+                  <div class="hub-row-top">
+                    ${statusDot}
+                    ${newBadge}
+                    ${mainLabel}
+                    <span class="hub-countdown" data-countdown="${escapeHtml(coupon.expires_at || "")}">${escapeHtml(formatCountdown(coupon.expires_at, nowMs))}</span>
+                  </div>
+                  <p class="hub-reward">${escapeHtml(coupon.reward_summary)}</p>
+                </div>
+                <div class="hub-row-actions">
+                  ${rowActions}
+                </div>
+              </div>
+            `;
+          })
+          .join("");
+
+        const expandBtnHtml =
+          hiddenCount > 0 || (isExpanded && items.length > MAX_VISIBLE_ROWS)
+            ? `<button type="button" class="hub-expand-btn" data-expand-game="${escapeHtml(gameId)}">${isExpanded ? "접기 ▲" : `+ ${hiddenCount}개 더보기 ▼`}</button>`
+            : "";
+
+        const catSlug = game?.category || items[0].coupon.category;
+        const ambientImg = game?.banner || game?.image || "";
+        const ambientHtml = ambientImg
+          ? `<div class="hub-card-ambient" style="background-image: url('${escapeHtml(ambientImg)}');" aria-hidden="true"></div>`
+          : "";
+
+        return `
+          <article class="hub-card cat-${escapeHtml(catSlug)} ${isPinned ? "is-pinned" : ""} ${hasExpiring ? "has-expiring" : ""}">
+            ${ambientHtml}
+            ${steamBannerHtml}
+            <div class="hub-card-head">
+              <div class="hub-game-meta">
+                ${renderGameAvatar(game, gameId, "md")}
+                <div class="hub-game-titles">
+                  <div class="hub-game-name-row">
+                    <a class="game-link" href="/guide/${escapeHtml(game?.slug || gameId)}/">${escapeHtml(game?.short_name || gameId)}</a>
+                    <span class="hub-count-badge">${activeCount > 0 ? `${activeCount}건 진행` : `${items.length}건`}</span>
+                  </div>
+                  <span class="hub-cat-label">${escapeHtml(catObj?.label || items[0].coupon.category)}</span>
+                </div>
+              </div>
+              <div class="hub-head-actions">
+                <button type="button" class="pin-btn ${isPinned ? "is-pinned" : ""}" data-pin-game="${escapeHtml(gameId)}" aria-label="내 게임 상단 고정" title="${isPinned ? "상단 고정 해제" : "내 게임 상단 고정"}">${isPinned ? "★" : "☆"}</button>
+                <a class="hub-guide-link" href="/guide/${escapeHtml(game?.slug || gameId)}/">가이드 &rarr;</a>
+              </div>
+            </div>
+            <div class="hub-rows">
+              ${rowsHtml}
+            </div>
+            ${expandBtnHtml}
+          </article>
+        `;
+      })
+      .join("");
+  }
+
+  function renderFlatCards(filtered, nowMs) {
+    els.couponGrid.className = "coupon-grid";
     els.couponGrid.innerHTML = filtered
       .map(({ coupon, computedStatus }) => {
         const game = state.gamesMap.get(coupon.game_id);
         const catObj = state.categories.find((c) => c.id === coupon.category);
         const action = buildRedeemHref(coupon, game);
+        const steamAppId = extractSteamAppId(coupon.claim_url);
+        const steamBannerHtml = steamAppId
+          ? `<div class="card-steam-banner"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${steamAppId}/header.jpg" alt="${escapeHtml(formatDisplayTitle(coupon))}" loading="lazy" onerror="this.parentElement.remove()"></div>`
+          : "";
+
         const statusBadge =
           computedStatus === "expiring"
             ? `<span class="badge badge-flash">긴급 마감 임박</span>`
@@ -245,9 +453,11 @@
 
         return `
           <article class="coupon-card is-${computedStatus} ${isPinned ? "is-pinned" : ""}" data-expires-at="${escapeHtml(coupon.expires_at || "")}" data-is-flash="${coupon.is_flash ? "true" : "false"}" data-status="${escapeHtml(coupon.status)}">
+            ${steamBannerHtml}
             <div class="card-top">
               <div class="game-title-wrap">
                 <button type="button" class="pin-btn ${isPinned ? "is-pinned" : ""}" data-pin-game="${escapeHtml(coupon.game_id)}" aria-label="내 게임 상단 고정" title="${isPinned ? "상단 고정 해제" : "내 게임 상단 고정"}">${isPinned ? "★" : "☆"}</button>
+                ${renderGameAvatar(game, coupon.game_id, "sm")}
                 <a class="game-link" href="/guide/${escapeHtml(game?.slug || coupon.game_id)}/">${escapeHtml(game?.short_name || coupon.game_id)}</a>
               </div>
               <div class="badge-group">
@@ -268,6 +478,40 @@
         `;
       })
       .join("");
+  }
+
+  function updateSectionHeading(count) {
+    if (!els.listHeading) return;
+    const labels = {
+      active: "진행 중 쿠폰 & 무료 배포",
+      expiring: "긴급 마감 임박 혜택",
+      expired: "만료된 쿠폰 아카이브",
+      all: "전체 쿠폰 및 무료 배포",
+    };
+    const title = labels[state.selectedStatus] || labels.active;
+    els.listHeading.innerHTML = `${title} (<span id="resultCount">${count}</span>)`;
+    els.resultCount = document.getElementById("resultCount");
+  }
+
+  function renderCoupons() {
+    if (!els.couponGrid) return;
+    const nowMs = Date.now();
+    const filtered = getFilteredCoupons(nowMs);
+    updateSectionHeading(filtered.length);
+
+    if (filtered.length === 0) {
+      els.couponGrid.innerHTML = "";
+      if (els.emptyState) els.emptyState.hidden = false;
+      return;
+    }
+
+    if (els.emptyState) els.emptyState.hidden = true;
+
+    if (state.viewMode === "cards") {
+      renderFlatCards(filtered, nowMs);
+    } else {
+      renderGroupedHub(filtered, nowMs);
+    }
   }
 
   function renderExpiringWidget() {
@@ -294,6 +538,7 @@
       <div class="expiring-box">
         <div class="expiring-head">
           <span>⏰ 오늘 · 곧 마감 혜택 (${soon.length})</span>
+          <a href="/calendar/" class="expiring-cal-link">마감 캘린더 전체 보기 &rarr;</a>
         </div>
         <div class="expiring-list">
           ${soon.map((c) => {
@@ -308,7 +553,7 @@
                   <span class="expiring-dday">${escapeHtml(dday)}</span>
                   <span class="expiring-name">${escapeHtml(game?.short_name || c.game_id)} · ${escapeHtml(formatDisplayTitle(c))}</span>
                 </div>
-                <button type="button" class="btn btn-secondary btn-sm js-copy-btn" data-code="${escapeHtml(copyVal)}">${btnLabel}</button>
+                <button type="button" class="btn btn-secondary btn-xs js-copy-btn" data-code="${escapeHtml(copyVal)}">${btnLabel}</button>
               </div>
             `;
           }).join("")}
@@ -374,20 +619,35 @@
     els.statusFilters?.addEventListener("click", (e) => {
       const btn = e.target.closest("[data-status]");
       if (!btn) return;
-      state.selectedStatus = btn.getAttribute("data-status") || "all";
+      state.selectedStatus = btn.getAttribute("data-status") || "active";
       els.statusFilters.querySelectorAll(".chip").forEach((c) => c.classList.remove("active"));
       btn.classList.add("active");
       renderCoupons();
     });
 
+    els.viewToggle?.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-view]");
+      if (!btn) return;
+      state.viewMode = btn.getAttribute("data-view") || "grouped";
+      els.viewToggle.querySelectorAll(".view-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderCoupons();
+    });
+
+    els.toggleAllGuidesBtn?.addEventListener("click", () => {
+      if (!els.guideGrid) return;
+      const collapsed = els.guideGrid.classList.toggle("is-collapsed");
+      els.toggleAllGuidesBtn.textContent = collapsed ? "전체 가이드 펼치기" : "가이드 접기";
+    });
+
     els.resetFiltersBtn?.addEventListener("click", () => {
       state.selectedCategory = "all";
-      state.selectedStatus = "all";
+      state.selectedStatus = "active";
       state.searchQuery = "";
       if (els.searchInput) els.searchInput.value = "";
       if (els.clearSearch) els.clearSearch.hidden = true;
       els.statusFilters?.querySelectorAll(".chip").forEach((c) => {
-        c.classList.toggle("active", c.getAttribute("data-status") === "all");
+        c.classList.toggle("active", c.getAttribute("data-status") === "active");
       });
       renderCategoryChips();
       renderExpiringWidget();
@@ -412,6 +672,39 @@
     });
 
     document.addEventListener("click", (e) => {
+      const quickCat = e.target.closest("[data-quick-cat]");
+      if (quickCat) {
+        const cat = quickCat.getAttribute("data-quick-cat") || "all";
+        state.selectedCategory = cat;
+        renderCategoryChips();
+        renderExpiringWidget();
+        renderCoupons();
+      }
+
+      const quickSearch = e.target.closest("[data-quick-search]");
+      if (quickSearch) {
+        const q = quickSearch.getAttribute("data-quick-search") || "";
+        const isSame = state.searchQuery === q;
+        state.searchQuery = isSame ? "" : q;
+        if (els.searchInput) els.searchInput.value = state.searchQuery;
+        if (els.clearSearch) els.clearSearch.hidden = !state.searchQuery;
+        document.querySelectorAll(".quick-pill").forEach((p) => {
+          p.classList.toggle("active", !isSame && p === quickSearch);
+        });
+        renderCoupons();
+        return;
+      }
+
+      const expandBtn = e.target.closest("[data-expand-game]");
+      if (expandBtn) {
+        const gameId = expandBtn.getAttribute("data-expand-game");
+        if (!gameId) return;
+        if (state.expandedGroups.has(gameId)) state.expandedGroups.delete(gameId);
+        else state.expandedGroups.add(gameId);
+        renderCoupons();
+        return;
+      }
+
       const pinBtn = e.target.closest("[data-pin-game]");
       if (pinBtn) {
         const gameId = pinBtn.getAttribute("data-pin-game");
@@ -459,7 +752,6 @@
       games.forEach((g) => state.gamesMap.set(g.id, g));
       state.coupons = await couponsRes.json();
 
-      // [트랙 2 확장 훅] 추후 Workers KV 실시간 속보 엔드포인트 활성화 시 자동 병합
       if (window.CODEDROP_LIVE_ENDPOINT) {
         try {
           const liveRes = await fetch(window.CODEDROP_LIVE_ENDPOINT);
@@ -471,10 +763,11 @@
             });
           }
         } catch {
-          // 실시간 엔드포인트 오류 시 정적 데이터로 정상 동작
+          // ignore live endpoint error
         }
       }
 
+      updateHeroStats();
       renderCategoryChips();
       renderExpiringWidget();
       renderCoupons();
