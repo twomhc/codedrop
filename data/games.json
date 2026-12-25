@@ -3912,7 +3912,9 @@
         "a": "게임 내 설정이나 프로필 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T05:38:46.906Z"
+    "updated_at": "2026-12-25T05:38:46.906Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/67/9c/da679caa-5831-dd0e-6896-8b9a2ec58e03/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/67/0c/8b670cee-decd-5335-081c-838b190160f9/01-seoul-horde.png/320x480bb.jpg"
   },
   {
     "id": "soul-hunter-raising",
@@ -5126,7 +5128,9 @@
         "a": "게임 내 우편함을 확인하거나 재접속 후 다시 확인해 보세요."
       }
     ],
-    "updated_at": "2026-12-25T06:46:00.871Z"
+    "updated_at": "2026-12-25T06:46:00.871Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/43/ea/6043ea47-41fd-5f39-d889-975270ba6cff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/fd/1d/3afd1d37-eb5c-1157-71fb-066c5b02744c/0._KV_2796x1290.jpg/320x480bb.jpg"
   },
   {
     "id": "dragon-village-3",
@@ -5399,7 +5403,9 @@
         "a": "게임 접속 후 메뉴 > 설정 > 계정 > 쿠폰 입력에서 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T06:46:10.314Z"
+    "updated_at": "2026-12-25T06:46:10.314Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/89/6a/b4896a7f-5d9e-402f-1a12-7ced05d4f376/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ee/08/12/ee081207-28fa-c25d-bd65-87170b9f4e7b/_Uc2a4_Ud1a4_Uc5d0_Uc774_Uc9c0_Ud0a4_Uc6b0_Uae30__Ub9c8_Ucf13_0_KR.jpg/320x480bb.jpg"
   },
   {
     "id": "reincarnated-as-a-sword",
@@ -5705,7 +5711,9 @@
         "a": "게임 내 [보상] > [쿠폰선물] 메뉴에서 입력하실 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T15:01:39.105Z"
+    "updated_at": "2026-12-25T15:01:39.105Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/1f/31/5e1f31e2-89bd-ea02-d4d6-f6500fafc48d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/36/a5/f436a567-2740-0cc4-5a3a-320b2955c34c/_U67aa_U624b_U5546_U5e97_U56fe--0-2778x1284.jpg/320x480bb.jpg"
   },
   {
     "id": "animals-garden",
@@ -5747,7 +5755,9 @@
         "a": "대소문자 및 만료 기간을 확인해 주세요."
       }
     ],
-    "updated_at": "2026-12-25T15:01:39.105Z"
+    "updated_at": "2026-12-25T15:01:39.105Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/c0/c2/9fc0c23d-53d3-1d10-9365-3ab4f40fad28/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/71/36/617136b6-f074-05f5-19ab-9efabd60bbab/261204-_U52a8_U7269_U97e9_U8bed-_U90b1_U6653_U6676-_U5723_U8bde_U56fe-1206x2622.jpg/320x480bb.jpg"
   },
   {
     "id": "age-of-empires-mobile",
@@ -5789,7 +5799,9 @@
         "a": "12월 31일 23:59(UTC+0)까지 사용 가능합니다."
       }
     ],
-    "updated_at": "2026-12-25T15:01:39.105Z"
+    "updated_at": "2026-12-25T15:01:39.105Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/6a/cd/a56acd02-2019-022c-d01b-1318dcf5d695/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/cc/eb/fccceb1d-20ec-d08c-ba80-10c45e45a0ee/_U8015_U79cd-2622x1206.jpg/320x480bb.jpg"
   },
   {
     "id": "merge-teahouse",
@@ -5831,7 +5843,9 @@
         "a": "선착순 수량 한정 코드로 조기 마감될 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T15:01:39.105Z"
+    "updated_at": "2026-12-25T15:01:39.105Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/05/c3/4005c3b8-3aaf-e23f-17b8-1fc4206a5b7e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/5b/fb/935bfbf3-4ab1-00bc-4845-14b8105abd34/01.jpg/320x480bb.jpg"
   },
   {
     "id": "tokyo-ghoul-awakening",
@@ -5874,7 +5888,9 @@
         "a": "2027년 01월 31일 23:59까지 사용 가능합니다."
       }
     ],
-    "updated_at": "2026-12-25T15:01:39.105Z"
+    "updated_at": "2026-12-25T15:01:39.105Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/45/a2/6245a22f-d446-59d5-3d41-cd1881279e46/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/bb/75/21bb75d9-f3e6-5971-b647-ff3781d7fc9c/_U97e9_U8bedKV.jpg/320x480bb.jpg"
   },
   {
     "id": "ttukkapet",
@@ -5926,7 +5942,9 @@
         "a": "2027년 1월 22일 24시까지 사용하실 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T15:01:39.105Z"
+    "updated_at": "2026-12-25T15:01:39.105Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/f7/e5/53f7e5e6-31f5-025f-eec5-d9dbe64c7497/AppIcon-Global-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/9f/7c/bb9f7c1a-6d1c-9db3-f401-f55d297d8d08/2KO.jpg/320x480bb.jpg"
   },
   {
     "id": "watcher-of-realms",
@@ -5969,7 +5987,9 @@
         "a": "2027년 1월 3일 23:59까지 유효합니다."
       }
     ],
-    "updated_at": "2026-12-25T15:01:39.105Z"
+    "updated_at": "2026-12-25T15:01:39.105Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/39/c9/be39c978-03fb-2213-0169-0b5dbc99dbe1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/39/a1/9e39a193-d2a2-e5ec-83ea-4886212e80aa/1.jpg/320x480bb.jpg"
   },
   {
     "id": "acecraft",
@@ -6017,7 +6037,9 @@
         "a": "대소문자를 정확히 구분하여 입력했는지 확인해주세요."
       }
     ],
-    "updated_at": "2026-12-25T15:01:51.216Z"
+    "updated_at": "2026-12-25T15:01:51.216Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/b5/3e/26b53e4e-f789-9cdb-ab6e-0147983eeb8f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/b7/e9/95b7e9b0-3abf-b026-7ef9-3e3c6d489ce5/1242_U00d72688-1.jpg/320x480bb.jpg"
   },
   {
     "id": "dragonheir-silent-gods",
@@ -6066,7 +6088,9 @@
         "a": "계정당 1회만 사용 가능합니다."
       }
     ],
-    "updated_at": "2026-12-25T15:01:51.216Z"
+    "updated_at": "2026-12-25T15:01:51.216Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/1e/5a/bb1e5a10-a6f6-d598-6116-648ab85fb933/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/c9/92/c5c99210-5c48-6f4b-d2eb-737b5b594553/App-Store-iPhone-6.9-2796_U00d71290-KR.jpg/320x480bb.jpg"
   },
   {
     "id": "forest-sigh-neverland",
@@ -6114,7 +6138,9 @@
         "a": "지급된 보상은 우편함에서 20일 이내에 수령해야 합니다."
       }
     ],
-    "updated_at": "2026-12-25T15:01:51.216Z"
+    "updated_at": "2026-12-25T15:01:51.216Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/1a/a9/7c1aa943-59f6-c07d-8e88-ab1900f0bb11/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/3d/63/e23d63eb-d468-614e-0f48-bf6f39264cdc/KV-2556x1179.jpg/320x480bb.jpg"
   },
   {
     "id": "horde-war-avengers-summon",
@@ -6162,7 +6188,9 @@
         "a": "영문 대·소문자, 숫자 및 하이픈을 정확히 구분하여 입력해야 합니다."
       }
     ],
-    "updated_at": "2026-12-25T15:01:51.216Z"
+    "updated_at": "2026-12-25T15:01:51.216Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/fd/e2/61fde2b6-d9e5-de9b-4745-345fb23a9236/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/cf/02/3dcf02d4-3349-650f-0289-f0cd13452374/0__U62f7_U8d1d.jpg/320x480bb.jpg"
   },
   {
     "id": "flower-town-story",
@@ -6205,7 +6233,9 @@
         "a": "매주 안내되는 주간 선물 코드는 해당 주말 및 월말까지 유효합니다."
       }
     ],
-    "updated_at": "2026-12-25T15:01:51.216Z"
+    "updated_at": "2026-12-25T15:01:51.216Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/b8/53/f1b85311-8736-a037-e3bb-45579a0d04c2/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/6b/05/d56b0558-5331-b697-0c61-82642fcb39f8/kv.png/320x480bb.jpg"
   },
   {
     "id": "heroslandm",
@@ -6248,7 +6278,9 @@
         "a": "2027년 1월 30일까지 사용 가능합니다."
       }
     ],
-    "updated_at": "2026-12-25T15:01:51.216Z"
+    "updated_at": "2026-12-25T15:01:51.216Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/b1/c4/56b1c4fc-a0f3-c1f0-bad7-688885867f56/icon_IOS-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/90/1f/d5901fa6-5414-720a-ba44-5801cbc8b243/6.5_U82f1_U5bf8-2688x1242-1.jpg/320x480bb.jpg"
   },
   {
     "id": "nostalgic-corner-store",
@@ -6296,7 +6328,9 @@
         "a": "네, 대소문자를 정확히 구분하여 입력해야 합니다."
       }
     ],
-    "updated_at": "2026-12-25T15:01:51.216Z"
+    "updated_at": "2026-12-25T15:01:51.216Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/16/62/0d16625e-c85d-e65f-999d-2e8eea999489/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5a/ab/5f/5aab5f58-b69f-8ff7-e65e-6598d4995c03/1.jpg/406x228bb.jpg"
   },
   {
     "id": "mobile-legends-bang-bang",
@@ -6338,7 +6372,9 @@
         "a": "게임 내 우편함으로 지급됩니다."
       }
     ],
-    "updated_at": "2026-12-25T15:03:02.849Z"
+    "updated_at": "2026-12-25T15:03:02.849Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/2e/21/4a2e2141-3d72-7bb2-a6a3-c064d1ea88c6/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/49/04/8249047b-c54d-a417-7ff8-1d8f0a2da5d9/en-1-_U6388_U6743.jpg/320x480bb.jpg"
   },
   {
     "id": "hoododeok-survival",
@@ -6380,7 +6416,9 @@
         "a": "게임 내 프로필 아이콘 내 교환코드 메뉴에서 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T15:03:02.849Z"
+    "updated_at": "2026-12-25T15:03:02.849Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/5d/21/845d2198-e711-b4fa-379b-7facea054c3b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/82/df/b182df2f-e0fa-a0a8-c833-445dab0beb5c/_U6a2a_U72482622_U00d71206_G.jpg/320x480bb.jpg"
   },
   {
     "id": "tile-survival",
@@ -6422,7 +6460,9 @@
         "a": "대소문자 구분을 확인하거나 이미 사용한 코드인지 확인해 주세요."
       }
     ],
-    "updated_at": "2026-12-25T15:03:11.420Z"
+    "updated_at": "2026-12-25T15:03:11.420Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/aa/88/f4aa8836-eb3b-214c-8d43-38d4bdb8b11a/FPX_AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/be/5b/fdbe5b46-b63b-0d1e-e9e9-3436811ef9fa/1.jpg/320x480bb.jpg"
   },
   {
     "id": "torchlight-infinite",
@@ -6465,7 +6505,9 @@
         "a": "입력 즉시 게임 내 우편함으로 지급됩니다."
       }
     ],
-    "updated_at": "2026-12-25T15:03:11.420Z"
+    "updated_at": "2026-12-25T15:03:11.420Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/16/c7/df16c7fb-5fbc-e713-a41e-2e04d919ded1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3a/47/a2/3a47a24f-d020-e74c-4b79-8911a38add5d/KR_1._U8d5b_U5b63KV.JPG/320x480bb.jpg"
   },
   {
     "id": "aqualand-crazy-survival",
@@ -6507,7 +6549,9 @@
         "a": "유효기간이 지난 코드는 사용할 수 없습니다."
       }
     ],
-    "updated_at": "2026-12-25T15:03:11.420Z"
+    "updated_at": "2026-12-25T15:03:11.420Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/92/58/4492582e-3f96-3999-401a-2dedfd329f50/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/98/67/91986781-52e3-c30b-cbab-2792222d6310/1.jpg/320x480bb.jpg"
   },
   {
     "id": "pirate-raising-rpg",
@@ -6554,6 +6598,8 @@
         "a": "우편함 보관 기간이나 중복 입력 여부를 확인해 주세요."
       }
     ],
-    "updated_at": "2026-12-25T15:03:11.420Z"
+    "updated_at": "2026-12-25T15:03:11.420Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/56/9f/e5569ff8-a4e8-5aea-73ba-58c7e7b87974/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/48/ba/d048ba67-c402-9f3e-6e81-f13e863ddcba/1.jpg/320x480bb.jpg"
   }
 ]

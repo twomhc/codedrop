@@ -81,37 +81,44 @@ async function main() {
   let updated = 0;
 
   await runPool(games, 6, async (game) => {
-    if (DOMAIN_ICONS[game.id]) {
-      game.image = DOMAIN_ICONS[game.id];
-      updated += 1;
-      return;
-    }
-    if (game.image) return;
+    try {
+      if (game.image) return;
 
-    const terms = [
-      SEARCH_ALIASES[game.id],
-      game.short_name,
-      game.name,
-    ].filter(Boolean);
-
-    for (const term of terms) {
-      try {
-        const hit = await fetchItunesIcon(term, "kr") || await fetchItunesIcon(term, "us");
-        if (hit?.icon) {
-          game.image = hit.icon;
-          if (hit.banner) game.banner = hit.banner;
-          updated += 1;
-          console.log(`[OK] ${game.id} -> ${hit.matchedName}`);
-          return;
-        }
-      } catch {
-        // ignore transient errors
+      if (DOMAIN_ICONS[game.id]) {
+        game.image = DOMAIN_ICONS[game.id];
+        updated += 1;
+        return;
       }
+
+      const terms = [
+        SEARCH_ALIASES[game.id],
+        game.short_name,
+        game.name,
+      ].filter(Boolean);
+
+      for (const term of terms) {
+        try {
+          const hit = await fetchItunesIcon(term, "kr") || await fetchItunesIcon(term, "us");
+          if (hit?.icon) {
+            game.image = hit.icon;
+            if (hit.banner && !game.banner) game.banner = hit.banner;
+            updated += 1;
+            console.log(`[OK] ${game.id} -> ${hit.matchedName}`);
+            return;
+          }
+        } catch {
+          // ignore transient errors
+        }
+      }
+      console.log(`[MISS] ${game.id} (${game.short_name})`);
+    } catch (err) {
+      console.warn(`[WARN] ${game?.id || "unknown"} skipped: ${err?.message || err}`);
     }
-    console.log(`[MISS] ${game.id} (${game.short_name})`);
   });
 
-  fs.writeFileSync(GAMES_PATH, JSON.stringify(games, null, 2) + "\n", "utf8");
+  if (updated > 0) {
+    fs.writeFileSync(GAMES_PATH, JSON.stringify(games, null, 2) + "\n", "utf8");
+  }
   console.log(`Done. Updated ${updated} / ${games.length} games.`);
 }
 

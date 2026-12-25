@@ -26,6 +26,10 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: npm run fetch:regular
 
+      - name: Enrich missing game icons and banners
+        continue-on-error: true
+        run: node scripts/enrich-game-icons.mjs
+
       - name: Validate coupon & game data
         run: npm run validate
 
