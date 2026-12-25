@@ -2294,5 +2294,735 @@
       }
     ],
     "updated_at": "2026-12-24T22:57:14.003Z"
+  },
+  {
+    "id": "wooparoo-odyssey",
+    "slug": "wooparoo-odyssey",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "우파루 오딧세이",
+    "short_name": "우파루 오딧세이",
+    "seo_keywords": [
+      "우파루 오딧세이 쿠폰",
+      "우파루 오딧세이 리딤코드",
+      "우파루 오딧세이 쿠폰번호"
+    ],
+    "developer": "NHN",
+    "official_url": "https://blog.naver.com/gametory_kr",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "우파루 오딧세이 최신 공용 쿠폰 및 보상 모음",
+    "description": "우파루 오딧세이의 사용 가능한 공용 쿠폰 번호와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "보석",
+        "typical_amount": "100",
+        "usage": "재화"
+      },
+      {
+        "item": "프리미엄 뽑기 티켓",
+        "typical_amount": "5",
+        "usage": "뽑기"
+      }
+    ],
+    "redeem_steps": [
+      "공식 쿠폰 입력 페이지에서 닉네임#숫자 입력",
+      "쿠폰 코드 입력 후 '쿠폰등록하기' 버튼 누르기",
+      "게임 내 우편함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "우파루 오딧세이 쿠폰은 어디에 입력하나요?",
+        "a": "공식 쿠폰 입력 페이지에서 닉네임 입력 후 쿠폰 코드를 등록하면 우편함으로 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-25T00:30:52.760Z"
+  },
+  {
+    "id": "samgukji-jehu",
+    "slug": "samgukji-jehu",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "삼국지: 제후의 전쟁",
+    "short_name": "삼국지 제후의 전쟁",
+    "seo_keywords": [
+      "삼국지 제후의 전쟁 쿠폰",
+      "삼국지 제후의 전쟁 리딤코드",
+      "삼국지 제후의 전쟁 쿠폰번호"
+    ],
+    "developer": "기타",
+    "official_url": "https://blog.naver.com/gametory_kr",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "삼국지: 제후의 전쟁 최신 공용 쿠폰 및 보상 모음",
+    "description": "삼국지: 제후의 전쟁의 사용 가능한 공용 쿠폰 번호와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "은자",
+        "typical_amount": "20만",
+        "usage": "재화"
+      },
+      {
+        "item": "식량",
+        "typical_amount": "30만",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 프로필 메뉴 이동",
+      "쿠폰 메뉴 선택 후 코드 입력",
+      "우편함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "삼국지 제후의 전쟁 쿠폰은 어디에 입력하나요?",
+        "a": "게임 내 설정 또는 프로필 메뉴의 쿠폰 입력란에 코드를 입력하면 됩니다."
+      }
+    ],
+    "updated_at": "2026-12-25T00:30:52.760Z"
+  },
+  {
+    "id": "elancia-mobile",
+    "slug": "elancia-mobile",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "일랜시아 모바일",
+    "short_name": "일랜시아 모바일",
+    "seo_keywords": [
+      "일랜시아 모바일 쿠폰",
+      "일랜시아 모바일 리딤코드",
+      "일랜시아 모바일 쿠폰번호"
+    ],
+    "developer": "GAMEDUO",
+    "official_url": "https://blog.naver.com/gametory_kr",
+    "redeem_url": "https://hub.el.gameduo.net",
+    "redeem_url_template": null,
+    "summary": "일랜시아 모바일 최신 공용 쿠폰 및 보상 모음",
+    "description": "일랜시아 모바일의 사용 가능한 공용 쿠폰 번호와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "공명석",
+        "typical_amount": "30",
+        "usage": "재화"
+      },
+      {
+        "item": "소박한 펫 소환권",
+        "typical_amount": "10",
+        "usage": "소환"
+      }
+    ],
+    "redeem_steps": [
+      "공식 게임허브 접속",
+      "코드 교환 메뉴에 쿠폰 코드 입력",
+      "게임 우편함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "일랜시아 모바일 쿠폰은 어디에 입력하나요?",
+        "a": "공식 게임허브 내 코드 교환 메뉴에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T00:30:52.760Z"
+  },
+  {
+    "id": "aion-2",
+    "slug": "aion-2",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "아이온2",
+    "short_name": "아이온2",
+    "seo_keywords": [
+      "아이온2 쿠폰",
+      "아이온2 리딤코드",
+      "아이온2 쿠폰번호"
+    ],
+    "developer": "N씨",
+    "official_url": "https://blog.naver.com/gametory_kr",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "아이온2 최신 공용 쿠폰 및 등록 방법 안내",
+    "description": "아이온2 게임에서 사용할 수 있는 유효한 공용 리딤 코드와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "부활의 정령석 외",
+        "typical_amount": "1",
+        "usage": "성장 및 지원"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 프로필 메뉴 이동",
+      "쿠폰 메뉴 선택",
+      "쿠폰 코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "아이온2 쿠폰은 어디서 입력하나요?",
+        "a": "게임 내 설정 또는 프로필 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T00:31:01.287Z"
+  },
+  {
+    "id": "freezborn-growing",
+    "slug": "freezborn-growing",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "프리즈본 키우기 : 방치형 얼음땡 RPG",
+    "short_name": "프리즈본 키우기",
+    "seo_keywords": [
+      "프리즈본 키우기 쿠폰",
+      "프리즈본 키우기 리딤코드",
+      "프리즈본 키우기 쿠폰번호"
+    ],
+    "developer": "개발사 미상",
+    "official_url": "https://blog.naver.com/gametory_kr",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "프리즈본 키우기 방치형 얼음땡 RPG 최신 쿠폰 정보",
+    "description": "프리즈본 키우기 게임의 유효한 공용 쿠폰 번호와 보상 목록을 안내합니다.",
+    "reward_table": [
+      {
+        "item": "아이스 및 소환권",
+        "typical_amount": "다수",
+        "usage": "캐릭터 성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 프로필 메뉴 이동",
+      "쿠폰 메뉴 선택",
+      "쿠폰 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "프리즈본 키우기 쿠폰 입력 방법은?",
+        "a": "설정 메뉴의 쿠폰 입력란에 코드를 입력하면 우편함으로 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-25T00:31:01.287Z"
+  },
+  {
+    "id": "devil-2m",
+    "slug": "devil-2m",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "데블2M",
+    "short_name": "데블2M",
+    "seo_keywords": [
+      "데블2M 쿠폰",
+      "데블2M 리딤코드",
+      "데블2M 쿠폰번호"
+    ],
+    "developer": "개발사 미상",
+    "official_url": "https://blog.naver.com/gametory_kr",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "데블2M 최신 공용 쿠폰 및 사용 방법 안내",
+    "description": "데블2M의 유효한 공용 리딤 코드와 만료일 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "게임 아이템",
+        "typical_amount": "1",
+        "usage": "성장"
+      }
+    ],
+    "redeem_steps": [
+      "공식 라운지 안내에 따른 쿠폰 입력 메뉴 찾기",
+      "쿠폰 코드 입력",
+      "우편함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "데블2M 쿠폰은 어디에 입력하나요?",
+        "a": "공식 라운지 안내에 적힌 쿠폰 입력 메뉴에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T00:31:01.287Z"
+  },
+  {
+    "id": "dungeon-hunter-6",
+    "slug": "dungeon-hunter-6",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "던전헌터 6 : 각성",
+    "short_name": "던전헌터6",
+    "seo_keywords": [
+      "던전헌터6 쿠폰",
+      "던전헌터6 리딤코드",
+      "던전헌터6 쿠폰번호"
+    ],
+    "developer": "개발사 미상",
+    "official_url": "https://blog.naver.com/gametory_kr",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "던전헌터 6 : 각성 최신 공용 쿠폰 및 등록 방법 안내",
+    "description": "던전헌터 6 : 각성에서 사용 가능한 유효한 공용 리딤 코드를 안내합니다.",
+    "reward_table": [
+      {
+        "item": "게임 아이템",
+        "typical_amount": "1",
+        "usage": "성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정, 프로필 또는 이벤트 메뉴 열기",
+      "쿠폰 코드 입력란에 대소문자 구분하여 입력",
+      "우편함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "던전헌터6 쿠폰 입력 방법은?",
+        "a": "게임 내 설정 및 프로필 메뉴의 쿠폰 입력란을 통해 등록 가능합니다."
+      }
+    ],
+    "updated_at": "2026-12-25T00:31:01.287Z"
+  },
+  {
+    "id": "undead-war-pang",
+    "slug": "undead-war-pang",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "언데드 워: 쫄병팡팡",
+    "short_name": "언데드 워",
+    "seo_keywords": [
+      "언데드 워 쿠폰",
+      "언데드 워 리딤코드",
+      "언데드 워 쿠폰번호"
+    ],
+    "developer": "개발사 미상",
+    "official_url": "https://blog.naver.com/gametory_kr",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "언데드 워: 쫄병팡팡 최신 공용 쿠폰 및 보상 정보",
+    "description": "언데드 워: 쫄병팡팡 게임의 활성화된 공용 쿠폰 목록을 안내합니다.",
+    "reward_table": [
+      {
+        "item": "게임 아이템",
+        "typical_amount": "1",
+        "usage": "성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 프로필 메뉴 이동",
+      "쿠폰 메뉴 선택 후 코드 입력",
+      "우편함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "언데드 워 쿠폰은 어디에 입력하나요?",
+        "a": "게임 내 설정 메뉴의 쿠폰 입력란에 코드를 입력하여 받을 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T00:31:01.287Z"
+  },
+  {
+    "id": "fc-mobile",
+    "slug": "fc-mobile",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "EA SPORTS FC 모바일",
+    "short_name": "FC 모바일",
+    "seo_keywords": [
+      "FC 모바일 쿠폰",
+      "FC 모바일 리딤코드",
+      "FC 모바일 쿠폰번호"
+    ],
+    "developer": "NEXON Company",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "넥슨이 서비스하는 모바일 축구 게임 FC 모바일의 최신 공용 쿠폰 번호 모음입니다.",
+    "description": "실제 라이선스 선수를 모아 팀을 구성하고 실시간 대전을 즐기는 축구 게임입니다. 선수 영입과 성장에 필요한 다양한 리딤코드 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "FC 드래프트 바우처",
+        "typical_amount": "1개",
+        "usage": "콘텐츠 이용"
+      },
+      {
+        "item": "랭크업 포인트",
+        "typical_amount": "100개",
+        "usage": "선수 성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 캐시샵의 쿠폰함 메뉴로 이동합니다.",
+      "준비된 쿠폰 코드를 정확히 입력합니다.",
+      "우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 후 보상이 안 들어와요",
+        "a": "게임 내 우편함이나 아이템 보관함을 다시 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T00:31:21.072Z"
+  },
+  {
+    "id": "dark-eden-r",
+    "slug": "dark-eden-r",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "다크에덴R",
+    "short_name": "다크에덴R",
+    "seo_keywords": [
+      "다크에덴R 쿠폰",
+      "다크에덴R 리딤코드",
+      "다크에덴R 쿠폰번호"
+    ],
+    "developer": "Game",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "모바일 MMORPG 다크에덴R의 최신 공용 쿠폰 정보와 보상 목록입니다.",
+    "description": "뱀파이어와 슬레이어의 대립을 다룬 다크에덴R의 성장에 도움을 주는 소환권 및 재화 쿠폰을 확인하세요.",
+    "reward_table": [
+      {
+        "item": "변신 소환권",
+        "typical_amount": "다수",
+        "usage": "캐릭터 성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 메뉴로 이동합니다.",
+      "쿠폰 입력란에 코드를 기입합니다."
+    ],
+    "faqs": [
+      {
+        "q": "코드가 등록되지 않아요",
+        "a": "만료일이 지났거나 대소문자 오타가 없는지 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T00:31:21.072Z"
+  },
+  {
+    "id": "sword-x-staff",
+    "slug": "sword-x-staff",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "소드 x 스태프: 화산귀환 콜라보",
+    "short_name": "소드 x 스태프",
+    "seo_keywords": [
+      "소드 x 스태프 쿠폰",
+      "소드 x 스태프 리딤코드",
+      "소드 x 스태프 쿠폰번호"
+    ],
+    "developer": "BOLTRAY GAMES",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "소드 x 스태프 화산귀환 콜라보레이션 최신 공용 쿠폰 및 보상 정리입니다.",
+    "description": "다양한 이벤트와 콜라보를 진행 중인 소드 x 스태프의 최신 리딤코드 번호와 입력 방법을 안내합니다.",
+    "reward_table": [
+      {
+        "item": "운명의 열매",
+        "typical_amount": "1개",
+        "usage": "소환 및 아이템 교환"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 메뉴의 교환 코드 입력창을 엽니다.",
+      "코드를 입력하고 우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "우편함에 보상이 없습니다",
+        "a": "재접속 후 우편함을 다시 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T00:31:21.072Z"
+  },
+  {
+    "id": "last-asylum-pest",
+    "slug": "last-asylum-pest",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "라스트 어사일럼: 페스트",
+    "short_name": "라스트 어사일럼",
+    "seo_keywords": [
+      "라스트 어사일럼 쿠폰",
+      "라스트 어사일럼 리딤코드",
+      "라스트 어사일럼 쿠폰번호"
+    ],
+    "developer": "37GAMES GLOBAL",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "라스트 어사일럼: 페스트 생존 전략 게임의 유효 쿠폰 코드 모음입니다.",
+    "description": "좀비 아포칼립스 세계관에서 생존을 도모하는 전략 게임의 다이아 및 가속 아이템 쿠폰 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "200개",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 의사 프로필을 선택하고 설정 메뉴로 이동합니다.",
+      "교환 코드를 입력하여 보상을 받습니다."
+    ],
+    "faqs": [
+      {
+        "q": "유효기간이 지난 코드는 쓸 수 있나요?",
+        "a": "만료된 코드는 등록되지 않습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T00:31:21.072Z"
+  },
+  {
+    "id": "lordrush",
+    "slug": "lordrush",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "로드러쉬",
+    "short_name": "로드러쉬",
+    "seo_keywords": [
+      "로드러쉬 쿠폰",
+      "로드러쉬 리딤코드",
+      "로드러쉬 쿠폰번호"
+    ],
+    "developer": "Century Games Innovation Pte. Ltd.",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "모바일 전략 게임 로드러쉬의 최신 공용 쿠폰 및 보상 안내입니다.",
+    "description": "로드러쉬 플레이에 유용한 보석 및 자원 아이템을 획득할 수 있는 리딤코드 목록입니다.",
+    "reward_table": [
+      {
+        "item": "보석",
+        "typical_amount": "2,027개",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 좌측 상단 프로필 아이콘을 터치합니다.",
+      "설정의 코드 교환 메뉴에서 코드를 입력합니다."
+    ],
+    "faqs": [
+      {
+        "q": "공식 페이지에서도 입력할 수 있나요?",
+        "a": "플레이어 ID와 코드를 입력해 웹에서도 보상을 받을 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T00:31:21.072Z"
+  },
+  {
+    "id": "silver-palace",
+    "slug": "silver-palace",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "실버 팰리스",
+    "short_name": "실버팰리스",
+    "seo_keywords": [
+      "실버 팰리스 쿠폰",
+      "실버팰리스 리딤코드",
+      "실버 팰리스 쿠폰번호"
+    ],
+    "developer": "미상",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "실버 팰리스 최신 공용 쿠폰 및 리딤코드 모음",
+    "description": "실버 팰리스에서 사용할 수 있는 유효한 공용 쿠폰과 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "온스, 특별 한정 아이템 상자",
+        "typical_amount": "다량",
+        "usage": "성장 및 재화"
+      }
+    ],
+    "redeem_steps": [
+      "1단계: 게임 내 쿠폰 메뉴로 이동합니다.",
+      "2단계: 쿠폰 코드를 정확히 입력합니다.",
+      "3단계: 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력이 안 되나요?",
+        "a": "대소문자 및 만료일 여부를 확인해 보세요."
+      }
+    ],
+    "updated_at": "2026-12-25T00:31:34.225Z"
+  },
+  {
+    "id": "last-z-survival-shooter",
+    "slug": "last-z-survival-shooter",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "라스트 Z: 서바이벌 슈터",
+    "short_name": "라스트Z",
+    "seo_keywords": [
+      "라스트 Z 쿠폰",
+      "라스트Z 리딤코드",
+      "라스트 Z 쿠폰번호"
+    ],
+    "developer": "Omnilojo Pte Ltd",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "라스트 Z: 서바이벌 슈터 최신 공용 쿠폰 및 리딤코드 모음",
+    "description": "라스트 Z: 서바이벌 슈터에서 사용할 수 있는 유효한 공용 쿠폰과 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "다이아, 자원, 소환권",
+        "typical_amount": "다량",
+        "usage": "기지 성장"
+      }
+    ],
+    "redeem_steps": [
+      "1단계: 게임 내 프로필에서 UID를 확인합니다.",
+      "2단계: 공식 웹사이트 기프트 센터에 로그인합니다.",
+      "3단계: 코드를 입력하고 우편함을 확인합니다."
+    ],
+    "faqs": [
+      {
+        "q": "보상은 어디로 들어오나요?",
+        "a": "게임 내 우편함으로 즉시 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-25T00:31:34.225Z"
+  },
+  {
+    "id": "tembrawl-overgeared",
+    "slug": "tembrawl-overgeared",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "템빨: 오버기어드",
+    "short_name": "템빨",
+    "seo_keywords": [
+      "템빨 오버기어드 쿠폰",
+      "템빨 리딤코드",
+      "템빨 쿠폰번호"
+    ],
+    "developer": "NEXON Company",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "템빨: 오버기어드 최신 공용 쿠폰 및 리딤코드 모음",
+    "description": "템빨: 오버기어드에서 사용할 수 있는 유효한 공용 쿠폰과 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "소환권, 경험치 물약, 강화 상자",
+        "typical_amount": "다량",
+        "usage": "캐릭터 육성"
+      }
+    ],
+    "redeem_steps": [
+      "1단계: 게임 내 [메뉴] > [환경설정] > [계정] 순으로 이동합니다.",
+      "2단계: [쿠폰 등록]을 선택합니다.",
+      "3단계: 코드를 입력하고 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 메뉴가 안 보여요",
+        "a": "환경설정의 계정 탭에서 쿠폰 등록 메뉴를 확인할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T00:31:34.225Z"
+  },
+  {
+    "id": "dugeundugun-town",
+    "slug": "dugeundugun-town",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "두근두근타운",
+    "short_name": "두두타",
+    "seo_keywords": [
+      "두근두근타운 쿠폰",
+      "두두타 리딤코드",
+      "두근두근타운 쿠폰번호"
+    ],
+    "developer": "XD Entertainment Co., Ltd.",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "두근두근타운 최신 공용 쿠폰 및 리딤코드 모음",
+    "description": "두근두근타운에서 사용할 수 있는 유효한 공용 쿠폰과 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "달빛 크리스탈, 골드, 재화",
+        "typical_amount": "다량",
+        "usage": "리조트 경영 및 제작"
+      }
+    ],
+    "redeem_steps": [
+      "1단계: 초반 튜토리얼을 완료합니다.",
+      "2단계: 게임 내 설정 메뉴로 이동합니다.",
+      "3단계: '교환 코드'를 선택해 입력합니다."
+    ],
+    "faqs": [
+      {
+        "q": "교환 코드 메뉴가 활성화되지 않아요",
+        "a": "초반 튜토리얼을 모두 완료해야 메뉴가 열립니다."
+      }
+    ],
+    "updated_at": "2026-12-25T00:31:34.225Z"
   }
 ]
