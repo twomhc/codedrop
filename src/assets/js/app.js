@@ -477,8 +477,8 @@
             const voteHtml = isCode
               ? `
                 <span class="vote-group" role="group" aria-label="코드 작동 여부 피드백">
-                  <button type="button" class="vote-btn ${userVote === "up" ? "active-up" : ""}" data-vote="up" data-vote-id="${escapeHtml(coupon.id)}" title="잘 작동함">👍${upNum > 0 ? ` <span>${upNum}</span>` : ""}</button>
-                  <button type="button" class="vote-btn ${userVote === "down" ? "active-down" : ""}" data-vote="down" data-vote-id="${escapeHtml(coupon.id)}" title="안 됨/만료">👎${downNum > 0 ? ` <span>${downNum}</span>` : ""}</button>
+                  <button type="button" class="vote-btn ${userVote === "up" ? "active-up" : ""}" data-vote="up" data-vote-id="${escapeHtml(coupon.id)}" title="이 코드 정상 작동해요" aria-label="이 코드 정상 작동해요">✓ 됨${upNum > 0 ? ` <span>${upNum}</span>` : ""}</button>
+                  <button type="button" class="vote-btn ${userVote === "down" ? "active-down" : ""}" data-vote="down" data-vote-id="${escapeHtml(coupon.id)}" title="이 코드 만료·오류예요" aria-label="이 코드 만료·오류예요">✕ 만료${downNum > 0 ? ` <span>${downNum}</span>` : ""}</button>
                 </span>
               `
               : "";
@@ -921,7 +921,7 @@
         state.userVotes[cid] = vType;
         saveJsonObj(VOTE_STORAGE_KEY, state.userVotes);
         renderCoupons();
-        showToast(vType === "up" ? "👍 작동 확인 피드백 감사합니다!" : "👎 만료/오류 피드백 감사합니다!");
+        showToast(vType === "up" ? "✓ 작동 확인 피드백 감사합니다!" : "✕ 만료/오류 피드백 감사합니다!");
         fetch("/api/vote", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -1027,6 +1027,24 @@
 
   async function init() {
     bindEvents();
+    const codiTipBar = document.getElementById("codiTipBar");
+    const codiTipCloseBtn = document.getElementById("codiTipCloseBtn");
+    if (codiTipBar) {
+      const tipKey = "codedrop_codi_tip_dismissed_v1";
+      try {
+        if (localStorage.getItem(tipKey) === "1") codiTipBar.hidden = true;
+      } catch {
+        // ignore storage errors
+      }
+      codiTipCloseBtn?.addEventListener("click", () => {
+        codiTipBar.hidden = true;
+        try {
+          localStorage.setItem(tipKey, "1");
+        } catch {
+          // ignore storage errors
+        }
+      });
+    }
     try {
       const [categoriesRes, gamesRes, couponsRes, eventsRes] = await Promise.all([
         fetch("/data/categories.json"),

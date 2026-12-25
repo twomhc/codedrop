@@ -2063,7 +2063,9 @@ a:hover {
   border-radius: 6px;
   color: var(--text-muted);
   font-size: 0.72rem;
-  padding: 3px 6px;
+  line-height: 1.2;
+  padding: 4px 7px;
+  white-space: nowrap;
   cursor: pointer;
   font-family: inherit;
   transition: border-color 0.15s, color 0.15s, background 0.15s;
@@ -2140,10 +2142,91 @@ a:hover {
 
   .hub-row-actions {
     justify-content: flex-end;
+    gap: 4px;
+    flex-wrap: nowrap;
+  }
+
+  .vote-btn {
+    font-size: 0.7rem;
+    padding: 4px 6px;
+  }
+
+  .hub-row-actions .btn-xs {
+    padding: 4px 8px;
+    font-size: 0.72rem;
+    white-space: nowrap;
   }
 
   .updated-at {
     margin-left: 0;
     width: 100%;
   }
+}
+
+/* Codi Tip Bar */
+.codi-tip-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 12px;
+  margin-bottom: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.codi-tip-bar[hidden] {
+  display: none;
+}
+
+.codi-tip-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1px solid var(--border-strong);
+}
+
+.codi-tip-text {
+  margin: 0;
+  flex: 1;
+  min-width: 0;
+  font-size: 0.81rem;
+  line-height: 1.4;
+  color: var(--text-soft);
+}
+
+.codi-tip-text strong {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.codi-tip-badge {
+  color: var(--text);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.codi-tip-close {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: color 0.15s, background 0.15s;
+}
+
+.codi-tip-close:hover {
+  color: #fff;
+  background: var(--surface-muted);
 }
