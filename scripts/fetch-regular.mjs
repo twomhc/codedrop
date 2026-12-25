@@ -140,7 +140,7 @@ async function main() {
   });
   mergeDiscovery("RSS", newGames, extracted);
 
-  // Pass 3: 보조 쿠폰 레이더 (gametory.kr, couponquest.net — 미등록 게임 발견 보조용)
+  // Pass 3: 보조 쿠폰 레이더 (gametory.kr, couponquest.net — 미등록 게임 발견 전용, 2차 사이트 쿠폰은 직접 등록하지 않음)
   try {
     const radarPages = await fetchCouponRadarPages(DEFAULT_RADAR_SOURCES, {
       perSiteLimit: 10,
@@ -152,7 +152,10 @@ async function main() {
       isFlash: false,
       batchSize: 5,
     });
-    mergeDiscovery("Radar", radarResult.newGames, radarResult.coupons);
+    mergeDiscovery("Radar", radarResult.newGames, []);
+    if (radarResult.coupons.length > 0) {
+      console.log(`[Radar] discovery-only mode: skipped ${radarResult.coupons.length} secondary-source coupon(s).`);
+    }
   } catch (err) {
     console.warn(`[Radar] skipped: ${err.message}`);
   }

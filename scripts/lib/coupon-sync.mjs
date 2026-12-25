@@ -271,12 +271,22 @@ export function saveCoupons(coupons) {
   fs.writeFileSync(COUPONS_PATH, JSON.stringify(coupons, null, 2) + "\n", "utf8");
 }
 
-export function expireOldCoupons(coupons, nowMs = Date.now()) {
+export function expireOldCoupons(coupons, nowMs = Date.now(), { maxUnverifiedDays = 60 } = {}) {
   let changed = 0;
+  const maxAgeMs = maxUnverifiedDays * 24 * 3600 * 1000;
   for (const c of coupons) {
-    if (c.status !== "expired" && c.expires_at) {
+    if (c.status === "expired") continue;
+    if (c.expires_at) {
       const exp = Date.parse(c.expires_at);
       if (!Number.isNaN(exp) && exp <= nowMs) {
+        c.status = "expired";
+        changed += 1;
+      }
+      continue;
+    }
+    if (!isOfficialFreeEntry(c)) {
+      const refMs = Date.parse(c.verified_at || c.starts_at || "");
+      if (!Number.isNaN(refMs) && nowMs - refMs > maxAgeMs) {
         c.status = "expired";
         changed += 1;
       }
@@ -286,6 +296,14 @@ export function expireOldCoupons(coupons, nowMs = Date.now()) {
 }
 
 export function upsertCoupon(coupons, incoming) {
+  if (
+    incoming &&
+    incoming.status !== "expired" &&
+    !isOfficialFreeEntry(incoming) &&
+    !sanitizeExternalUrl(incoming.source_url)
+  ) {
+    return "rejected_missing_source";
+  }
   const cache = loadTitleKoCache();
   const matchingIndices = [];
   for (let i = 0; i < coupons.length; i += 1) {
@@ -1088,6 +1106,7 @@ function processGeminiDiscoveryPayload(
     isFlash = false,
     label = "Gemini Extract",
     requireCode = false,
+    requireSourceUrl = true,
     blockFreeGames = false,
     groundingUrls = [],
   } = {}
@@ -1103,6 +1122,7 @@ function processGeminiDiscoveryPayload(
   const skippedCoupons = {
     missingFields: 0,
     missingCode: 0,
+    missingSourceUrl: 0,
     blockedFreeGame: 0,
     unknownGameId: 0,
     expired: 0,
@@ -1232,6 +1252,11 @@ function processGeminiDiscoveryPayload(
       sanitizeExternalUrl(rawUrl) ||
       sanitizeExternalUrl(groundingUrls[0]) ||
       sanitizeExternalUrl(game.official_url);
+
+    if (requireSourceUrl && !validSourceUrl) {
+      skippedCoupons.missingSourceUrl += 1;
+      continue;
+    }
 
     if (!game.official_url && validSourceUrl) {
       game.official_url = validSourceUrl;
@@ -1514,6 +1539,7 @@ ${JSON.stringify(batchPayload)}`;
         isFlash,
         label,
         requireCode: true,
+        requireSourceUrl: false,
         blockFreeGames: true,
       });
 
