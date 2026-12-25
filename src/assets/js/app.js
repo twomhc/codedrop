@@ -93,10 +93,17 @@
     return `${pad(hours)}:${pad(mins)}:${pad(secs)} 남음`;
   }
 
+  function isExternalOfficialUrl(url) {
+    const raw = String(url || "").trim();
+    if (!/^https?:\/\//i.test(raw)) return false;
+    return !/^https?:\/\/(www\.)?(codedropkr\.com|codedrop\.pages\.dev)(\/|$)/i.test(raw);
+  }
+
   function buildRedeemHref(coupon, game) {
     if (coupon.offer_type === "free_claim") {
+      const safeOfficial = isExternalOfficialUrl(game?.official_url) ? game.official_url : null;
       return {
-        href: coupon.claim_url || game?.redeem_url || game?.official_url || "#",
+        href: coupon.claim_url || game?.redeem_url || safeOfficial || "#",
         label: "무료 받기 바로가기",
         external: true,
       };
@@ -225,7 +232,7 @@
             ? `
               <div class="card-actions">
                 <button type="button" class="btn btn-secondary js-copy-btn" data-code="${escapeHtml(coupon.code)}">코드 복사</button>
-                <a class="btn btn-primary" href="${escapeHtml(action.href)}" ${action.external ? 'target="_blank" rel="noopener noreferrer"' : ""}>${escapeHtml(action.label)}</a>
+                <a class="btn btn-primary${action.external ? " js-copy-go-btn" : ""}" ${action.external ? `data-code="${escapeHtml(coupon.code)}" ` : ""}href="${escapeHtml(action.href)}" ${action.external ? 'target="_blank" rel="noopener noreferrer"' : ""}>${escapeHtml(action.label)}</a>
               </div>
             `
             : `
@@ -419,6 +426,16 @@
         }
         savePinnedGames(state.pinnedGames);
         renderCoupons();
+        return;
+      }
+
+      const copyGoBtn = e.target.closest(".js-copy-go-btn");
+      if (copyGoBtn) {
+        const code = copyGoBtn.getAttribute("data-code");
+        if (code) {
+          copyText(code, null);
+          showToast(`코드 복사 완료: ${code} — 입력 페이지로 이동합니다.`);
+        }
         return;
       }
 

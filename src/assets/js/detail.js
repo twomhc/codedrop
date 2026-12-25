@@ -52,6 +52,25 @@
   });
 
   document.addEventListener("click", async (e) => {
+    const copyGoBtn = e.target.closest(".js-copy-go-btn");
+    if (copyGoBtn) {
+      const code = copyGoBtn.getAttribute("data-code");
+      if (code) {
+        try {
+          await navigator.clipboard.writeText(code);
+        } catch {
+          const ta = document.createElement("textarea");
+          ta.value = code;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          ta.remove();
+        }
+        showToast(`코드 복사 완료: ${code} — 입력 페이지로 이동합니다.`);
+      }
+      return;
+    }
+
     const copyBtn = e.target.closest(".js-copy-btn");
     if (!copyBtn) return;
     const code = copyBtn.getAttribute("data-code");

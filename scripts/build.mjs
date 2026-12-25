@@ -73,10 +73,17 @@ function formatDisplayTitle(coupon) {
   return `${ko} (${rawTitle})`;
 }
 
+function isExternalOfficialUrl(url) {
+  const raw = String(url || "").trim();
+  if (!/^https?:\/\//i.test(raw)) return false;
+  return !/^https?:\/\/(www\.)?(codedropkr\.com|codedrop\.pages\.dev)(\/|$)/i.test(raw);
+}
+
 function buildAction(coupon, game) {
   if (coupon.offer_type === "free_claim") {
+    const safeOfficial = isExternalOfficialUrl(game?.official_url) ? game.official_url : null;
     return {
-      href: coupon.claim_url || game?.redeem_url || game?.official_url || "#",
+      href: coupon.claim_url || game?.redeem_url || safeOfficial || "#",
       label: game?.category === "ai-subscription" ? "공식 혜택 확인하기" : "무료 받기 바로가기",
       external: true,
     };
@@ -122,7 +129,7 @@ function renderCouponCard(coupon, game, catLabel) {
       ? `
         <div class="card-actions">
           <button type="button" class="btn btn-secondary js-copy-btn" data-code="${escapeHtml(coupon.code)}">코드 복사</button>
-          <a class="btn btn-primary" href="${escapeHtml(action.href)}" ${action.external ? 'target="_blank" rel="noopener noreferrer"' : ""}>${escapeHtml(action.label)}</a>
+          <a class="btn btn-primary${action.external ? " js-copy-go-btn" : ""}" ${action.external ? `data-code="${escapeHtml(coupon.code)}" ` : ""}href="${escapeHtml(action.href)}" ${action.external ? 'target="_blank" rel="noopener noreferrer"' : ""}>${escapeHtml(action.label)}</a>
         </div>
       `
       : `
@@ -568,6 +575,10 @@ function main() {
         ? gameCoupons.map((c) => renderCouponCard(c, game, catLabel)).join("\n")
         : `<p class="muted">현재 등록된 쿠폰이 없습니다.</p>`;
 
+    const officialHeaderBtn = isExternalOfficialUrl(game.official_url)
+      ? `<a href="${escapeHtml(game.official_url)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">공식 홈페이지</a>`
+      : "";
+
     const redeemHeaderBtn = game.redeem_url
       ? `<a href="${escapeHtml(game.redeem_url)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">공식 리딤 페이지 이동</a>`
       : `<a href="#redeem-guide" class="btn btn-primary">인게임 입력 방법 보기</a>`;
@@ -651,7 +662,7 @@ function main() {
       .replaceAll("{{NAME}}", escapeHtml(game.name))
       .replaceAll("{{SUMMARY}}", escapeHtml(game.summary))
       .replaceAll("{{DESCRIPTION}}", escapeHtml(game.description))
-      .replaceAll("{{OFFICIAL_URL}}", escapeHtml(game.official_url))
+      .replaceAll("{{OFFICIAL_HEADER_BTN}}", officialHeaderBtn)
       .replaceAll("{{REDEEM_HEADER_BTN}}", redeemHeaderBtn)
       .replaceAll("{{UPDATED_AT_LABEL}}", escapeHtml((game.updated_at || "").slice(0, 10)))
       .replaceAll("{{ACTIVE_COUPONS_TITLE}}", escapeHtml(seo.activeCouponsTitle))

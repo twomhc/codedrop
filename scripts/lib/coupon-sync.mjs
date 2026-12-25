@@ -449,6 +449,13 @@ function normalizeCandidateTitle(rawTitle) {
     .replace(/[^a-z0-9가-힣]/g, "");
 }
 
+function sanitizeExternalUrl(url) {
+  const raw = String(url || "").trim();
+  if (!/^https?:\/\//i.test(raw)) return null;
+  if (/^https?:\/\/(www\.)?(codedropkr\.com|codedrop\.pages\.dev)(\/|$)/i.test(raw)) return null;
+  return raw;
+}
+
 export function extractNaverLoungeId(url) {
   const match = String(url || "").match(/game\.naver\.com\/lounge\/([a-z0-9_-]+)/i);
   return match ? match[1] : null;
@@ -1161,8 +1168,8 @@ function processGeminiDiscoveryPayload(
         short_name: String(g.short_name).trim(),
         seo_keywords: g.seo_keywords.map((k) => String(k).trim()).filter(Boolean),
         developer: String(g.developer || "Official").trim(),
-        official_url: g.official_url || "https://codedropkr.com",
-        redeem_url: g.redeem_url || null,
+        official_url: sanitizeExternalUrl(g.official_url),
+        redeem_url: sanitizeExternalUrl(g.redeem_url),
         redeem_url_template: g.redeem_url_template || null,
         ...(extractNaverLoungeId(g.official_url) || extractNaverLoungeId(g.redeem_url)
           ? { naver_lounge_id: extractNaverLoungeId(g.official_url) || extractNaverLoungeId(g.redeem_url) }
@@ -1221,9 +1228,18 @@ function processGeminiDiscoveryPayload(
     }
 
     const rawUrl = String(rawItem.source_url || "").trim();
-    const validSourceUrl = /^https?:\/\//i.test(rawUrl)
-      ? rawUrl
-      : groundingUrls[0] || game.official_url;
+    const validSourceUrl =
+      sanitizeExternalUrl(rawUrl) ||
+      sanitizeExternalUrl(groundingUrls[0]) ||
+      sanitizeExternalUrl(game.official_url);
+
+    if (!game.official_url && validSourceUrl) {
+      game.official_url = validSourceUrl;
+    }
+    if (!game.naver_lounge_id && validSourceUrl) {
+      const loungeId = extractNaverLoungeId(validSourceUrl);
+      if (loungeId) game.naver_lounge_id = loungeId;
+    }
 
     const cleanCodeSlug = safeCode
       ? safeCode.toLowerCase().replace(/[^a-z0-9가-힣_-]/g, "")
@@ -1318,8 +1334,8 @@ ${JSON.stringify(validGames)}
       "short_name": "짧은 게임명",
       "seo_keywords": ["게임명 쿠폰", "게임명 리딤코드", "게임명 쿠폰번호"],
       "developer": "개발사/퍼블리셔",
-      "official_url": "공식 사이트 URL",
-      "redeem_url": "웹 쿠폰 URL 또는 null",
+      "official_url": "게임 공식 홈페이지 또는 공식 네이버 라운지 URL (모르면 null, codedropkr.com 사용 금지)",
+      "redeem_url": "공식 웹 쿠폰 입력 페이지 URL (웹 입력창이 실제로 없는 인게임 전용 게임만 null)",
       "redeem_url_template": null,
       "summary": "한 줄 요약",
       "description": "게임 및 쿠폰 배포 소개 2문장",
@@ -1455,8 +1471,8 @@ ${JSON.stringify(validGames)}
       "short_name": "짧은 게임명",
       "seo_keywords": ["게임명 쿠폰", "게임명 리딤코드", "게임명 쿠폰번호"],
       "developer": "개발사/퍼블리셔",
-      "official_url": "공식 사이트 URL 또는 https://codedropkr.com",
-      "redeem_url": "웹 쿠폰 URL 또는 null",
+      "official_url": "게임 공식 홈페이지 또는 공식 네이버 라운지 URL (모르면 null, codedropkr.com 사용 금지)",
+      "redeem_url": "공식 웹 쿠폰 입력 페이지 URL (웹 입력창이 실제로 없는 인게임 전용 게임만 null)",
       "redeem_url_template": null,
       "summary": "CodeDrop 자체 한 줄 요약",
       "description": "CodeDrop 자체 간결한 소개 2문장",
