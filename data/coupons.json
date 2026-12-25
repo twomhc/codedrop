@@ -7065,7 +7065,7 @@
     "expires_at": null,
     "is_flash": false,
     "status": "active",
-    "claim_url": "https://chatgpt.com/",
+    "claim_url": "https://chatgpt.com/pricing",
     "source_track": "regular_scan",
     "source_url": "https://chatgpt.com/pricing",
     "verified_at": "2026-12-24T11:30:00+09:00"
@@ -7083,7 +7083,7 @@
     "expires_at": null,
     "is_flash": false,
     "status": "active",
-    "claim_url": "https://claude.ai/",
+    "claim_url": "https://www.anthropic.com/pricing",
     "source_track": "regular_scan",
     "source_url": "https://www.anthropic.com/pricing",
     "verified_at": "2026-12-24T11:30:00+09:00"
@@ -7101,7 +7101,7 @@
     "expires_at": null,
     "is_flash": false,
     "status": "active",
-    "claim_url": "https://www.perplexity.ai/",
+    "claim_url": "https://www.perplexity.ai/pro",
     "source_track": "regular_scan",
     "source_url": "https://www.perplexity.ai/pro",
     "verified_at": "2026-12-24T11:30:00+09:00"

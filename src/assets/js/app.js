@@ -161,10 +161,17 @@
 
   function buildRedeemHref(coupon, game) {
     if (coupon.offer_type === "free_claim") {
+      if (game?.category === "ai-subscription") {
+        return {
+          href: `/guide/${game?.slug || coupon.game_id}/`,
+          label: "가이드 보기",
+          external: false,
+        };
+      }
       const safeOfficial = isExternalOfficialUrl(game?.official_url) ? game.official_url : null;
       return {
         href: coupon.claim_url || game?.redeem_url || safeOfficial || "#",
-        label: game?.category === "ai-subscription" ? "혜택 확인" : "무료 받기",
+        label: "무료 받기",
         external: true,
       };
     }

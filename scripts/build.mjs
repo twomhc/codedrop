@@ -79,12 +79,27 @@ function isExternalOfficialUrl(url) {
   return !/^https?:\/\/(www\.)?(codedropkr\.com|codedrop\.pages\.dev)(\/|$)/i.test(raw);
 }
 
-function buildAction(coupon, game) {
+function buildAction(coupon, game, { preferGuide = false } = {}) {
   if (coupon.offer_type === "free_claim") {
+    if (game?.category === "ai-subscription") {
+      if (preferGuide) {
+        return {
+          href: `/guide/${game?.slug || coupon.game_id}/`,
+          label: "혜택 가이드 보기",
+          external: false,
+        };
+      }
+      const safeOfficial = isExternalOfficialUrl(game?.official_url) ? game.official_url : null;
+      return {
+        href: coupon.claim_url || game?.redeem_url || safeOfficial || "#",
+        label: "공식 요금제·안내",
+        external: true,
+      };
+    }
     const safeOfficial = isExternalOfficialUrl(game?.official_url) ? game.official_url : null;
     return {
       href: coupon.claim_url || game?.redeem_url || safeOfficial || "#",
-      label: game?.category === "ai-subscription" ? "공식 혜택 확인하기" : "무료 받기 바로가기",
+      label: "무료 받기 바로가기",
       external: true,
     };
   }
@@ -109,9 +124,9 @@ function buildAction(coupon, game) {
   };
 }
 
-function renderCouponCard(coupon, game, catLabel) {
+function renderCouponCard(coupon, game, catLabel, opts = {}) {
   const status = getStatus(coupon);
-  const action = buildAction(coupon, game);
+  const action = buildAction(coupon, game, opts);
   const statusBadge =
     status === "expiring"
       ? `<span class="badge badge-flash">긴급 마감 임박</span>`
@@ -536,7 +551,7 @@ function main() {
     .map((c) => {
       const g = gameMap.get(c.game_id);
       const catLabel = catMap.get(c.category)?.label || c.category;
-      return renderCouponCard(c, g, catLabel);
+      return renderCouponCard(c, g, catLabel, { preferGuide: true });
     })
     .join("\n");
 
