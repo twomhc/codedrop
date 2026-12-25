@@ -6601,5 +6601,720 @@
     "updated_at": "2026-12-25T15:03:11.420Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/56/9f/e5569ff8-a4e8-5aea-73ba-58c7e7b87974/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/48/ba/d048ba67-c402-9f3e-6e81-f13e863ddcba/1.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "syungsyung",
+    "slug": "syungsyung",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "슝슝 수련기",
+    "short_name": "슝슝수련기",
+    "seo_keywords": [
+      "슝슝수련기 쿠폰",
+      "슝슝수련기 리딤코드",
+      "슝슝 수련기 교환코드"
+    ],
+    "developer": "개발사 미정",
+    "official_url": "https://game.naver.com/lounge/syungsyung",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "syungsyung",
+    "summary": "방치해도 뚝딱 자라나는 손 놓고 슝슝 즐기는 모바일 방치형 수련 RPG",
+    "description": "슝슝 수련기는 방치형 플레이로 편리하게 성장의 재미를 느낄 수 있는 모바일 게임입니다. 공식 라운지를 통해 다양한 쿠폰과 이벤트를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "사육 먹이",
+        "typical_amount": "100",
+        "usage": "성장 재화"
+      },
+      {
+        "item": "사육 호각",
+        "typical_amount": "10",
+        "usage": "성장 재화"
+      },
+      {
+        "item": "사육 영천",
+        "typical_amount": "5",
+        "usage": "성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 메인 화면 좌측 프로필 아이콘 터치",
+      "설정 메뉴로 이동",
+      "교환 코드 입력란에 쿠폰 번호 입력 후 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 보상이 안 들어와요",
+        "a": "게임을 완전히 종료한 후 재실행하여 우편함을 확인해 보세요."
+      }
+    ],
+    "updated_at": "2026-12-25T18:31:34.460Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/62/db/4262dbe6-7f6b-b304-b5f7-bb3bd114ce2e/AppIcon2-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/03/a9/0303a9e7-f306-3281-23d5-a227b4eead89/kv.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "last-echo",
+    "slug": "last-echo",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "name": "라스트 에코",
+    "short_name": "라스트에코",
+    "seo_keywords": [
+      "라스트에코 쿠폰",
+      "라스트에코 리딤코드",
+      "라스트 에코 교환코드"
+    ],
+    "developer": "개발사 미정",
+    "official_url": "https://game.naver.com/lounge/Last_Echo",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Last_Echo",
+    "summary": "구원의 여정을 떠나는 모바일 판타지 MMORPG/RPG",
+    "description": "라스트 에코는 영주가 되어 구원의 여정을 펼치는 모바일 게임입니다. 풍부한 보상을 주는 교환 코드를 사용해 성장을 지원받을 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "크리스마스 패키지 보상",
+        "typical_amount": "1개",
+        "usage": "이벤트 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 프로필 메뉴 이동",
+      "설정 선택",
+      "교환 코드 입력란에 코드 입력"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 사용 기한은 언제인가요?",
+        "a": "공지된 유효기간 내에만 사용할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T18:31:34.460Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/c0/7d/09c07df5-85c0-9038-d798-7a6416b97d62/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/9b/d6/839bd6bd-60d9-53cc-92ee-bb901ab43483/1.png/320x480bb.jpg"
+  },
+  {
+    "id": "max-level-idle",
+    "slug": "max-level-idle",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "name": "나 혼자 만렙 키우기",
+    "short_name": "나혼자만렙키우기",
+    "seo_keywords": [
+      "나혼자만렙키우기 쿠폰",
+      "나혼자만렙키우기 리딤코드",
+      "나 혼자 만렙 키우기 교환코드"
+    ],
+    "developer": "개발사 미정",
+    "official_url": "https://game.naver.com/lounge/Max_Level_Idle",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Max_Level_Idle",
+    "summary": "이터널 월드에서 펼쳐지는 만렙을 향한 방치형 성장 RPG",
+    "description": "나 혼자 만렙 키우기는 다양한 소환과 성장을 즐길 수 있는 모바일 방치형 게임입니다. 시즌 이벤트 쿠폰을 통해 풍성한 젬과 뽑기권을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "시즈널 이벤트 뽑기권",
+        "typical_amount": "10",
+        "usage": "소환"
+      },
+      {
+        "item": "젬",
+        "typical_amount": "10000",
+        "usage": "유료 재화"
+      },
+      {
+        "item": "변신 소환 티켓",
+        "typical_amount": "100",
+        "usage": "소환"
+      }
+    ],
+    "redeem_steps": [
+      "게임 오른쪽 위 메뉴 버튼 터치",
+      "설정 메뉴 선택 후 쿠폰 선택",
+      "쿠폰 번호 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력이 안 됩니다",
+        "a": "띄어쓰기 없이 정확히 입력했는지 확인해 보세요."
+      }
+    ],
+    "updated_at": "2026-12-25T18:31:34.460Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/c1/e8/b2c1e8f0-f102-4e74-9ded-89c197569d18/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/ca/f2/0ccaf2da-9202-1077-8a47-6f7bee12b95a/iOS_6.7_Ud615_2796X1290_01.png/320x480bb.jpg"
+  },
+  {
+    "id": "dream-samguk",
+    "slug": "dream-samguk",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "드림삼국",
+    "short_name": "드림삼국",
+    "seo_keywords": [
+      "드림삼국 쿠폰",
+      "드림삼국 리딤코드",
+      "드림삼국 쿠폰번호"
+    ],
+    "developer": "개발사",
+    "official_url": "https://game.naver.com/lounge/dream_samguk",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "dream_samguk",
+    "summary": "SRPG의 진수 드림삼국 리딤코드 및 쿠폰 정보",
+    "description": "모바일 SRPG 드림삼국 공식 쿠폰 정보입니다. 게임 내 설정에서 코드를 입력하여 다양한 보상을 획득할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "원보",
+        "typical_amount": "1500",
+        "usage": "재화"
+      },
+      {
+        "item": "초대장",
+        "typical_amount": "15",
+        "usage": "소환"
+      },
+      {
+        "item": "탐방권",
+        "typical_amount": "15",
+        "usage": "소환"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 메인화면 좌측 상단 프로필 클릭",
+      "설정 메뉴 이동",
+      "교환 코드 입력"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 보상이 안 들어와요",
+        "a": "게임을 완전히 종료 후 재실행해 보세요."
+      }
+    ],
+    "updated_at": "2026-12-25T18:31:38.189Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/bb/66/43bb66f2-641a-4fad-aac4-f43ac0897a5f/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/24/6a/0e246af4-ac6d-7b74-e167-11df2048acfa/4aa4688b-1791-4b06-9a3a-1a559950004b_KV.jpg/406x228bb.jpg"
+  },
+  {
+    "id": "star-hero",
+    "slug": "star-hero",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "별별 히어로",
+    "short_name": "별별히어로",
+    "seo_keywords": [
+      "별별 히어로 쿠폰",
+      "별별히어로 리딤코드",
+      "별별 히어로 쿠폰번호"
+    ],
+    "developer": "개발사",
+    "official_url": "https://game.naver.com/lounge/bbhero",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "bbhero",
+    "summary": "이세계 영웅 총집합 별별 히어로 크리스마스 쿠폰 정보",
+    "description": "별별 히어로 공식 쿠폰 정보입니다. 모험 스테이지 3-2 클리어 후 사용 가능합니다.",
+    "reward_table": [
+      {
+        "item": "중급 자원 선택상자(시간)",
+        "typical_amount": "10개",
+        "usage": "성장"
+      }
+    ],
+    "redeem_steps": [
+      "모험 스테이지 3-2 클리어",
+      "게임 내 쿠폰 입력 메뉴에서 등록"
+    ],
+    "faqs": [
+      {
+        "q": "사용 조건이 있나요?",
+        "a": "모험 스테이지 3-2를 클리어해야 합니다."
+      }
+    ],
+    "updated_at": "2026-12-25T18:31:38.189Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/c6/f9/39c6f973-2fa0-7e0e-2919-52118bb92e05/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5a/c8/c8/5ac8c829-3f6f-bc7b-ac0a-6cfb322a3af0/_Ubcc4_Ubcc4_Ud788_Uc5b4_Ub85c__Uc138_Uc774_Ub80c__Uc2a4_Ud06c_Ub9b0_Uc0f7_1260x2736.png/320x480bb.jpg"
+  },
+  {
+    "id": "jojos-golden-spirit",
+    "slug": "jojos-golden-spirit",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "죠죠의 기묘한 모험: 골든 스피릿",
+    "short_name": "골든스피릿",
+    "seo_keywords": [
+      "죠죠의 기묘한 모험 골든 스피릿 쿠폰",
+      "골든스피릿 리딤코드",
+      "죠죠 모바일 쿠폰"
+    ],
+    "developer": "개발사",
+    "official_url": "https://game.naver.com/lounge/JoJos_Bizarre_Adventure_Golden_Spirit",
+    "redeem_url": "https://jjbags.wdyxgames.com/special-event/",
+    "redeem_url_template": null,
+    "naver_lounge_id": "JoJos_Bizarre_Adventure_Golden_Spirit",
+    "summary": "죠죠의 기묘한 모험: 골든 스피릿 크리스마스 한정 선물 교환 코드",
+    "description": "죠죠의 기묘한 모험: 골든 스피릿 공식 이벤트 교환 코드입니다. 웹 페이지 또는 게임 내 설정에서 입력할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "상시 SSR 캐릭터 선택 상자",
+        "typical_amount": "1",
+        "usage": "캐릭터 획득"
+      }
+    ],
+    "redeem_steps": [
+      "게임 메인 화면 왼쪽 상단의 프로필 아이콘 클릭",
+      "설정 메뉴 이동",
+      "교환 메뉴에서 코드 입력"
+    ],
+    "faqs": [
+      {
+        "q": "어디서 입력하나요?",
+        "a": "인게임 설정 또는 이벤트 페이지에서 입력 가능합니다."
+      }
+    ],
+    "updated_at": "2026-12-25T18:31:38.189Z"
+  },
+  {
+    "id": "chongjabi-cat",
+    "slug": "chongjabi-cat",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "총잡이 고양이 : 방치형 키우기 RPG",
+    "short_name": "총잡이 고양이",
+    "seo_keywords": [
+      "총잡이 고양이 쿠폰",
+      "총잡이 고양이 리딤코드",
+      "총잡이 고양이 쿠폰번호"
+    ],
+    "developer": "TREEPLLA",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "총잡이 고양이의 최신 공용 쿠폰 번호와 보상 정보를 확인하세요.",
+    "description": "총잡이 고양이는 다양한 총기와 장비를 수집하며 스테이지를 클리어하는 방치형 RPG입니다. 게임 내 메뉴에서 쿠폰을 입력해 유용한 보상을 획득할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "전설 총기 소환권",
+        "typical_amount": "1개 이상",
+        "usage": "장비 획득"
+      },
+      {
+        "item": "다이아",
+        "typical_amount": "대량",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 화면 우측 상단의 메뉴 또는 설정 아이콘을 누릅니다.",
+      "쿠폰 입력 메뉴를 선택합니다.",
+      "쿠폰 코드를 입력하고 우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 후 보상이 안 들어오나요?",
+        "a": "우편함 또는 게임 내 재화 보유량을 다시 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T18:32:54.440Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/a5/fc/a2a5fce6-7134-b783-c576-9866d9d7a399/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/42/d5/6842d57e-6c86-dc93-1bbc-dbf30ff8444e/4.png/320x480bb.jpg"
+  },
+  {
+    "id": "ttukkapet-survival",
+    "slug": "ttukkapet-survival",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "뚜까펫: 서바이벌",
+    "short_name": "뚜까펫",
+    "seo_keywords": [
+      "뚜까펫 서바이벌 쿠폰",
+      "뚜까펫 리딤코드",
+      "뚜까펫 쿠폰번호"
+    ],
+    "developer": "FARLIGHT",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "뚜까펫: 서바이벌 최신 공용 쿠폰 및 보상 목록을 제공합니다.",
+    "description": "뚜까펫: 서바이벌은 다양한 펫과 아이템을 활용해 생존하는 캐주얼 서바이벌 게임입니다. 게임 내 설정을 통해 쿠폰을 교환할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "구슬",
+        "typical_amount": "50~100개",
+        "usage": "재화"
+      },
+      {
+        "item": "펫캡슐",
+        "typical_amount": "1개",
+        "usage": "소환"
+      }
+    ],
+    "redeem_steps": [
+      "우측 하단 친구 메뉴로 들어갑니다.",
+      "상단 설정(톱니바퀴)을 선택합니다.",
+      "하단의 [코드 교환] 메뉴에서 쿠폰을 입력합니다."
+    ],
+    "faqs": [
+      {
+        "q": "만료된 코드는 쓸 수 있나요?",
+        "a": "유효기간이 지난 코드는 보상을 받을 수 없습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T18:32:54.440Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/f7/e5/53f7e5e6-31f5-025f-eec5-d9dbe64c7497/AppIcon-Global-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/9f/7c/bb9f7c1a-6d1c-9db3-f401-f55d297d8d08/2KO.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "cat-hero-idle",
+    "slug": "cat-hero-idle",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "캣 히어로 : 방치형 RPG",
+    "short_name": "캣 히어로",
+    "seo_keywords": [
+      "캣 히어로 쿠폰",
+      "캣 히어로 리딤코드",
+      "캣 히어로 쿠폰번호"
+    ],
+    "developer": "Gameduo",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "캣 히어로 : 방치형 RPG 활성 쿠폰 코드와 입력 방법을 정리했습니다.",
+    "description": "캣 히어로는 동료들을 수집하고 성장시키는 방치형 모바일 RPG입니다. 채팅창을 통해 쿠폰을 입력하여 성장에 도움되는 보상을 받을 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "10,000개 이상",
+        "usage": "재화"
+      },
+      {
+        "item": "소환서",
+        "typical_amount": "다수",
+        "usage": "동료/장비 소환"
+      }
+    ],
+    "redeem_steps": [
+      "게임 화면의 채팅창을 엽니다.",
+      "쿠폰 코드를 정확히 입력합니다.",
+      "우편함에서 지급된 보상을 확인합니다."
+    ],
+    "faqs": [
+      {
+        "q": "채팅창이 안 열리면 어떻게 하나요?",
+        "a": "튜토리얼을 일정 수준 이상 진행한 뒤 채팅 기능을 이용해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T18:32:54.440Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/5e/2a/925e2a8c-818f-f98d-ea2d-1ab5818b0eeb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/6b/f5/d26bf596-bafa-cbe5-7517-5392e08b99c7/gv_0025_kr_1290x2796_ios6.9_syk_260610_1.png/320x480bb.jpg"
+  },
+  {
+    "id": "state-of-survival",
+    "slug": "state-of-survival",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "S.O.S: 스테이트 오브 서바이벌",
+    "short_name": "스테이트 오브 서바이벌",
+    "seo_keywords": [
+      "스테이트 오브 서바이벌 쿠폰",
+      "SOS 쿠폰",
+      "서바이벌 쿠폰번호"
+    ],
+    "developer": "FunPlus International AG",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "S.O.S: 스테이트 오브 서바이벌 최신 공용 쿠폰 코드 목록입니다.",
+    "description": "스테이트 오브 서바이벌은 좀비 아포칼립스 세계관에서 기지를 건설하고 생존하는 전략 게임입니다. 프로필 설정에서 쿠폰을 등록해 가속권과 자원을 얻을 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "바이오캡",
+        "typical_amount": "3,000개",
+        "usage": "재화"
+      },
+      {
+        "item": "가속권",
+        "typical_amount": "다수",
+        "usage": "건설/연구 단축"
+      }
+    ],
+    "redeem_steps": [
+      "게임 화면 좌측 상단의 프로필 아이콘을 누릅니다.",
+      "설정 메뉴로 들어갑니다.",
+      "설정 내 '쿠폰 등록'을 선택해 코드를 입력합니다."
+    ],
+    "faqs": [
+      {
+        "q": "대소문자 구분이 필요한가요?",
+        "a": "쿠폰 코드는 대소문자를 정확히 맞춰 입력해야 합니다."
+      }
+    ],
+    "updated_at": "2026-12-25T18:32:54.440Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/4b/e8/cf4be881-6905-d5b2-41bd-8fb85ba7b7b3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/8b/91/e28b910e-eaf7-d7be-6f22-1211e95d32c9/00188b72-c937-4da0-b1f0-53f0aac15a03_SSKR-400_U62bd-2208x1242.jpg/406x228bb.jpg"
+  },
+  {
+    "id": "imjinwar",
+    "slug": "imjinwar",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "임진왜란: 조선의 반격",
+    "short_name": "임진왜란",
+    "seo_keywords": [
+      "임진왜란 조선의 반격 쿠폰",
+      "임진왜란 리딤코드",
+      "임진왜란 쿠폰번호"
+    ],
+    "developer": "JOYCITY Corp.",
+    "official_url": "https://imjinwar.joycity.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "조이시티의 역사 배경 모바일 MMORPG 임진왜란: 조선의 반격 최신 공용 쿠폰 정보",
+    "description": "임진왜란: 조선의 반격 게임 내 환경설정에서 등록 가능한 유효 공용 쿠폰 코드를 안내합니다.",
+    "reward_table": [
+      {
+        "item": "기본 재화 및 상급 임명장",
+        "typical_amount": "일부",
+        "usage": "초반 성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속 후 우측 하단 [메뉴]를 선택합니다.",
+      "[환경설정]으로 이동합니다.",
+      "[쿠폰 입력] 메뉴에서 코드를 입력하여 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 메뉴가 보이지 않아요.",
+        "a": "게임 버전 및 운영 정책에 따라 메뉴 위치가 다를 수 있으므로 게임 내 설정을 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T18:33:05.484Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/d3/cd/90d3cd15-6ca4-3bb1-5ca6-f0133ce86ebd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6d/be/e6/6dbee623-dee8-21ad-1b9e-62cdf212969d/2778x1284_IMGN__Ub7f0_Uce6d_01.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "ragnarok-m-classic",
+    "slug": "ragnarok-m-classic",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "라그나로크M: Classic",
+    "short_name": "라그나로크M 클래식",
+    "seo_keywords": [
+      "라그나로크M 클래식 쿠폰",
+      "ROM Classic 리딤코드",
+      "라그나로크M 쿠폰번호"
+    ],
+    "developer": "GRAVITY Co., Ltd.",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "그라비티의 모바일 MMORPG 라그나로크M: Classic 최신 공용 쿠폰 정보",
+    "description": "라그나로크M: Classic 게임 내 설정에서 선물 교환을 통해 등록 가능한 유효 쿠폰 코드를 안내합니다.",
+    "reward_table": [
+      {
+        "item": "향상 결정 및 놀란 카드",
+        "typical_amount": "1개 / 150개",
+        "usage": "장비 강화 및 성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속 후 우측 상단 메뉴에서 [설정]으로 이동합니다.",
+      "[선물 교환] 메뉴를 선택합니다.",
+      "쿠폰 코드를 입력하여 우편함 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "보상은 어디로 지급되나요?",
+        "a": "코드 입력 즉시 게임 내 우편함으로 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-25T18:33:05.484Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/73/0c/60730c38-a26a-5586-ff2a-81d7d5b4b0ee/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/ce/30/86ce30ca-478a-870a-7567-0758ad8a83e6/_U4e94_U56fe_U6539_2796x1290_Uff08_U7ea2_U8272_Uff09.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "cooptd",
+    "slug": "cooptd",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "협타디: 협동 타워 디펜스",
+    "short_name": "협타디",
+    "seo_keywords": [
+      "협타디 쿠폰",
+      "협동 타워 디펜스 리딤코드",
+      "협타디 쿠폰번호"
+    ],
+    "developer": "Supermagic",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "슈퍼매직의 협동 타워 디펜스 게임 협타디 최신 공용 쿠폰 정보",
+    "description": "협타디 게임 내 설정 메뉴를 통해 입력할 수 있는 최신 공용 쿠폰 코드를 정리했습니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "22,222개",
+        "usage": "재화 및 소환"
+      }
+    ],
+    "redeem_steps": [
+      "게임 메인 화면 우측 상단 [설정] 메뉴로 들어갑니다.",
+      "[쿠폰 입력] 항목을 선택합니다.",
+      "코드를 입력하면 우편함으로 보상이 지급됩니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰이 등록되지 않아요.",
+        "a": "대소문자를 정확히 확인하고 입력해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T18:33:05.484Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/91/1f/30911f10-8ec3-e988-d865-3c9dbc10e9e3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/76/99/48769963-549f-fc5f-b4a0-9dfef10b89db/6.7_kr_1-2.png/320x480bb.jpg"
+  },
+  {
+    "id": "cookie-run-crumble",
+    "slug": "cookie-run-crumble",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "쿠키런 키우기 - 쿠키런: 크럼블",
+    "short_name": "쿠키런 크럼블",
+    "seo_keywords": [
+      "쿠키런 크럼블 쿠폰",
+      "쿠키런 키우기 리딤코드",
+      "쿠키런 크럼블 쿠폰번호"
+    ],
+    "developer": "Devsisters Corporation",
+    "official_url": "https://coupon.devplay.com",
+    "redeem_url": "https://coupon.devplay.com",
+    "redeem_url_template": null,
+    "summary": "데브시스터즈의 쿠키런 세계관 모바일 RPG 쿠키런: 크럼블 최신 공용 쿠폰 정보",
+    "description": "데브플레이 공식 쿠폰 페이지에서 회원번호(MID)와 함께 등록하는 쿠키런: 크럼블 유효 코드 목록입니다.",
+    "reward_table": [
+      {
+        "item": "Red Doors",
+        "typical_amount": "100개",
+        "usage": "성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 환경설정의 계정 탭에서 회원번호(MID)를 확인합니다.",
+      "데브플레이 공식 쿠폰 등록 페이지에 접속합니다.",
+      "MID와 쿠폰 코드를 입력한 후 게임에 재접속하여 우편함을 확인합니다."
+    ],
+    "faqs": [
+      {
+        "q": "보상이 들어오지 않아요.",
+        "a": "쿠폰 등록 후 반드시 게임을 완전히 재접속해야 우편함에서 보상을 확인할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T18:33:05.484Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/9a/d8/719ad8fc-c856-f2f2-9d32-a92cc71008af/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/42/27/09422713-8147-9481-f591-f11f9d815aa9/ab_U110b_U1168_U110b_U1163_U11a8__U1109_U1173_U1110_U1169_U110b_U1165__U1106_U1166_U1110_U1161_U1103_U1166_U110b_U1175_U1110_U1165_1242x2208_kr_01.jpg/392x696bb.jpg"
+  },
+  {
+    "id": "yulgang-next",
+    "slug": "yulgang-next",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
+    "name": "열혈강호: 넥스트",
+    "short_name": "열혈강호 넥스트",
+    "seo_keywords": [
+      "열혈강호 넥스트 쿠폰",
+      "열혈강호 리딤코드",
+      "열혈강호 넥스트 쿠폰번호"
+    ],
+    "developer": "Kingnet Technology Limited",
+    "official_url": "https://game.naver.com/lounge/yulgang_next",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "yulgang_next",
+    "summary": "킹넷 테크놀로지의 무협 MMORPG 열혈강호: 넥스트 최신 공용 쿠폰 정보",
+    "description": "열혈강호: 넥스트 게임 내 혜택 메뉴에서 등록할 수 있는 유효 공용 쿠폰 코드를 안내합니다.",
+    "reward_table": [
+      {
+        "item": "귀속 원보 및 강화약",
+        "typical_amount": "대량",
+        "usage": "캐릭터 육성"
+      }
+    ],
+    "redeem_steps": [
+      "게임 화면 우측 상단의 [혜택] 메뉴를 선택합니다.",
+      "쿠폰 입력란에 코드를 입력합니다.",
+      "우편함을 통해 지급된 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "PC 버전 전용 코드가 있나요?",
+        "a": "일부 코드는 PC 버전에서만 사용 가능한 전용 코드가 포함되어 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T18:33:05.484Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/89/ab/cd89aba7-b287-aba5-c1d9-31f0ea744e51/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/a4/ca/3ba4ca52-8f85-ccf4-9643-3a795b196a5c/2622-1206-0.jpg/320x480bb.jpg"
   }
 ]

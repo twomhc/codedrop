@@ -161,43 +161,43 @@
   },
   "https://gametory.kr/coupon/acheron/": {
     "lastmod": "",
-    "checked_at": "2026-12-25T03:05:49.382Z"
+    "checked_at": "2026-12-25T18:31:51.730Z"
   },
   "https://gametory.kr/coupon/erpis/": {
     "lastmod": "",
-    "checked_at": "2026-12-25T03:05:51.101Z"
+    "checked_at": "2026-12-25T18:31:53.410Z"
   },
   "https://gametory.kr/coupon/mongil-star-dive/": {
     "lastmod": "",
-    "checked_at": "2026-12-25T03:05:52.826Z"
+    "checked_at": "2026-12-25T18:31:55.018Z"
   },
   "https://gametory.kr/coupon/baseball-go/": {
     "lastmod": "",
-    "checked_at": "2026-12-25T03:05:54.559Z"
+    "checked_at": "2026-12-25T18:31:56.716Z"
   },
   "https://gametory.kr/coupon/samguk-go/": {
     "lastmod": "",
-    "checked_at": "2026-12-25T03:05:56.291Z"
+    "checked_at": "2026-12-25T18:31:58.289Z"
   },
   "https://gametory.kr/coupon/omg-goddess/": {
     "lastmod": "",
-    "checked_at": "2026-12-25T03:05:58.050Z"
+    "checked_at": "2026-12-25T18:31:59.906Z"
   },
   "https://gametory.kr/coupon/horde-war-avengers-summon/": {
     "lastmod": "",
-    "checked_at": "2026-12-25T03:05:59.726Z"
+    "checked_at": "2026-12-25T18:32:01.812Z"
   },
   "https://gametory.kr/coupon/cheonsangbi-m2/": {
     "lastmod": "",
-    "checked_at": "2026-12-25T03:06:01.442Z"
+    "checked_at": "2026-12-25T18:32:03.425Z"
   },
   "https://gametory.kr/coupon/sword-and-frontier/": {
     "lastmod": "",
-    "checked_at": "2026-12-25T03:06:03.173Z"
+    "checked_at": "2026-12-25T18:32:05.043Z"
   },
   "https://gametory.kr/coupon/wlxq/": {
     "lastmod": "",
-    "checked_at": "2026-12-25T03:06:04.894Z"
+    "checked_at": "2026-12-25T18:32:06.600Z"
   },
   "https://couponquest.net/games/google-9": {
     "lastmod": "2026-12-25T12:05:02+09:00",
@@ -542,5 +542,45 @@
   "https://couponquest.net/games/googlelb": {
     "lastmod": "2026-12-09T10:31:15+09:00",
     "checked_at": "2026-12-25T15:02:37.735Z"
+  },
+  "https://couponquest.net/games/catgunner": {
+    "lastmod": "2026-12-09T10:31:14+09:00",
+    "checked_at": "2026-12-25T18:32:09.053Z"
+  },
+  "https://couponquest.net/games/com-farlightgames-pgame-gp": {
+    "lastmod": "2026-12-09T10:31:14+09:00",
+    "checked_at": "2026-12-25T18:32:10.823Z"
+  },
+  "https://couponquest.net/games/net-gameduo-gv": {
+    "lastmod": "2026-12-09T10:31:14+09:00",
+    "checked_at": "2026-12-25T18:32:12.613Z"
+  },
+  "https://couponquest.net/games/soulhunteridle": {
+    "lastmod": "2026-12-09T10:31:13+09:00",
+    "checked_at": "2026-12-25T18:32:14.392Z"
+  },
+  "https://couponquest.net/games/com-kingsgroup-sos": {
+    "lastmod": "2026-12-09T10:31:12+09:00",
+    "checked_at": "2026-12-25T18:32:16.147Z"
+  },
+  "https://couponquest.net/games/im": {
+    "lastmod": "2026-12-09T10:31:12+09:00",
+    "checked_at": "2026-12-25T18:32:17.925Z"
+  },
+  "https://couponquest.net/games/aos": {
+    "lastmod": "2026-12-09T10:31:11+09:00",
+    "checked_at": "2026-12-25T18:32:19.672Z"
+  },
+  "https://couponquest.net/games/cooptd": {
+    "lastmod": "2026-12-09T10:31:11+09:00",
+    "checked_at": "2026-12-25T18:32:21.432Z"
+  },
+  "https://couponquest.net/games/cc": {
+    "lastmod": "2026-12-09T10:31:10+09:00",
+    "checked_at": "2026-12-25T18:32:23.182Z"
+  },
+  "https://couponquest.net/games/gp": {
+    "lastmod": "2026-12-09T10:31:10+09:00",
+    "checked_at": "2026-12-25T18:32:24.933Z"
   }
 }
