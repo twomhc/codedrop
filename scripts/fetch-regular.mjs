@@ -1,4 +1,5 @@
 import {
+  backfillNaverLoungeIds,
   DEFAULT_RADAR_SOURCES,
   dedupeCoupons,
   discoverAndExtractWithGemini,
@@ -6,6 +7,7 @@ import {
   expireOldCoupons,
   extractCouponsFromRadarPages,
   fetchCouponRadarPages,
+  fetchNaverLoungeCandidates,
   fetchRssNewsCandidates,
   loadCoupons,
   loadGames,
@@ -82,43 +84,49 @@ async function main() {
     console.error(`[Steam Free Games] fetch failed: ${err.message}`);
   }
 
-  // Pass 1: 공개 쿠폰 레이더 (gametory.kr, couponquest.net — robots.txt 준수, 사실 정보만 추출)
-  try {
-    const radarPages = await fetchCouponRadarPages(DEFAULT_RADAR_SOURCES, {
-      perSiteLimit: 10,
-      delayMs: 1500,
-      timeoutMs: 8000,
-      maxChars: 4000,
-    });
-    const radarResult = await extractCouponsFromRadarPages(radarPages, games, {
-      isFlash: false,
-      batchSize: 5,
-    });
-
-    if (radarResult.newGames.length > 0) {
+  const mergeDiscovery = (sourceLabel, newGames, extractedCoupons) => {
+    if (newGames.length > 0) {
       const existingGameIds = new Set(games.map((g) => g.id));
-      for (const g of radarResult.newGames) {
+      for (const g of newGames) {
         if (!existingGameIds.has(g.id)) {
           existingGameIds.add(g.id);
           games.push(g);
           addedGamesLog.push(`${g.id} (${g.name})`);
-          console.log(`[Auto-Discovery:Radar] added new game guide: ${g.id} (${g.name})`);
+          console.log(`[Auto-Discovery:${sourceLabel}] added new game guide: ${g.id} (${g.name})`);
         }
       }
       saveGames(games);
     }
-    for (const item of radarResult.coupons) {
+    for (const item of extractedCoupons) {
       const action = upsertCoupon(coupons, item);
-      console.log(`[Radar Upsert] ${action}: ${item.game_id} / ${item.code || item.title}`);
+      console.log(`[${sourceLabel} Upsert] ${action}: ${item.game_id} / ${item.code || item.title}`);
       if (action === "added") {
         addedCouponsLog.push(`${item.game_id}: ${item.code || item.title}`);
       }
     }
+  };
+
+  // Pass 1: 공식 네이버 게임 라운지 공지·이벤트 직접 수집 (naver_lounge_id 등록 게임 대상)
+  try {
+    const loungeCandidates = await fetchNaverLoungeCandidates(games, {
+      maxAgeHours: 168,
+      perLoungeLimit: 30,
+      delayMs: 300,
+      maxChars: 2500,
+    });
+    if (loungeCandidates.length > 0) {
+      const { newGames, coupons: loungeCoupons } = await discoverAndExtractWithGemini(
+        loungeCandidates,
+        games,
+        { isFlash: false }
+      );
+      mergeDiscovery("NaverLounge", newGames, loungeCoupons);
+    }
   } catch (err) {
-    console.warn(`[Radar] skipped: ${err.message}`);
+    console.warn(`[Naver Lounge] skipped: ${err.message}`);
   }
 
-  // Pass 2: RSS 스캔 + 상위 후보 원문 텍스트 보강 + Gemini 추출
+  // Pass 2: RSS 스캔 + 상위 후보 원문 텍스트 보강 + Gemini 추출 (신규 게임 및 라운지 URL 발견 포함)
   const candidates = await fetchRssNewsCandidates(REGULAR_RSS_FEEDS, CODE_KEYWORDS, 168);
   console.log(`[Regular RSS Scan] found ${candidates.length} deduplicated candidate item(s):`);
   for (const [i, c] of candidates.slice(0, 30).entries()) {
@@ -130,30 +138,32 @@ async function main() {
   const { newGames, coupons: extracted } = await discoverAndExtractWithGemini(candidates, games, {
     isFlash: false,
   });
+  mergeDiscovery("RSS", newGames, extracted);
 
-  if (newGames.length > 0) {
-    const existingGameIds = new Set(games.map((g) => g.id));
-    for (const g of newGames) {
-      if (!existingGameIds.has(g.id)) {
-        existingGameIds.add(g.id);
-        games.push(g);
-        addedGamesLog.push(`${g.id} (${g.name})`);
-        console.log(`[Auto-Discovery:RSS] added new game guide: ${g.id} (${g.name})`);
-      }
-    }
-    saveGames(games);
-  }
-
-  for (const item of extracted) {
-    const action = upsertCoupon(coupons, item);
-    console.log(`[AI Extract] ${action}: ${item.game_id} / ${item.code || item.title}`);
-    if (action === "added") {
-      addedCouponsLog.push(`${item.game_id}: ${item.code || item.title}`);
-    }
+  // Pass 3: 보조 쿠폰 레이더 (gametory.kr, couponquest.net — 미등록 게임 발견 보조용)
+  try {
+    const radarPages = await fetchCouponRadarPages(DEFAULT_RADAR_SOURCES, {
+      perSiteLimit: 10,
+      delayMs: 1500,
+      timeoutMs: 8000,
+      maxChars: 4000,
+    });
+    const radarResult = await extractCouponsFromRadarPages(radarPages, games, {
+      isFlash: false,
+      batchSize: 5,
+    });
+    mergeDiscovery("Radar", radarResult.newGames, radarResult.coupons);
+  } catch (err) {
+    console.warn(`[Radar] skipped: ${err.message}`);
   }
 
   const dedupedCoupons = dedupeCoupons(coupons);
   saveCoupons(dedupedCoupons);
+
+  if (backfillNaverLoungeIds(games, dedupedCoupons)) {
+    saveGames(games);
+    console.log("[Naver Lounge] backfilled naver_lounge_id on games.json");
+  }
 
   if (addedGamesLog.length > 0) {
     console.log(`[Summary] newly added games (${addedGamesLog.length}): ${addedGamesLog.join(", ")}`);

@@ -449,6 +449,148 @@ function normalizeCandidateTitle(rawTitle) {
     .replace(/[^a-z0-9가-힣]/g, "");
 }
 
+export function extractNaverLoungeId(url) {
+  const match = String(url || "").match(/game\.naver\.com\/lounge\/([a-z0-9_-]+)/i);
+  return match ? match[1] : null;
+}
+
+function parseNaverDateToMs(raw) {
+  const s = String(raw || "").trim();
+  const m = s.match(/^(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})$/);
+  if (!m) return NaN;
+  return Date.parse(`${m[1]}-${m[2]}-${m[3]}T${m[4]}:${m[5]}:${m[6]}+09:00`);
+}
+
+function extractNaverSmartEditorText(rawContents, maxChars = 2500) {
+  const str = String(rawContents || "").trim();
+  if (!str) return "";
+  if (str.startsWith("{")) {
+    try {
+      const doc = JSON.parse(str);
+      const chunks = [];
+      const walk = (node) => {
+        if (!node || typeof node !== "object") return;
+        if (typeof node.value === "string" && node.value.trim()) {
+          chunks.push(node.value.trim());
+        }
+        for (const v of Object.values(node)) {
+          if (Array.isArray(v)) v.forEach(walk);
+          else if (v && typeof v === "object") walk(v);
+        }
+      };
+      walk(doc);
+      return chunks.join(" ").replace(/\s+/g, " ").trim().slice(0, maxChars);
+    } catch {}
+  }
+  return decodeXml(str.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim().slice(0, maxChars);
+}
+
+export async function fetchNaverLoungeCandidates(
+  games,
+  { maxAgeHours = 168, perLoungeLimit = 30, delayMs = 300, maxChars = 2500 } = {}
+) {
+  const targets = [];
+  const seenLoungeIds = new Set();
+  for (const g of games || []) {
+    const loungeId =
+      g.naver_lounge_id ||
+      extractNaverLoungeId(g.official_url) ||
+      extractNaverLoungeId(g.redeem_url);
+    if (!loungeId || seenLoungeIds.has(loungeId)) continue;
+    seenLoungeIds.add(loungeId);
+    targets.push({ gameId: g.id, name: g.short_name || g.name, loungeId });
+  }
+
+  if (!targets.length) {
+    console.log("[Naver Lounge] 0 games with naver_lounge_id; skipping.");
+    return [];
+  }
+
+  const nowMs = Date.now();
+  const maxAgeMs = maxAgeHours * 3600 * 1000;
+  const officialBoardRe = /공지|이벤트|쿠폰|업데이트|개발자|GM|소식|안내|점검|혜택/i;
+  const candidates = [];
+
+  for (let i = 0; i < targets.length; i += 1) {
+    const t = targets[i];
+    if (i > 0) await sleep(delayMs);
+    const url = `https://comm-api.game.naver.com/nng_main/v1/community/lounge/${encodeURIComponent(
+      t.loungeId
+    )}/feed?limit=${perLoungeLimit}&offset=0&order=NEW`;
+    try {
+      const res = await fetch(url, {
+        headers: { "User-Agent": USER_AGENT, Accept: "application/json" },
+        signal: AbortSignal.timeout(8000),
+      });
+      if (!res.ok) {
+        console.warn(`[Naver Lounge ${t.loungeId}] HTTP ${res.status}`);
+        continue;
+      }
+      const data = await res.json();
+      const feeds = Array.isArray(data?.content?.feeds) ? data.content.feeds : [];
+      let matched = 0;
+      for (const item of feeds) {
+        const feed = item?.feed;
+        const board = item?.board;
+        if (!feed?.feedId || !feed?.title) continue;
+        const isOfficial =
+          officialBoardRe.test(board?.boardName || "") ||
+          item?.user?.userRole === "MANAGER" ||
+          feed.pinned === true;
+        if (!isOfficial) continue;
+
+        const createdMs = parseNaverDateToMs(feed.createdDate);
+        if (!Number.isNaN(createdMs) && nowMs - createdMs > maxAgeMs) continue;
+
+        const cleanTitle = decodeXml(feed.title).replace(/\s+/g, " ").trim();
+        const text = extractNaverSmartEditorText(feed.contents, maxChars);
+        if (!text) continue;
+
+        candidates.push({
+          source: `Naver Lounge (${t.name})`,
+          game_id: t.gameId,
+          lounge_id: t.loungeId,
+          board: board?.boardName || "공지",
+          title: cleanTitle,
+          link: `https://game.naver.com/lounge/${t.loungeId}/board/detail/${feed.feedId}`,
+          pubDate: Number.isNaN(createdMs) ? new Date().toISOString() : new Date(createdMs).toISOString(),
+          snippet: text.slice(0, 600),
+          articleText: text,
+        });
+        matched += 1;
+      }
+      console.log(`[Naver Lounge ${t.loungeId}] feeds=${feeds.length}, officialMatched=${matched}`);
+    } catch (err) {
+      console.warn(`[Naver Lounge ${t.loungeId}] failed: ${err.message}`);
+    }
+  }
+
+  return candidates;
+}
+
+export function backfillNaverLoungeIds(games, coupons) {
+  let updated = false;
+  const byId = new Map((games || []).map((g) => [g.id, g]));
+  for (const g of games || []) {
+    if (g.naver_lounge_id) continue;
+    const found = extractNaverLoungeId(g.official_url) || extractNaverLoungeId(g.redeem_url);
+    if (found) {
+      g.naver_lounge_id = found;
+      updated = true;
+    }
+  }
+  for (const c of coupons || []) {
+    const loungeId = extractNaverLoungeId(c.source_url);
+    if (!loungeId) continue;
+    const g = byId.get(c.game_id);
+    if (g && !g.naver_lounge_id) {
+      g.naver_lounge_id = loungeId;
+      updated = true;
+    }
+  }
+  return updated;
+}
+
 export async function fetchRssNewsCandidates(feeds, keywordsRegex, maxAgeHours = 168) {
   const cutoffMs = Date.now() - maxAgeHours * 3600 * 1000;
   const candidates = [];
@@ -629,6 +771,8 @@ function extractOfficialLinksFromHtml(html, radarHost) {
       const host = u.hostname.toLowerCase();
       if (host === radarHost || host.endsWith(`.${radarHost}`)) continue;
       if (ignoreHostRe.test(host)) continue;
+      const radarSlug = radarHost.split(".")[0];
+      if (radarSlug && u.pathname.toLowerCase().includes(radarSlug)) continue;
       const normalized = `${u.origin}${u.pathname}${u.search}`;
       if (seen.has(normalized)) continue;
       seen.add(normalized);
@@ -1019,6 +1163,9 @@ function processGeminiDiscoveryPayload(
         official_url: g.official_url || "https://codedrop.pages.dev",
         redeem_url: g.redeem_url || null,
         redeem_url_template: g.redeem_url_template || null,
+        ...(extractNaverLoungeId(g.official_url) || extractNaverLoungeId(g.redeem_url)
+          ? { naver_lounge_id: extractNaverLoungeId(g.official_url) || extractNaverLoungeId(g.redeem_url) }
+          : {}),
         summary: String(g.summary || `${g.short_name} 공식 쿠폰 및 입력 가이드입니다.`).trim(),
         description: String(g.description || `${g.name}의 최신 쿠폰 번호와 입력 방법을 안내합니다.`).trim(),
         reward_table: Array.isArray(g.reward_table) ? g.reward_table : [],
