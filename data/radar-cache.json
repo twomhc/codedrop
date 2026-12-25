@@ -60,8 +60,8 @@
     "checked_at": "2026-12-24T22:56:24.512Z"
   },
   "https://couponquest.net/games/google": {
-    "lastmod": "2026-12-25T05:35:08+09:00",
-    "checked_at": "2026-12-24T22:56:26.436Z"
+    "lastmod": "2026-12-25T15:35:01+09:00",
+    "checked_at": "2026-12-25T06:42:33.058Z"
   },
   "https://couponquest.net/games/reverse": {
     "lastmod": "2026-12-25T05:35:07+09:00",
@@ -306,5 +306,81 @@
   "https://couponquest.net/games/gp-2": {
     "lastmod": "2026-12-23T08:05:01+09:00",
     "checked_at": "2026-12-25T05:38:40.185Z"
+  },
+  "https://gametory.kr/coupon/cheonma-avengers/": {
+    "lastmod": "",
+    "checked_at": "2026-12-25T06:42:15.265Z"
+  },
+  "https://gametory.kr/coupon/city-demon-hunters/": {
+    "lastmod": "",
+    "checked_at": "2026-12-25T06:42:17.003Z"
+  },
+  "https://gametory.kr/coupon/doomsday-warrior/": {
+    "lastmod": "",
+    "checked_at": "2026-12-25T06:42:18.858Z"
+  },
+  "https://gametory.kr/coupon/krlqs/": {
+    "lastmod": "",
+    "checked_at": "2026-12-25T06:42:20.590Z"
+  },
+  "https://gametory.kr/coupon/immortal-rising/": {
+    "lastmod": "",
+    "checked_at": "2026-12-25T06:42:22.236Z"
+  },
+  "https://gametory.kr/coupon/busy-savior/": {
+    "lastmod": "",
+    "checked_at": "2026-12-25T06:42:24.051Z"
+  },
+  "https://gametory.kr/coupon/shaonian/": {
+    "lastmod": "",
+    "checked_at": "2026-12-25T06:42:25.802Z"
+  },
+  "https://gametory.kr/coupon/yeonun/": {
+    "lastmod": "",
+    "checked_at": "2026-12-25T06:42:27.421Z"
+  },
+  "https://gametory.kr/coupon/rogw/": {
+    "lastmod": "",
+    "checked_at": "2026-12-25T06:42:29.150Z"
+  },
+  "https://gametory.kr/coupon/kingshot/": {
+    "lastmod": "",
+    "checked_at": "2026-12-25T06:42:30.797Z"
+  },
+  "https://couponquest.net/games/lost-sword": {
+    "lastmod": "2026-12-25T15:35:01+09:00",
+    "checked_at": "2026-12-25T06:42:34.762Z"
+  },
+  "https://couponquest.net/games/l2m": {
+    "lastmod": "2026-12-23T04:59:00+09:00",
+    "checked_at": "2026-12-25T06:42:36.469Z"
+  },
+  "https://couponquest.net/games/solo-leveling-arise": {
+    "lastmod": "2026-12-22T07:05:01+09:00",
+    "checked_at": "2026-12-25T06:42:38.303Z"
+  },
+  "https://couponquest.net/games/com-tg-ysczg-kr": {
+    "lastmod": "2026-12-21T23:59:00+09:00",
+    "checked_at": "2026-12-25T06:42:39.994Z"
+  },
+  "https://couponquest.net/games/google-2": {
+    "lastmod": "2026-12-21T23:59:00+09:00",
+    "checked_at": "2026-12-25T06:42:41.703Z"
+  },
+  "https://couponquest.net/games/top-heroes": {
+    "lastmod": "2026-12-21T21:35:02+09:00",
+    "checked_at": "2026-12-25T06:42:43.404Z"
+  },
+  "https://couponquest.net/games/google-4": {
+    "lastmod": "2026-12-21T17:05:01+09:00",
+    "checked_at": "2026-12-25T06:42:45.108Z"
+  },
+  "https://couponquest.net/games/stellasora": {
+    "lastmod": "2026-12-21T16:55:01+09:00",
+    "checked_at": "2026-12-25T06:42:46.807Z"
+  },
+  "https://couponquest.net/games/net-gameduo-el": {
+    "lastmod": "2026-12-20T13:25:01+09:00",
+    "checked_at": "2026-12-25T06:42:48.511Z"
   }
 }

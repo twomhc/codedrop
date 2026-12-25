@@ -4170,5 +4170,551 @@
       }
     ],
     "updated_at": "2026-12-25T05:39:21.755Z"
+  },
+  {
+    "id": "cheonma-avengers",
+    "slug": "cheonma-avengers",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "천마: 복수자들",
+    "short_name": "천마: 복수자들",
+    "seo_keywords": [
+      "천마 복수자들 쿠폰",
+      "천마 복수자들 리딤코드",
+      "천마 복수자들 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "천마: 복수자들 최신 공용 쿠폰 및 입력 방법 안내",
+    "description": "천마: 복수자들에서 사용할 수 있는 유효한 공용 쿠폰 코드를 모았습니다. 게임 내 메뉴에서 간편하게 등록하고 보상을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "게임 재화 및 아이템",
+        "typical_amount": "다양함",
+        "usage": "캐릭터 성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 안 '보너스' 메뉴 열기",
+      "'패키지 코드 교환'에 코드 입력 (대소문자 그대로)",
+      "보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "천마: 복수자들 쿠폰은 어디에 입력하나요?",
+        "a": "게임 안 '보너스' 메뉴를 열고 '패키지 코드 교환'에서 코드를 입력하면 됩니다."
+      }
+    ],
+    "updated_at": "2026-12-25T06:43:01.958Z"
+  },
+  {
+    "id": "city-demon-hunters",
+    "slug": "city-demon-hunters",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "시티 데몬헌터즈: 각성자들",
+    "short_name": "시티 데몬헌터즈",
+    "seo_keywords": [
+      "시티 데몬헌터즈 쿠폰",
+      "시티 데몬헌터즈 리딤코드",
+      "시티 데몬헌터즈 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "시티 데몬헌터즈: 각성자들 최신 공용 쿠폰 및 등록 방법 안내",
+    "description": "시티 데몬헌터즈: 각성자들에서 사용 가능한 유효한 공용 쿠폰 번호를 제공합니다. 우편함을 통해 보상을 받아보세요.",
+    "reward_table": [
+      {
+        "item": "게임 아이템",
+        "typical_amount": "다양함",
+        "usage": "성장 및 강화"
+      }
+    ],
+    "redeem_steps": [
+      "메인 화면 [혜택] 누르기",
+      "[쿠폰 교환] 선택 후 코드 입력 및 [제출]",
+      "우편함에서 보상 받기"
+    ],
+    "faqs": [
+      {
+        "q": "시티 데몬헌터즈 쿠폰은 어디에 입력하나요?",
+        "a": "메인 화면 [혜택]에서 [쿠폰 교환]을 선택하여 코드를 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T06:43:01.958Z"
+  },
+  {
+    "id": "last-girl-warrior",
+    "slug": "last-girl-warrior",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "라스트 소녀 전사",
+    "short_name": "라스트 소녀 전사",
+    "seo_keywords": [
+      "라스트 소녀 전사 쿠폰",
+      "라스트 소녀 전사 리딤코드",
+      "라스트 소녀 전사 쿠폰번호"
+    ],
+    "developer": "STOVE",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "라스트 소녀 전사 최신 공용 쿠폰 및 입력 방법 안내",
+    "description": "라스트 소녀 전사 출시 기념 및 공용 쿠폰 코드를 모았습니다. 설정 메뉴에서 코드를 입력해 보상을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "출시 기념 보상",
+        "typical_amount": "다양함",
+        "usage": "성장 지원"
+      }
+    ],
+    "redeem_steps": [
+      "게임 안 설정(또는 프로필) 메뉴에서 '쿠폰' 찾기",
+      "쿠폰 코드 입력",
+      "우편함에서 보상 받기"
+    ],
+    "faqs": [
+      {
+        "q": "라스트 소녀 전사 쿠폰은 어디에 입력하나요?",
+        "a": "게임 안 설정 또는 프로필 메뉴의 '쿠폰' 항목에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T06:43:01.958Z"
+  },
+  {
+    "id": "immortal-rising",
+    "slug": "immortal-rising",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "이모탈 라이징: 불멸의 각성",
+    "short_name": "이모탈 라이징",
+    "seo_keywords": [
+      "이모탈 라이징 쿠폰",
+      "이모탈 라이징 리딤코드",
+      "이모탈 라이징 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "이모탈 라이징: 불멸의 각성 최신 공용 쿠폰 정보",
+    "description": "이모탈 라이징: 불멸의 각성에서 사용 가능한 공용 쿠폰 코드 목록입니다. 프로필 메뉴를 통해 간편하게 등록하세요.",
+    "reward_table": [
+      {
+        "item": "성장 재화",
+        "typical_amount": "다양함",
+        "usage": "전투력 강화"
+      }
+    ],
+    "redeem_steps": [
+      "메인 화면 왼쪽 위 프로필 누르기",
+      "[교환 코드] 선택 후 코드 입력",
+      "우편함에서 보상 받기"
+    ],
+    "faqs": [
+      {
+        "q": "이모탈 라이징 쿠폰은 어디에 입력하나요?",
+        "a": "메인 화면 좌측 상단의 프로필을 누른 뒤 [교환 코드] 메뉴에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T06:43:01.958Z"
+  },
+  {
+    "id": "busy-saviour",
+    "slug": "busy-saviour",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "비지 세이비어",
+    "short_name": "비지세이비어",
+    "seo_keywords": [
+      "비지 세이비어 쿠폰",
+      "비지 세이비어 리딤코드",
+      "비지세이비어 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "비지 세이비어 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "비지 세이비어에서 사용 가능한 유효한 공용 쿠폰 번호와 보상 안내입니다.",
+    "reward_table": [
+      {
+        "item": "게임 재화 및 아이템",
+        "typical_amount": "각 쿠폰별 상이",
+        "usage": "성장 및 강화"
+      }
+    ],
+    "redeem_steps": [
+      "메인 화면 오른쪽 '더보기' 누르기",
+      "설정 → 교환코드 선택",
+      "쿠폰 코드 입력 후 확인"
+    ],
+    "faqs": [
+      {
+        "q": "비지 세이비어 쿠폰은 어디서 입력하나요?",
+        "a": "메인 화면의 더보기 및 설정 메뉴에서 교환코드를 통해 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T06:43:18.297Z"
+  },
+  {
+    "id": "gangho-beginning",
+    "slug": "gangho-beginning",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "소년가행: 강호의 시작",
+    "short_name": "소년가행",
+    "seo_keywords": [
+      "소년가행 강호의 시작 쿠폰",
+      "소년가행 리딤코드",
+      "소년가행 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "소년가행: 강호의 시작 최신 공용 쿠폰 및 리딤 코드 모음",
+    "description": "소년가행: 강호의 시작에서 사용 가능한 유효한 쿠폰 코드와 입력 방법을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "천강석, 잠룡패 등",
+        "typical_amount": "수량 상이",
+        "usage": "캐릭터 육성"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 프로필 메뉴 이동",
+      "쿠폰 메뉴 선택",
+      "코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "소년가행 쿠폰 입력은 어떻게 하나요?",
+        "a": "설정 또는 프로필의 쿠폰 메뉴에서 코드를 입력하고 우편함에서 보상을 받을 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T06:43:18.297Z"
+  },
+  {
+    "id": "wwm",
+    "slug": "wwm",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "연운",
+    "short_name": "연운",
+    "seo_keywords": [
+      "연운 쿠폰",
+      "연운 리딤코드",
+      "연운 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "연운 모바일 게임 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "연운에서 사용 가능한 활성 쿠폰 코드와 보상 목록을 안내합니다.",
+    "reward_table": [
+      {
+        "item": "장명옥 등",
+        "typical_amount": "수량 상이",
+        "usage": "아이템 교환 및 강화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 프로필 메뉴 이동",
+      "쿠폰 메뉴 선택",
+      "코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "연운 쿠폰은 어디서 등록하나요?",
+        "a": "게임 안 설정 또는 프로필 메뉴의 쿠폰 항목에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T06:43:18.297Z"
+  },
+  {
+    "id": "log-w-remains-of-god",
+    "slug": "log-w-remains-of-god",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "로그W : 리메인즈 오브 갓",
+    "short_name": "로그W",
+    "seo_keywords": [
+      "로그W 쿠폰",
+      "로그W 리딤코드",
+      "로그W 쿠폰번호"
+    ],
+    "developer": "Efun Company",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "모바일 방치형 RPG 로그W 최신 쿠폰 모음",
+    "description": "로그W : 리메인즈 오브 갓에서 사용할 수 있는 유효한 공용 리딤 코드와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "200개",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "1. 게임 실행 후 좌측 상단 프로필 아이콘 터치",
+      "2. 코드 보상 메뉴 이동",
+      "3. 쿠폰 코드 입력 및 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 후 보상이 안 들어오나요?",
+        "a": "우편함이나 가방을 확인해 보세요."
+      }
+    ],
+    "updated_at": "2026-12-25T06:43:26.787Z"
+  },
+  {
+    "id": "lost-sword",
+    "slug": "lost-sword",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "로스트 소드",
+    "short_name": "로스트소드",
+    "seo_keywords": [
+      "로스트소드 쿠폰",
+      "로스트소드 리딤코드",
+      "로스트소드 쿠폰번호"
+    ],
+    "developer": "Wemade Connect",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "수집형 액션 RPG 로스트 소드 최신 쿠폰 모음",
+    "description": "로스트 소드에서 사용할 수 있는 유효한 공용 리딤 코드와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "1,000개",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "1. 게임 내 설정 메뉴 이동",
+      "2. 쿠폰 입력란 선택",
+      "3. 코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 위치가 어디인가요?",
+        "a": "게임 내 설정 메뉴에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T06:43:26.787Z"
+  },
+  {
+    "id": "heroes-tales-2",
+    "slug": "heroes-tales-2",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "히어로즈 테일즈2",
+    "short_name": "히어로즈테일즈2",
+    "seo_keywords": [
+      "히어로즈테일즈2 쿠폰",
+      "히어로즈테일즈2 리딤코드",
+      "히어로즈테일즈2 쿠폰번호"
+    ],
+    "developer": "37 Mobile Games",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "오픈 세계관 MMORPG 히어로즈 테일즈2 최신 쿠폰 모음",
+    "description": "히어로즈 테일즈2에서 사용할 수 있는 유효한 공용 리딤 코드와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "300개",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "1. 캐릭터 25레벨 달성",
+      "2. 화면의 혜택 메뉴 이동",
+      "3. 교환코드 선택 후 입력"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 조건이 있나요?",
+        "a": "캐릭터 25레벨 달성 후 이용 가능합니다."
+      }
+    ],
+    "updated_at": "2026-12-25T06:43:26.787Z"
+  },
+  {
+    "id": "eclipse-the-awakening",
+    "slug": "eclipse-the-awakening",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "이클립스: 더 어웨이크닝",
+    "short_name": "이클립스",
+    "seo_keywords": [
+      "이클립스 더 어웨이크닝 쿠폰",
+      "이클립스 리딤코드",
+      "이클립스 쿠폰번호"
+    ],
+    "developer": "Smilegate, Inc.",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "이클립스: 더 어웨이크닝 최신 공용 쿠폰 및 보상 모음",
+    "description": "이클립스: 더 어웨이크닝에서 사용할 수 있는 유효한 공용 쿠폰 코드와 보상 정보를 제공합니다. 게임 내 설정 메뉴에서 코드를 입력하여 다양한 보상을 획득할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "골드 및 강화석",
+        "typical_amount": "다량",
+        "usage": "캐릭터 및 장비 성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 메뉴 실행",
+      "설정 및 계정 메뉴 선택",
+      "쿠폰 번호 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 보상은 어디로 지급되나요?",
+        "a": "입력 완료 시 게임 내 우편함으로 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-25T06:43:36.953Z"
+  },
+  {
+    "id": "top-heroes",
+    "slug": "top-heroes",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "탑 히어로즈",
+    "short_name": "탑히어로즈",
+    "seo_keywords": [
+      "탑 히어로즈 쿠폰",
+      "탑히어로즈 리딤코드",
+      "탑 히어로즈 쿠폰번호"
+    ],
+    "developer": "RiverGame",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "탑 히어로즈 최신 공용 쿠폰 및 보상 안내",
+    "description": "탑 히어로즈의 사용 가능한 공용 쿠폰 코드와 보상 목록입니다. 게임 내 설정에서 교환 코드를 입력하여 보상을 수령할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "다이아 및 모집권",
+        "typical_amount": "다량",
+        "usage": "영웅 소환 및 성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 프로필 메뉴 이동",
+      "교환 코드 입력란 선택",
+      "코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력란이 안 보인다면?",
+        "a": "기지 레벨 조건이나 게임 버전을 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T06:43:36.953Z"
+  },
+  {
+    "id": "stellar-sora",
+    "slug": "stellar-sora",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "스텔라 소라",
+    "short_name": "스텔라소라",
+    "seo_keywords": [
+      "스텔라 소라 쿠폰",
+      "스텔라소라 리딤코드",
+      "스텔라 소라 쿠폰번호"
+    ],
+    "developer": "Yostar Limited.",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "스텔라 소라 최신 공용 쿠폰 코드 및 등록 방법",
+    "description": "스텔라 소라에서 사용 가능한 유효 쿠폰과 보상 정보를 안내합니다. 공식 웹사이트의 쿠폰 교환 페이지를 통해 등록할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "성장 재화",
+        "typical_amount": "다량",
+        "usage": "캐릭터 강화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 프로필에서 UID 확인",
+      "공식 웹사이트 쿠폰 교환 페이지 접속",
+      "UID 및 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "UID는 어디서 확인하나요?",
+        "a": "게임 내 프로필 화면에서 확인할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T06:43:36.953Z"
   }
 ]
