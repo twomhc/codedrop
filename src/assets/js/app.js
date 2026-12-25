@@ -2,6 +2,25 @@
   const PIN_STORAGE_KEY = "codedrop_pinned_games";
   const REDEEMED_STORAGE_KEY = "codedrop_redeemed_codes";
   const LAST_VISIT_KEY = "codedrop_last_visit_ms";
+  const VOTE_STORAGE_KEY = "codedrop_votes";
+
+  function loadJsonObj(key) {
+    try {
+      const raw = localStorage.getItem(key);
+      const parsed = JSON.parse(raw || "{}");
+      return parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : {};
+    } catch {
+      return {};
+    }
+  }
+
+  function saveJsonObj(key, obj) {
+    try {
+      localStorage.setItem(key, JSON.stringify(obj));
+    } catch {
+      // ignore
+    }
+  }
 
   function loadJsonSet(key) {
     try {
@@ -34,8 +53,11 @@
     categories: [],
     gamesMap: new Map(),
     coupons: [],
+    events: [],
     pinnedGames: loadJsonSet(PIN_STORAGE_KEY),
     redeemedIds: loadJsonSet(REDEEMED_STORAGE_KEY),
+    userVotes: loadJsonObj(VOTE_STORAGE_KEY),
+    voteCounts: {},
     prevVisitMs: loadLastVisitMs(),
     selectedCategory: "all",
     selectedStatus: "active",
@@ -56,6 +78,7 @@
     emptyState: document.getElementById("emptyState"),
     resetFiltersBtn: document.getElementById("resetFiltersBtn"),
     expiringWidget: document.getElementById("expiringWidget"),
+    nextEventBar: document.getElementById("nextEventBar"),
     myGamesBar: document.getElementById("myGamesBar"),
     resetRedeemedBtn: document.getElementById("resetRedeemedBtn"),
     shareCopyHubBtn: document.getElementById("shareCopyHubBtn"),
@@ -303,6 +326,30 @@
       });
   }
 
+  function renderNextEventBar() {
+    if (!els.nextEventBar) return;
+    const nowMs = Date.now();
+    const upcoming = (state.events || [])
+      .filter((ev) => ev?.date && Date.parse(ev.date) > nowMs)
+      .sort((a, b) => Date.parse(a.date) - Date.parse(b.date))[0];
+
+    if (!upcoming) {
+      els.nextEventBar.hidden = true;
+      els.nextEventBar.innerHTML = "";
+      return;
+    }
+
+    els.nextEventBar.hidden = false;
+    els.nextEventBar.innerHTML = `
+      <a class="next-event-pill" href="${escapeHtml(upcoming.url || "/calendar/")}">
+        <span class="next-event-tag">NEXT EVENT</span>
+        <strong class="next-event-title">${escapeHtml(upcoming.title)}</strong>
+        <span class="next-event-note">${escapeHtml(upcoming.note || "")}</span>
+        <span class="next-event-dday" data-countdown="${escapeHtml(upcoming.date)}">${escapeHtml(formatCountdown(upcoming.date, nowMs))}</span>
+      </a>
+    `;
+  }
+
   function updateResetRedeemedBtn() {
     if (!els.resetRedeemedBtn) return;
     els.resetRedeemedBtn.hidden = state.redeemedIds.size === 0;
@@ -423,8 +470,22 @@
               ? `<button type="button" class="hub-code-pill js-copy-btn" data-code="${escapeHtml(coupon.code)}" data-coupon-id="${escapeHtml(coupon.id)}" title="클릭하여 코드 복사">${escapeHtml(coupon.code)}</button>`
               : `<span class="hub-offer-title">${escapeHtml(formatDisplayTitle(coupon))}</span>`;
 
+            const userVote = state.userVotes[coupon.id];
+            const vc = state.voteCounts[coupon.id] || { up: 0, down: 0 };
+            const upNum = vc.up + (userVote === "up" && !vc._synced ? 1 : 0);
+            const downNum = vc.down + (userVote === "down" && !vc._synced ? 1 : 0);
+            const voteHtml = isCode
+              ? `
+                <span class="vote-group" role="group" aria-label="코드 작동 여부 피드백">
+                  <button type="button" class="vote-btn ${userVote === "up" ? "active-up" : ""}" data-vote="up" data-vote-id="${escapeHtml(coupon.id)}" title="잘 작동함">👍${upNum > 0 ? ` <span>${upNum}</span>` : ""}</button>
+                  <button type="button" class="vote-btn ${userVote === "down" ? "active-down" : ""}" data-vote="down" data-vote-id="${escapeHtml(coupon.id)}" title="안 됨/만료">👎${downNum > 0 ? ` <span>${downNum}</span>` : ""}</button>
+                </span>
+              `
+              : "";
+
             const rowActions = isCode
               ? `
+                ${voteHtml}
                 <button type="button" class="btn btn-secondary btn-xs js-copy-btn" data-code="${escapeHtml(coupon.code)}" data-coupon-id="${escapeHtml(coupon.id)}">복사</button>
                 <a class="btn btn-primary btn-xs${action.external ? " js-copy-go-btn" : ""}" ${action.external ? `data-code="${escapeHtml(coupon.code)}" data-coupon-id="${escapeHtml(coupon.id)}" ` : ""}href="${escapeHtml(action.href)}" ${action.external ? 'target="_blank" rel="noopener noreferrer"' : ""}>${escapeHtml(action.label)}</a>
               `
@@ -847,6 +908,37 @@
         return;
       }
 
+      const voteBtn = e.target.closest("[data-vote]");
+      if (voteBtn) {
+        const cid = voteBtn.getAttribute("data-vote-id");
+        const vType = voteBtn.getAttribute("data-vote");
+        if (!cid || (vType !== "up" && vType !== "down")) return;
+        if (state.userVotes[cid]) {
+          showToast("이미 이 코드에 피드백을 남겼습니다.");
+          return;
+        }
+        state.userVotes[cid] = vType;
+        saveJsonObj(VOTE_STORAGE_KEY, state.userVotes);
+        renderCoupons();
+        showToast(vType === "up" ? "👍 작동 확인 피드백 감사합니다!" : "👎 만료/오류 피드백 감사합니다!");
+        fetch("/api/vote", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ id: cid, vote: vType }),
+        })
+          .then((r) => (r.ok ? r.json() : null))
+          .then((res) => {
+            if (res?.persistent && res?.counts) {
+              state.voteCounts[cid] = { ...res.counts, _synced: true };
+              renderCoupons();
+            }
+          })
+          .catch(() => {
+            // graceful fallback: local state already updated
+          });
+        return;
+      }
+
       const expandBtn = e.target.closest("[data-expand-game]");
       if (expandBtn) {
         const gameId = expandBtn.getAttribute("data-expand-game");
@@ -910,18 +1002,44 @@
     });
   }
 
+  async function fetchVoteCounts() {
+    const nowMs = Date.now();
+    const activeIds = state.coupons
+      .filter((c) => c.offer_type === "redeem_code" && getCouponStatus(c, nowMs) !== "expired")
+      .slice(0, 100)
+      .map((c) => c.id);
+    if (!activeIds.length) return;
+    try {
+      const res = await fetch(`/api/vote?ids=${encodeURIComponent(activeIds.join(","))}`);
+      if (!res.ok) return;
+      const data = await res.json();
+      if (data?.persistent && data?.counts) {
+        for (const [k, v] of Object.entries(data.counts)) {
+          state.voteCounts[k] = { ...v, _synced: true };
+        }
+        renderCoupons();
+      }
+    } catch {
+      // graceful fallback
+    }
+  }
+
   async function init() {
     bindEvents();
     try {
-      const [categoriesRes, gamesRes, couponsRes] = await Promise.all([
+      const [categoriesRes, gamesRes, couponsRes, eventsRes] = await Promise.all([
         fetch("/data/categories.json"),
         fetch("/data/games.json"),
         fetch("/data/coupons.json"),
+        fetch("/data/events.json").catch(() => null),
       ]);
       state.categories = await categoriesRes.json();
       const games = await gamesRes.json();
       games.forEach((g) => state.gamesMap.set(g.id, g));
       state.coupons = await couponsRes.json();
+      if (eventsRes && eventsRes.ok) {
+        state.events = await eventsRes.json();
+      }
 
       if (window.CODEDROP_LIVE_ENDPOINT) {
         try {
@@ -939,11 +1057,13 @@
       }
 
       updateHeroStats();
+      renderNextEventBar();
       updateResetRedeemedBtn();
       renderMyGamesBar();
       renderCategoryChips();
       renderExpiringWidget();
       renderCoupons();
+      fetchVoteCounts();
       setInterval(tickCountdowns, 1000);
       setTimeout(() => {
         try {

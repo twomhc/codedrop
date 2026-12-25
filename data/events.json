@@ -1,0 +1,18 @@
+[
+  {
+    "id": "epic-daily-free-next",
+    "title": "에픽게임즈 다음 무료 게임 공개",
+    "category": "free-game",
+    "date": "2026-12-26T01:00:00+09:00",
+    "url": "/guide/epic-games-store/",
+    "note": "홀리데이 기간 매일 01:00 KST (16:00 UTC) 교체"
+  },
+  {
+    "id": "year-end-coupons-expiry",
+    "title": "연말 한정 주요 쿠폰 일괄 마감",
+    "category": "mobile-game",
+    "date": "2026-12-31T23:59:00+09:00",
+    "url": "/calendar/",
+    "note": "12월 31일 종료 예정 코드 사전 확인"
+  }
+]

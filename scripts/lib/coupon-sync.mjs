@@ -655,6 +655,49 @@ export async function fetchNaverLoungeCandidates(
   return candidates;
 }
 
+export function auditActiveCouponsAgainstRadar(coupons, radarCachePath, nowMs = Date.now()) {
+  let radarCache = {};
+  try {
+    if (fs.existsSync(radarCachePath)) {
+      radarCache = JSON.parse(fs.readFileSync(radarCachePath, "utf8"));
+    }
+  } catch {
+    radarCache = {};
+  }
+
+  const active = coupons.filter((c) => c.status !== "expired");
+  const suspiciousCodes = [];
+  const staleNoExpiry = [];
+  const staleDaysMs = 14 * 24 * 3600 * 1000;
+
+  for (const c of active) {
+    if (c.offer_type === "redeem_code" && c.code) {
+      const codeStr = String(c.code);
+      if (/\s|[?!]|[가-힣]/.test(codeStr) || codeStr.length < 4 || codeStr.length > 32) {
+        suspiciousCodes.push(`${c.game_id}:${codeStr}`);
+      }
+    }
+    if (!c.expires_at) {
+      const refMs = Date.parse(c.verified_at || c.starts_at || 0);
+      if (!Number.isNaN(refMs) && nowMs - refMs > staleDaysMs) {
+        staleNoExpiry.push(`${c.game_id}:${c.code || c.id}`);
+      }
+    }
+  }
+
+  const radarCount = Object.keys(radarCache).length;
+  console.log(
+    `[Quality Audit] active=${active.length}, radar_sources=${radarCount}, suspicious_codes=${suspiciousCodes.length}, stale_no_expiry=${staleNoExpiry.length}`
+  );
+  if (suspiciousCodes.length > 0) {
+    console.log(`[Quality Audit] suspicious codes: ${suspiciousCodes.slice(0, 15).join(", ")}`);
+  }
+  if (staleNoExpiry.length > 0) {
+    console.log(`[Quality Audit] stale no-expiry (>14d): ${staleNoExpiry.slice(0, 15).join(", ")}`);
+  }
+  return { suspiciousCodes, staleNoExpiry, radarCount };
+}
+
 export function backfillNaverLoungeIds(games, coupons) {
   let updated = false;
   const byId = new Map((games || []).map((g) => [g.id, g]));

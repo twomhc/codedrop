@@ -893,13 +893,14 @@ a:hover {
   display: flex;
   align-items: center;
   gap: 7px;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+  min-width: 0;
 }
 
 .game-link {
   color: #fff;
   font-weight: 800;
-  font-size: 1rem;
+  font-size: 0.98rem;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -911,24 +912,32 @@ a:hover {
 }
 
 .hub-count-badge {
-  font-size: 0.72rem;
+  font-size: 0.71rem;
   font-weight: 700;
   color: var(--success);
   background: var(--success-bg);
   padding: 2px 7px;
   border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .hub-meta-sub {
   display: flex;
   align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
+  gap: 6px;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  overflow: hidden;
+  margin-top: 2px;
 }
 
 .hub-cat-label {
-  font-size: 0.76rem;
+  font-size: 0.75rem;
   color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .hub-verified-badge {
@@ -999,7 +1008,7 @@ a:hover {
   display: flex;
   align-items: center;
   gap: 6px;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   min-width: 0;
 }
 
@@ -1026,20 +1035,16 @@ a:hover {
 
 .hub-code-pill {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-size: 0.82rem;
+  font-size: 0.78rem;
   font-weight: 800;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
   color: var(--primary);
   background: var(--surface-muted);
   border: 1px dashed rgba(56, 189, 248, 0.4);
   border-radius: 6px;
-  padding: 3px 8px;
+  padding: 2px 7px;
   cursor: pointer;
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  min-width: 0;
-  max-width: 100%;
   transition: background 0.15s, border-color 0.15s;
 }
 
@@ -2001,6 +2006,99 @@ a:hover {
   margin: 0;
   color: var(--text-soft);
   font-size: 0.88rem;
+}
+
+/* Next Event Bar */
+.next-event-bar {
+  margin-top: 12px;
+}
+
+.next-event-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: rgba(15, 23, 42, 0.78);
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  border-radius: 12px;
+  padding: 9px 14px;
+  text-decoration: none;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.next-event-pill:hover {
+  border-color: var(--primary);
+  background: rgba(15, 23, 42, 0.95);
+  text-decoration: none;
+}
+
+.next-event-tag {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #a5b4fc;
+  background: rgba(99, 102, 241, 0.18);
+  border: 1px solid rgba(99, 102, 241, 0.35);
+  padding: 2px 7px;
+  border-radius: 6px;
+}
+
+.next-event-title {
+  font-size: 0.88rem;
+  color: #fff;
+}
+
+.next-event-note {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.next-event-dday {
+  margin-left: auto;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--primary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Quiet Vote Buttons */
+.vote-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.vote-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  padding: 3px 6px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: border-color 0.15s, color 0.15s, background 0.15s;
+}
+
+.vote-btn:hover {
+  border-color: var(--border-strong);
+  color: #fff;
+}
+
+.vote-btn.active-up {
+  border-color: var(--success-border);
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.vote-btn.active-down {
+  border-color: var(--flash-border);
+  background: var(--flash-bg);
+  color: var(--flash);
 }
 
 /* Toast */

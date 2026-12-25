@@ -1,4 +1,5 @@
 import {
+  auditActiveCouponsAgainstRadar,
   backfillNaverLoungeIds,
   DEFAULT_RADAR_SOURCES,
   dedupeCoupons,
@@ -168,6 +169,7 @@ async function main() {
 
   const dedupedCoupons = dedupeCoupons(coupons);
   saveCoupons(dedupedCoupons);
+  auditActiveCouponsAgainstRadar(dedupedCoupons, "data/radar-cache.json", nowMs);
 
   if (backfillNaverLoungeIds(games, dedupedCoupons)) {
     saveGames(games);
