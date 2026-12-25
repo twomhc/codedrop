@@ -5663,5 +5663,897 @@
     "updated_at": "2026-12-25T12:30:59.768Z",
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/header.jpg",
     "naver_lounge_id": "Player_Unknowns_Battle_Grounds"
+  },
+  {
+    "id": "ragnarok-origin-classic",
+    "slug": "ragnarok-origin-classic",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "라그나로크 오리진 클래식",
+    "short_name": "라그나로크 오리진 클래식",
+    "seo_keywords": [
+      "라그나로크 오리진 클래식 쿠폰",
+      "라그나로크 오리진 클래식 리딤코드",
+      "라그나로크 오리진 클래식 쿠폰번호"
+    ],
+    "developer": "Gravity",
+    "official_url": "https://game.naver.com/lounge/Ragnarok_Origin_Classic_Korean",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Ragnarok_Origin_Classic_Korean",
+    "summary": "라그나로크 오리진 클래식 공식 크리스마스 기념 쿠폰 및 이벤트 정보",
+    "description": "라그나로크 오리진 클래식에서 제공하는 공용 쿠폰 코드를 입력하고 다양한 인게임 보상을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "크리스마스 선물 상자",
+        "typical_amount": "1개",
+        "usage": "인게임 재화 및 아이템 획득"
+      }
+    ],
+    "redeem_steps": [
+      "게임 메인 화면 우측 상단의 [보상] 버튼 클릭",
+      "[쿠폰선물] 란에 쿠폰 코드 입력",
+      "확인 버튼 클릭 후 우편함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력은 어디서 하나요?",
+        "a": "게임 내 [보상] > [쿠폰선물] 메뉴에서 입력하실 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T15:01:39.105Z"
+  },
+  {
+    "id": "animals-garden",
+    "slug": "animals-garden",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "애니멀 가든",
+    "short_name": "애니멀 가든",
+    "seo_keywords": [
+      "애니멀 가든 쿠폰",
+      "애니멀 가든 리딤코드",
+      "애니멀 가든 쿠폰번호"
+    ],
+    "developer": "Animals Garden",
+    "official_url": "https://game.naver.com/lounge/Animals_Garden",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Animals_Garden",
+    "summary": "애니멀 가든 크리스마스 및 주말 깜짝 기프트 코드 안내",
+    "description": "애니멀 가든에서 제공하는 특별 기프트 코드를 입력하고 보상을 받아보세요.",
+    "reward_table": [
+      {
+        "item": "크리스마스 선물 패키지",
+        "typical_amount": "1개",
+        "usage": "인게임 아이템 수령"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 메뉴로 이동합니다.",
+      "리딤코드 입력란에 코드를 입력하고 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "코드가 작동하지 않아요.",
+        "a": "대소문자 및 만료 기간을 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T15:01:39.105Z"
+  },
+  {
+    "id": "age-of-empires-mobile",
+    "slug": "age-of-empires-mobile",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "에이지 오브 엠파이어 모바일",
+    "short_name": "에오엠 모바일",
+    "seo_keywords": [
+      "에이지 오브 엠파이어 모바일 쿠폰",
+      "에이지 오브 엠파이어 모바일 리딤코드",
+      "에오엠 모바일 쿠폰번호"
+    ],
+    "developer": "Timi Studio Group",
+    "official_url": "https://game.naver.com/lounge/Age_of_Empires_Mobile",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Age_of_Empires_Mobile",
+    "summary": "에이지 오브 엠파이어 모바일 크리스마스 패키지 코드 안내",
+    "description": "에이지 오브 엠파이어 모바일 영주님들을 위한 크리스마스 기간 한정 패키지 코드 정보입니다.",
+    "reward_table": [
+      {
+        "item": "크리스마스 패키지 보상",
+        "typical_amount": "1개",
+        "usage": "성장 및 자원 획득"
+      }
+    ],
+    "redeem_steps": [
+      "게임에 접속합니다.",
+      "설정 또는 교환 메뉴에서 패키지 코드를 입력합니다."
+    ],
+    "faqs": [
+      {
+        "q": "교환 기간은 언제까지인가요?",
+        "a": "12월 31일 23:59(UTC+0)까지 사용 가능합니다."
+      }
+    ],
+    "updated_at": "2026-12-25T15:01:39.105Z"
+  },
+  {
+    "id": "merge-teahouse",
+    "slug": "merge-teahouse",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "동방 찻집",
+    "short_name": "동방 찻집",
+    "seo_keywords": [
+      "동방 찻집 쿠폰",
+      "동방 찻집 리딤코드",
+      "동방 찻집 쿠폰번호"
+    ],
+    "developer": "MergeTeahouse",
+    "official_url": "https://game.naver.com/lounge/MergeTeahouse",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "MergeTeahouse",
+    "summary": "동방 찻집 주말 보급품 교환 코드 안내",
+    "description": "동방 찻집 주말 혜택 교환 코드를 입력하고 보상을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "주말 보급품",
+        "typical_amount": "1개",
+        "usage": "성장 재화 획득"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 메뉴로 이동합니다.",
+      "교환 코드 입력란에 코드를 입력합니다."
+    ],
+    "faqs": [
+      {
+        "q": "코드가 만료되었다고 나와요.",
+        "a": "선착순 수량 한정 코드로 조기 마감될 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T15:01:39.105Z"
+  },
+  {
+    "id": "tokyo-ghoul-awakening",
+    "slug": "tokyo-ghoul-awakening",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "도쿄 구울: Awakening",
+    "short_name": "도쿄 구울 Awakening",
+    "seo_keywords": [
+      "도쿄 구울 Awakening 쿠폰",
+      "도쿄 구울 Awakening 리딤코드",
+      "도쿄 구울 쿠폰번호"
+    ],
+    "developer": "Tokyo Ghoul",
+    "official_url": "https://game.naver.com/lounge/tokyo_ghoul_awakening",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "tokyo_ghoul_awakening",
+    "summary": "도쿄 구울: Awakening 크리스마스 혜택 쿠폰 코드 안내",
+    "description": "도쿄 구울: Awakening 크리스마스 선물팩 쿠폰 코드를 입력하고 보상을 받아가세요.",
+    "reward_table": [
+      {
+        "item": "크리스마스 선물팩",
+        "typical_amount": "1개",
+        "usage": "인게임 아이템 획득"
+      }
+    ],
+    "redeem_steps": [
+      "게임 로그인 후 아바타 아래 설정 버튼 클릭",
+      "계정 메뉴 선택",
+      "교환 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "유효기간은 언제까지인가요?",
+        "a": "2027년 01월 31일 23:59까지 사용 가능합니다."
+      }
+    ],
+    "updated_at": "2026-12-25T15:01:39.105Z"
+  },
+  {
+    "id": "ttukkapet",
+    "slug": "ttukkapet",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "뚜까펫: 서바이벌",
+    "short_name": "뚜까펫 서바이벌",
+    "seo_keywords": [
+      "뚜까펫 서바이벌 쿠폰",
+      "뚜까펫 서바이벌 리딤코드",
+      "뚜까펫 쿠폰번호"
+    ],
+    "developer": "Ttukkapet",
+    "official_url": "https://game.naver.com/lounge/ttukkapet",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "ttukkapet",
+    "summary": "뚜까펫: 서바이벌 크리스마스 기념 특별 교환코드 안내",
+    "description": "뚜까펫: 서바이벌 크리스마스 깜짝 선물 교환코드를 입력하고 구슬, 타타 뽑기 등을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "구슬",
+        "typical_amount": "200개",
+        "usage": "성장 재화"
+      },
+      {
+        "item": "타타 뽑기",
+        "typical_amount": "10개",
+        "usage": "뽑기 진행"
+      },
+      {
+        "item": "샤이닝 열매",
+        "typical_amount": "1개",
+        "usage": "특수 강화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 교환 코드 입력 메뉴로 이동",
+      "코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "사용 기간은 언제인가요?",
+        "a": "2027년 1월 22일 24시까지 사용하실 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T15:01:39.105Z"
+  },
+  {
+    "id": "watcher-of-realms",
+    "slug": "watcher-of-realms",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "워처 오브 렐름",
+    "short_name": "워처 오브 렐름",
+    "seo_keywords": [
+      "워처 오브 렐름 쿠폰",
+      "워처 오브 렐름 리딤코드",
+      "워처 오브 렐름 쿠폰번호"
+    ],
+    "developer": "Moonton",
+    "official_url": "https://game.naver.com/lounge/Watcher_of_Realms",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Watcher_of_Realms",
+    "summary": "워처 오브 렐름 서리 축제 축제 교환 코드 안내",
+    "description": "워처 오브 렐름 서리 축제를 기념하여 제공되는 교환 코드를 입력하고 소환수정을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "레어 소환 수정",
+        "typical_amount": "5개",
+        "usage": "영웅 소환"
+      }
+    ],
+    "redeem_steps": [
+      "게임에 로그인",
+      "[아바타]-[설정]-[교환 코드] 메뉴 이동",
+      "코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "유효 기간은 어떻게 되나요?",
+        "a": "2027년 1월 3일 23:59까지 유효합니다."
+      }
+    ],
+    "updated_at": "2026-12-25T15:01:39.105Z"
+  },
+  {
+    "id": "acecraft",
+    "slug": "acecraft",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "ACECRAFT",
+    "short_name": "에이스크래프트",
+    "seo_keywords": [
+      "ACECRAFT 쿠폰",
+      "에이스크래프트 리딤코드",
+      "ACECRAFT 교환코드"
+    ],
+    "developer": "ACECRAFT",
+    "official_url": "https://game.naver.com/lounge/ACECRAFT",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "ACECRAFT",
+    "summary": "비행 슈팅 액션 모바일 게임 ACECRAFT의 공용 교환 코드 정보",
+    "description": "ACECRAFT는 파일럿과 함께 즐기는 슈팅 액션 모바일 게임입니다. 공식 라운지를 통해 다양한 보상을 제공하는 교환 코드가 배포됩니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "500",
+        "usage": "상점 소환 및 재화 구매"
+      },
+      {
+        "item": "파일럿 모집 카드",
+        "typical_amount": "5",
+        "usage": "캐릭터 소환"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "메인 화면 설정 또는 프로필 메뉴 이동",
+      "교환 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "코드가 입력되지 않아요.",
+        "a": "대소문자를 정확히 구분하여 입력했는지 확인해주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T15:01:51.216Z"
+  },
+  {
+    "id": "dragonheir-silent-gods",
+    "slug": "dragonheir-silent-gods",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
+    "name": "드래곤에어 : 침묵의 신",
+    "short_name": "드래곤에어",
+    "seo_keywords": [
+      "드래곤에어 쿠폰",
+      "Dragonheir 리딤코드",
+      "드래곤에어 침묵의 신 교환코드"
+    ],
+    "developer": "SGRA Studio",
+    "official_url": "https://game.naver.com/lounge/Dragonheir_Silent_Gods",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Dragonheir_Silent_Gods",
+    "summary": "오픈월드 턴제 RPG 드래곤에어 : 침묵의 신의 공식 교환 코드 정보",
+    "description": "드래곤에어 : 침묵의 신은 주사위 판정과 전략적 전투를 즐길 수 있는 오픈월드 RPG입니다. 공식 커뮤니티에서 주사위 및 성장 재화를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "일망석 주사위",
+        "typical_amount": "10",
+        "usage": "영웅 소환"
+      },
+      {
+        "item": "골드",
+        "typical_amount": "5,000,000",
+        "usage": "영웅 성장 및 장비 강화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 실행 및 접속",
+      "설정 또는 이벤트 메뉴 내 교환 코드 입력창 이동",
+      "코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "사용 횟수가 제한되나요?",
+        "a": "계정당 1회만 사용 가능합니다."
+      }
+    ],
+    "updated_at": "2026-12-25T15:01:51.216Z"
+  },
+  {
+    "id": "forest-sigh-neverland",
+    "slug": "forest-sigh-neverland",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "포레스트 사이: 네버랜드",
+    "short_name": "포레스트 사이",
+    "seo_keywords": [
+      "포레스트 사이 쿠폰",
+      "포레스트 사이 네버랜드 리딤코드",
+      "포레스트사이 교환코드"
+    ],
+    "developer": "포레스트 사이",
+    "official_url": "https://game.naver.com/lounge/Forest_Sigh_Neverland",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Forest_Sigh_Neverland",
+    "summary": "환상적인 세계를 탐험하는 모바일 RPG 포레스트 사이: 네버랜드 교환 코드",
+    "description": "포레스트 사이: 네버랜드는 세계수 아래에서 펼쳐지는 모험을 다룬 모바일 게임입니다. 이벤트 코드를 통해 성장에 유용한 재화를 획득할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "블루 다이아",
+        "typical_amount": "100",
+        "usage": "유료 재화"
+      },
+      {
+        "item": "비경 보물지도",
+        "typical_amount": "1",
+        "usage": "던전 탐색"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속 후 메인 화면 [프로필] 클릭",
+      "[교환] 버튼 선택",
+      "코드 입력 후 우편함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "우편함 보상 수령 기한이 있나요?",
+        "a": "지급된 보상은 우편함에서 20일 이내에 수령해야 합니다."
+      }
+    ],
+    "updated_at": "2026-12-25T15:01:51.216Z"
+  },
+  {
+    "id": "horde-war-avengers-summon",
+    "slug": "horde-war-avengers-summon",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "호드 워:어벤저의 소환",
+    "short_name": "호드 워",
+    "seo_keywords": [
+      "호드 워 쿠폰",
+      "호드워어벤저의소환 리딤코드",
+      "호드워 교환코드"
+    ],
+    "developer": "호드 워",
+    "official_url": "https://game.naver.com/lounge/Horde_War_Avengers_Summon",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Horde_War_Avengers_Summon",
+    "summary": "불과 얼음의 군단 전투 모바일 게임 호드 워:어벤저의 소환 교환 코드",
+    "description": "호드 워:어벤저의 소환은 최강의 군단을 구축하는 전략 방치형 게임입니다. 주말 혜택 코드를 통해 성장에 필요한 아이템을 얻을 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "드래곤룬 크리스탈",
+        "typical_amount": "10",
+        "usage": "장비 및 캐릭터 성장"
+      },
+      {
+        "item": "마수 사료",
+        "typical_amount": "60",
+        "usage": "마수 육성"
+      }
+    ],
+    "redeem_steps": [
+      "게임에 접속",
+      "설정 또는 교환 메뉴로 이동",
+      "코드 입력 후 보상 획득"
+    ],
+    "faqs": [
+      {
+        "q": "대소문자 구분이 필요한가요?",
+        "a": "영문 대·소문자, 숫자 및 하이픈을 정확히 구분하여 입력해야 합니다."
+      }
+    ],
+    "updated_at": "2026-12-25T15:01:51.216Z"
+  },
+  {
+    "id": "flower-town-story",
+    "slug": "flower-town-story",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "더 코지 플로리스트",
+    "short_name": "코지 플로리스트",
+    "seo_keywords": [
+      "더 코지 플로리스트 쿠폰",
+      "Flower Town Story 리딤코드",
+      "코지플로리스트 교환코드"
+    ],
+    "developer": "Flower Town",
+    "official_url": "https://game.naver.com/lounge/Flower_Town_Story",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Flower_Town_Story",
+    "summary": "정원을 가꾸는 힐링 경영 시뮬레이션 더 코지 플로리스트 교환 코드",
+    "description": "더 코지 플로리스트는 자신만의 아름다운 정원을 꾸미는 힐링 게임입니다. 주말 선물을 통해 정원 가꾸기에 유용한 보상을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "정원 재화",
+        "typical_amount": "기본 보상 세트",
+        "usage": "정원 꾸미기 및 아이템 구매"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속 후 화면 우측 상단 ≡ 버튼 클릭",
+      "설정 메뉴 선택",
+      "교환 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "유효기간이 어떻게 되나요?",
+        "a": "매주 안내되는 주간 선물 코드는 해당 주말 및 월말까지 유효합니다."
+      }
+    ],
+    "updated_at": "2026-12-25T15:01:51.216Z"
+  },
+  {
+    "id": "heroslandm",
+    "slug": "heroslandm",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "히어로 랜드M",
+    "short_name": "히어로랜드M",
+    "seo_keywords": [
+      "히어로 랜드M 쿠폰",
+      "HerosLandM 리딤코드",
+      "히어로랜드M 교환코드"
+    ],
+    "developer": "히어로 랜드M",
+    "official_url": "https://game.naver.com/lounge/HerosLandM",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "HerosLandM",
+    "summary": "아홉 세계의 격돌을 그리는 모바일 RPG 히어로 랜드M 교환 코드",
+    "description": "히어로 랜드M은 다양한 영웅들과 함께 모험을 떠나는 모바일 RPG입니다. 이벤트 기념 공용 코드가 공개되어 유저들에게 보상을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "이벤트 보상 패키지",
+        "typical_amount": "기본 세트",
+        "usage": "영웅 성장 및 장비 강화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "설정 및 쿠폰 입력 메뉴로 이동",
+      "코드 입력 후 수령"
+    ],
+    "faqs": [
+      {
+        "q": "사용 기한은 언제까지인가요?",
+        "a": "2027년 1월 30일까지 사용 가능합니다."
+      }
+    ],
+    "updated_at": "2026-12-25T15:01:51.216Z"
+  },
+  {
+    "id": "nostalgic-corner-store",
+    "slug": "nostalgic-corner-store",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "추억의 잡화점",
+    "short_name": "추억의잡화점",
+    "seo_keywords": [
+      "추억의 잡화점 쿠폰",
+      "Nostalgic Corner Store 리딤코드",
+      "추억의잡화점 쿠폰번호"
+    ],
+    "developer": "추억의 잡화점",
+    "official_url": "https://game.naver.com/lounge/Nostalgic_Corner_Store",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Nostalgic_Corner_Store",
+    "summary": "최초의 복고풍 경영 시뮬레이션 모바일 게임 추억의 잡화점 주간 쿠폰",
+    "description": "추억의 잡화점은 레트로 감성의 잡화점을 운영하는 경영 시뮬레이션 게임입니다. 주간 혜택 쿠폰을 통해 가게 운영에 필요한 아이템을 지원합니다.",
+    "reward_table": [
+      {
+        "item": "추첨권",
+        "typical_amount": "5",
+        "usage": "아이템 뽑기"
+      },
+      {
+        "item": "작은 인삼",
+        "typical_amount": "10",
+        "usage": "가게 운영 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속 후 마을 화면 왼쪽의 파란 삼각형 클릭",
+      "설정 선택",
+      "쿠폰 코드 입력 후 교환 (대소문자 구분)"
+    ],
+    "faqs": [
+      {
+        "q": "대소문자를 구분하나요?",
+        "a": "네, 대소문자를 정확히 구분하여 입력해야 합니다."
+      }
+    ],
+    "updated_at": "2026-12-25T15:01:51.216Z"
+  },
+  {
+    "id": "mobile-legends-bang-bang",
+    "slug": "mobile-legends-bang-bang",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "모바일 레전드: Bang Bang",
+    "short_name": "모바일 레전드",
+    "seo_keywords": [
+      "모바일 레전드 쿠폰",
+      "모바일 레전드 리딤코드",
+      "모바일레전드 쿠폰번호"
+    ],
+    "developer": "MOONTON",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "모바일 레전드: Bang Bang 공용 쿠폰 및 보상 정보",
+    "description": "모바일 레전드: Bang Bang에서 사용할 수 있는 유효한 공용 리딤 코드와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "다이아 및 소환권",
+        "typical_amount": "1,000 Diamonds",
+        "usage": "영웅 및 아이템 획득"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 프로필에서 게임 ID와 서버 ID를 확인합니다.",
+      "공식 코드 교환 페이지에 리딤 코드를 입력합니다.",
+      "우편함으로 전송된 인증 코드 입력 후 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 보상은 어디로 지급되나요?",
+        "a": "게임 내 우편함으로 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-25T15:03:02.849Z"
+  },
+  {
+    "id": "hoododeok-survival",
+    "slug": "hoododeok-survival",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "후더덕 서바이벌-777뽑기 증정",
+    "short_name": "후더덕 서바이벌",
+    "seo_keywords": [
+      "후더덕 서바이벌 쿠폰",
+      "후더덕 서바이벌 리딤코드",
+      "후더덕 쿠폰번호"
+    ],
+    "developer": "Joy Nice Games",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "후더덕 서바이벌-777뽑기 증정 공용 쿠폰 및 보상 정보",
+    "description": "후더덕 서바이벌-777뽑기 증정에서 사용할 수 있는 유효한 공용 리딤 코드와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "다이아 및 장비 도면",
+        "typical_amount": "다수",
+        "usage": "캐릭터 육성 및 장비 제작"
+      }
+    ],
+    "redeem_steps": [
+      "게임 메인 화면 좌측 상단의 프로필 아이콘을 누릅니다.",
+      "[교환코드] 메뉴를 선택합니다.",
+      "쿠폰 코드를 입력하고 확인을 누르면 보상이 지급됩니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력은 어디서 하나요?",
+        "a": "게임 내 프로필 아이콘 내 교환코드 메뉴에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T15:03:02.849Z"
+  },
+  {
+    "id": "tile-survival",
+    "slug": "tile-survival",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "타일 서바이벌",
+    "short_name": "타일 서바이벌",
+    "seo_keywords": [
+      "타일 서바이벌 쿠폰",
+      "타일 서바이벌 리딤코드",
+      "타일 서바이벌 쿠폰번호"
+    ],
+    "developer": "Unknown",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "타일 서바이벌 최신 공용 쿠폰 및 보상 정보",
+    "description": "타일 서바이벌에서 사용할 수 있는 유효한 공용 쿠폰 코드와 보상 목록을 제공합니다. 게임 내 설정 메뉴에서 코드를 입력하여 다양한 보상을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "보석",
+        "typical_amount": "300개",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 실행 후 메인 화면으로 이동합니다.",
+      "설정 또는 프로필 메뉴를 엽니다.",
+      "쿠폰 입력란에 코드를 입력하고 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력이 안 되나요?",
+        "a": "대소문자 구분을 확인하거나 이미 사용한 코드인지 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T15:03:11.420Z"
+  },
+  {
+    "id": "torchlight-infinite",
+    "slug": "torchlight-infinite",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
+    "name": "토치라이트: 인피니트",
+    "short_name": "토치라이트",
+    "seo_keywords": [
+      "토치라이트 인피니트 쿠폰",
+      "토치라이트 리딤코드",
+      "토치라이트 쿠폰번호"
+    ],
+    "developer": "XD Entertainment Pte Ltd",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "토치라이트: 인피니트 최신 공용 쿠폰 및 보상 정보",
+    "description": "토치라이트: 인피니트의 최신 공용 쿠폰 코드와 보상 정보를 확인하세요. 우측 상단 메뉴에서 간편하게 등록할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "전투정령",
+        "typical_amount": "10개",
+        "usage": "성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 우측 상단 메뉴의 [설정]으로 이동합니다.",
+      "[기타] 탭을 선택합니다.",
+      "[교환 코드]에 코드를 입력하고 우편함을 확인합니다."
+    ],
+    "faqs": [
+      {
+        "q": "보상은 어디로 들어오나요?",
+        "a": "입력 즉시 게임 내 우편함으로 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-25T15:03:11.420Z"
+  },
+  {
+    "id": "aqualand-crazy-survival",
+    "slug": "aqualand-crazy-survival",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "아쿠아랜드: 크레이지 서바이벌",
+    "short_name": "아쿠아랜드",
+    "seo_keywords": [
+      "아쿠아랜드 쿠폰",
+      "크레이지 서바이벌 리딤코드",
+      "아쿠아랜드 쿠폰번호"
+    ],
+    "developer": "Hong Kong Just Game Technology Limited",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "아쿠아랜드: 크레이지 서바이벌 최신 공용 쿠폰 및 보상 정보",
+    "description": "아쿠아랜드: 크레이지 서바이벌 최신 쿠폰 번호와 보상 요약 정보입니다. 프로필 설정에서 입력 가능합니다.",
+    "reward_table": [
+      {
+        "item": "게임 내 재화",
+        "typical_amount": "크레이지 보상",
+        "usage": "성장"
+      }
+    ],
+    "redeem_steps": [
+      "메인 화면 좌측 상단 프로필을 터치합니다.",
+      "설정 메뉴로 이동합니다.",
+      "쿠폰 입력란에 코드를 입력합니다."
+    ],
+    "faqs": [
+      {
+        "q": "코드가 만료되었다고 나와요.",
+        "a": "유효기간이 지난 코드는 사용할 수 없습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T15:03:11.420Z"
+  },
+  {
+    "id": "pirate-raising-rpg",
+    "slug": "pirate-raising-rpg",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "해적 키우기-방치형 RPG",
+    "short_name": "해적 키우기",
+    "seo_keywords": [
+      "해적 키우기 쿠폰",
+      "해적 키우기 방치형 RPG 리딤코드",
+      "해적 키우기 쿠폰번호"
+    ],
+    "developer": "Guangzhou Yuanbian Meipin Technology Co., Ltd.",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "해적 키우기-방치형 RPG 최신 공용 쿠폰 및 보상 정보",
+    "description": "해적 키우기-방치형 RPG에서 사용할 수 있는 유효한 쿠폰 코드와 보상 안내입니다. 프로필 메뉴를 통해 등록하세요.",
+    "reward_table": [
+      {
+        "item": "금빛보석",
+        "typical_amount": "다량",
+        "usage": "재화"
+      },
+      {
+        "item": "소환권",
+        "typical_amount": "일부",
+        "usage": "소환"
+      }
+    ],
+    "redeem_steps": [
+      "메인 화면 좌측 상단의 프로필 아이콘을 터치합니다.",
+      "쿠폰 입력 메뉴를 선택합니다.",
+      "코드를 입력하고 우편함 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "보상이 지급되지 않아요.",
+        "a": "우편함 보관 기간이나 중복 입력 여부를 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T15:03:11.420Z"
   }
 ]
