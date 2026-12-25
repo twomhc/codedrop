@@ -91,7 +91,7 @@
     if (imgUrl) {
       return `
         <span class="${cls}" style="--av-c1:${c1};--av-c2:${c2};">
-          <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(name)}" loading="lazy" onerror="this.remove()">
+          <img src="${escapeHtml(imgUrl)}" alt="" loading="lazy" onerror="this.remove()">
           <span class="game-avatar-fallback">${initials}</span>
         </span>
       `;
@@ -318,10 +318,13 @@
         const visibleItems = isExpanded ? items : items.slice(0, MAX_VISIBLE_ROWS);
         const hiddenCount = items.length - visibleItems.length;
 
-        const steamBannerItem = items.find((x) => extractSteamAppId(x.coupon.claim_url));
-        const steamAppId = steamBannerItem ? extractSteamAppId(steamBannerItem.coupon.claim_url) : null;
-        const steamBannerHtml = steamAppId
-          ? `<div class="hub-steam-banner"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${steamAppId}/header.jpg" alt="${escapeHtml(game?.short_name || gameId)}" loading="lazy" onerror="this.parentElement.remove()"></div>`
+        const coverItem = items.find((x) => x.coupon.image || extractSteamAppId(x.coupon.claim_url));
+        const steamAppId = coverItem ? extractSteamAppId(coverItem.coupon.claim_url) : null;
+        const coverUrl =
+          coverItem?.coupon?.image ||
+          (steamAppId ? `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${steamAppId}/header.jpg` : "");
+        const steamBannerHtml = coverUrl
+          ? `<div class="hub-steam-banner"><img src="${escapeHtml(coverUrl)}" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>`
           : "";
 
         const rowsHtml = visibleItems
@@ -375,6 +378,17 @@
             ? `<button type="button" class="hub-expand-btn" data-expand-game="${escapeHtml(gameId)}">${isExpanded ? "접기 ▲" : `+ ${hiddenCount}개 더보기 ▼`}</button>`
             : "";
 
+        const latestVerifiedMs = items.reduce((max, x) => {
+          const t = Date.parse(x.coupon.verified_at || 0);
+          return !Number.isNaN(t) && t > max ? t : max;
+        }, 0);
+        let verifiedBadgeHtml = "";
+        if (latestVerifiedMs > 0) {
+          const diffHours = Math.floor((nowMs - latestVerifiedMs) / 3600000);
+          const vLabel = diffHours < 24 ? "오늘 확인" : diffHours < 168 ? `${Math.floor(diffHours / 24)}일 전 확인` : `${new Date(latestVerifiedMs).getMonth() + 1}.${new Date(latestVerifiedMs).getDate()} 확인`;
+          verifiedBadgeHtml = `<span class="hub-verified-badge" title="공식 출처 기준 최근 확인일">✓ ${escapeHtml(vLabel)}</span>`;
+        }
+
         const catSlug = game?.category || items[0].coupon.category;
         const ambientImg = game?.banner || game?.image || "";
         const ambientHtml = ambientImg
@@ -393,7 +407,10 @@
                     <a class="game-link" href="/guide/${escapeHtml(game?.slug || gameId)}/">${escapeHtml(game?.short_name || gameId)}</a>
                     <span class="hub-count-badge">${activeCount > 0 ? `${activeCount}건 진행` : `${items.length}건`}</span>
                   </div>
-                  <span class="hub-cat-label">${escapeHtml(catObj?.label || items[0].coupon.category)}</span>
+                  <div class="hub-meta-sub">
+                    <span class="hub-cat-label">${escapeHtml(catObj?.label || items[0].coupon.category)}</span>
+                    ${verifiedBadgeHtml}
+                  </div>
                 </div>
               </div>
               <div class="hub-head-actions">
@@ -419,8 +436,11 @@
         const catObj = state.categories.find((c) => c.id === coupon.category);
         const action = buildRedeemHref(coupon, game);
         const steamAppId = extractSteamAppId(coupon.claim_url);
-        const steamBannerHtml = steamAppId
-          ? `<div class="card-steam-banner"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${steamAppId}/header.jpg" alt="${escapeHtml(formatDisplayTitle(coupon))}" loading="lazy" onerror="this.parentElement.remove()"></div>`
+        const flatCoverUrl =
+          coupon.image ||
+          (steamAppId ? `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${steamAppId}/header.jpg` : "");
+        const steamBannerHtml = flatCoverUrl
+          ? `<div class="card-steam-banner"><img src="${escapeHtml(flatCoverUrl)}" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>`
           : "";
 
         const statusBadge =

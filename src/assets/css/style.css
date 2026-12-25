@@ -919,9 +919,27 @@ a:hover {
   border-radius: 999px;
 }
 
+.hub-meta-sub {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
 .hub-cat-label {
   font-size: 0.76rem;
   color: var(--text-muted);
+}
+
+.hub-verified-badge {
+  font-size: 0.71rem;
+  font-weight: 700;
+  color: #7dd3fc;
+  background: rgba(56, 189, 248, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  padding: 1px 6px;
+  border-radius: 999px;
+  white-space: nowrap;
 }
 
 .hub-head-actions {
@@ -980,8 +998,9 @@ a:hover {
 .hub-row-top {
   display: flex;
   align-items: center;
-  gap: 7px;
-  flex-wrap: wrap;
+  gap: 6px;
+  flex-wrap: nowrap;
+  min-width: 0;
 }
 
 .status-dot {
@@ -1007,15 +1026,20 @@ a:hover {
 
 .hub-code-pill {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-size: 0.86rem;
+  font-size: 0.82rem;
   font-weight: 800;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   color: var(--primary);
   background: var(--surface-muted);
   border: 1px dashed rgba(56, 189, 248, 0.4);
   border-radius: 6px;
   padding: 3px 8px;
   cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+  max-width: 100%;
   transition: background 0.15s, border-color 0.15s;
 }
 
@@ -1025,16 +1049,22 @@ a:hover {
 }
 
 .hub-offer-title {
-  font-size: 0.86rem;
+  font-size: 0.85rem;
   font-weight: 700;
   color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
 }
 
 .hub-countdown {
-  font-size: 0.73rem;
+  font-size: 0.72rem;
   font-weight: 700;
   color: var(--text-muted);
   margin-left: auto;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .hub-row.is-expiring .hub-countdown {

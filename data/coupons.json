@@ -5151,23 +5151,6 @@
     "verified_at": "2026-12-24T22:57:14.003Z"
   },
   {
-    "id": "reverse-1999-메인챕터문지기는누구인가업데이트",
-    "game_id": "reverse-1999",
-    "category": "mobile-game",
-    "code": "메인챕터문지기는누구인가?업데이트",
-    "offer_type": "redeem_code",
-    "title": "메인 챕터 업데이트 기념 보상",
-    "reward_summary": "순결의 빗방울 ×480, 탕약 캔디 통(한정) ×2",
-    "note": "유효기간 내 사용 가능",
-    "starts_at": "2026-12-24T22:57:14.003Z",
-    "expires_at": "2027-01-28T23:59:00+09:00",
-    "is_flash": false,
-    "status": "active",
-    "source_track": "regular_scan",
-    "source_url": "https://re1999.bluepoch.com/kr",
-    "verified_at": "2026-12-24T22:57:14.003Z"
-  },
-  {
     "id": "reverse-1999-1217carnivalunveiled",
     "game_id": "reverse-1999",
     "category": "mobile-game",
@@ -6884,7 +6867,8 @@
     "claim_url": "https://store.epicgames.com/ko/p/sea-of-stars-sunset-edition-c9cf97",
     "source_track": "regular_scan",
     "source_url": "https://store.epicgames.com/ko/free-games",
-    "verified_at": "2026-12-25T14:43:43.847Z"
+    "verified_at": "2026-12-25T14:45:31.326Z",
+    "image": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg"
   },
   {
     "id": "epic-fortune-seller-218103-2026-12-24",

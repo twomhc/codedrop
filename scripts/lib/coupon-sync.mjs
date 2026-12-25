@@ -1641,6 +1641,23 @@ export async function extractCouponsWithGemini(candidates, games, opts = {}) {
   return coupons;
 }
 
+function extractEpicCoverImage(el) {
+  const images = Array.isArray(el?.keyImages) ? el.keyImages : [];
+  const preferredTypes = [
+    "OfferImageWide",
+    "DieselStoreFrontWide",
+    "DieselGameBoxWide",
+    "Featured",
+    "Thumbnail",
+  ];
+  for (const t of preferredTypes) {
+    const hit = images.find((img) => img?.type === t && /^https?:\/\//i.test(img?.url || ""));
+    if (hit) return hit.url;
+  }
+  const fallback = images.find((img) => /^https?:\/\//i.test(img?.url || ""));
+  return fallback ? fallback.url : null;
+}
+
 export async function syncEpicFreeGames(coupons, nowMs = Date.now()) {
   const url =
     "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=ko&country=KR&allowCountries=KR";
@@ -1693,9 +1710,10 @@ export async function syncEpicFreeGames(coupons, nowMs = Date.now()) {
       : "PC 본편 무료 영구 소장 (기간 한정 ₩0)";
     const id = `epic-${(cleanSlug || el.id).replace(/[^a-z0-9-]/gi, "").toLowerCase()}-${activeOffer.endDate.slice(0, 10)}`;
     const titleKo = await resolveTitleKo(el.title);
+    const coverImage = extractEpicCoverImage(el);
 
     activeEpicIds.add(id);
-    syncedTitles.push({ title: el.title, titleKo, endDate: activeOffer.endDate, claimUrl });
+    syncedTitles.push({ title: el.title, titleKo, endDate: activeOffer.endDate, claimUrl, image: coverImage });
 
     upsertCoupon(coupons, {
       id,
@@ -1705,6 +1723,7 @@ export async function syncEpicFreeGames(coupons, nowMs = Date.now()) {
       offer_type: "free_claim",
       title: `에픽 무료 배포 - ${el.title}`,
       ...(titleKo ? { title_ko: titleKo } : {}),
+      ...(coverImage ? { image: coverImage } : {}),
       reward_summary: rewardSummary,
       note: isMystery24h
         ? "홀리데이 24시간 한정 무료 배포 · 마감 전 수령 필수"

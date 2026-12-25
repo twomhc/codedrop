@@ -580,6 +580,8 @@ function main() {
   });
   writeOut("index.html", indexHtml);
 
+  let noindexGuideCount = 0;
+
   // 2. Detail Pages (/guide/<slug>/index.html)
   for (const game of games) {
     const catLabel = catMap.get(game.category)?.label || game.category;
@@ -691,14 +693,21 @@ function main() {
       .replaceAll("{{FAQ_ITEMS_HTML}}", faqHtml)
       .replaceAll("{{EXPIRED_ARCHIVE_HTML}}", expiredArchiveHtml);
 
+    const isEmptyGuide = gameCoupons.length === 0;
     const pageUrl = `${SITE_URL}/guide/${game.slug}/`;
-    sitemapUrls.push(pageUrl);
+    if (isEmptyGuide) {
+      noindexGuideCount += 1;
+    } else {
+      sitemapUrls.push(pageUrl);
+    }
+
+    const robotsMeta = isEmptyGuide ? `<meta name="robots" content="noindex, follow">\n  ` : "";
 
     const detailHtml = renderLayout(layout, {
       TITLE: seo.title,
       DESCRIPTION: seo.description,
       CANONICAL: pageUrl,
-      HEAD_EXTRA: faqJsonLd,
+      HEAD_EXTRA: `${robotsMeta}${faqJsonLd}`,
       CONTENT: detailContent,
       SCRIPTS: `<script src="/assets/js/detail.js" defer></script>`,
     });
@@ -754,7 +763,7 @@ ${sitemapUrls.map((u) => `  <url><loc>${escapeHtml(u)}</loc></url>`).join("\n")}
 `;
   writeOut("sitemap.xml", sitemap);
 
-  console.log(`Built ${games.length} guide pages, /calendar/ page and ${coupons.length} coupons into dist/`);
+  console.log(`Built ${games.length} guide pages (${noindexGuideCount} noindex), /calendar/ page, ${sitemapUrls.length} sitemap URLs, and ${coupons.length} coupons into dist/`);
 }
 
 main();
