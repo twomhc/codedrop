@@ -1831,6 +1831,178 @@ a:hover {
   margin: 0;
 }
 
+/* My Games Mini Dashboard */
+.my-games-bar {
+  margin-top: 14px;
+}
+
+.my-games-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(251, 191, 36, 0.32);
+  border-radius: 12px;
+  padding: 9px 12px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.my-games-box::-webkit-scrollbar {
+  display: none;
+}
+
+.my-games-title {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--warn);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.my-games-list {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.my-game-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--surface);
+  color: var(--text-soft);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 4px 10px 4px 5px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.my-game-chip:hover,
+.my-game-chip.active {
+  border-color: var(--warn);
+  background: rgba(245, 158, 11, 0.14);
+  color: #fff;
+}
+
+.my-game-count {
+  font-size: 0.72rem;
+  color: var(--success);
+  font-weight: 800;
+}
+
+.my-game-new {
+  font-size: 0.68rem;
+  font-weight: 800;
+  background: var(--flash);
+  color: #fff;
+  padding: 1px 5px;
+  border-radius: 999px;
+}
+
+/* Redeemed State & Share Button */
+.hub-row.is-redeemed,
+.coupon-card.is-redeemed {
+  opacity: 0.52;
+}
+
+.hub-row.is-redeemed .hub-code-pill {
+  text-decoration: line-through;
+  opacity: 0.75;
+}
+
+.redeem-badge-btn {
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: var(--success);
+  background: var(--success-bg);
+  border: 1px solid var(--success-border);
+  border-radius: 999px;
+  padding: 1px 7px;
+  cursor: pointer;
+  white-space: nowrap;
+  font-family: inherit;
+  flex-shrink: 0;
+}
+
+.hub-share-btn {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--text-soft);
+  background: rgba(148, 163, 184, 0.12);
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  padding: 3px 8px;
+  cursor: pointer;
+  font-family: inherit;
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s;
+}
+
+.hub-share-btn:hover {
+  background: rgba(148, 163, 184, 0.22);
+  color: #fff;
+}
+
+/* Troubleshooter Diagnostic Widget */
+.diag-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.diag-chip {
+  background: var(--surface-muted);
+  color: var(--text-soft);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 7px 13px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.diag-chip:hover {
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.diag-chip.active {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.diag-panel {
+  margin-top: 12px;
+  background: rgba(56, 189, 248, 0.08);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  border-radius: var(--radius-sm);
+  padding: 13px 15px;
+}
+
+.diag-panel strong {
+  display: block;
+  color: #fff;
+  font-size: 0.94rem;
+  margin-bottom: 4px;
+}
+
+.diag-panel p {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 0.88rem;
+}
+
 /* Toast */
 .toast {
   position: fixed;

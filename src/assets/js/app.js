@@ -1,9 +1,11 @@
 (() => {
   const PIN_STORAGE_KEY = "codedrop_pinned_games";
+  const REDEEMED_STORAGE_KEY = "codedrop_redeemed_codes";
+  const LAST_VISIT_KEY = "codedrop_last_visit_ms";
 
-  function loadPinnedGames() {
+  function loadJsonSet(key) {
     try {
-      const raw = localStorage.getItem(PIN_STORAGE_KEY);
+      const raw = localStorage.getItem(key);
       const parsed = JSON.parse(raw || "[]");
       return new Set(Array.isArray(parsed) ? parsed : []);
     } catch {
@@ -11,11 +13,20 @@
     }
   }
 
-  function savePinnedGames(pinSet) {
+  function saveJsonSet(key, setObj) {
     try {
-      localStorage.setItem(PIN_STORAGE_KEY, JSON.stringify([...pinSet]));
+      localStorage.setItem(key, JSON.stringify([...setObj]));
     } catch {
       // ignore storage quota errors
+    }
+  }
+
+  function loadLastVisitMs() {
+    try {
+      const v = Number(localStorage.getItem(LAST_VISIT_KEY) || "0");
+      return Number.isFinite(v) && v > 0 ? v : 0;
+    } catch {
+      return 0;
     }
   }
 
@@ -23,7 +34,9 @@
     categories: [],
     gamesMap: new Map(),
     coupons: [],
-    pinnedGames: loadPinnedGames(),
+    pinnedGames: loadJsonSet(PIN_STORAGE_KEY),
+    redeemedIds: loadJsonSet(REDEEMED_STORAGE_KEY),
+    prevVisitMs: loadLastVisitMs(),
     selectedCategory: "all",
     selectedStatus: "active",
     viewMode: "grouped",
@@ -43,6 +56,8 @@
     emptyState: document.getElementById("emptyState"),
     resetFiltersBtn: document.getElementById("resetFiltersBtn"),
     expiringWidget: document.getElementById("expiringWidget"),
+    myGamesBar: document.getElementById("myGamesBar"),
+    resetRedeemedBtn: document.getElementById("resetRedeemedBtn"),
     shareCopyHubBtn: document.getElementById("shareCopyHubBtn"),
     statActiveCount: document.getElementById("statActiveCount"),
     statExpiringCount: document.getElementById("statExpiringCount"),
@@ -288,6 +303,58 @@
       });
   }
 
+  function updateResetRedeemedBtn() {
+    if (!els.resetRedeemedBtn) return;
+    els.resetRedeemedBtn.hidden = state.redeemedIds.size === 0;
+  }
+
+  function renderMyGamesBar() {
+    if (!els.myGamesBar) return;
+    if (state.pinnedGames.size === 0) {
+      els.myGamesBar.hidden = true;
+      els.myGamesBar.innerHTML = "";
+      return;
+    }
+
+    const nowMs = Date.now();
+    const itemsHtml = [...state.pinnedGames]
+      .filter((gid) => state.gamesMap.has(gid))
+      .map((gid) => {
+        const game = state.gamesMap.get(gid);
+        const activeList = state.coupons.filter(
+          (c) => c.game_id === gid && getCouponStatus(c, nowMs) !== "expired"
+        );
+        const newCount = state.prevVisitMs
+          ? activeList.filter((c) => Date.parse(c.verified_at || 0) > state.prevVisitMs).length
+          : 0;
+        const isSelected = state.searchQuery.toLowerCase() === (game.short_name || "").toLowerCase();
+        const newBadge = newCount > 0 ? `<span class="my-game-new">+${newCount}</span>` : "";
+        return `
+          <button type="button" class="my-game-chip ${isSelected ? "active" : ""}" data-quick-search="${escapeHtml(game.short_name || gid)}">
+            ${renderGameAvatar(game, gid, "sm")}
+            <span class="my-game-name">${escapeHtml(game.short_name || gid)}</span>
+            <span class="my-game-count">${activeList.length}</span>
+            ${newBadge}
+          </button>
+        `;
+      })
+      .join("");
+
+    if (!itemsHtml) {
+      els.myGamesBar.hidden = true;
+      els.myGamesBar.innerHTML = "";
+      return;
+    }
+
+    els.myGamesBar.hidden = false;
+    els.myGamesBar.innerHTML = `
+      <div class="my-games-box">
+        <span class="my-games-title">★ 내 게임</span>
+        <div class="my-games-list">${itemsHtml}</div>
+      </div>
+    `;
+  }
+
   function renderGroupedHub(filtered, nowMs) {
     els.couponGrid.className = "hub-grid";
     const groups = new Map();
@@ -347,27 +414,32 @@
 
             const isNew = coupon.verified_at && (nowMs - Date.parse(coupon.verified_at)) <= 48 * 3600 * 1000;
             const newBadge = isNew ? `<span class="hub-new-badge">NEW</span>` : "";
+            const isRedeemed = state.redeemedIds.has(coupon.id);
+            const redeemedBadge = isRedeemed
+              ? `<button type="button" class="redeem-badge-btn" data-toggle-redeem="${escapeHtml(coupon.id)}" title="클릭하여 입력함 해제">✓ 입력함</button>`
+              : "";
 
             const mainLabel = isCode
-              ? `<button type="button" class="hub-code-pill js-copy-btn" data-code="${escapeHtml(coupon.code)}" title="클릭하여 코드 복사">${escapeHtml(coupon.code)}</button>`
+              ? `<button type="button" class="hub-code-pill js-copy-btn" data-code="${escapeHtml(coupon.code)}" data-coupon-id="${escapeHtml(coupon.id)}" title="클릭하여 코드 복사">${escapeHtml(coupon.code)}</button>`
               : `<span class="hub-offer-title">${escapeHtml(formatDisplayTitle(coupon))}</span>`;
 
             const rowActions = isCode
               ? `
-                <button type="button" class="btn btn-secondary btn-xs js-copy-btn" data-code="${escapeHtml(coupon.code)}">복사</button>
-                <a class="btn btn-primary btn-xs${action.external ? " js-copy-go-btn" : ""}" ${action.external ? `data-code="${escapeHtml(coupon.code)}" ` : ""}href="${escapeHtml(action.href)}" ${action.external ? 'target="_blank" rel="noopener noreferrer"' : ""}>${escapeHtml(action.label)}</a>
+                <button type="button" class="btn btn-secondary btn-xs js-copy-btn" data-code="${escapeHtml(coupon.code)}" data-coupon-id="${escapeHtml(coupon.id)}">복사</button>
+                <a class="btn btn-primary btn-xs${action.external ? " js-copy-go-btn" : ""}" ${action.external ? `data-code="${escapeHtml(coupon.code)}" data-coupon-id="${escapeHtml(coupon.id)}" ` : ""}href="${escapeHtml(action.href)}" ${action.external ? 'target="_blank" rel="noopener noreferrer"' : ""}>${escapeHtml(action.label)}</a>
               `
               : `
                 <a class="btn btn-primary btn-xs" href="${escapeHtml(action.href)}" ${action.external ? 'target="_blank" rel="noopener noreferrer"' : ""}>${escapeHtml(action.label)}</a>
               `;
 
             return `
-              <div class="hub-row is-${computedStatus}">
+              <div class="hub-row is-${computedStatus} ${isRedeemed ? "is-redeemed" : ""}">
                 <div class="hub-row-main">
                   <div class="hub-row-top">
                     ${statusDot}
                     ${newBadge}
                     ${mainLabel}
+                    ${redeemedBadge}
                     <span class="hub-countdown" data-countdown="${escapeHtml(coupon.expires_at || "")}">${escapeHtml(formatCountdown(coupon.expires_at, nowMs))}</span>
                   </div>
                   <p class="hub-reward">${escapeHtml(coupon.reward_summary)}</p>
@@ -421,6 +493,7 @@
                 </div>
               </div>
               <div class="hub-head-actions">
+                <button type="button" class="hub-share-btn" data-share-game="${escapeHtml(gameId)}" title="길드·디스코드 공유용 복사">공유</button>
                 <button type="button" class="pin-btn ${isPinned ? "is-pinned" : ""}" data-pin-game="${escapeHtml(gameId)}" aria-label="내 게임 상단 고정" title="${isPinned ? "상단 고정 해제" : "내 게임 상단 고정"}">${isPinned ? "★" : "☆"}</button>
                 <a class="hub-guide-link" href="/guide/${escapeHtml(game?.slug || gameId)}/">가이드 &rarr;</a>
               </div>
@@ -466,8 +539,8 @@
           coupon.offer_type === "redeem_code" && coupon.code
             ? `
               <div class="card-actions">
-                <button type="button" class="btn btn-secondary js-copy-btn" data-code="${escapeHtml(coupon.code)}">코드 복사</button>
-                <a class="btn btn-primary${action.external ? " js-copy-go-btn" : ""}" ${action.external ? `data-code="${escapeHtml(coupon.code)}" ` : ""}href="${escapeHtml(action.href)}" ${action.external ? 'target="_blank" rel="noopener noreferrer"' : ""}>${escapeHtml(action.label)}</a>
+                <button type="button" class="btn btn-secondary js-copy-btn" data-code="${escapeHtml(coupon.code)}" data-coupon-id="${escapeHtml(coupon.id)}">코드 복사</button>
+                <a class="btn btn-primary${action.external ? " js-copy-go-btn" : ""}" ${action.external ? `data-code="${escapeHtml(coupon.code)}" data-coupon-id="${escapeHtml(coupon.id)}" ` : ""}href="${escapeHtml(action.href)}" ${action.external ? 'target="_blank" rel="noopener noreferrer"' : ""}>${escapeHtml(action.label)}</a>
               </div>
             `
             : `
@@ -477,9 +550,10 @@
             `;
 
         const isPinned = state.pinnedGames.has(coupon.game_id);
+        const isRedeemed = state.redeemedIds.has(coupon.id);
 
         return `
-          <article class="coupon-card is-${computedStatus} ${isPinned ? "is-pinned" : ""}" data-expires-at="${escapeHtml(coupon.expires_at || "")}" data-is-flash="${coupon.is_flash ? "true" : "false"}" data-status="${escapeHtml(coupon.status)}">
+          <article class="coupon-card is-${computedStatus} ${isPinned ? "is-pinned" : ""} ${isRedeemed ? "is-redeemed" : ""}" data-expires-at="${escapeHtml(coupon.expires_at || "")}" data-is-flash="${coupon.is_flash ? "true" : "false"}" data-status="${escapeHtml(coupon.status)}">
             ${steamBannerHtml}
             <div class="card-top">
               <div class="game-title-wrap">
@@ -681,6 +755,14 @@
       renderCoupons();
     });
 
+    els.resetRedeemedBtn?.addEventListener("click", () => {
+      state.redeemedIds.clear();
+      saveJsonSet(REDEEMED_STORAGE_KEY, state.redeemedIds);
+      updateResetRedeemedBtn();
+      renderCoupons();
+      showToast("입력 완료 체크를 초기화했습니다.");
+    });
+
     els.shareCopyHubBtn?.addEventListener("click", () => {
       const nowMs = Date.now();
       const activeList = state.coupons.filter((c) => getCouponStatus(c, nowMs) !== "expired");
@@ -718,6 +800,49 @@
         document.querySelectorAll(".quick-pill").forEach((p) => {
           p.classList.toggle("active", !isSame && p === quickSearch);
         });
+        renderMyGamesBar();
+        renderCoupons();
+        return;
+      }
+
+      const shareGameBtn = e.target.closest("[data-share-game]");
+      if (shareGameBtn) {
+        const gameId = shareGameBtn.getAttribute("data-share-game");
+        if (!gameId) return;
+        const game = state.gamesMap.get(gameId);
+        const nowMs = Date.now();
+        const activeItems = state.coupons.filter(
+          (c) => c.game_id === gameId && getCouponStatus(c, nowMs) !== "expired"
+        );
+        if (!activeItems.length) {
+          showToast("공유할 진행 중 쿠폰이 없습니다.");
+          return;
+        }
+        const gName = game?.short_name || game?.name || gameId;
+        const lines = activeItems.map((c) => {
+          const codeOrTitle = c.code ? c.code : formatDisplayTitle(c);
+          return `- ${codeOrTitle} (${c.reward_summary})`;
+        });
+        const guideUrl = `https://codedropkr.com/guide/${game?.slug || gameId}/`;
+        const shareText = `[${gName}] 최신 쿠폰 정리\n${lines.join("\n")}\n출처: ${guideUrl}`;
+        copyText(shareText, shareGameBtn);
+        showToast(`${gName} 길드·디스코드 공유용 복사 완료!`);
+        return;
+      }
+
+      const toggleRedeemBtn = e.target.closest("[data-toggle-redeem]");
+      if (toggleRedeemBtn) {
+        const cid = toggleRedeemBtn.getAttribute("data-toggle-redeem");
+        if (!cid) return;
+        if (state.redeemedIds.has(cid)) {
+          state.redeemedIds.delete(cid);
+          showToast("입력 체크 해제됨");
+        } else {
+          state.redeemedIds.add(cid);
+          showToast("✓ 입력함 체크됨");
+        }
+        saveJsonSet(REDEEMED_STORAGE_KEY, state.redeemedIds);
+        updateResetRedeemedBtn();
         renderCoupons();
         return;
       }
@@ -744,7 +869,8 @@
           state.pinnedGames.add(gameId);
           showToast(`★ ${gameName} 상단 고정됨`);
         }
-        savePinnedGames(state.pinnedGames);
+        saveJsonSet(PIN_STORAGE_KEY, state.pinnedGames);
+        renderMyGamesBar();
         renderCoupons();
         return;
       }
@@ -752,9 +878,16 @@
       const copyGoBtn = e.target.closest(".js-copy-go-btn");
       if (copyGoBtn) {
         const code = copyGoBtn.getAttribute("data-code");
+        const cid = copyGoBtn.getAttribute("data-coupon-id");
+        if (cid) {
+          state.redeemedIds.add(cid);
+          saveJsonSet(REDEEMED_STORAGE_KEY, state.redeemedIds);
+          updateResetRedeemedBtn();
+        }
         if (code) {
           copyText(code, null);
           showToast(`코드 복사 완료: ${code} — 입력 페이지로 이동합니다.`);
+          if (cid) renderCoupons();
         }
         return;
       }
@@ -762,6 +895,17 @@
       const copyBtn = e.target.closest(".js-copy-btn");
       if (!copyBtn) return;
       const code = copyBtn.getAttribute("data-code");
+      const cid = copyBtn.getAttribute("data-coupon-id");
+      if (cid) {
+        state.redeemedIds.add(cid);
+        saveJsonSet(REDEEMED_STORAGE_KEY, state.redeemedIds);
+        updateResetRedeemedBtn();
+        if (code) {
+          copyText(code, copyBtn);
+          renderCoupons();
+        }
+        return;
+      }
       if (code) copyText(code, copyBtn);
     });
   }
@@ -795,10 +939,19 @@
       }
 
       updateHeroStats();
+      updateResetRedeemedBtn();
+      renderMyGamesBar();
       renderCategoryChips();
       renderExpiringWidget();
       renderCoupons();
       setInterval(tickCountdowns, 1000);
+      setTimeout(() => {
+        try {
+          localStorage.setItem(LAST_VISIT_KEY, String(Date.now()));
+        } catch {
+          // ignore
+        }
+      }, 3000);
     } catch (err) {
       console.error("데이터 로드 실패:", err);
     }

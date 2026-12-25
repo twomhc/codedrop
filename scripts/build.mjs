@@ -4,6 +4,7 @@ import path from "node:path";
 const ROOT = process.cwd();
 const DIST = path.join(ROOT, "dist");
 const SITE_URL = (process.env.SITE_URL || "https://codedropkr.com").replace(/\/+$/, "");
+const BUILD_VER = Date.now().toString(36);
 
 function readJson(relPath) {
   return JSON.parse(fs.readFileSync(path.join(ROOT, relPath), "utf8"));
@@ -511,6 +512,7 @@ function renderLayout(layout, vars) {
   const defaults = {
     HEAD_EXTRA: "",
     SCRIPTS: "",
+    BUILD_VER,
     YEAR: String(new Date().getFullYear()),
   };
   const merged = { ...defaults, ...vars };
@@ -591,7 +593,7 @@ function main() {
     DESCRIPTION: "원신, 붕괴: 스타레일, 젠레스 존 제로, 명조, 로스트아크 리딤코드와 에픽게임즈 무료 배포 소식을 한눈에 확인하고 바로 입력하세요.",
     CANONICAL: `${SITE_URL}/`,
     CONTENT: indexContent,
-    SCRIPTS: `<script src="/assets/js/app.js" defer></script>`,
+    SCRIPTS: `<script src="/assets/js/app.js?v=${BUILD_VER}" defer></script>`,
   });
   writeOut("index.html", indexHtml);
 
@@ -724,7 +726,7 @@ function main() {
       CANONICAL: pageUrl,
       HEAD_EXTRA: `${robotsMeta}${faqJsonLd}`,
       CONTENT: detailContent,
-      SCRIPTS: `<script src="/assets/js/detail.js" defer></script>`,
+      SCRIPTS: `<script src="/assets/js/detail.js?v=${BUILD_VER}" defer></script>`,
     });
 
     writeOut(`guide/${game.slug}/index.html`, detailHtml);
@@ -745,7 +747,7 @@ function main() {
       "원신, 붕괴: 스타레일, 젠레스 존 제로, 명조, 로스트아크 리딤코드와 에픽·스팀 무료 배포의 마감일을 월간 캘린더와 타임라인으로 한눈에 확인하세요.",
     CANONICAL: calendarUrl,
     CONTENT: calendarContent,
-    SCRIPTS: `<script src="/assets/js/calendar.js" defer></script>`,
+    SCRIPTS: `<script src="/assets/js/calendar.js?v=${BUILD_VER}" defer></script>`,
   });
   writeOut("calendar/index.html", calendarHtml);
 

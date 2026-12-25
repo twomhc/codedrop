@@ -46,6 +46,19 @@
     </ol>
   </section>
 
+  <section id="troubleshooter" class="detail-section card" aria-labelledby="troubleshooter-title">
+    <h2 id="troubleshooter-title">⚡ 쿠폰이 입력 안 될 때 1초 체크</h2>
+    <p class="section-desc">해당하는 증상을 누르면 바로 원인과 해결 방법을 확인할 수 있습니다.</p>
+    <div class="diag-chips" role="tablist" aria-label="오류 증상 선택">
+      <button type="button" class="diag-chip" data-diag="case-space">대소문자 / 앞뒤 공백</button>
+      <button type="button" class="diag-chip" data-diag="server-region">서버 / 지역 불일치</button>
+      <button type="button" class="diag-chip" data-diag="already-used">이미 사용한 코드</button>
+      <button type="button" class="diag-chip" data-diag="level-req">계정 레벨 / 튜토리얼 조건</button>
+      <button type="button" class="diag-chip" data-diag="expired-limit">선착순 소진 / 유효기간 만료</button>
+    </div>
+    <div id="diagPanel" class="diag-panel" hidden></div>
+  </section>
+
   <section id="rewards" class="detail-section card" aria-labelledby="rewards-title">
     <h2 id="rewards-title">주요 보상 안내</h2>
     <div class="table-wrap">

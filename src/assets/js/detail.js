@@ -124,6 +124,48 @@
     showToast(`진행 중 ${activeCards.length}건 공유 목록 복사 완료!`);
   });
 
+  const DIAG_TIPS = {
+    "case-space": {
+      title: "대소문자 / 앞뒤 공백 오류",
+      body: "직접 입력하거나 드래그 복사 시 앞뒤에 빈칸이 들어가면 실패하는 경우가 많습니다. 상단의 '코드 복사' 버튼을 누른 뒤 입력창을 길게 눌러 붙여넣고, 끝부분 공백이 없는지 확인해 주세요.",
+    },
+    "server-region": {
+      title: "서버 / 지역 불일치",
+      body: "웹 리딤 페이지(원신·스타레일·젠레스 등)를 이용할 때는 로그인한 계정과 실제 플레이 중인 서버(Asia / KR 등)가 일치해야 합니다. 글로벌·일본·대만 전용 코드는 한국 서버에서 작동하지 않을 수 있습니다.",
+    },
+    "already-used": {
+      title: "이미 사용한 코드",
+      body: "대부분의 리딤코드는 계정당 1회만 사용할 수 있습니다. 이전에 동일 계열 이벤트로 수령했거나, 보상이 이미 우편함에 도착해 있는지 게임 내 우편함을 먼저 확인해 주세요.",
+    },
+    "level-req": {
+      title: "계정 레벨 / 튜토리얼 조건 미달",
+      body: "일부 게임(예: 원신 모험 등급 10 이상, 튜토리얼 챕터 완료 등)은 특정 레벨이나 튜토리얼을 마쳐야 리딤 기능이 열리거나 코드를 수령할 수 있습니다.",
+    },
+    "expired-limit": {
+      title: "선착순 소진 / 유효기간 만료",
+      body: "특별 방송 쿠폰은 보통 12~24시간 내 조기 마감되며, 일부 코드는 선착순 수량 제한이 있습니다. CodeDrop 메인 화면에서 '마감 임박'이나 '만료 코드 아카이브' 상태를 함께 확인해 주세요.",
+    },
+  };
+
+  const diagPanel = document.getElementById("diagPanel");
+  document.querySelectorAll(".diag-chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      const key = chip.getAttribute("data-diag");
+      const tip = DIAG_TIPS[key];
+      if (!tip || !diagPanel) return;
+      const wasActive = chip.classList.contains("active");
+      document.querySelectorAll(".diag-chip").forEach((c) => c.classList.remove("active"));
+      if (wasActive) {
+        diagPanel.hidden = true;
+        diagPanel.innerHTML = "";
+        return;
+      }
+      chip.classList.add("active");
+      diagPanel.hidden = false;
+      diagPanel.innerHTML = `<strong>${tip.title}</strong><p>${tip.body}</p>`;
+    });
+  });
+
   filterCards("available");
   tickCountdowns();
   setInterval(tickCountdowns, 1000);
