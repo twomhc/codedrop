@@ -168,7 +168,7 @@ function renderCouponCard(coupon, game, catLabel, opts = {}) {
       ${coupon.note ? `<p class="coupon-note">${escapeHtml(coupon.note)}</p>` : ""}
       <div class="countdown-row">
         <span>남은 시간</span>
-        <span class="countdown-timer" data-countdown="${escapeHtml(coupon.expires_at || "")}">계산 중...</span>
+        <span class="countdown-timer" data-countdown="${escapeHtml(coupon.expires_at || "")}" data-permanent="${coupon.is_permanent ? "true" : "false"}">${coupon.expires_at ? "계산 중..." : coupon.is_permanent ? "상시" : "기한 미정"}</span>
       </div>
       ${codeBox}
       ${actions}

@@ -36,6 +36,9 @@ for (const c of coupons) {
   if (!gameIds.has(c.game_id)) fail(`Coupon ${c.id} references unknown game_id: ${c.game_id}`);
   if (!catIds.has(c.category)) fail(`Coupon ${c.id} references unknown category: ${c.category}`);
   if (c.offer_type === "redeem_code" && !c.code) fail(`Coupon ${c.id} is redeem_code but missing code`);
+  if (c.is_permanent !== undefined && typeof c.is_permanent !== "boolean") {
+    fail(`Coupon ${c.id} invalid is_permanent: ${c.is_permanent}`);
+  }
   if (c.expires_at && Number.isNaN(Date.parse(c.expires_at))) fail(`Coupon ${c.id} invalid expires_at: ${c.expires_at}`);
 }
 

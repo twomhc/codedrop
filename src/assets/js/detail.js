@@ -11,8 +11,8 @@
     showToast._timer = setTimeout(() => toast.classList.remove("show"), 2000);
   }
 
-  function formatCountdown(expiresAt) {
-    if (!expiresAt) return "상시 / 별도 공지 시까지";
+  function formatCountdown(expiresAt, isPermanent = false) {
+    if (!expiresAt) return isPermanent ? "상시 / 별도 공지 시까지" : "기한 미정";
     const expMs = Date.parse(expiresAt);
     if (Number.isNaN(expMs)) return "-";
     const diff = expMs - Date.now();
@@ -31,7 +31,8 @@
 
   function tickCountdowns() {
     document.querySelectorAll("[data-countdown]").forEach((el) => {
-      el.textContent = formatCountdown(el.getAttribute("data-countdown"));
+      const isPerm = el.getAttribute("data-permanent") === "true";
+      el.textContent = formatCountdown(el.getAttribute("data-countdown"), isPerm);
     });
   }
 

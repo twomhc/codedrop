@@ -868,12 +868,25 @@ a:hover {
 
 .hub-card-head {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 14px 16px 12px;
+  flex-direction: column;
+  gap: 8px;
+  padding: 13px 15px 11px;
   border-bottom: 1px solid var(--border);
   background: rgba(15, 23, 42, 0.5);
+}
+
+.hub-head-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.hub-head-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
 }
 
 .hub-game-meta {
@@ -881,29 +894,16 @@ a:hover {
   align-items: center;
   gap: 10px;
   min-width: 0;
-}
-
-.hub-game-titles {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-}
-
-.hub-game-name-row {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  flex-wrap: nowrap;
-  min-width: 0;
+  flex: 1;
 }
 
 .game-link {
   color: #fff;
   font-weight: 800;
-  font-size: 0.98rem;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  font-size: 1.02rem;
+  line-height: 1.25;
+  white-space: normal;
+  word-break: keep-all;
 }
 
 .game-link:hover {
@@ -929,11 +929,11 @@ a:hover {
   flex-wrap: nowrap;
   white-space: nowrap;
   overflow: hidden;
-  margin-top: 2px;
+  min-width: 0;
 }
 
 .hub-cat-label {
-  font-size: 0.75rem;
+  font-size: 0.74rem;
   color: var(--text-muted);
   white-space: nowrap;
   overflow: hidden;

@@ -173,8 +173,8 @@
     return coupon.is_flash ? "expiring" : "active";
   }
 
-  function formatCountdown(expiresAt, nowMs = Date.now()) {
-    if (!expiresAt) return "상시";
+  function formatCountdown(expiresAt, nowMs = Date.now(), isPermanent = false) {
+    if (!expiresAt) return isPermanent ? "상시" : "기한 미정";
     const expMs = Date.parse(expiresAt);
     if (Number.isNaN(expMs)) return "-";
     const diff = expMs - nowMs;
@@ -501,7 +501,7 @@
                     ${newBadge}
                     ${mainLabel}
                     ${redeemedBadge}
-                    <span class="hub-countdown" data-countdown="${escapeHtml(coupon.expires_at || "")}">${escapeHtml(formatCountdown(coupon.expires_at, nowMs))}</span>
+                    <span class="hub-countdown" data-countdown="${escapeHtml(coupon.expires_at || "")}" data-permanent="${coupon.is_permanent ? "true" : "false"}">${escapeHtml(formatCountdown(coupon.expires_at, nowMs, coupon.is_permanent === true))}</span>
                   </div>
                   <p class="hub-reward">${escapeHtml(coupon.reward_summary)}</p>
                 </div>
@@ -525,7 +525,7 @@
         let verifiedBadgeHtml = "";
         if (latestVerifiedMs > 0) {
           const diffHours = Math.floor((nowMs - latestVerifiedMs) / 3600000);
-          const vLabel = diffHours < 24 ? "오늘 확인" : diffHours < 168 ? `${Math.floor(diffHours / 24)}일 전 확인` : `${new Date(latestVerifiedMs).getMonth() + 1}.${new Date(latestVerifiedMs).getDate()} 확인`;
+          const vLabel = diffHours < 24 ? "오늘" : diffHours < 168 ? `${Math.floor(diffHours / 24)}일 전` : `${new Date(latestVerifiedMs).getMonth() + 1}.${new Date(latestVerifiedMs).getDate()}`;
           verifiedBadgeHtml = `<span class="hub-verified-badge" title="공식 출처 기준 최근 확인일">✓ ${escapeHtml(vLabel)}</span>`;
         }
 
@@ -540,22 +540,22 @@
             ${ambientHtml}
             ${steamBannerHtml}
             <div class="hub-card-head">
-              <div class="hub-game-meta">
-                ${renderGameAvatar(game, gameId, "md")}
-                <div class="hub-game-titles">
-                  <div class="hub-game-name-row">
-                    <a class="game-link" href="/guide/${escapeHtml(game?.slug || gameId)}/">${escapeHtml(game?.short_name || gameId)}</a>
-                    <span class="hub-count-badge">${activeCount > 0 ? `${activeCount}건 진행` : `${items.length}건`}</span>
-                  </div>
-                  <div class="hub-meta-sub">
-                    <span class="hub-cat-label">${escapeHtml(catObj?.label || items[0].coupon.category)}</span>
-                    ${verifiedBadgeHtml}
-                  </div>
+              <div class="hub-head-top">
+                <div class="hub-game-meta">
+                  ${renderGameAvatar(game, gameId, "md")}
+                  <a class="game-link" href="/guide/${escapeHtml(game?.slug || gameId)}/">${escapeHtml(game?.short_name || gameId)}</a>
+                </div>
+                <div class="hub-head-actions">
+                  <button type="button" class="hub-share-btn" data-share-game="${escapeHtml(gameId)}" title="길드·디스코드 공유용 복사">공유</button>
+                  <button type="button" class="pin-btn ${isPinned ? "is-pinned" : ""}" data-pin-game="${escapeHtml(gameId)}" aria-label="내 게임 상단 고정" title="${isPinned ? "상단 고정 해제" : "내 게임 상단 고정"}">${isPinned ? "★" : "☆"}</button>
                 </div>
               </div>
-              <div class="hub-head-actions">
-                <button type="button" class="hub-share-btn" data-share-game="${escapeHtml(gameId)}" title="길드·디스코드 공유용 복사">공유</button>
-                <button type="button" class="pin-btn ${isPinned ? "is-pinned" : ""}" data-pin-game="${escapeHtml(gameId)}" aria-label="내 게임 상단 고정" title="${isPinned ? "상단 고정 해제" : "내 게임 상단 고정"}">${isPinned ? "★" : "☆"}</button>
+              <div class="hub-head-bottom">
+                <div class="hub-meta-sub">
+                  <span class="hub-count-badge">${activeCount > 0 ? `${activeCount}건 진행` : `${items.length}건`}</span>
+                  <span class="hub-cat-label">${escapeHtml(catObj?.label || items[0].coupon.category)}</span>
+                  ${verifiedBadgeHtml}
+                </div>
                 <a class="hub-guide-link" href="/guide/${escapeHtml(game?.slug || gameId)}/">가이드 &rarr;</a>
               </div>
             </div>
@@ -632,7 +632,7 @@
             ${coupon.note ? `<p class="coupon-note">${escapeHtml(coupon.note)}</p>` : ""}
             <div class="countdown-row">
               <span>남은 시간</span>
-              <span class="countdown-timer" data-countdown="${escapeHtml(coupon.expires_at || "")}">${escapeHtml(formatCountdown(coupon.expires_at, nowMs))}</span>
+              <span class="countdown-timer" data-countdown="${escapeHtml(coupon.expires_at || "")}" data-permanent="${coupon.is_permanent ? "true" : "false"}">${escapeHtml(formatCountdown(coupon.expires_at, nowMs, coupon.is_permanent === true))}</span>
             </div>
             ${codeBlock}
             ${actionsHtml}
@@ -728,7 +728,8 @@
     const nowMs = Date.now();
     document.querySelectorAll("[data-countdown]").forEach((el) => {
       const exp = el.getAttribute("data-countdown");
-      el.textContent = formatCountdown(exp || null, nowMs);
+      const isPerm = el.getAttribute("data-permanent") === "true";
+      el.textContent = formatCountdown(exp || null, nowMs, isPerm);
     });
   }
 

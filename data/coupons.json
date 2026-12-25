@@ -4910,7 +4910,8 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
-    "verified_at": "2026-12-25T00:30:52.760Z"
+    "verified_at": "2026-12-25T00:30:52.760Z",
+    "is_permanent": true
   },
   {
     "id": "honkai-star-rail-4tksx77y58qk",
@@ -7016,7 +7017,8 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://genshin.hoyoverse.com/ko",
-    "verified_at": "2026-12-21T10:00:00+09:00"
+    "verified_at": "2026-12-21T10:00:00+09:00",
+    "is_permanent": true
   },
   {
     "id": "zzz-permanent-gift",
@@ -7033,7 +7035,8 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://zenless.hoyoverse.com/ko-kr",
-    "verified_at": "2026-12-20T09:00:00+09:00"
+    "verified_at": "2026-12-20T09:00:00+09:00",
+    "is_permanent": true
   },
   {
     "id": "wuwa-permanent-gift",
@@ -7050,7 +7053,8 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://wutheringwaves.kurogames.com/kr",
-    "verified_at": "2026-12-21T09:00:00+09:00"
+    "verified_at": "2026-12-21T09:00:00+09:00",
+    "is_permanent": true
   },
   {
     "id": "chatgpt-official-free-20261224",
