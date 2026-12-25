@@ -3024,5 +3024,503 @@
       }
     ],
     "updated_at": "2026-12-25T00:31:34.225Z"
+  },
+  {
+    "id": "acheron-end-of-prelude",
+    "slug": "acheron-end-of-prelude",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "아케론: 종말의 서곡",
+    "short_name": "아케론",
+    "seo_keywords": [
+      "아케론 종말의 서곡 쿠폰",
+      "아케론 리딤코드",
+      "아케론 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "아케론: 종말의 서곡 최신 공용 쿠폰 및 리딤코드 정보",
+    "description": "아케론: 종말의 서곡 게임에서 사용할 수 있는 유효한 공용 쿠폰과 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "금화",
+        "typical_amount": "100만",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 안 설정(또는 프로필) 메뉴에서 '쿠폰' 찾기",
+      "쿠폰 코드 입력",
+      "우편함에서 보상 받기"
+    ],
+    "faqs": [
+      {
+        "q": "아케론 쿠폰은 어디에 입력하나요?",
+        "a": "설정 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T03:06:33.760Z"
+  },
+  {
+    "id": "elpis",
+    "slug": "elpis",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "에르피스",
+    "short_name": "에르피스",
+    "seo_keywords": [
+      "에르피스 쿠폰",
+      "에르피스 리딤코드",
+      "에르피스 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "에르피스 최신 공용 쿠폰 및 리딤코드 정보",
+    "description": "에르피스 게임에서 사용할 수 있는 유효한 공용 쿠폰과 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "골드",
+        "typical_amount": "100,000",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 안 설정(또는 프로필) 메뉴에서 '쿠폰' 찾기",
+      "쿠폰 코드 입력",
+      "우편함에서 보상 받기"
+    ],
+    "faqs": [
+      {
+        "q": "에르피스 쿠폰은 어디에 입력하나요?",
+        "a": "설정 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T03:06:33.760Z"
+  },
+  {
+    "id": "mongil-star-dive",
+    "slug": "mongil-star-dive",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "몬길: STAR DIVE",
+    "short_name": "몬길 스타다이브",
+    "seo_keywords": [
+      "몬길 스타다이브 쿠폰",
+      "몬길 리딤코드",
+      "몬길 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "몬길: STAR DIVE 최신 공용 쿠폰 및 리딤코드 정보",
+    "description": "몬길: STAR DIVE 게임에서 사용할 수 있는 유효한 공용 쿠폰과 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "라이브 배경",
+        "typical_amount": "1",
+        "usage": "코스튬"
+      }
+    ],
+    "redeem_steps": [
+      "게임 안 설정(또는 프로필) 메뉴에서 '쿠폰' 찾기",
+      "쿠폰 코드 입력",
+      "우편함에서 보상 받기"
+    ],
+    "faqs": [
+      {
+        "q": "몬길 쿠폰은 어디에 입력하나요?",
+        "a": "설정 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T03:06:33.760Z"
+  },
+  {
+    "id": "baseball-go-2026",
+    "slug": "baseball-go-2026",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "2026 프로야구GO!",
+    "short_name": "프로야구GO",
+    "seo_keywords": [
+      "2026 프로야구GO 쿠폰",
+      "프로야구GO 리딤코드",
+      "프로야구GO 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "2026 프로야구GO! 최신 공용 쿠폰 및 리딤코드 정보",
+    "description": "2026 프로야구GO! 게임에서 사용할 수 있는 유효한 공용 쿠폰과 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "장비 뽑기권",
+        "typical_amount": "2,026",
+        "usage": "소환"
+      }
+    ],
+    "redeem_steps": [
+      "게임 안 설정(또는 프로필) 메뉴에서 '쿠폰' 찾기",
+      "쿠폰 코드 입력",
+      "우편함에서 보상 받기"
+    ],
+    "faqs": [
+      {
+        "q": "프로야구GO 쿠폰은 어디에 입력하나요?",
+        "a": "설정 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T03:06:33.760Z"
+  },
+  {
+    "id": "samgukji-go",
+    "slug": "samgukji-go",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "삼국지 GO!",
+    "short_name": "삼국지GO",
+    "seo_keywords": [
+      "삼국지 GO 쿠폰",
+      "삼국지GO 리딤코드",
+      "삼국지GO 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "삼국지 GO! 최신 공용 쿠폰 및 리딤코드 정보",
+    "description": "삼국지 GO! 게임에서 사용할 수 있는 유효한 공용 쿠폰과 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "장수 소환권",
+        "typical_amount": "300",
+        "usage": "소환"
+      }
+    ],
+    "redeem_steps": [
+      "게임 안 설정(또는 프로필) 메뉴에서 '쿠폰' 찾기",
+      "쿠폰 코드 입력",
+      "우편함에서 보상 받기"
+    ],
+    "faqs": [
+      {
+        "q": "삼국지 GO 쿠폰은 어디에 입력하나요?",
+        "a": "설정 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T03:06:33.760Z"
+  },
+  {
+    "id": "omg-goddess-raising",
+    "slug": "omg-goddess-raising",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "OMG:여신키우기",
+    "short_name": "여신키우기",
+    "seo_keywords": [
+      "OMG여신키우기 쿠폰",
+      "여신키우기 리딤코드",
+      "여신키우기 쿠폰번호"
+    ],
+    "developer": "해당 게임사",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "OMG:여신키우기 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "OMG:여신키우기의 사용 가능한 공용 쿠폰 번호와 보상 정보를 제공합니다. 게임 내 설정 메뉴에서 간편하게 코드를 입력하고 보상을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "장신구 뽑기권",
+        "typical_amount": "6",
+        "usage": "장비 뽑기"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속 후 설정 또는 프로필 메뉴로 이동합니다.",
+      "쿠폰 입력란을 선택합니다.",
+      "쿠폰 코드를 입력하고 우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 코드가 입력되지 않아요.",
+        "a": "만료된 코드이거나 이미 사용한 코드일 수 있습니다. 대소문자와 띄어쓰기를 정확히 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T03:06:46.287Z"
+  },
+  {
+    "id": "horde-armwargle",
+    "slug": "horde-armwargle",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "호드 워암월",
+    "short_name": "호드워암월",
+    "seo_keywords": [
+      "호드워암월 쿠폰",
+      "호드워암월 리딤코드",
+      "호드워암월 쿠폰번호"
+    ],
+    "developer": "해당 게임사",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "호드 워암월 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "호드 워암월의 사용 가능한 공용 쿠폰 번호와 보상 정보를 제공합니다. 게임 내 설정 메뉴에서 간편하게 코드를 입력하고 보상을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "600",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속 후 설정 또는 프로필 메뉴로 이동합니다.",
+      "쿠폰 입력란을 선택합니다.",
+      "쿠폰 코드를 입력하고 우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 코드가 입력되지 않아요.",
+        "a": "만료된 코드이거나 이미 사용한 코드일 수 있습니다. 대소문자와 띄어쓰기를 정확히 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T03:06:46.287Z"
+  },
+  {
+    "id": "cheonsangbi-m2",
+    "slug": "cheonsangbi-m2",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "천상비M2",
+    "short_name": "천상비M2",
+    "seo_keywords": [
+      "천상비M2 쿠폰",
+      "천상비M2 리딤코드",
+      "천상비M2 쿠폰번호"
+    ],
+    "developer": "해당 게임사",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "천상비M2 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "천상비M2의 사용 가능한 공용 쿠폰 번호와 보상 정보를 제공합니다. 게임 내 설정 계정 탭에서 간편하게 코드를 입력하고 보상을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "동전",
+        "typical_amount": "2,000,000",
+        "usage": "게임 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속 후 설정 → 계정 탭을 엽니다.",
+      "'쿠폰 등록' 항목에 코드를 입력합니다.",
+      "우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 코드가 입력되지 않아요.",
+        "a": "만료된 코드이거나 이미 사용한 코드일 수 있습니다. 대소문자와 띄어쓰기를 정확히 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T03:06:46.287Z"
+  },
+  {
+    "id": "sword-and-frontier",
+    "slug": "sword-and-frontier",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "소드 앤 프론티아",
+    "short_name": "소드앤프론티아",
+    "seo_keywords": [
+      "소드앤프론티아 쿠폰",
+      "소드앤프론티아 리딤코드",
+      "소드앤프론티아 쿠폰번호"
+    ],
+    "developer": "해당 게임사",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "소드 앤 프론티아 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "소드 앤 프론티아의 사용 가능한 공용 쿠폰 번호와 보상 정보를 제공합니다. 게임 내 설정 메뉴에서 간편하게 코드를 입력하고 보상을 획득하세요.",
+    "reward_table": [],
+    "redeem_steps": [
+      "게임 접속 후 설정 또는 프로필 메뉴로 이동합니다.",
+      "쿠폰 입력란을 선택합니다.",
+      "쿠폰 코드를 입력하고 우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 코드가 입력되지 않아요.",
+        "a": "만료된 코드이거나 이미 사용한 코드일 수 있습니다. 대소문자와 띄어쓰기를 정확히 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T03:06:46.287Z"
+  },
+  {
+    "id": "petit-planet",
+    "slug": "petit-planet",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "쁘띠플래닛",
+    "short_name": "쁘띠플래닛",
+    "seo_keywords": [
+      "쁘띠플래닛 쿠폰",
+      "쁘띠플래닛 리딤코드",
+      "쁘띠플래닛 쿠폰번호"
+    ],
+    "developer": "개발사",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "쁘띠플래닛 최신 공용 쿠폰 및 보상 정리",
+    "description": "모바일 힐링게임 쁘띠플래닛의 사용 가능한 최신 쿠폰 코드와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "코인 및 재화",
+        "typical_amount": "다양함",
+        "usage": "게임 내 성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "설정 또는 쿠폰 입력 메뉴로 이동",
+      "쿠폰 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력이 안 되나요?",
+        "a": "만료된 코드이거나 대소문자 오타가 없는지 확인해 보세요."
+      }
+    ],
+    "updated_at": "2026-12-25T03:07:10.514Z"
+  },
+  {
+    "id": "the-war-of-genesis-mobile",
+    "slug": "the-war-of-genesis-mobile",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "창세기전 모바일",
+    "short_name": "창세기전 모바일",
+    "seo_keywords": [
+      "창세기전 모바일 쿠폰",
+      "창세기전 모바일 리딤코드",
+      "창세기전 모바일 쿠폰번호"
+    ],
+    "developer": "LINE Games",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "창세기전 모바일 최신 공용 쿠폰 및 보상 정리",
+    "description": "라인게임즈의 창세기전 모바일에서 사용할 수 있는 유효한 쿠폰 코드와 보상 목록입니다.",
+    "reward_table": [
+      {
+        "item": "인연의 큐브",
+        "typical_amount": "10개",
+        "usage": "영웅 소환 및 성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 실행",
+      "설정 메뉴의 쿠폰 입력란 이동",
+      "쿠폰 번호 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "보상은 어디로 지급되나요?",
+        "a": "게임 내 우편함으로 즉시 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-25T03:07:10.514Z"
+  },
+  {
+    "id": "com2us-pro-baseball-v26",
+    "slug": "com2us-pro-baseball-v26",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "컴투스프로야구V26",
+    "short_name": "컴프야V26",
+    "seo_keywords": [
+      "컴투스프로야구V26 쿠폰",
+      "컴프야V26 쿠폰번호",
+      "컴투스프로야구V26 리딤코드"
+    ],
+    "developer": "Com2uS",
+    "official_url": "https://codedropkr.com",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "컴투스프로야구V26 최신 공용 쿠폰 및 보상 정리",
+    "description": "컴투스프로야구V26 게임 내에서 사용 가능한 유효한 이벤트 쿠폰 코드와 보상 안내입니다.",
+    "reward_table": [
+      {
+        "item": "스타 및 스카우트",
+        "typical_amount": "다양함",
+        "usage": "선수 영입 및 육성"
+      }
+    ],
+    "redeem_steps": [
+      "게임 메인 화면 [더보기] 접속",
+      "[새소식] 내 [이벤트 쿠폰 교환소] 이동",
+      "쿠폰 코드 입력 후 보상 획득"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 후 보상이 안 들어와요",
+        "a": "우편함을 재접속하거나 입력한 코드가 정확한지 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T03:07:10.514Z"
   }
 ]
