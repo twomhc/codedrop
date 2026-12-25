@@ -1862,6 +1862,75 @@ function extractEpicCoverImage(el) {
   return fallback ? fallback.url : null;
 }
 
+function toKstIso(ms) {
+  const kst = new Date(ms + 9 * 3600 * 1000);
+  const pad = (n) => String(n).padStart(2, "0");
+  return `${kst.getUTCFullYear()}-${pad(kst.getUTCMonth() + 1)}-${pad(kst.getUTCDate())}T${pad(kst.getUTCHours())}:${pad(kst.getUTCMinutes())}:${pad(kst.getUTCSeconds())}+09:00`;
+}
+
+function fallbackNextEpicRefreshMs(nowMs = Date.now()) {
+  const d = new Date(nowMs);
+  // Next 16:00 UTC (01:00 KST)
+  const candidate = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), 16, 0, 0, 0));
+  if (candidate.getTime() <= nowMs) {
+    candidate.setUTCDate(candidate.getUTCDate() + 1);
+  }
+  const m = candidate.getUTCMonth() + 1;
+  const day = candidate.getUTCDate();
+  const isHolidaySeason = (m === 12 && day >= 15) || (m === 1 && day <= 5);
+  if (isHolidaySeason) return candidate.getTime();
+
+  // Regular weekly: Thursday 16:00 UTC (Friday 01:00 KST)
+  while (candidate.getUTCDay() !== 4) {
+    candidate.setUTCDate(candidate.getUTCDate() + 1);
+  }
+  return candidate.getTime();
+}
+
+function updateEpicNextEvent(elements, syncedTitles, nowMs = Date.now()) {
+  const eventsPath = path.join(ROOT, "data/events.json");
+  if (!fs.existsSync(eventsPath)) return null;
+
+  const futureCandidates = [];
+  for (const t of syncedTitles || []) {
+    const ms = Date.parse(t.endDate || "");
+    if (!Number.isNaN(ms) && ms > nowMs) futureCandidates.push(ms);
+  }
+  for (const el of elements || []) {
+    const upcomingGroups = el?.promotions?.upcomingPromotionalOffers || [];
+    for (const g of upcomingGroups) {
+      for (const offer of g?.promotionalOffers || []) {
+        if (offer?.discountSetting?.discountPercentage !== 0) continue;
+        const ms = Date.parse(offer.startDate || "");
+        if (!Number.isNaN(ms) && ms > nowMs) futureCandidates.push(ms);
+      }
+    }
+  }
+
+  const nextMs = futureCandidates.length > 0 ? Math.min(...futureCandidates) : fallbackNextEpicRefreshMs(nowMs);
+  if (nextMs <= nowMs) return null;
+
+  const events = JSON.parse(fs.readFileSync(eventsPath, "utf8"));
+  const target = events.find((e) => e.id === "epic-daily-free-next");
+  if (!target) return null;
+
+  const curMs = Date.parse(target.date || "");
+  if (!Number.isNaN(curMs) && curMs > nowMs && curMs <= nextMs) {
+    return target.date;
+  }
+
+  const nextDateIso = toKstIso(nextMs);
+  target.date = nextDateIso;
+  const isDaily = nextMs - nowMs <= 36 * 3600 * 1000;
+  target.note = isDaily
+    ? "홀리데이 기간 매일 01:00 KST (16:00 UTC) 교체"
+    : "매주 금요일 01:00 KST (16:00 UTC) 교체";
+
+  fs.writeFileSync(eventsPath, JSON.stringify(events, null, 2) + "\n", "utf8");
+  console.log(`[Epic Next Event] updated data/events.json -> ${nextDateIso}`);
+  return nextDateIso;
+}
+
 export async function syncEpicFreeGames(coupons, nowMs = Date.now()) {
   const url =
     "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=ko&country=KR&allowCountries=KR";
@@ -1948,6 +2017,8 @@ export async function syncEpicFreeGames(coupons, nowMs = Date.now()) {
       c.status = "expired";
     }
   }
+
+  updateEpicNextEvent(elements, syncedTitles, nowMs);
 
   return syncedTitles;
 }
