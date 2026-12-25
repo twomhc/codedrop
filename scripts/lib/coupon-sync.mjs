@@ -486,9 +486,37 @@ function parseNaverDateToMs(raw) {
   return Date.parse(`${m[1]}-${m[2]}-${m[3]}T${m[4]}:${m[5]}:${m[6]}+09:00`);
 }
 
-function extractNaverSmartEditorText(rawContents, maxChars = 2500) {
+const NAVER_COUPON_PRIMARY_RE = /(쿠폰|코드|리딤|redeem|coupon)/gi;
+const NAVER_COUPON_SECONDARY_RE = /(입력|기한|만료|보상|우편|선물)/gi;
+
+function mergeTextIntervals(intervals) {
+  if (!intervals.length) return [];
+  const sorted = [...intervals].sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  const merged = [[sorted[0][0], sorted[0][1]]];
+  for (let i = 1; i < sorted.length; i += 1) {
+    const [s, e] = sorted[i];
+    const last = merged[merged.length - 1];
+    if (s <= last[1]) {
+      if (e > last[1]) last[1] = e;
+    } else {
+      merged.push([s, e]);
+    }
+  }
+  return merged;
+}
+
+function intervalsTotalLength(intervals, sepLen = 5) {
+  if (!intervals.length) return 0;
+  let sum = 0;
+  for (const [s, e] of intervals) sum += e - s;
+  return sum + (intervals.length - 1) * sepLen;
+}
+
+export function extractNaverSmartEditorText(rawContents, maxChars = 4000) {
   const str = String(rawContents || "").trim();
   if (!str) return "";
+
+  let fullText = "";
   if (str.startsWith("{")) {
     try {
       const doc = JSON.parse(str);
@@ -505,15 +533,48 @@ function extractNaverSmartEditorText(rawContents, maxChars = 2500) {
         }
       };
       walk(doc);
-      return chunks.join(" ").replace(/\s+/g, " ").trim().slice(0, maxChars);
+      fullText = chunks.join(" ").replace(/\s+/g, " ").trim();
     } catch {}
   }
-  return decodeXml(str.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim().slice(0, maxChars);
+  if (!fullText) {
+    fullText = decodeXml(str.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
+  }
+
+  if (fullText.length <= maxChars) return fullText;
+
+  const len = fullText.length;
+  const headInterval = [0, Math.min(600, len)];
+  const tailInterval = [Math.max(0, len - 1500), len];
+  let selected = mergeTextIntervals([headInterval, tailInterval]);
+
+  const collectKeywordWindows = (regex) => {
+    const wins = [];
+    for (const m of fullText.matchAll(regex)) {
+      const s = Math.max(0, m.index - 400);
+      const e = Math.min(len, m.index + m[0].length + 400);
+      wins.push([s, e]);
+    }
+    return wins;
+  };
+
+  const keywordWindows = [
+    ...collectKeywordWindows(NAVER_COUPON_PRIMARY_RE),
+    ...collectKeywordWindows(NAVER_COUPON_SECONDARY_RE),
+  ];
+
+  for (const win of keywordWindows) {
+    const candidate = mergeTextIntervals([...selected, win]);
+    if (intervalsTotalLength(candidate) <= maxChars) {
+      selected = candidate;
+    }
+  }
+
+  return selected.map(([s, e]) => fullText.slice(s, e).trim()).join(" ... ");
 }
 
 export async function fetchNaverLoungeCandidates(
   games,
-  { maxAgeHours = 168, perLoungeLimit = 30, delayMs = 300, maxChars = 2500 } = {}
+  { maxAgeHours = 168, perLoungeLimit = 30, delayMs = 300, maxChars = 4000 } = {}
 ) {
   const targets = [];
   const seenLoungeIds = new Set();

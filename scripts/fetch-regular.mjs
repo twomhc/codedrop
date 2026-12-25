@@ -112,7 +112,7 @@ async function main() {
       maxAgeHours: 168,
       perLoungeLimit: 30,
       delayMs: 300,
-      maxChars: 2500,
+      maxChars: 4000,
     });
     if (loungeCandidates.length > 0) {
       const { newGames, coupons: loungeCoupons } = await discoverAndExtractWithGemini(
@@ -120,6 +120,12 @@ async function main() {
         games,
         { isFlash: false, batchSize: 15, maxCandidates: 0 }
       );
+      if (loungeCoupons.length === 0) {
+        console.log(`[Naver Lounge] 0 coupons extracted from ${loungeCandidates.length} candidate(s):`);
+        for (const [idx, c] of loungeCandidates.entries()) {
+          console.log(`  ${idx + 1}. [${c.lounge_id}] ${c.title} (${(c.articleText || "").length} chars)`);
+        }
+      }
       mergeDiscovery("NaverLounge", newGames, loungeCoupons);
     }
   } catch (err) {
