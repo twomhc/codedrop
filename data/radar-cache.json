@@ -1,39 +1,39 @@
 {
   "https://gametory.kr/coupon/mabinogi-heroes/": {
     "lastmod": "",
-    "checked_at": "2026-12-24T22:56:00.514Z"
+    "checked_at": "2026-12-25T12:29:46.430Z"
   },
   "https://gametory.kr/coupon/lunar-eversoul/": {
     "lastmod": "",
-    "checked_at": "2026-12-24T22:56:02.083Z"
+    "checked_at": "2026-12-25T12:29:48.157Z"
   },
   "https://gametory.kr/coupon/samguk-paeup/": {
     "lastmod": "",
-    "checked_at": "2026-12-24T22:56:03.657Z"
+    "checked_at": "2026-12-25T12:29:49.916Z"
   },
   "https://gametory.kr/coupon/heroes-idle-ujoy/": {
     "lastmod": "",
-    "checked_at": "2026-12-24T22:56:05.217Z"
+    "checked_at": "2026-12-25T12:29:51.621Z"
   },
   "https://gametory.kr/coupon/one-punch-man-heros-path/": {
     "lastmod": "",
-    "checked_at": "2026-12-24T22:56:06.842Z"
+    "checked_at": "2026-12-25T12:29:53.352Z"
   },
   "https://gametory.kr/coupon/nyangjjik-heroes/": {
     "lastmod": "",
-    "checked_at": "2026-12-24T22:56:08.478Z"
+    "checked_at": "2026-12-25T12:29:55.004Z"
   },
   "https://gametory.kr/coupon/samgukji-origin2/": {
     "lastmod": "",
-    "checked_at": "2026-12-24T22:56:10.038Z"
+    "checked_at": "2026-12-25T12:29:56.621Z"
   },
   "https://gametory.kr/coupon/evernight-rebirth/": {
     "lastmod": "",
-    "checked_at": "2026-12-24T22:56:11.599Z"
+    "checked_at": "2026-12-25T12:29:58.341Z"
   },
   "https://gametory.kr/coupon/lordnine/": {
     "lastmod": "",
-    "checked_at": "2026-12-24T22:56:13.264Z"
+    "checked_at": "2026-12-25T12:30:00.066Z"
   },
   "https://gametory.kr/coupon/girls-frontline-2/": {
     "lastmod": "",
@@ -462,5 +462,49 @@
   "https://couponquest.net/games/stoneage-idle-adventure": {
     "lastmod": "2026-12-16T19:55:01+09:00",
     "checked_at": "2026-12-25T06:45:37.002Z"
+  },
+  "https://gametory.kr/coupon/blue-archive/": {
+    "lastmod": "",
+    "checked_at": "2026-12-25T12:29:44.785Z"
+  },
+  "https://couponquest.net/games/gpkr": {
+    "lastmod": "2026-12-16T10:26:25+09:00",
+    "checked_at": "2026-12-25T12:30:03.520Z"
+  },
+  "https://couponquest.net/games/google-6": {
+    "lastmod": "2026-12-16T09:35:01+09:00",
+    "checked_at": "2026-12-25T12:30:05.665Z"
+  },
+  "https://couponquest.net/games/aion2": {
+    "lastmod": "2026-12-16T07:55:01+09:00",
+    "checked_at": "2026-12-25T12:30:07.808Z"
+  },
+  "https://couponquest.net/games/maplestory-idle-rpg": {
+    "lastmod": "2026-12-15T23:59:00+09:00",
+    "checked_at": "2026-12-25T12:30:09.935Z"
+  },
+  "https://couponquest.net/games/summoners-war-sky-arena": {
+    "lastmod": "2026-12-15T07:45:01+09:00",
+    "checked_at": "2026-12-25T12:30:11.935Z"
+  },
+  "https://couponquest.net/games/azurpromilia": {
+    "lastmod": "2026-12-14T10:23:02+09:00",
+    "checked_at": "2026-12-25T12:30:13.838Z"
+  },
+  "https://couponquest.net/games/wutheringwaves": {
+    "lastmod": "2026-12-14T01:00:00+09:00",
+    "checked_at": "2026-12-25T12:30:15.790Z"
+  },
+  "https://couponquest.net/games/zzz": {
+    "lastmod": "2026-12-13T21:35:01+09:00",
+    "checked_at": "2026-12-25T12:30:17.867Z"
+  },
+  "https://couponquest.net/games/dragonknightidle": {
+    "lastmod": "2026-12-13T21:25:01+09:00",
+    "checked_at": "2026-12-25T12:30:19.793Z"
+  },
+  "https://couponquest.net/games/krmobile": {
+    "lastmod": "2026-12-13T07:05:01+09:00",
+    "checked_at": "2026-12-25T12:30:21.954Z"
   }
 }

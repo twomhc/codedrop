@@ -5152,5 +5152,258 @@
       }
     ],
     "updated_at": "2026-12-25T06:46:10.314Z"
+  },
+  {
+    "id": "reincarnated-as-a-sword",
+    "slug": "reincarnated-as-a-sword",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "전생했더니 검 한 자루",
+    "short_name": "전생검",
+    "seo_keywords": [
+      "전생했더니 검 한 자루 쿠폰",
+      "전생했더니 검 한 자루 리딤코드",
+      "전생했더니 검 한 자루 쿠폰번호"
+    ],
+    "developer": "EmeForge",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "전생했더니 검 한 자루 최신 공용 쿠폰 및 보상 정리",
+    "description": "모바일 RPG 전생했더니 검 한 자루의 사용 가능한 최신 쿠폰 코드와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "채옥 및 재화",
+        "typical_amount": "다양함",
+        "usage": "캐릭터 성장 및 뽑기"
+      }
+    ],
+    "redeem_steps": [
+      "캐릭터 30레벨 달성",
+      "메인 화면의 혜택 또는 설정 메뉴 이동",
+      "교환 코드 항목에 쿠폰 입력"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 보상은 어디로 지급되나요?",
+        "a": "게임 내 우편함으로 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-25T12:30:48.819Z"
+  },
+  {
+    "id": "maple-idle",
+    "slug": "maple-idle",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "메이플 키우기",
+    "short_name": "메키",
+    "seo_keywords": [
+      "메이플 키우기 쿠폰",
+      "메이플 키우기 리딤코드",
+      "메이플 키우기 쿠폰번호"
+    ],
+    "developer": "Nexon",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "메이플 키우기 최신 공용 쿠폰 및 보상 정리",
+    "description": "방치형 RPG 메이플 키우기의 사용 가능한 최신 쿠폰 코드와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "미라클 큐브 및 메소",
+        "typical_amount": "다양함",
+        "usage": "장비 강화 및 성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 메뉴로 이동",
+      "쿠폰 입력란 선택",
+      "쿠폰 코드 등록 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 보상은 어디로 지급되나요?",
+        "a": "게임 내 우편함으로 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-25T12:30:48.819Z"
+  },
+  {
+    "id": "summoners-war",
+    "slug": "summoners-war",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "서머너즈 워: 천공의 아레나",
+    "short_name": "서머너즈워",
+    "seo_keywords": [
+      "서머너즈 워 쿠폰",
+      "서머너즈 워 리딤코드",
+      "서머너즈 워 쿠폰번호"
+    ],
+    "developer": "Com2uS",
+    "official_url": "https://coupon.withhive.com/",
+    "redeem_url": "https://coupon.withhive.com/",
+    "redeem_url_template": null,
+    "summary": "서머너즈 워: 천공의 아레나 최신 공용 쿠폰 및 보상 정리",
+    "description": "턴제 RPG 서머너즈 워: 천공의 아레나의 사용 가능한 최신 쿠폰 코드와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "크리스탈 및 소환서",
+        "typical_amount": "다양함",
+        "usage": "몬스터 소환 및 재화"
+      }
+    ],
+    "redeem_steps": [
+      "하이브(Hive) 계정 연동",
+      "공식 쿠폰 등록 페이지 접속",
+      "코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰은 어디서 입력하나요?",
+        "a": "공식 하이브 쿠폰 입력 페이지를 통해 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T12:30:48.819Z"
+  },
+  {
+    "id": "azur-promilia",
+    "slug": "azur-promilia",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
+    "name": "아주르 프로밀리아",
+    "short_name": "아주르프로밀리아",
+    "seo_keywords": [
+      "아주르 프로밀리아 쿠폰",
+      "아주르 프로밀리아 리딤코드",
+      "아주르 프로밀리아 쿠폰번호"
+    ],
+    "developer": "NEXON Company",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "아주르 프로밀리아 최신 공용 쿠폰 및 보상 정보",
+    "description": "아주르 프로밀리아의 사용 가능한 공용 쿠폰 코드와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "비홍정",
+        "typical_amount": "300개",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 메뉴로 이동합니다.",
+      "계정 및 넥슨 쿠폰 메뉴를 선택합니다.",
+      "쿠폰 코드를 입력하고 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰은 어디서 입력하나요?",
+        "a": "게임 내 설정 > 계정 > 넥슨 쿠폰 메뉴 또는 공식 홈페이지에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T12:30:59.768Z"
+  },
+  {
+    "id": "dragon-knight-raising",
+    "slug": "dragon-knight-raising",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "드래곤 나이트 키우기 : 방치형 RPG",
+    "short_name": "드래곤나이트키우기",
+    "seo_keywords": [
+      "드래곤 나이트 키우기 쿠폰",
+      "드래곤 나이트 키우기 리딤코드",
+      "드래곤 나이트 키우기 쿠폰번호"
+    ],
+    "developer": "RyongGames",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "드래곤 나이트 키우기 : 방치형 RPG 최신 공용 쿠폰 및 보상 정보",
+    "description": "드래곤 나이트 키우기 : 방치형 RPG의 사용 가능한 공용 쿠폰 코드와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "100,000개 이상",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 우측 상단 설정 메뉴로 이동합니다.",
+      "계정 탭의 쿠폰 등록을 선택합니다.",
+      "쿠폰 코드를 입력하고 우편함에서 보상을 확인합니다."
+    ],
+    "faqs": [
+      {
+        "q": "보상은 어디로 지급되나요?",
+        "a": "게임 내 우편함으로 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-25T12:30:59.768Z"
+  },
+  {
+    "id": "battlegrounds",
+    "slug": "battlegrounds",
+    "entity_type": "game",
+    "category": "pc-game",
+    "platforms": [
+      "PC",
+      "Mobile"
+    ],
+    "name": "배틀그라운드",
+    "short_name": "배그",
+    "seo_keywords": [
+      "배틀그라운드 쿠폰",
+      "배틀그라운드 리딤코드",
+      "배틀그라운드 쿠폰번호"
+    ],
+    "developer": "KRAFTON, Inc.",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "배틀그라운드 최신 공용 쿠폰 및 보상 정보",
+    "description": "배틀그라운드의 사용 가능한 공용 쿠폰 코드와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "스킨 및 상자",
+        "typical_amount": "종류별 상이",
+        "usage": "치장 아이템"
+      }
+    ],
+    "redeem_steps": [
+      "공식 쿠폰 등록 페이지에 접속합니다.",
+      "캐릭터 ID와 쿠폰 번호를 입력합니다.",
+      "게임 내 우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 후 보상이 안 들어와요",
+        "a": "공식 페이지에서 올바른 캐릭터 ID를 입력했는지 확인 후 우편함 재접속을 시도해 보세요."
+      }
+    ],
+    "updated_at": "2026-12-25T12:30:59.768Z"
   }
 ]
