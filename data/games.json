@@ -179,7 +179,8 @@
     ],
     "updated_at": "2026-12-21T22:00:00+09:00",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/ae/db/eeaedbac-7857-3798-b6ff-de536ff16c77/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/5a/84/605a8443-a256-8838-10cc-a1bcd79883ba/KO-2868-KV.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/5a/84/605a8443-a256-8838-10cc-a1bcd79883ba/KO-2868-KV.jpg/320x480bb.jpg",
+    "naver_lounge_id": "ZZZ"
   },
   {
     "id": "wuthering-waves",
@@ -241,7 +242,8 @@
     ],
     "updated_at": "2026-12-21T22:00:00+09:00",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/2e/7c/0a2e7c43-24ce-d8b3-ad4c-cb238014a9e4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/d2/44/ded244eb-f877-4635-d0dc-ca2d1e8085f4/_U97e9_U8bed.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/d2/44/ded244eb-f877-4635-d0dc-ca2d1e8085f4/_U97e9_U8bed.jpg/320x480bb.jpg",
+    "naver_lounge_id": "WutheringWaves"
   },
   {
     "id": "lost-ark",
@@ -405,7 +407,8 @@
     ],
     "updated_at": "2026-12-21T22:00:00+09:00",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/f1/f9/55f1f9a2-6d2a-6702-9521-3e55226df1d7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/9f/d3/c79fd36f-d6c6-347e-0f36-df922f427f5a/KR-1206_U00d72622.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/9f/d3/c79fd36f-d6c6-347e-0f36-df922f427f5a/KR-1206_U00d72622.jpg/320x480bb.jpg",
+    "naver_lounge_id": "nikke"
   },
   {
     "id": "blue-archive",
@@ -559,7 +562,8 @@
     ],
     "updated_at": "2026-12-21T22:00:00+09:00",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/50/dc/1f50dc12-47f3-f3f2-3aa0-13acfcbc0d95/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/60/a6/7c60a6ae-68ac-b222-40a7-58d0bf70204a/1_U0029__Uce90_Ub9ad_Ud130__Uc77c_Ub7ec_Uc2a4_Ud2b8__Uac15_Uc870.jpg/406x228bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/60/a6/7c60a6ae-68ac-b222-40a7-58d0bf70204a/1_U0029__Uce90_Ub9ad_Ud130__Uc77c_Ub7ec_Uc2a4_Ud2b8__Uac15_Uc870.jpg/406x228bb.jpg",
+    "naver_lounge_id": "BrownDust2"
   },
   {
     "id": "reverse-1999",
@@ -714,7 +718,8 @@
     ],
     "updated_at": "2026-12-21T22:00:00+09:00",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/0e/79/ed0e79e0-79e4-aacc-7df8-02f38f904bc0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/2c/3d/e42c3dcb-af08-8f15-0040-6bb86fd977c6/SKRE_PRE_3_2796x1290.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/2c/3d/e42c3dcb-af08-8f15-0040-6bb86fd977c6/SKRE_PRE_3_2796x1290.jpg/320x480bb.jpg",
+    "naver_lounge_id": "sena_rebirth"
   },
   {
     "id": "cookie-run-kingdom",
@@ -735,7 +740,7 @@
       "쿠키런 리딤코드"
     ],
     "developer": "데브시스터즈",
-    "official_url": "https://www.cookierun-kingdom.com/ko",
+    "official_url": "https://www.cookierun-kingdom.com/ko/",
     "redeem_url": "https://coupon.devplay.com/coupon/ck/ko",
     "redeem_url_template": null,
     "summary": "소셜 RPG 쿠키런: 킹덤의 크리스탈·무지개 큐브 쿠폰 및 데브플레이 입력 가이드입니다.",
@@ -918,7 +923,8 @@
     ],
     "updated_at": "2026-12-21T22:00:00+09:00",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/53/b7/cb53b71b-dceb-98c9-c0fb-2ff686d27323/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/6c/9a/1a6c9a57-a503-8407-b481-77380ad31cfa/LM_4Q__Uc0ac_Uc8042_Ucc28__Ub9c8_Ucf13_Ubc30_Ub108__Uc560_Ud50c_Uc571_Uc2a4_Ud1a0_Uc5b4_2208x1242.jpg/406x228bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/6c/9a/1a6c9a57-a503-8407-b481-77380ad31cfa/LM_4Q__Uc0ac_Uc8042_Ucc28__Ub9c8_Ucf13_Ubc30_Ub108__Uc560_Ud50c_Uc571_Uc2a4_Ud1a0_Uc5b4_2208x1242.jpg/406x228bb.jpg",
+    "naver_lounge_id": "Lineage_M"
   },
   {
     "id": "odin-valhalla-rising",
@@ -1090,7 +1096,7 @@
       "메이플 넥슨 쿠폰"
     ],
     "developer": "넥슨 (NEXON)",
-    "official_url": "https://maplestory.nexon.com",
+    "official_url": "https://maplestory.nexon.com/",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "대한민국 대표 PC RPG 메이플스토리의 쇼케이스·이벤트 쿠폰 번호 및 캐시샵 등록 가이드입니다.",
@@ -1554,7 +1560,7 @@
       "에버소울 쿠폰번호"
     ],
     "developer": "카카오게임즈",
-    "official_url": "https://blog.naver.com/gametory_kr",
+    "official_url": "https://game.naver.com/lounge/LUNAR_EverSoul/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "LUNAR: 에버소울 최신 공용 쿠폰 및 입력 방법 안내",
@@ -1579,7 +1585,8 @@
     ],
     "updated_at": "2026-12-24T22:56:41.244Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/d1/d0/00d1d0c2-1599-de6c-f593-554a76dd9f05/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/9e/14/e39e1400-ad07-4ad7-7ddd-565b5b789309/0KV_U53cc_U4eba-2688x1242.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/9e/14/e39e1400-ad07-4ad7-7ddd-565b5b789309/0KV_U53cc_U4eba-2688x1242.jpg/320x480bb.jpg",
+    "naver_lounge_id": "LUNAR_EverSoul"
   },
   {
     "id": "samgukji-paeeop",
@@ -1598,7 +1605,7 @@
       "삼국지패업 쿠폰번호"
     ],
     "developer": "퍼블리셔",
-    "official_url": "https://blog.naver.com/gametory_kr",
+    "official_url": "https://game.naver.com/lounge/kingshipfight/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "삼국지: 패업 최신 공용 쿠폰 및 입력 방법 안내",
@@ -1623,7 +1630,8 @@
     ],
     "updated_at": "2026-12-24T22:56:41.244Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/27/c4/1127c4c9-7086-15de-d2c2-75a7ed1acdcc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/71/ea/6e71ea7f-cc04-bac4-446b-164862b7dfd5/01.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/71/ea/6e71ea7f-cc04-bac4-446b-164862b7dfd5/01.jpg/320x480bb.jpg",
+    "naver_lounge_id": "kingshipfight"
   },
   {
     "id": "heroes-raising",
@@ -1642,7 +1650,7 @@
       "히어로즈키우기 쿠폰번호"
     ],
     "developer": "퍼블리셔",
-    "official_url": "https://blog.naver.com/gametory_kr",
+    "official_url": "https://game.naver.com/lounge/hiki/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "히어로즈 키우기 최신 공용 쿠폰 및 입력 방법 안내",
@@ -1667,7 +1675,8 @@
     ],
     "updated_at": "2026-12-24T22:56:41.244Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/1d/13/da1d137e-ad86-d178-ce50-24c47f09bea6/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/9f/ed/b29fed2b-d9bd-c862-e7fa-24790c94bc26/f5e6b04a-869e-4733-b75b-bb8895da101c_pk2_2208x1242_2.jpg/406x228bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/9f/ed/b29fed2b-d9bd-c862-e7fa-24790c94bc26/f5e6b04a-869e-4733-b75b-bb8895da101c_pk2_2208x1242_2.jpg/406x228bb.jpg",
+    "naver_lounge_id": "hiki"
   },
   {
     "id": "one-punch-man-road-to-hero",
@@ -1686,7 +1695,7 @@
       "원펀맨 쿠폰번호"
     ],
     "developer": "오아시스 게임즈",
-    "official_url": "https://blog.naver.com/gametory_kr",
+    "official_url": "https://game.naver.com/lounge/opmkr/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "원펀맨: 영웅의 길 최신 공용 쿠폰 및 입력 방법 안내",
@@ -1711,7 +1720,8 @@
     ],
     "updated_at": "2026-12-24T22:56:41.244Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/2e/e0/d02ee040-9e9f-71bc-042b-1f900e3369ac/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/9b/57/3c/9b573c36-0ae1-1991-2dc1-2fa7c0763125/ce416b01-337e-453c-b815-e05a43045c02__Uc6d0_Ud380_Ub9e8__Ub9c8_Ucf13_01_U002b_U002b_U002b_U002b.jpg/406x228bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/9b/57/3c/9b573c36-0ae1-1991-2dc1-2fa7c0763125/ce416b01-337e-453c-b815-e05a43045c02__Uc6d0_Ud380_Ub9e8__Ub9c8_Ucf13_01_U002b_U002b_U002b_U002b.jpg/406x228bb.jpg",
+    "naver_lounge_id": "opmkr"
   },
   {
     "id": "nyangjjik-heroes",
@@ -1730,7 +1740,7 @@
       "냥찍 히어로즈 쿠폰번호"
     ],
     "developer": "게임토리",
-    "official_url": "https://blog.naver.com/gametory_kr",
+    "official_url": "https://game.naver.com/lounge/Furry_Fighters_Idle_RPG/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "냥찍 히어로즈 최신 공용 쿠폰 및 리딤 코드 정보",
@@ -1770,7 +1780,8 @@
     ],
     "updated_at": "2026-12-24T22:56:52.456Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/48/66/ec486686-027d-3b32-9d8c-a9311cd6b1a0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f1/ea/b7/f1eab73c-7f5e-bf8f-d533-497ebdca3d2a/112_U1161_U1103_U1173_U1105_U1165_U11ab_U110e_U1175_U11bc__U1107_U116e_U1109_U1173_U1110_U1175_U11bc_U110c_U1165_U11ab_ASO__U00281320x2868_U0029_1.png/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f1/ea/b7/f1eab73c-7f5e-bf8f-d533-497ebdca3d2a/112_U1161_U1103_U1173_U1105_U1165_U11ab_U110e_U1175_U11bc__U1107_U116e_U1109_U1173_U1110_U1175_U11bc_U110c_U1165_U11ab_ASO__U00281320x2868_U0029_1.png/320x480bb.jpg",
+    "naver_lounge_id": "Furry_Fighters_Idle_RPG"
   },
   {
     "id": "samgukji-origin-2",
@@ -1789,7 +1800,7 @@
       "삼국지 오리진2 쿠폰번호"
     ],
     "developer": "게임토리",
-    "official_url": "https://blog.naver.com/gametory_kr",
+    "official_url": "https://game.naver.com/lounge/samgukji_origin2/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "삼국지 오리진2: 적벽대전 최신 공용 쿠폰 및 리딤 코드 정보",
@@ -1829,7 +1840,8 @@
     ],
     "updated_at": "2026-12-24T22:56:52.456Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/61/c7/6161c784-5f21-8d92-1e55-bb4af3be9586/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/e2/39/74e23941-3cb9-613f-ddff-05c70730811d/_U002811.8_U007e_U00292688x1242-1.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/e2/39/74e23941-3cb9-613f-ddff-05c70730811d/_U002811.8_U007e_U00292688x1242-1.jpg/320x480bb.jpg",
+    "naver_lounge_id": "samgukji_origin2"
   },
   {
     "id": "evernight-reverse",
@@ -1848,7 +1860,7 @@
       "에버나이트 리버스 쿠폰번호"
     ],
     "developer": "게임토리",
-    "official_url": "https://blog.naver.com/gametory_kr",
+    "official_url": "https://game.naver.com/lounge/Evernight/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "에버나이트: 리버스 최신 공용 쿠폰 및 리딤 코드 정보",
@@ -1873,7 +1885,8 @@
     ],
     "updated_at": "2026-12-24T22:56:52.456Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/6d/3e/476d3eee-f6c3-72e2-b0c8-b3a0586b8401/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/b9/ef/3eb9ef9a-6b0a-46a1-9b86-df3dd7039366/1284x2778-1.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/b9/ef/3eb9ef9a-6b0a-46a1-9b86-df3dd7039366/1284x2778-1.jpg/320x480bb.jpg",
+    "naver_lounge_id": "Evernight"
   },
   {
     "id": "lord-nine",
@@ -1997,7 +2010,7 @@
       "운빨존많겜 쿠폰번호"
     ],
     "developer": "111%",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Lucky_Defense/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "운빨존많겜 최신 공용 쿠폰 코드와 보상 정리",
@@ -2022,7 +2035,8 @@
     ],
     "updated_at": "2026-12-24T22:57:05.707Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/06/9f/69069f99-e32b-82b2-9b56-e0662db63a29/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/89/40/c38940be-5c9a-3846-91db-469f9f6cc737/241022__Uc6b4_Ube68_Uc874_Ub9ce_Uac9c__Ub9c8_Ucf13_Uc2a4_Ud06c_Ub9b0_Uc0f7_1242x2208_P1_KR.jpg/392x696bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/89/40/c38940be-5c9a-3846-91db-469f9f6cc737/241022__Uc6b4_Ube68_Uc874_Ub9ce_Uac9c__Ub9c8_Ucf13_Uc2a4_Ud06c_Ub9b0_Uc0f7_1242x2208_P1_KR.jpg/392x696bb.jpg",
+    "naver_lounge_id": "Lucky_Defense"
   },
   {
     "id": "dragon-w",
@@ -2041,7 +2055,7 @@
       "드래곤W 쿠폰번호"
     ],
     "developer": "개발사 미공개",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/DragonW/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "드래곤W: 금기의 마법 최신 공용 쿠폰 코드와 보상 정리",
@@ -2065,7 +2079,8 @@
     ],
     "updated_at": "2026-12-24T22:57:05.707Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/cf/31/3ecf31f7-2234-aca5-e31c-3aa109268dc0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/77/f6/2377f6ba-4071-d493-221e-afa4688dbc95/kv-2622_U00d71206.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/77/f6/2377f6ba-4071-d493-221e-afa4688dbc95/kv-2622_U00d71206.jpg/320x480bb.jpg",
+    "naver_lounge_id": "DragonW"
   },
   {
     "id": "butcher-hero",
@@ -2128,7 +2143,7 @@
       "Z 루트 쿠폰번호"
     ],
     "developer": "37GAMES GLOBAL",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Z_Route_Redemption/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "Z 루트: 리뎀션 최신 공용 쿠폰 코드와 보상 정리",
@@ -2153,7 +2168,8 @@
     ],
     "updated_at": "2026-12-24T22:57:05.707Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/5a/97/cd5a97c2-9c75-fb17-27eb-49b12de5ef69/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/9b/ec/f29bec1a-30d7-cebb-32fb-c7ba78d93023/1242x2688_0002_3.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/9b/ec/f29bec1a-30d7-cebb-32fb-c7ba78d93023/1242x2688_0002_3.jpg/320x480bb.jpg",
+    "naver_lounge_id": "Z_Route_Redemption"
   },
   {
     "id": "neverness-to-everness",
@@ -2172,7 +2188,7 @@
       "이환 리딤코드"
     ],
     "developer": "Hotta Studio",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/NTE/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "이환 (Neverness to Everness) 최신 공용 쿠폰 코드와 보상 정리",
@@ -2196,7 +2212,8 @@
     ],
     "updated_at": "2026-12-24T22:57:05.707Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/72/8a/db728a5e-5a09-58e4-2bd7-d8b6dab0cb01/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/bd/47/f1bd47b6-d3a0-0a6e-1d45-1fc549412971/2208x1242-01.jpg/406x228bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/bd/47/f1bd47b6-d3a0-0a6e-1d45-1fc549412971/2208x1242-01.jpg/406x228bb.jpg",
+    "naver_lounge_id": "NTE"
   },
   {
     "id": "log-w",
@@ -2215,7 +2232,7 @@
       "로그W 쿠폰번호"
     ],
     "developer": "Efun Company",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/ROGW_Remains_Of_Gods/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "로그W : 리메인즈 오브 갓 최신 공용 쿠폰 및 보상 정리",
@@ -2240,7 +2257,8 @@
     ],
     "updated_at": "2026-12-24T22:57:14.003Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/9d/fd/c39dfd17-d99d-1a99-54e7-bdee0b1cbea9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/86/ce/1086ce2c-57d7-6917-f2ec-01034aa9dae6/_U96f7_U795e-2622x1206.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/86/ce/1086ce2c-57d7-6917-f2ec-01034aa9dae6/_U96f7_U795e-2622x1206.jpg/320x480bb.jpg",
+    "naver_lounge_id": "ROGW_Remains_Of_Gods"
   },
   {
     "id": "merge-defense-mercenary",
@@ -2259,7 +2277,7 @@
       "이 용병단 머지 쿠폰번호"
     ],
     "developer": "DREAMCASTLELIMITED",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/YBD_Merge/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "이 용병단 머지: 디펜스 최신 공용 쿠폰 및 보상 정리",
@@ -2284,7 +2302,8 @@
     ],
     "updated_at": "2026-12-24T22:57:14.003Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/57/50/045750af-0982-a2f7-916e-4b532aaec097/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/90/b2/9490b297-c866-31cc-707d-f576adaedfc3/2688-1242.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/90/b2/9490b297-c866-31cc-707d-f576adaedfc3/2688-1242.jpg/320x480bb.jpg",
+    "naver_lounge_id": "YBD_Merge"
   },
   {
     "id": "rf-online-next",
@@ -2393,7 +2412,7 @@
       "우파루 오딧세이 쿠폰번호"
     ],
     "developer": "NHN",
-    "official_url": "https://blog.naver.com/gametory_kr",
+    "official_url": "https://game.naver.com/lounge/Wooparoo_Odyssey/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "우파루 오딧세이 최신 공용 쿠폰 및 보상 모음",
@@ -2423,7 +2442,8 @@
     ],
     "updated_at": "2026-12-25T00:30:52.760Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/df/09/fcdf096d-8191-f9c5-7c79-ace7145b29f6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/9d/39/3f9d3900-a29d-e858-c2fa-24049b832534/b4d5a1ad-da0b-4541-b0a7-855a231696d0_02_Uc18c_Ud658_2208x1242.png/406x228bb.png"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/9d/39/3f9d3900-a29d-e858-c2fa-24049b832534/b4d5a1ad-da0b-4541-b0a7-855a231696d0_02_Uc18c_Ud658_2208x1242.png/406x228bb.png",
+    "naver_lounge_id": "Wooparoo_Odyssey"
   },
   {
     "id": "samgukji-jehu",
@@ -2442,7 +2462,7 @@
       "삼국지 제후의 전쟁 쿠폰번호"
     ],
     "developer": "기타",
-    "official_url": "https://blog.naver.com/gametory_kr",
+    "official_url": "https://game.naver.com/lounge/Samgukji_Lords_War/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "삼국지: 제후의 전쟁 최신 공용 쿠폰 및 보상 모음",
@@ -2472,7 +2492,8 @@
     ],
     "updated_at": "2026-12-25T00:30:52.760Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/ef/94/e4ef946a-a7b0-8cac-c8ab-d5cd15e80992/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/f5/fe/65f5fef1-0261-6764-fc54-e21a08b6de09/1179x2556-1.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/f5/fe/65f5fef1-0261-6764-fc54-e21a08b6de09/1179x2556-1.jpg/320x480bb.jpg",
+    "naver_lounge_id": "Samgukji_Lords_War"
   },
   {
     "id": "elancia-mobile",
@@ -2584,7 +2605,7 @@
       "프리즈본 키우기 쿠폰번호"
     ],
     "developer": "개발사 미상",
-    "official_url": "https://blog.naver.com/gametory_kr",
+    "official_url": "https://game.naver.com/lounge/freezeborne/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "프리즈본 키우기 방치형 얼음땡 RPG 최신 쿠폰 정보",
@@ -2609,7 +2630,8 @@
     ],
     "updated_at": "2026-12-25T00:31:01.287Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/17/43/ce1743ea-358b-c6d1-09b1-3320d36cf203/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/c8/36/8cc83665-3855-d41c-4d98-f34e6b3fe888/_Uc571_Uc2a4_Ud1a0_Uc5b4__Uc544_Uc774_Ud3f0_DynamicIsland__Uc911_Ud615_01__Ubc29_Uce58__Uc804_Ud22c_KO_2622x1206.png/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/c8/36/8cc83665-3855-d41c-4d98-f34e6b3fe888/_Uc571_Uc2a4_Ud1a0_Uc5b4__Uc544_Uc774_Ud3f0_DynamicIsland__Uc911_Ud615_01__Ubc29_Uce58__Uc804_Ud22c_KO_2622x1206.png/320x480bb.jpg",
+    "naver_lounge_id": "freezeborne"
   },
   {
     "id": "devil-2m",
@@ -2628,7 +2650,7 @@
       "데블2M 쿠폰번호"
     ],
     "developer": "개발사 미상",
-    "official_url": "https://blog.naver.com/gametory_kr",
+    "official_url": "https://game.naver.com/lounge/Devil_2M/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "데블2M 최신 공용 쿠폰 및 사용 방법 안내",
@@ -2653,7 +2675,8 @@
     ],
     "updated_at": "2026-12-25T00:31:01.287Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/0f/07/400f07c2-3dab-6761-c051-00cbdd6b9025/Kokr2Icon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/0d/17/d80d17d7-4c58-ab63-b330-cce2452b02cb/KV__U514b_U9c81_U65af_U548c_U674e_U821c_U81e3-2622x1026.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/0d/17/d80d17d7-4c58-ab63-b330-cce2452b02cb/KV__U514b_U9c81_U65af_U548c_U674e_U821c_U81e3-2622x1026.jpg/320x480bb.jpg",
+    "naver_lounge_id": "Devil_2M"
   },
   {
     "id": "dungeon-hunter-6",
@@ -2672,7 +2695,7 @@
       "던전헌터6 쿠폰번호"
     ],
     "developer": "개발사 미상",
-    "official_url": "https://blog.naver.com/gametory_kr",
+    "official_url": "https://game.naver.com/lounge/Dungeon_Hunter6_Awakening/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "던전헌터 6 : 각성 최신 공용 쿠폰 및 등록 방법 안내",
@@ -2697,7 +2720,8 @@
     ],
     "updated_at": "2026-12-25T00:31:01.287Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/61/2d/55612d62-c28c-9f8c-c1e8-c6f51b4aa33b/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/b8/ec/dbb8ec42-439a-bfe9-a946-1dd0734d543b/2796x1290.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/b8/ec/dbb8ec42-439a-bfe9-a946-1dd0734d543b/2796x1290.jpg/320x480bb.jpg",
+    "naver_lounge_id": "Dungeon_Hunter6_Awakening"
   },
   {
     "id": "undead-war-pang",
@@ -2716,7 +2740,7 @@
       "언데드 워 쿠폰번호"
     ],
     "developer": "개발사 미상",
-    "official_url": "https://blog.naver.com/gametory_kr",
+    "official_url": "https://game.naver.com/lounge/Undead_War_Minion_Pop/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "언데드 워: 쫄병팡팡 최신 공용 쿠폰 및 보상 정보",
@@ -2741,7 +2765,8 @@
     ],
     "updated_at": "2026-12-25T00:31:01.287Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/5a/1d/a85a1d45-0930-0a7f-ec03-80efe0f32fb7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/16/a9/fd16a966-be88-1f8a-a30c-219fa182c8d4/kv.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/16/a9/fd16a966-be88-1f8a-a30c-219fa182c8d4/kv.jpg/320x480bb.jpg",
+    "naver_lounge_id": "Undead_War_Minion_Pop"
   },
   {
     "id": "fc-mobile",
@@ -2809,7 +2834,7 @@
       "다크에덴R 쿠폰번호"
     ],
     "developer": "Game",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/DARKEDEN_R/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "모바일 MMORPG 다크에덴R의 최신 공용 쿠폰 정보와 보상 목록입니다.",
@@ -2833,7 +2858,8 @@
     ],
     "updated_at": "2026-12-25T00:31:21.072Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/60/90/8d6090b2-f6df-0ac7-ade8-85fe2df1f0cd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/ff/9d/e9ff9d0f-830d-4448-098e-cae9cf7cbc75/Main_Title_img_BI_2796x1290.png/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/ff/9d/e9ff9d0f-830d-4448-098e-cae9cf7cbc75/Main_Title_img_BI_2796x1290.png/320x480bb.jpg",
+    "naver_lounge_id": "DARKEDEN_R"
   },
   {
     "id": "sword-x-staff",
@@ -2852,7 +2878,7 @@
       "소드 x 스태프 쿠폰번호"
     ],
     "developer": "BOLTRAY GAMES",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/SwordxStaff/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "소드 x 스태프 화산귀환 콜라보레이션 최신 공용 쿠폰 및 보상 정리입니다.",
@@ -2876,7 +2902,8 @@
     ],
     "updated_at": "2026-12-25T00:31:21.072Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/81/c3/7e81c3fb-f6af-ee6b-2fab-b6d5b90056b4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/61/41/cf6141b8-2ccc-8e4e-3566-2c4036960c28/1.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/61/41/cf6141b8-2ccc-8e4e-3566-2c4036960c28/1.jpg/320x480bb.jpg",
+    "naver_lounge_id": "SwordxStaff"
   },
   {
     "id": "last-asylum-pest",
@@ -2895,7 +2922,7 @@
       "라스트 어사일럼 쿠폰번호"
     ],
     "developer": "37GAMES GLOBAL",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Last_Asylum_Plague/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "라스트 어사일럼: 페스트 생존 전략 게임의 유효 쿠폰 코드 모음입니다.",
@@ -2919,7 +2946,8 @@
     ],
     "updated_at": "2026-12-25T00:31:21.072Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/64/d2/8164d277-8029-1670-0eef-44f16482936b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/59/5c/53595c53-fbc4-da14-a498-e531e1784cf5/2622-1206-_U9996_U56fe.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/59/5c/53595c53-fbc4-da14-a498-e531e1784cf5/2622-1206-_U9996_U56fe.jpg/320x480bb.jpg",
+    "naver_lounge_id": "Last_Asylum_Plague"
   },
   {
     "id": "lordrush",
@@ -2981,7 +3009,7 @@
       "실버 팰리스 쿠폰번호"
     ],
     "developer": "미상",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Silver_Palace/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "실버 팰리스 최신 공용 쿠폰 및 리딤코드 모음",
@@ -3006,7 +3034,8 @@
     ],
     "updated_at": "2026-12-25T00:31:34.225Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/00/01/55000199-78a7-d1a0-4aa8-9a237718a615/shot_2622.png/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/00/01/55000199-78a7-d1a0-4aa8-9a237718a615/shot_2622.png/320x480bb.jpg",
+    "naver_lounge_id": "Silver_Palace"
   },
   {
     "id": "last-z-survival-shooter",
@@ -3113,7 +3142,7 @@
       "두근두근타운 쿠폰번호"
     ],
     "developer": "XD Entertainment Co., Ltd.",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Heartopia/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "두근두근타운 최신 공용 쿠폰 및 리딤코드 모음",
@@ -3138,7 +3167,8 @@
     ],
     "updated_at": "2026-12-25T00:31:34.225Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/8b/e4/348be4c2-b208-594d-8559-b70acf6b40a0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/e1/8c/e4e18cd2-464d-5630-0704-e1ce9ab5080b/8-2796x1290.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/e1/8c/e4e18cd2-464d-5630-0704-e1ce9ab5080b/8-2796x1290.jpg/320x480bb.jpg",
+    "naver_lounge_id": "Heartopia"
   },
   {
     "id": "acheron-end-of-prelude",
@@ -3157,7 +3187,7 @@
       "아케론 쿠폰번호"
     ],
     "developer": "게임토리",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Origin_of_Chaos/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "아케론: 종말의 서곡 최신 공용 쿠폰 및 리딤코드 정보",
@@ -3182,7 +3212,8 @@
     ],
     "updated_at": "2026-12-25T03:06:33.760Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/1f/26/ca1f26dd-49b3-c7f4-2505-5ab3f3f6ceda/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/55/71/275571fc-5431-4a75-327a-1818326ff5f1/ACHERON-01_2688x1242.png/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/55/71/275571fc-5431-4a75-327a-1818326ff5f1/ACHERON-01_2688x1242.png/320x480bb.jpg",
+    "naver_lounge_id": "Origin_of_Chaos"
   },
   {
     "id": "elpis",
@@ -3201,7 +3232,7 @@
       "에르피스 쿠폰번호"
     ],
     "developer": "게임토리",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Ehrpis/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "에르피스 최신 공용 쿠폰 및 리딤코드 정보",
@@ -3226,7 +3257,8 @@
     ],
     "updated_at": "2026-12-25T03:06:33.760Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/10/31/591031b4-b23d-e203-7448-93f8af3a7641/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/e3/ee/a3e3ee5b-b88c-250c-06f6-499040d24e93/1_6.9_Main_KR.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/e3/ee/a3e3ee5b-b88c-250c-06f6-499040d24e93/1_6.9_Main_KR.jpg/320x480bb.jpg",
+    "naver_lounge_id": "Ehrpis"
   },
   {
     "id": "mongil-star-dive",
@@ -3289,7 +3321,7 @@
       "프로야구GO 쿠폰번호"
     ],
     "developer": "게임토리",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/2026baseballgo/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "2026 프로야구GO! 최신 공용 쿠폰 및 리딤코드 정보",
@@ -3312,7 +3344,9 @@
         "a": "설정 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T03:06:33.760Z"
+    "updated_at": "2026-12-25T03:06:33.760Z",
+    "naver_lounge_id": "2026baseballgo",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjAzMjRfMjAy/MDAxNzc0MzIzNzM2NzEy.ZKjC_1vMGQbdIWkAYBabpMuFkWTRXP_cKAssjlTUV_wg.E-7LJCo5lvT48eI7PNJcmW1gQWS9unxFDw1uwngFeLQg.PNG/%ED%94%84%EB%A1%9C%EC%95%BC%EA%B5%AC%EA%B3%A0_%EB%A1%9C%EA%B3%A0.png"
   },
   {
     "id": "samgukji-go",
@@ -3331,7 +3365,7 @@
       "삼국지GO 쿠폰번호"
     ],
     "developer": "게임토리",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Three_Kingdoms_Go/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "삼국지 GO! 최신 공용 쿠폰 및 리딤코드 정보",
@@ -3354,7 +3388,9 @@
         "a": "설정 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T03:06:33.760Z"
+    "updated_at": "2026-12-25T03:06:33.760Z",
+    "naver_lounge_id": "Three_Kingdoms_Go",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjExMTFfMTM4/MDAxNzk0Mzc2ODU1Mjg3.IHesIEJeTaJCb-_XoHelSFLWTKL6U4Wpf3DSEOCD3tQg.Wb-yRwOi8yfPJYa4LlbTNemTZoS7JatWOzvxtMQehwMg.PNG/16_icon_512x512.png"
   },
   {
     "id": "omg-goddess-raising",
@@ -3373,7 +3409,7 @@
       "여신키우기 쿠폰번호"
     ],
     "developer": "해당 게임사",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/OMG_Goddess/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "OMG:여신키우기 최신 공용 쿠폰 및 리딤 코드 정보",
@@ -3396,7 +3432,9 @@
         "a": "만료된 코드이거나 이미 사용한 코드일 수 있습니다. 대소문자와 띄어쓰기를 정확히 확인해 주세요."
       }
     ],
-    "updated_at": "2026-12-25T03:06:46.287Z"
+    "updated_at": "2026-12-25T03:06:46.287Z",
+    "naver_lounge_id": "OMG_Goddess",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjExMDVfMTA1/MDAxNzkzODYyNTk5MDkz.JMu3tCAwNY7G5L8lH4iDiVJyeHfr-G7qeZb4haTicxcg.QTK2uffMW4qF7bO8W8bWxCMvTQd4TJPQcJc4ozi69cUg.PNG/2.png"
   },
   {
     "id": "horde-armwargle",
@@ -3457,7 +3495,7 @@
       "천상비M2 쿠폰번호"
     ],
     "developer": "해당 게임사",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/cheonsangbim2/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "천상비M2 최신 공용 쿠폰 및 리딤 코드 정보",
@@ -3482,7 +3520,8 @@
     ],
     "updated_at": "2026-12-25T03:06:46.287Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/92/08/dd92089c-1330-2719-179f-7e87d93d2a9d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/a5/a3/2ea5a3da-3b7c-3c4a-66b8-442f46ddbb11/2622x1206.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/a5/a3/2ea5a3da-3b7c-3c4a-66b8-442f46ddbb11/2622x1206.jpg/320x480bb.jpg",
+    "naver_lounge_id": "cheonsangbim2"
   },
   {
     "id": "sword-and-frontier",
@@ -3501,7 +3540,7 @@
       "소드앤프론티아 쿠폰번호"
     ],
     "developer": "해당 게임사",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Sword_Frontier/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "소드 앤 프론티아 최신 공용 쿠폰 및 리딤 코드 정보",
@@ -3518,7 +3557,9 @@
         "a": "만료된 코드이거나 이미 사용한 코드일 수 있습니다. 대소문자와 띄어쓰기를 정확히 확인해 주세요."
       }
     ],
-    "updated_at": "2026-12-25T03:06:46.287Z"
+    "updated_at": "2026-12-25T03:06:46.287Z",
+    "naver_lounge_id": "Sword_Frontier",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjA4MDVfMjcy/MDAxNzg1OTE2NzM0MzYz.HBi7iJVlJaPcHZWjLSi_ZL7VQym-w1p5UsPggzpLCNsg.gz-QR5dCBoOqvMdufjxXboLNvVAmV0ntESegZGedo28g.JPEG/icon300.jpg"
   },
   {
     "id": "petit-planet",
@@ -3626,7 +3667,7 @@
       "컴투스프로야구V26 리딤코드"
     ],
     "developer": "Com2uS",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Com2us_ProBaseballV22/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "컴투스프로야구V26 최신 공용 쿠폰 및 보상 정리",
@@ -3651,7 +3692,8 @@
     ],
     "updated_at": "2026-12-25T03:07:10.514Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/20/d4/dc20d40b-f632-07e7-ab80-115d27cb796f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/e5/69/19e569c3-cf74-bb4e-55a5-1a6447e27974/1290x2796_1.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/e5/69/19e569c3-cf74-bb4e-55a5-1a6447e27974/1290x2796_1.jpg/320x480bb.jpg",
+    "naver_lounge_id": "Com2us_ProBaseballV22"
   },
   {
     "id": "gwi-pan-o-bun-jeon",
@@ -3670,7 +3712,7 @@
       "귀판오분전 쿠폰번호"
     ],
     "developer": "게임토리",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Ghostvengers/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "귀판오분전 모바일 게임 공용 쿠폰 정보",
@@ -3695,7 +3737,8 @@
     ],
     "updated_at": "2026-12-25T05:38:46.906Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/28/88/3728881e-3188-90b9-9d2e-40c694016ae9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/70/9a/ef709ad0-fdd4-9457-5876-47c0b904e96b/0-2688x1242.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/70/9a/ef709ad0-fdd4-9457-5876-47c0b904e96b/0-2688x1242.jpg/320x480bb.jpg",
+    "naver_lounge_id": "Ghostvengers"
   },
   {
     "id": "god-kkaebi-raising",
@@ -3714,7 +3757,7 @@
       "갓깨비 키우기 쿠폰번호"
     ],
     "developer": "게임토리",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/godkkaebi/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "갓깨비 키우기 모바일 게임 공용 쿠폰 정보",
@@ -3739,7 +3782,8 @@
     ],
     "updated_at": "2026-12-25T05:38:46.906Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/46/a9/e146a9f0-11eb-d87a-c627-22de91f7ea55/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/4a/ab/9e4aabd2-81cd-5bef-6c7c-5b2f8af15561/0.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/4a/ab/9e4aabd2-81cd-5bef-6c7c-5b2f8af15561/0.jpg/320x480bb.jpg",
+    "naver_lounge_id": "godkkaebi"
   },
   {
     "id": "i9-inferno-nine",
@@ -3758,7 +3802,7 @@
       "인페르노 나인 쿠폰번호"
     ],
     "developer": "게임토리",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Inferno_Nine/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "I9: 인페르노 나인 모바일 게임 공용 쿠폰 정보",
@@ -3781,7 +3825,9 @@
         "a": "게임 안 설정 및 프로필 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T05:38:46.906Z"
+    "updated_at": "2026-12-25T05:38:46.906Z",
+    "naver_lounge_id": "Inferno_Nine",
+    "image": "https://nng-phinf.pstatic.net/MjAyNTA5MDVfMTAy/MDAxNzU3MDQwNzQ5MzI1.WGKKX2kGXEDsOza5Y4gis7oLyGOPVi2R4qR_NFHLQzUg.uaq9VxEaboViVAm0vnJgy9MTKv23Y0onC9NbGsaTNkog.JPEG/%E7%A5%9E%E7%81%AB%E9%9F%A9%E6%96%87icon-512.jpg"
   },
   {
     "id": "gungs-idle-rpg",
@@ -3800,7 +3846,7 @@
       "궁신 쿠폰번호"
     ],
     "developer": "게임토리",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Gungsin_Idle_RPG/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "궁신: 방치형 RPG 모바일 게임 공용 쿠폰 정보",
@@ -3823,7 +3869,9 @@
         "a": "좌측 상단 프로필 내 교환 코드 메뉴에서 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T05:38:46.906Z"
+    "updated_at": "2026-12-25T05:38:46.906Z",
+    "naver_lounge_id": "Gungsin_Idle_RPG",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjA4MjdfMTc0/MDAxNzg3Nzk2MDg0ODkz.NjYIXPtDZGCDnivlCDbhDE3-eaaFSxE0hH-i_Z_KO_Ig.XD5mjMCkuiTzb5SpJAuQoFaGGhRFW6if2NKE4pZNmqkg.PNG/2.png"
   },
   {
     "id": "z-mergency-zombie-survivors",
@@ -3883,7 +3931,7 @@
       "소울 헌터 키우기 쿠폰번호"
     ],
     "developer": "개발사 미상",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Soul_Hunter_Idle/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "소울 헌터 키우기 최신 공용 쿠폰 및 리딤 코드 정보",
@@ -3900,7 +3948,9 @@
         "a": "게임 내 설정의 계정 메뉴 또는 아이폰 채팅창 명령어를 통해 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T05:38:58.395Z"
+    "updated_at": "2026-12-25T05:38:58.395Z",
+    "naver_lounge_id": "Soul_Hunter_Idle",
+    "image": "https://nng-phinf.pstatic.net/MjAyNTEyMDFfMzYg/MDAxNzY0NTU1MTg3MTQx.BlGlI2COdDaNWL4E7WyR1ObRwWatdXteCG0oWDcZB2Mg.NDfRxAUzLhGXtOX-73vtqjt9vzJQFUBMwW8AQploP7Ug.PNG/full_-_Ryong_Game.png"
   },
   {
     "id": "soul-guide-god",
@@ -3919,7 +3969,7 @@
       "영혼 인도자 쿠폰번호"
     ],
     "developer": "개발사 미상",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Soul_Ferryman/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "영혼 인도자: 신의 이름으로 최신 공용 쿠폰 및 리딤 코드 정보",
@@ -3936,7 +3986,9 @@
         "a": "메인 화면 우측 상단의 혜택 메뉴 내 활성화 코드 입력란에서 사용할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T05:38:58.395Z"
+    "updated_at": "2026-12-25T05:38:58.395Z",
+    "naver_lounge_id": "Soul_Ferryman",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjAzMDNfMTUw/MDAxNzcyNTM2MTA2NzM0.JST18jFyqBl9jeHWVvlJg7CVqPracrh1m_NlbuneX3cg.YG0IfHUKNH2G72xUux_t_-ksPNe9LFAeb-0j22VFc8sg.PNG/512.png"
   },
   {
     "id": "epic-seven",
@@ -3955,7 +4007,7 @@
       "에픽세븐 쿠폰번호"
     ],
     "developer": "SG-Dynamic / Smilegate",
-    "official_url": null,
+    "official_url": "https://page.onstove.com/epicseven/kr",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "에픽세븐 최신 공용 쿠폰 및 리딤 코드 정보",
@@ -3974,7 +4026,8 @@
     ],
     "updated_at": "2026-12-25T05:38:58.395Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/3d/d9/723dd945-132d-4e91-d89c-92edcfea0171/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/ca/04/61ca04d9-1221-f5ad-b32c-bd7ca5489e4b/iOS_EP_2556_U00d71179_KR1.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/ca/04/61ca04d9-1221-f5ad-b32c-bd7ca5489e4b/iOS_EP_2556_U00d71179_KR1.jpg/320x480bb.jpg",
+    "stove_id": "epicseven"
   },
   {
     "id": "toy-samguk",
@@ -3993,7 +4046,7 @@
       "토이 삼국 쿠폰번호"
     ],
     "developer": "개발사 미상",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/toysamguk/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "토이 삼국 최신 공용 쿠폰 및 리딤 코드 정보",
@@ -4010,7 +4063,9 @@
         "a": "좌측 상단 프로필 내 교환코드 메뉴에서 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T05:38:58.395Z"
+    "updated_at": "2026-12-25T05:38:58.395Z",
+    "naver_lounge_id": "toysamguk",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjA2MTBfMTQy/MDAxNzgxMDgyMjExNjU2.OZuoA_kjpb5ji85tEeuXSO_T1Ca35x98WLUX2hHm4qgg.fSXclkMPP9l_7bgW22LQyV1eshw8Ie5UBi6xz3FXf40g.JPEG/%E7%BB%BF%E8%89%B2%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%A4%B4300-300.jpg"
   },
   {
     "id": "trickcal-revive",
@@ -4029,7 +4084,7 @@
       "트릭컬 리바이브 쿠폰번호"
     ],
     "developer": "EPIDGames",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Trickcal/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "트릭컬 리바이브 최신 공용 쿠폰 코드와 보상 정보",
@@ -4054,7 +4109,8 @@
     ],
     "updated_at": "2026-12-25T05:39:05.899Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/20/d2/3220d2e1-639f-f579-7a56-ca1f09e603f4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/bf/7f/78bf7f74-dead-ce15-cbff-92b21d5c4908/4ea68288-3f25-4c77-98d0-1316650d007b__Uc571_Uc2a45.png/406x228bb.png"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/bf/7f/78bf7f74-dead-ce15-cbff-92b21d5c4908/4ea68288-3f25-4c77-98d0-1316650d007b__Uc571_Uc2a45.png/406x228bb.png",
+    "naver_lounge_id": "Trickcal"
   },
   {
     "id": "warline-sniper",
@@ -4073,7 +4129,7 @@
       "워라인 스나이퍼 쿠폰번호"
     ],
     "developer": "Powerfantasy HK Limited",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/warline/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "워라인: 스나이퍼 최신 공용 쿠폰 코드와 보상 정보",
@@ -4096,7 +4152,9 @@
         "a": "만료된 코드이거나 대소문자 입력 오류인지 확인해 주세요."
       }
     ],
-    "updated_at": "2026-12-25T05:39:05.899Z"
+    "updated_at": "2026-12-25T05:39:05.899Z",
+    "naver_lounge_id": "warline",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjA4MDZfMSAg/MDAxNzg2MDA3MzA4MDc0.hI_Tg6qWoe8u4Nlt0XrjwfzK7UW53N266yLLM9otAKAg.xkDKsMKNi7FjRdMucYWfxsguZCkauZYbQ8NKwfOc7vgg.PNG/2.png"
   },
   {
     "id": "samgukji-go-idle",
@@ -4115,7 +4173,7 @@
       "삼국지GO 코드"
     ],
     "developer": "highbrow",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Three_Kingdoms_Go/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "삼국지 GO! : 방치형 키우기 RPG 최신 공용 쿠폰 코드와 보상 정보",
@@ -4138,7 +4196,9 @@
         "a": "게임 내 설정 메뉴에서 쿠폰 코드를 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T05:39:05.899Z"
+    "updated_at": "2026-12-25T05:39:05.899Z",
+    "naver_lounge_id": "Three_Kingdoms_Go",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjExMTFfMTM4/MDAxNzk0Mzc2ODU1Mjg3.IHesIEJeTaJCb-_XoHelSFLWTKL6U4Wpf3DSEOCD3tQg.Wb-yRwOi8yfPJYa4LlbTNemTZoS7JatWOzvxtMQehwMg.PNG/16_icon_512x512.png"
   },
   {
     "id": "bleach-soul-resonance",
@@ -4157,7 +4217,7 @@
       "블리치 게임 쿠폰"
     ],
     "developer": "Nuverse Games",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/BLEACH_Soul_Resonance/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "블리치: 소울 레조넌스 최신 공용 쿠폰 코드와 보상 정보",
@@ -4182,7 +4242,8 @@
     ],
     "updated_at": "2026-12-25T05:39:05.899Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/a9/29/0fa929d5-f978-ea11-074d-e8576cf91d77/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/b9/4a/62b94ab7-a2bd-1cc1-3c1d-597c53c0f5cf/2778-1284-0.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/b9/4a/62b94ab7-a2bd-1cc1-3c1d-597c53c0f5cf/2778-1284-0.jpg/320x480bb.jpg",
+    "naver_lounge_id": "BLEACH_Soul_Resonance"
   },
   {
     "id": "mir-2-revolution",
@@ -4201,7 +4262,7 @@
       "미르의 전설2 레볼루션 쿠폰번호"
     ],
     "developer": "Xsoga Game",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/INFINITE_Awakening/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "미르의 전설2 IP 기반 신작 모바일 MMORPG",
@@ -4224,7 +4285,9 @@
         "a": "우편함 보관 기간이나 계정 연동 상태를 확인해 주세요."
       }
     ],
-    "updated_at": "2026-12-25T05:39:21.755Z"
+    "updated_at": "2026-12-25T05:39:21.755Z",
+    "naver_lounge_id": "INFINITE_Awakening",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjEwMTVfMjE1/MDAxNzkyMDM3MDk2ODYy.UUHYNZfGyqG7QguzHe00BkM1n7wbGChjnZfqcSxMC-Mg.tLkbkwFVbKgrRwRU0MqtKiBT0Y4B1u8NySgczPRle_Qg.PNG/300.png"
   },
   {
     "id": "kingshot",
@@ -4266,7 +4329,9 @@
         "a": "공식 웹 기프트 코드 센터를 통해 플레이어 ID로 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T05:39:21.755Z"
+    "updated_at": "2026-12-25T05:39:21.755Z",
+    "naver_lounge_id": "Kingshot",
+    "image": "https://nng-phinf.pstatic.net/MjAyNTA2MjVfNTUg/MDAxNzUwODE1MTEwODM0.jZU14u8g-7axwGptNLWyAPTZ-QM3t8C58fngREuK7KAg.JLLzvQLmWpOtgGJtgrPHLklM8eYlVyFnKNKnn2YWJwkg.PNG/%EB%A1%9C%EA%B3%A0.png"
   },
   {
     "id": "that-guy-is-a-dragon",
@@ -4285,7 +4350,7 @@
       "그놈은 드래곤 쿠폰번호"
     ],
     "developer": "HongKong GameTree Limited",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Dragon_Traveler/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "독특한 감성의 모바일 RPG 그놈은 드래곤",
@@ -4308,7 +4373,9 @@
         "a": "튜토리얼 진행도에 따라 메뉴가 해금될 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T05:39:21.755Z"
+    "updated_at": "2026-12-25T05:39:21.755Z",
+    "naver_lounge_id": "Dragon_Traveler",
+    "image": "https://nng-phinf.pstatic.net/MjAyNTExMTFfNDAg/MDAxNzYyODYwMTc5NjM4.TOisPRVxzfdLvWQy9E7BtYTuztSWoG1FjpvDgef-KiUg.B2YsbzUTbDIuh4Rp8ntmcdPWY21cWxuEWEtKK6U5Qt8g.PNG/20251111-191941.png"
   },
   {
     "id": "cheonma-avengers",
@@ -4327,7 +4394,7 @@
       "천마 복수자들 쿠폰번호"
     ],
     "developer": "게임토리",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/CHEONMA/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "천마: 복수자들 최신 공용 쿠폰 및 입력 방법 안내",
@@ -4350,7 +4417,9 @@
         "a": "게임 안 '보너스' 메뉴를 열고 '패키지 코드 교환'에서 코드를 입력하면 됩니다."
       }
     ],
-    "updated_at": "2026-12-25T06:43:01.958Z"
+    "updated_at": "2026-12-25T06:43:01.958Z",
+    "naver_lounge_id": "CHEONMA",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjExMDRfMTA3/MDAxNzkzNzYwMTQwMzY1.djC8J81Mj7G9mLvN3--F1IuddXb-jkl4TZEI9cpUCL8g.tqkbms8lCNlFwCPNRwIi9hnE5jaHJsvdn_GgWIj5jaEg.PNG/icon.png"
   },
   {
     "id": "city-demon-hunters",
@@ -4369,7 +4438,7 @@
       "시티 데몬헌터즈 쿠폰번호"
     ],
     "developer": "게임토리",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/ExtraordinaryDemonHunter/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "시티 데몬헌터즈: 각성자들 최신 공용 쿠폰 및 등록 방법 안내",
@@ -4392,7 +4461,9 @@
         "a": "메인 화면 [혜택]에서 [쿠폰 교환]을 선택하여 코드를 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T06:43:01.958Z"
+    "updated_at": "2026-12-25T06:43:01.958Z",
+    "naver_lounge_id": "ExtraordinaryDemonHunter",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjA1MTVfMjEw/MDAxNzc4ODM2ODgwNzc3.C0NAi6cNXCWjlS8Vi3wrVADluHdlGfRL6RjcOYhuBhMg.LgUwre8lyJKOWTqZEIgMgPlbfF-J0JpAbLqo-7mtliEg.JPEG/dlwicon.jpg"
   },
   {
     "id": "last-girl-warrior",
@@ -4411,7 +4482,7 @@
       "라스트 소녀 전사 쿠폰번호"
     ],
     "developer": "STOVE",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Doomsday_Warrior/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "라스트 소녀 전사 최신 공용 쿠폰 및 입력 방법 안내",
@@ -4434,7 +4505,9 @@
         "a": "게임 안 설정 또는 프로필 메뉴의 '쿠폰' 항목에서 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T06:43:01.958Z"
+    "updated_at": "2026-12-25T06:43:01.958Z",
+    "naver_lounge_id": "Doomsday_Warrior",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjEyMThfMjQ1/MDAxNzk3NTYwOTcxODEz.HZWYdDvpUp6-ODiMByHQwXfDGmNLKBuyiZ9o9M99zFEg.0FFn8sm43qkDo1EXwnjgdhmF1hY_WGWttk9-eIHm5xYg.PNG/%EB%9D%BC%EC%8A%A4%ED%8A%B8%EC%86%8C%EB%85%80%EC%A0%84%EC%82%AC-%EC%95%84%EC%9D%B4%EC%BD%98-%EB%B9%9B%EC%96%B4%EB%91%A0%EB%8C%80%EA%B2%B0.png"
   },
   {
     "id": "immortal-rising",
@@ -4453,7 +4526,7 @@
       "이모탈 라이징 쿠폰번호"
     ],
     "developer": "게임토리",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/ImmortalRising/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "이모탈 라이징: 불멸의 각성 최신 공용 쿠폰 정보",
@@ -4476,7 +4549,9 @@
         "a": "메인 화면 좌측 상단의 프로필을 누른 뒤 [교환 코드] 메뉴에서 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T06:43:01.958Z"
+    "updated_at": "2026-12-25T06:43:01.958Z",
+    "naver_lounge_id": "ImmortalRising",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjA4MThfMjc1/MDAxNzg3MDI4ODEwNTIy.opU4uNYUT3yqpxSa90o_1tHsC67CwMSVzQdZ-MLX5WQg.rOWY0TqZXDIefXaWYqWo2jN5W_GcvO3wJ5_c5jmWN8Ag.JPEG/3-%E5%A5%B6%E7%89%9B%E6%94%B9-512.jpg"
   },
   {
     "id": "busy-saviour",
@@ -4495,7 +4570,7 @@
       "비지세이비어 쿠폰번호"
     ],
     "developer": "게임토리",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/busysavior/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "비지 세이비어 최신 공용 쿠폰 및 리딤 코드 정보",
@@ -4518,7 +4593,9 @@
         "a": "메인 화면의 더보기 및 설정 메뉴에서 교환코드를 통해 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T06:43:18.297Z"
+    "updated_at": "2026-12-25T06:43:18.297Z",
+    "naver_lounge_id": "busysavior",
+    "image": "https://nng-phinf.pstatic.net/MjAyNDEyMTlfMjMz/MDAxNzM0NTg4NzIxMTE3.h7qJhdsJkpqBdl1VP67xYXQmxa7udgwCEUeP5ahcomEg.rJBFAugNLltvOz_fuajGKOKAgbgYCQ0HTQUhA7Pup48g.PNG/2.png"
   },
   {
     "id": "gangho-beginning",
@@ -4537,7 +4614,7 @@
       "소년가행 쿠폰번호"
     ],
     "developer": "게임토리",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/TheBloodofYouth/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "소년가행: 강호의 시작 최신 공용 쿠폰 및 리딤 코드 모음",
@@ -4560,7 +4637,9 @@
         "a": "설정 또는 프로필의 쿠폰 메뉴에서 코드를 입력하고 우편함에서 보상을 받을 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T06:43:18.297Z"
+    "updated_at": "2026-12-25T06:43:18.297Z",
+    "naver_lounge_id": "TheBloodofYouth",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjA4MTFfMTEx/MDAxNzg2NDM3ODM5Mjkx.E9a_3z1-5mv_Va8-GOldm9EnWgGISn7NLyTHkiXlt9gg.pD7FPTZhFvrnLbtVvRRbNur7Tgs5T-mjJA-1gSg0Cq0g.PNG/512x512_A6.png"
   },
   {
     "id": "wwm",
@@ -4579,7 +4658,7 @@
       "연운 쿠폰번호"
     ],
     "developer": "게임토리",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/WWM/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "연운 모바일 게임 최신 공용 쿠폰 및 리딤 코드 정보",
@@ -4602,7 +4681,9 @@
         "a": "게임 안 설정 또는 프로필 메뉴의 쿠폰 항목에서 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T06:43:18.297Z"
+    "updated_at": "2026-12-25T06:43:18.297Z",
+    "naver_lounge_id": "WWM",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjExMTFfODgg/MDAxNzk0MzkyMDc1OTQ0.nfJVY3wwgTrX3Wa8R7036v9FemQ3LUH-2OwEjTgnvHMg.Dy5HOSV5khNPd5OEIoU55GMAhbsg2Oa383gq9aqzPR8g.PNG/400-%E9%9F%A9%E8%AF%AD.png"
   },
   {
     "id": "log-w-remains-of-god",
@@ -4621,7 +4702,7 @@
       "로그W 쿠폰번호"
     ],
     "developer": "Efun Company",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/ROGW_Remains_Of_Gods/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "모바일 방치형 RPG 로그W 최신 쿠폰 모음",
@@ -4646,7 +4727,8 @@
     ],
     "updated_at": "2026-12-25T06:43:26.787Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/9d/fd/c39dfd17-d99d-1a99-54e7-bdee0b1cbea9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/86/ce/1086ce2c-57d7-6917-f2ec-01034aa9dae6/_U96f7_U795e-2622x1206.jpg/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/86/ce/1086ce2c-57d7-6917-f2ec-01034aa9dae6/_U96f7_U795e-2622x1206.jpg/320x480bb.jpg",
+    "naver_lounge_id": "ROGW_Remains_Of_Gods"
   },
   {
     "id": "lost-sword",
@@ -4665,7 +4747,7 @@
       "로스트소드 쿠폰번호"
     ],
     "developer": "Wemade Connect",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Lost_Sword/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "수집형 액션 RPG 로스트 소드 최신 쿠폰 모음",
@@ -4690,7 +4772,8 @@
     ],
     "updated_at": "2026-12-25T06:43:26.787Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/69/56/7c69563c-66b1-f2a5-ad72-38158ba2f719/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/70/32/f67032c9-431f-9b71-d9d7-ab0e94794ebc/Screenshot_20250709-071939.png/320x480bb.jpg"
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/70/32/f67032c9-431f-9b71-d9d7-ab0e94794ebc/Screenshot_20250709-071939.png/320x480bb.jpg",
+    "naver_lounge_id": "Lost_Sword"
   },
   {
     "id": "heroes-tales-2",
@@ -4709,7 +4792,7 @@
       "히어로즈테일즈2 쿠폰번호"
     ],
     "developer": "37 Mobile Games",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Heroes_tales2/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "오픈 세계관 MMORPG 히어로즈 테일즈2 최신 쿠폰 모음",
@@ -4732,7 +4815,9 @@
         "a": "캐릭터 25레벨 달성 후 이용 가능합니다."
       }
     ],
-    "updated_at": "2026-12-25T06:43:26.787Z"
+    "updated_at": "2026-12-25T06:43:26.787Z",
+    "naver_lounge_id": "Heroes_tales2",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjA4MTlfNzYg/MDAxNzg3MTI3OTQ1NjU0.23WLfF3RqkOP1qkANDiFVhs-CKJVMMMcHUOMJKbhVAIg.bk7SIlCA908xuK9SA_KpfnyTSIH6UntP2szjdmJDzqMg.JPEG/ICON%E5%88%BA%E5%AE%A2-300.jpg"
   },
   {
     "id": "eclipse-the-awakening",
@@ -4751,7 +4836,6 @@
       "이클립스 쿠폰번호"
     ],
     "developer": "Smilegate, Inc.",
-    "official_url": null,
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "이클립스: 더 어웨이크닝 최신 공용 쿠폰 및 보상 모음",
@@ -4774,7 +4858,8 @@
         "a": "입력 완료 시 게임 내 우편함으로 지급됩니다."
       }
     ],
-    "updated_at": "2026-12-25T06:43:36.953Z"
+    "updated_at": "2026-12-25T06:43:36.953Z",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjA1MjhfMTMw/MDAxNzc5OTU4NjcxNTc5.OfVkh13mIYzII6kKSd8EtRtFw9toAcXHo-OLBiIdQmsg.4AzXuvGpQAH-crtXd05s9loR4GOq6fGOEG0HwDmHYtYg.PNG/2.png"
   },
   {
     "id": "top-heroes",
@@ -4793,7 +4878,7 @@
       "탑 히어로즈 쿠폰번호"
     ],
     "developer": "RiverGame",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Top_Heroes/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "탑 히어로즈 최신 공용 쿠폰 및 보상 안내",
@@ -4816,7 +4901,9 @@
         "a": "기지 레벨 조건이나 게임 버전을 확인해 주세요."
       }
     ],
-    "updated_at": "2026-12-25T06:43:36.953Z"
+    "updated_at": "2026-12-25T06:43:36.953Z",
+    "naver_lounge_id": "Top_Heroes",
+    "image": "https://nng-phinf.pstatic.net/MjAyNTA1MTNfMjI2/MDAxNzQ3MTM2NTAwOTY3.BhLe8Y6ys1J-VvvogSv7FHetQFL6CXM8A8PbWUlADB8g.9JELH5MlkbR74XOM213pfsstTgZ6WgoYtwUkWjaq6e0g.JPEG/LOGO.jpg"
   },
   {
     "id": "stellar-sora",
@@ -4835,7 +4922,7 @@
       "스텔라 소라 쿠폰번호"
     ],
     "developer": "Yostar Limited.",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/stellasora/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "스텔라 소라 최신 공용 쿠폰 코드 및 등록 방법",
@@ -4858,7 +4945,9 @@
         "a": "게임 내 프로필 화면에서 확인할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T06:43:36.953Z"
+    "updated_at": "2026-12-25T06:43:36.953Z",
+    "naver_lounge_id": "stellasora",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjExMTdfNjUg/MDAxNzk0OTA2MDkxNDkz.4aBPJpaM7MfzeLD3dIF_71Ci3Uii67aA6GHmfuiNZNgg.cCVttxazp1-IeqnGUWDAAZ0_DUG4fgdaH1xRvnvpgFAg.PNG/google.png"
   },
   {
     "id": "kingdom-2-flaming-battlefield",
@@ -4877,7 +4966,7 @@
       "킹덤2 쿠폰번호"
     ],
     "developer": "게임사",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/kingdom2_War_in_Flames/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "킹덤2: 타오르는 전장 최신 공용 쿠폰 및 리딤 코드 정보",
@@ -4900,7 +4989,9 @@
         "a": "게임 내 설정 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T06:45:44.554Z"
+    "updated_at": "2026-12-25T06:45:44.554Z",
+    "naver_lounge_id": "kingdom2_War_in_Flames",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjA2MDVfMjE3/MDAxNzgwNjQxMzk5MDUy.4HeHNauu5XIE8_YV-0z1P8dry3Gp7ilujqClfo_2Vi4g.cViJ2lAf600eXHLtWU9dZYrQh7PXP99R8kduXQc_Y8og.JPEG/%EC%83%88_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%284%29_-_.jpg"
   },
   {
     "id": "kkoma-dokkaebi-raising",
@@ -4919,7 +5010,7 @@
       "꼬마 도깨비 키우기 쿠폰번호"
     ],
     "developer": "개발사 미확인",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Kkoma_Dokkaebi/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "꼬마 도깨비 키우기 최신 공용 쿠폰 및 입력 방법 안내",
@@ -4942,7 +5033,9 @@
         "a": "게임 내 설정 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T06:45:53.942Z"
+    "updated_at": "2026-12-25T06:45:53.942Z",
+    "naver_lounge_id": "Kkoma_Dokkaebi",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjExMThfMjg4/MDAxNzk0OTY3MDM4MTI4.tuUV3i94exdS-IAnxuxW_ymJnMbFnPWLlrzKE6Kmqs0g.kd_31qYQFXsr0TKXoBnCh8nTxe6S4jHF4kfXc0K3wVEg.PNG/2.png"
   },
   {
     "id": "wuxia-world",
@@ -4961,7 +5054,7 @@
       "무협의세계 쿠폰번호"
     ],
     "developer": "개발사 미확인",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/wuxia/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "무협의세계 최신 공용 쿠폰 및 입력 방법 안내",
@@ -4984,7 +5077,9 @@
         "a": "게임 내 설정 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T06:45:53.942Z"
+    "updated_at": "2026-12-25T06:45:53.942Z",
+    "naver_lounge_id": "wuxia",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjExMjVfMTQz/MDAxNzk1NTk2MDUwMjEw.jzzwxfMCAA7EHMr8QXoIo4GBAx14nX7OfjU-JUE0_3Qg.BM8xOW9YilzrDNMxeuBWKiwbARPtEoeHa0oZmQdUTqwg.PNG/%EA%B2%8C%EC%9E%84_%EB%8C%80%ED%91%9C_%EC%9D%B4%EB%AF%B8%EC%A7%8002.png"
   },
   {
     "id": "zeus-gods-of-pride",
@@ -5050,7 +5145,7 @@
       "드래곤빌리지3 쿠폰번호"
     ],
     "developer": "highbrow",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Dragon_Village3/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "하이브로의 수집형 RPG 드래곤빌리지3 최신 공용 쿠폰 및 보상 정보",
@@ -5078,7 +5173,9 @@
         "a": "코드의 대소문자와 오타를 확인하고 게임 재접속 후 다시 시도해 주세요."
       }
     ],
-    "updated_at": "2026-12-25T06:46:00.871Z"
+    "updated_at": "2026-12-25T06:46:00.871Z",
+    "naver_lounge_id": "Dragon_Village3",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjEyMTdfNDAg/MDAxNzk3NDY0MDg2MTY1.5mNOYvU8CbG_IIHyrl7gQYq441BH1mEXYGKBrHH7rTUg.ZmiCCbxlHeFERgDSLl_Ffj1P_D5rK1hoB6A-W_TbbL0g.JPEG/DV3_%EB%84%A4%EC%9D%B4%EB%B2%84_%EA%B2%80%EC%83%89_%EA%B4%91%EA%B3%A0_300x300.jpg"
   },
   {
     "id": "whiteout-survival",
@@ -5125,7 +5222,9 @@
         "a": "네, 센추리게임즈 공식 기프트 코드 센터에서 플레이어 ID를 입력해 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T06:46:00.871Z"
+    "updated_at": "2026-12-25T06:46:00.871Z",
+    "naver_lounge_id": "Whiteout_Survival",
+    "image": "https://nng-phinf.pstatic.net/MjAyMzExMzBfMTQ0/MDAxNzAxMzIzMjIyNTA0.4E0cTusddDFO2pjXk0GV5NQ6GLYzgVNVeo7Jgha-deMg.jmb9oXmYm8EF_P9HJCE0uSx7DlQUtHyv9WjHyPPZT5Eg.PNG/2.png"
   },
   {
     "id": "samgukji-jeonkipan",
@@ -5144,7 +5243,7 @@
       "삼국지 전기판 쿠폰번호"
     ],
     "developer": "QOOKKA GAMES",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/THREE_KINGDOMS_SENKIBAN/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "삼국지 전기판 최신 공용 쿠폰 번호 및 보상 정리",
@@ -5167,7 +5266,9 @@
         "a": "게임 실행 후 설정 메뉴의 교환 코드 입력란에서 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T06:46:10.314Z"
+    "updated_at": "2026-12-25T06:46:10.314Z",
+    "naver_lounge_id": "THREE_KINGDOMS_SENKIBAN",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDFfMjU2/MDAxNzk2MDg5MDM3OTY0.l9UiYF_jmLgLtHA05dT1UYPASD9LRMOsV-OCFN9h-v0g.QbLkIPmsRwGn1DqjsB7zdtASqmn-kSSu-SU2yzUE6OAg.PNG/%E5%8F%8C%E4%BA%BAicon_1024x1024.png"
   },
   {
     "id": "night-crows",
@@ -5187,7 +5288,7 @@
       "나이트 크로우 쿠폰번호"
     ],
     "developer": "Wemade",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/nightcrows/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "나이트 크로우 최신 공용 쿠폰 번호 및 보상 정리",
@@ -5210,7 +5311,9 @@
         "a": "게임 내 메뉴 > 설정 > 계정 > 쿠폰 등록 순으로 이동하여 입력할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T06:46:10.314Z"
+    "updated_at": "2026-12-25T06:46:10.314Z",
+    "naver_lounge_id": "nightcrows",
+    "image": "https://nng-phinf.pstatic.net/MjAyMzAzMTZfMTEw/MDAxNjc4OTMxNTQ3MjYw.ILYbukhJt11PMHv6NE7VK17yOdtIbDnJZHiyjKJvH0wg.F9psAhLmY6gLKmfOzQ1mkUbXPpbJKDHvz8wVykdPKzIg.PNG/512x512_%EA%B5%AC%EA%B8%80%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4%ED%86%A0%EC%96%B4_19%EC%84%B8%EC%9A%A9.png"
   },
   {
     "id": "fantasy-for-u",
@@ -5229,7 +5332,7 @@
       "판타지포유 쿠폰번호"
     ],
     "developer": "GNISoft",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/F4U/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "판타지포유 최신 공용 쿠폰 번호 및 보상 정리",
@@ -5252,7 +5355,9 @@
         "a": "게임 내 쿠폰 입력 메뉴를 통해 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T06:46:10.314Z"
+    "updated_at": "2026-12-25T06:46:10.314Z",
+    "naver_lounge_id": "F4U",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjAxMDVfMTcw/MDAxNzY3NTg1MzA3Nzg4.gDGOxk6h7BOoQBaiKbf-xSRHG2ijYo7oQZhy72s6zoAg.5H9LwbWqmdkBJyPdOUcUvlMHNeaU0oO7TylU9iS9Fp8g.PNG/%EB%9D%BC%EC%9A%B4%EC%A7%80_%EB%8C%80%ED%91%9C_%EC%9D%B4%EB%AF%B8%EC%A7%80_300x300_-_%EB%B0%95%EB%B2%94%EC%84%9D.png"
   },
   {
     "id": "stoneage-raising",
@@ -5313,7 +5418,7 @@
       "전생했더니 검 한 자루 쿠폰번호"
     ],
     "developer": "EmeForge",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/RAAS/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "전생했더니 검 한 자루 최신 공용 쿠폰 및 보상 정리",
@@ -5336,7 +5441,9 @@
         "a": "게임 내 우편함으로 지급됩니다."
       }
     ],
-    "updated_at": "2026-12-25T12:30:48.819Z"
+    "updated_at": "2026-12-25T12:30:48.819Z",
+    "naver_lounge_id": "RAAS",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjEwMTRfMTE4/MDAxNzkxOTY5NjAzMzUy.Yo5NLj6DMj4dPBw39AjVh5pHkKiJCpDQ5nTId24OoNQg.2LRUCZEaHYHEne46XG8suGeAjBaHZ52lamGNvWDdPLMg.JPEG/NAVER-ICON.jpg"
   },
   {
     "id": "maple-idle",
@@ -5399,7 +5506,6 @@
       "서머너즈 워 쿠폰번호"
     ],
     "developer": "Com2uS",
-    "official_url": "https://coupon.withhive.com/",
     "redeem_url": "https://coupon.withhive.com/",
     "redeem_url_template": null,
     "summary": "서머너즈 워: 천공의 아레나 최신 공용 쿠폰 및 보상 정리",
@@ -5422,7 +5528,8 @@
         "a": "공식 하이브 쿠폰 입력 페이지를 통해 등록할 수 있습니다."
       }
     ],
-    "updated_at": "2026-12-25T12:30:48.819Z"
+    "updated_at": "2026-12-25T12:30:48.819Z",
+    "image": "https://nng-phinf.pstatic.net/MjAyMzA3MjBfNzEg/MDAxNjg5ODE3MjIyMjcx.Brc8VqqBHW3IxQX1x15eBFjnH_J8nU7gt2wj4JUzd-og.DuQQF9KhkXTMRWpIPQH3H4EM_Q991J60LSzU2vnmzS0g.PNG/AdaptiveIcon.png"
   },
   {
     "id": "azur-promilia",
@@ -5486,7 +5593,7 @@
       "드래곤 나이트 키우기 쿠폰번호"
     ],
     "developer": "RyongGames",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Dragon_Knight_Idle/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "드래곤 나이트 키우기 : 방치형 RPG 최신 공용 쿠폰 및 보상 정보",
@@ -5509,7 +5616,9 @@
         "a": "게임 내 우편함으로 지급됩니다."
       }
     ],
-    "updated_at": "2026-12-25T12:30:59.768Z"
+    "updated_at": "2026-12-25T12:30:59.768Z",
+    "naver_lounge_id": "Dragon_Knight_Idle",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjEwMTRfNTgg/MDAxNzkxOTY5OTAzODY3.wk7YcLgiJQCUX9Po5yaCOs0Sefleq1zPgPv9Mq9jJpwg.nFOLZQtrmr6JslQQQuwx7DvT5pr3aCWZbhVYj9NLO8Eg.PNG/2.png"
   },
   {
     "id": "battlegrounds",
@@ -5528,7 +5637,7 @@
       "배틀그라운드 쿠폰번호"
     ],
     "developer": "KRAFTON, Inc.",
-    "official_url": null,
+    "official_url": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/home",
     "redeem_url": null,
     "redeem_url_template": null,
     "summary": "배틀그라운드 최신 공용 쿠폰 및 보상 정보",
@@ -5552,6 +5661,7 @@
       }
     ],
     "updated_at": "2026-12-25T12:30:59.768Z",
-    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/header.jpg"
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578080/header.jpg",
+    "naver_lounge_id": "Player_Unknowns_Battle_Grounds"
   }
 ]

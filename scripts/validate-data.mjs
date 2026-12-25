@@ -20,6 +20,9 @@ const fail = (msg) => {
 
 for (const g of games) {
   if (!g.id || !g.slug || !g.name) fail(`Game missing required fields: ${JSON.stringify(g)}`);
+  if (g.stove_id !== undefined && g.stove_id !== null && typeof g.stove_id !== "string") {
+    fail(`Game ${g.id} invalid stove_id: ${g.stove_id}`);
+  }
   if (!catIds.has(g.category)) fail(`Game ${g.id} references unknown category: ${g.category}`);
   if (!Array.isArray(g.seo_keywords) || g.seo_keywords.length === 0) fail(`Game ${g.id} missing seo_keywords`);
   if (!Array.isArray(g.redeem_steps) || g.redeem_steps.length === 0) fail(`Game ${g.id} missing redeem_steps`);

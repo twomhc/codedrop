@@ -9,7 +9,9 @@ import {
   extractCouponsFromRadarPages,
   fetchCouponRadarPages,
   fetchNaverLoungeCandidates,
+  fetchNaverLoungeDiscoveryFeeds,
   fetchRssNewsCandidates,
+  fetchStoveCandidates,
   loadCoupons,
   loadGames,
   saveCoupons,
@@ -131,6 +133,45 @@ async function main() {
     }
   } catch (err) {
     console.warn(`[Naver Lounge] skipped: ${err.message}`);
+  }
+
+  // Pass 1.5: 네이버 게임 라운지 통합 키워드 자동 발굴 (미등록 신작·중소 게임 포함)
+  try {
+    const discoveryCandidates = await fetchNaverLoungeDiscoveryFeeds(games, {
+      maxAgeHours: 72,
+      delayMs: 250,
+      maxChars: 4000,
+      maxFeeds: 20,
+    });
+    if (discoveryCandidates.length > 0) {
+      const { newGames, coupons: discCoupons } = await discoverAndExtractWithGemini(
+        discoveryCandidates,
+        games,
+        { isFlash: false, batchSize: 10, maxCandidates: 20 }
+      );
+      mergeDiscovery("NaverDiscovery", newGames, discCoupons);
+    }
+  } catch (err) {
+    console.warn(`[Naver Discovery] skipped: ${err.message}`);
+  }
+
+  // Pass 1.8: STOVE 공식 커뮤니티 수집 (stove_id 등록 게임 대상)
+  try {
+    const stoveCandidates = await fetchStoveCandidates(games, {
+      maxAgeHours: 168,
+      delayMs: 300,
+      maxChars: 4000,
+    });
+    if (stoveCandidates.length > 0) {
+      const { newGames, coupons: stoveCoupons } = await discoverAndExtractWithGemini(
+        stoveCandidates,
+        games,
+        { isFlash: false, batchSize: 10, maxCandidates: 15 }
+      );
+      mergeDiscovery("STOVE", newGames, stoveCoupons);
+    }
+  } catch (err) {
+    console.warn(`[STOVE] skipped: ${err.message}`);
   }
 
   // Pass 2: RSS 스캔 + 상위 후보 원문 텍스트 보강 + Gemini 추출 (신규 게임 및 라운지 URL 발견 포함)
