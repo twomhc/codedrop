@@ -7,9 +7,12 @@ const readJson = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8"));
 const categories = readJson("data/categories.json");
 const games = readJson("data/games.json");
 const coupons = readJson("data/coupons.json");
+const candidatesPath = path.join(ROOT, "data/game-candidates.json");
+const gameCandidates = fs.existsSync(candidatesPath) ? JSON.parse(fs.readFileSync(candidatesPath, "utf8")) : [];
 
 const catIds = new Set(categories.map((c) => c.id));
 const gameIds = new Set(games.map((g) => g.id));
+const candidateIds = new Set();
 const couponIds = new Set();
 
 let errors = 0;
@@ -27,6 +30,14 @@ for (const g of games) {
   if (!Array.isArray(g.seo_keywords) || g.seo_keywords.length === 0) fail(`Game ${g.id} missing seo_keywords`);
   if (!Array.isArray(g.redeem_steps) || g.redeem_steps.length === 0) fail(`Game ${g.id} missing redeem_steps`);
   if (!Array.isArray(g.faqs) || g.faqs.length === 0) fail(`Game ${g.id} missing faqs`);
+}
+
+for (const g of gameCandidates) {
+  if (!g.id || !g.slug || !g.name) fail(`Candidate game missing required fields: ${JSON.stringify(g)}`);
+  if (gameIds.has(g.id)) fail(`Candidate game ${g.id} already exists in data/games.json`);
+  if (candidateIds.has(g.id)) fail(`Duplicate candidate game id: ${g.id}`);
+  candidateIds.add(g.id);
+  if (!catIds.has(g.category)) fail(`Candidate game ${g.id} references unknown category: ${g.category}`);
 }
 
 for (const c of coupons) {
@@ -47,4 +58,6 @@ if (errors > 0) {
   process.exit(1);
 }
 
-console.log(`Validation passed: ${categories.length} categories, ${games.length} games, ${coupons.length} coupons.`);
+console.log(
+  `Validation passed: ${categories.length} categories, ${games.length} games, ${gameCandidates.length} candidates, ${coupons.length} coupons.`
+);

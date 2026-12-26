@@ -13,8 +13,10 @@ import {
   fetchRssNewsCandidates,
   fetchStoveCandidates,
   loadCoupons,
+  loadGameCandidates,
   loadGames,
   saveCoupons,
+  saveGameCandidates,
   saveGames,
   syncEpicFreeGames,
   syncSteamFreeGames,
@@ -60,10 +62,14 @@ const REGULAR_RSS_FEEDS = [
 
 async function main() {
   const games = loadGames();
+  const gameCandidates = loadGameCandidates();
   const coupons = loadCoupons();
   const nowMs = Date.now();
   const addedGamesLog = [];
+  const addedCandidatesLog = [];
   const addedCouponsLog = [];
+
+  const getAllKnownGames = () => [...games, ...gameCandidates];
 
   const expiredCount = expireOldCoupons(coupons, nowMs);
 
@@ -88,30 +94,71 @@ async function main() {
   }
 
   const mergeDiscovery = (sourceLabel, newGames, extractedCoupons) => {
-    if (newGames.length > 0) {
-      const existingGameIds = new Set(games.map((g) => g.id));
-      for (const g of newGames) {
-        if (!existingGameIds.has(g.id)) {
-          existingGameIds.add(g.id);
-          games.push(g);
-          addedGamesLog.push(`${g.id} (${g.name})`);
-          console.log(`[Auto-Discovery:${sourceLabel}] added new game guide: ${g.id} (${g.name})`);
-        }
-      }
-      saveGames(games);
-    }
+    const acceptedGameIds = new Set();
     for (const item of extractedCoupons) {
       const action = upsertCoupon(coupons, item);
       console.log(`[${sourceLabel} Upsert] ${action}: ${item.game_id} / ${item.code || item.title}`);
+      if (action === "added" || action === "updated" || action === "unchanged") {
+        acceptedGameIds.add(item.game_id);
+      }
       if (action === "added") {
         addedCouponsLog.push(`${item.game_id}: ${item.code || item.title}`);
       }
     }
+
+    let gamesChanged = false;
+    let candidatesChanged = false;
+    const existingGameIds = new Set(games.map((g) => g.id));
+    const existingCandidateIds = new Set(gameCandidates.map((g) => g.id));
+
+    // 후보 목록(game-candidates.json)에 있던 게임이 공식 쿠폰을 처음 확보하면 정식 games.json으로 승격
+    for (const gid of acceptedGameIds) {
+      if (existingGameIds.has(gid)) continue;
+      const candIdx = gameCandidates.findIndex((g) => g.id === gid);
+      if (candIdx >= 0) {
+        const [promoted] = gameCandidates.splice(candIdx, 1);
+        existingCandidateIds.delete(promoted.id);
+        games.push(promoted);
+        existingGameIds.add(promoted.id);
+        gamesChanged = true;
+        candidatesChanged = true;
+        addedGamesLog.push(`${promoted.id} (${promoted.name})`);
+        console.log(`[Auto-Promote:${sourceLabel}] promoted candidate to games.json: ${promoted.id} (${promoted.name})`);
+      }
+    }
+
+    // 신규 발견 게임: 유효 쿠폰이 확보된 경우만 정식 games.json에 추가, 쿠폰 0건이면 후보 파일로 분리
+    for (const g of newGames) {
+      if (existingGameIds.has(g.id)) continue;
+      if (acceptedGameIds.has(g.id)) {
+        const candIdx = gameCandidates.findIndex((c) => c.id === g.id);
+        if (candIdx >= 0) {
+          gameCandidates.splice(candIdx, 1);
+          existingCandidateIds.delete(g.id);
+          candidatesChanged = true;
+        }
+        existingGameIds.add(g.id);
+        games.push(g);
+        gamesChanged = true;
+        addedGamesLog.push(`${g.id} (${g.name})`);
+        console.log(`[Auto-Discovery:${sourceLabel}] added new game guide: ${g.id} (${g.name})`);
+      } else if (!existingCandidateIds.has(g.id)) {
+        existingCandidateIds.add(g.id);
+        gameCandidates.push(g);
+        candidatesChanged = true;
+        addedCandidatesLog.push(`${g.id} (${g.name})`);
+        console.log(`[Candidate:${sourceLabel}] queued 0-coupon game candidate: ${g.id} (${g.name})`);
+      }
+    }
+
+    if (gamesChanged) saveGames(games);
+    if (candidatesChanged) saveGameCandidates(gameCandidates);
   };
 
-  // Pass 1: 공식 네이버 게임 라운지 공지·이벤트 직접 수집 (naver_lounge_id 등록 게임 대상)
+  // Pass 1: 공식 네이버 게임 라운지 공지·이벤트 직접 수집 (정식 + 후보 게임 모두 감시)
   try {
-    const loungeCandidates = await fetchNaverLoungeCandidates(games, {
+    const knownGames = getAllKnownGames();
+    const loungeCandidates = await fetchNaverLoungeCandidates(knownGames, {
       maxAgeHours: 168,
       perLoungeLimit: 30,
       delayMs: 300,
@@ -120,7 +167,7 @@ async function main() {
     if (loungeCandidates.length > 0) {
       const { newGames, coupons: loungeCoupons } = await discoverAndExtractWithGemini(
         loungeCandidates,
-        games,
+        knownGames,
         { isFlash: false, batchSize: 15, maxCandidates: 0 }
       );
       if (loungeCoupons.length === 0) {
@@ -137,7 +184,8 @@ async function main() {
 
   // Pass 1.5: 네이버 게임 라운지 통합 키워드 자동 발굴 (미등록 신작·중소 게임 포함)
   try {
-    const discoveryCandidates = await fetchNaverLoungeDiscoveryFeeds(games, {
+    const knownGames = getAllKnownGames();
+    const discoveryCandidates = await fetchNaverLoungeDiscoveryFeeds(knownGames, {
       maxAgeHours: 72,
       delayMs: 250,
       maxChars: 4000,
@@ -146,7 +194,7 @@ async function main() {
     if (discoveryCandidates.length > 0) {
       const { newGames, coupons: discCoupons } = await discoverAndExtractWithGemini(
         discoveryCandidates,
-        games,
+        knownGames,
         { isFlash: false, batchSize: 10, maxCandidates: 20 }
       );
       mergeDiscovery("NaverDiscovery", newGames, discCoupons);
@@ -155,9 +203,10 @@ async function main() {
     console.warn(`[Naver Discovery] skipped: ${err.message}`);
   }
 
-  // Pass 1.8: STOVE 공식 커뮤니티 수집 (stove_id 등록 게임 대상)
+  // Pass 1.8: STOVE 공식 커뮤니티 수집 (stove_id 등록 정식 + 후보 게임 대상)
   try {
-    const stoveCandidates = await fetchStoveCandidates(games, {
+    const knownGames = getAllKnownGames();
+    const stoveCandidates = await fetchStoveCandidates(knownGames, {
       maxAgeHours: 168,
       delayMs: 300,
       maxChars: 4000,
@@ -165,7 +214,7 @@ async function main() {
     if (stoveCandidates.length > 0) {
       const { newGames, coupons: stoveCoupons } = await discoverAndExtractWithGemini(
         stoveCandidates,
-        games,
+        knownGames,
         { isFlash: false, batchSize: 10, maxCandidates: 15 }
       );
       mergeDiscovery("STOVE", newGames, stoveCoupons);
@@ -183,12 +232,12 @@ async function main() {
 
   await enrichRssCandidatesWithArticleText(candidates, { maxCount: 10, timeoutMs: 5000, maxChars: 2000 });
 
-  const { newGames, coupons: extracted } = await discoverAndExtractWithGemini(candidates, games, {
+  const { newGames, coupons: extracted } = await discoverAndExtractWithGemini(candidates, getAllKnownGames(), {
     isFlash: false,
   });
   mergeDiscovery("RSS", newGames, extracted);
 
-  // Pass 3: 보조 쿠폰 레이더 (gametory.kr, couponquest.net — 미등록 게임 발견 전용, 2차 사이트 쿠폰은 직접 등록하지 않음)
+  // Pass 3: 보조 쿠폰 레이더 (gametory.kr, couponquest.net — 미등록 게임 후보 발견 전용, 2차 사이트 쿠폰은 직접 등록하지 않음)
   try {
     const radarPages = await fetchCouponRadarPages(DEFAULT_RADAR_SOURCES, {
       perSiteLimit: 10,
@@ -196,7 +245,7 @@ async function main() {
       timeoutMs: 8000,
       maxChars: 4000,
     });
-    const radarResult = await extractCouponsFromRadarPages(radarPages, games, {
+    const radarResult = await extractCouponsFromRadarPages(radarPages, getAllKnownGames(), {
       isFlash: false,
       batchSize: 5,
     });
@@ -216,15 +265,22 @@ async function main() {
     saveGames(games);
     console.log("[Naver Lounge] backfilled naver_lounge_id on games.json");
   }
+  if (backfillNaverLoungeIds(gameCandidates, dedupedCoupons)) {
+    saveGameCandidates(gameCandidates);
+    console.log("[Naver Lounge] backfilled naver_lounge_id on game-candidates.json");
+  }
 
   if (addedGamesLog.length > 0) {
-    console.log(`[Summary] newly added games (${addedGamesLog.length}): ${addedGamesLog.join(", ")}`);
+    console.log(`[Summary] newly added/promoted games (${addedGamesLog.length}): ${addedGamesLog.join(", ")}`);
+  }
+  if (addedCandidatesLog.length > 0) {
+    console.log(`[Summary] newly queued candidates (${addedCandidatesLog.length}): ${addedCandidatesLog.join(", ")}`);
   }
   if (addedCouponsLog.length > 0) {
     console.log(`[Summary] newly added coupons (${addedCouponsLog.length}): ${addedCouponsLog.join(" | ")}`);
   }
   console.log(
-    `Done. Expired updated: ${expiredCount}, Added games: ${addedGamesLog.length}, Added coupons: ${addedCouponsLog.length}, Total games: ${games.length}, Total coupons: ${dedupedCoupons.length}`
+    `Done. Expired updated: ${expiredCount}, Added games: ${addedGamesLog.length}, Added candidates: ${addedCandidatesLog.length}, Added coupons: ${addedCouponsLog.length}, Total games: ${games.length}, Total candidates: ${gameCandidates.length}, Total coupons: ${dedupedCoupons.length}`
   );
 }
 

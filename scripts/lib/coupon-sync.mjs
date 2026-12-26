@@ -4,6 +4,7 @@ import path from "node:path";
 const ROOT = process.cwd();
 const COUPONS_PATH = path.join(ROOT, "data/coupons.json");
 const GAMES_PATH = path.join(ROOT, "data/games.json");
+const GAME_CANDIDATES_PATH = path.join(ROOT, "data/game-candidates.json");
 const TITLE_KO_CACHE_PATH = path.join(ROOT, "data/title-ko-cache.json");
 const RADAR_CACHE_PATH = path.join(ROOT, "data/radar-cache.json");
 const USER_AGENT = "CodeDropBot/1.0 (+https://codedropkr.com)";
@@ -260,7 +261,32 @@ export function loadGames() {
 }
 
 export function saveGames(games) {
-  fs.writeFileSync(GAMES_PATH, JSON.stringify(games, null, 2) + "\n", "utf8");
+  const nextJson = JSON.stringify(games, null, 2) + "\n";
+  if (fs.existsSync(GAMES_PATH)) {
+    const prevJson = fs.readFileSync(GAMES_PATH, "utf8");
+    if (prevJson === nextJson) return false;
+  }
+  fs.writeFileSync(GAMES_PATH, nextJson, "utf8");
+  return true;
+}
+
+export function loadGameCandidates() {
+  try {
+    if (fs.existsSync(GAME_CANDIDATES_PATH)) {
+      return JSON.parse(fs.readFileSync(GAME_CANDIDATES_PATH, "utf8"));
+    }
+  } catch {}
+  return [];
+}
+
+export function saveGameCandidates(candidates) {
+  const nextJson = JSON.stringify(candidates, null, 2) + "\n";
+  if (fs.existsSync(GAME_CANDIDATES_PATH)) {
+    const prevJson = fs.readFileSync(GAME_CANDIDATES_PATH, "utf8");
+    if (prevJson === nextJson) return false;
+  }
+  fs.writeFileSync(GAME_CANDIDATES_PATH, nextJson, "utf8");
+  return true;
 }
 
 export function loadCoupons() {
