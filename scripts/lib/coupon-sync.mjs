@@ -425,6 +425,9 @@ export function expireOldCoupons(coupons, nowMs = Date.now(), { maxUnverifiedDay
 }
 
 export function upsertCoupon(coupons, incoming) {
+  if (incoming && incoming.offer_type === "redeem_code" && isUrlLikeCode(incoming.code)) {
+    return "rejected_url_code";
+  }
   if (
     incoming &&
     incoming.status !== "expired" &&
@@ -1526,11 +1529,18 @@ const INVALID_CODE_PLACEHOLDERS = new Set([
   "미공개",
 ]);
 
+export function isUrlLikeCode(code) {
+  const s = String(code || "").trim();
+  if (!s) return false;
+  return /https?:\/\/|www\.|\//i.test(s);
+}
+
 function isValidPublicCode(code) {
   if (!code) return false;
   const s = String(code).trim();
   if (s.length < 3 || s.length > 64) return false;
   if (INVALID_CODE_PLACEHOLDERS.has(s.toLowerCase())) return false;
+  if (isUrlLikeCode(s)) return false;
   if (/\s{2,}/.test(s)) return false;
   return true;
 }
@@ -1560,6 +1570,7 @@ export function processGeminiDiscoveryPayload(
   const skippedCoupons = {
     missingFields: 0,
     missingCode: 0,
+    invalidUrlCode: 0,
     hallucinatedCode: 0,
     missingSourceUrl: 0,
     blockedFreeGame: 0,
@@ -1673,6 +1684,10 @@ export function processGeminiDiscoveryPayload(
     }
 
     const safeCode = rawItem.code ? String(rawItem.code).trim() : null;
+    if (safeCode && isUrlLikeCode(safeCode)) {
+      skippedCoupons.invalidUrlCode += 1;
+      continue;
+    }
     if (requireCode && !isValidPublicCode(safeCode)) {
       skippedCoupons.missingCode += 1;
       continue;
