@@ -191,13 +191,122 @@
     return `${pad(hours)}:${pad(mins)}:${pad(secs)}`;
   }
 
-  function isExternalOfficialUrl(url) {
+  function sanitizeHttpsUrl(url) {
     const raw = String(url || "").trim();
-    if (!/^https?:\/\//i.test(raw)) return false;
-    return !/^https?:\/\/(www\.)?(codedropkr\.com|codedrop\.pages\.dev)(\/|$)/i.test(raw);
+    if (!/^https:\/\//i.test(raw)) return null;
+    return raw;
+  }
+
+  function isExternalOfficialUrl(url) {
+    const safe = sanitizeHttpsUrl(url);
+    if (!safe) return false;
+    return !/^https:\/\/(www\.)?(codedropkr\.com|codedrop\.pages\.dev)(\/|$)/i.test(safe);
+  }
+
+  const OFFICIAL_SOURCE_DOMAINS = [
+    "game.naver.com",
+    "store.epicgames.com",
+    "store.steampowered.com",
+    "hoyoverse.com",
+    "hoyolab.com",
+    "kurogames.com",
+    "onstove.com",
+    "netmarble.com",
+    "nexon.com",
+    "ncsoft.com",
+    "plaync.com",
+    "kakaogames.com",
+    "pearlabyss.com",
+    "com2us.com",
+    "smilegate.com",
+    "krafton.com",
+    "devsisters.com",
+    "bluepoch.com",
+    "shiftup.co.kr",
+    "neowiz.com",
+    "webzen.co.kr",
+    "gravity.co.kr",
+    "line.games",
+    "wemade.com",
+    "hybeim.com",
+    "haoplays.com",
+    "yostar.co.kr",
+    "yostar.net",
+    "yo-star.com",
+    "blizzard.com",
+    "riotgames.com",
+    "ea.com",
+    "ubisoft.com",
+    "capcom.com",
+    "bandainamcoent.co.jp",
+    "square-enix.com",
+    "mihoyo.com",
+    "nikke-kr.com",
+    "nikke-en.com",
+    "cookierun.com",
+    "chatgpt.com",
+    "openai.com",
+    "anthropic.com",
+    "claude.ai",
+    "perplexity.ai",
+    "cursor.com",
+    "github.com",
+    "youtube.com",
+    "netflix.com",
+    "disneyplus.com",
+  ];
+
+  function isOfficialSourceUrl(url) {
+    const safe = sanitizeHttpsUrl(url);
+    if (!safe) return false;
+    try {
+      const host = new URL(safe).hostname.toLowerCase();
+      return OFFICIAL_SOURCE_DOMAINS.some((d) => host === d || host.endsWith(`.${d}`));
+    } catch {
+      return false;
+    }
+  }
+
+  function formatTrustMeta(coupon, compact = false) {
+    const rawDate = coupon.last_checked_at || coupon.verified_at;
+    let dateLabel = "";
+    if (rawDate) {
+      const ms = Date.parse(rawDate);
+      if (!Number.isNaN(ms)) {
+        const d = new Date(ms + 9 * 3600 * 1000);
+        const mm = String(d.getUTCMonth() + 1).padStart(2, "0");
+        const dd = String(d.getUTCDate()).padStart(2, "0");
+        dateLabel = `${mm}/${dd} 확인`;
+      }
+    }
+    const srcUrl = sanitizeHttpsUrl(coupon.source_url) || "";
+    let srcLabel = "";
+    let isOfficial = false;
+    if (srcUrl) {
+      isOfficial = isOfficialSourceUrl(srcUrl);
+      try {
+        const host = new URL(srcUrl).hostname.toLowerCase();
+        if (host === "game.naver.com" || host.endsWith(".game.naver.com")) srcLabel = "네이버 라운지";
+        else if (host === "store.epicgames.com" || host.endsWith(".epicgames.com")) srcLabel = "에픽 스토어";
+        else if (host === "store.steampowered.com" || host.endsWith(".steampowered.com")) srcLabel = "스팀 스토어";
+        else srcLabel = isOfficial ? "공식 출처" : "참고 출처";
+      } catch {
+        srcLabel = "참고 출처";
+      }
+    }
+    if (!dateLabel && !srcUrl) return "";
+    const cls = compact ? "hub-row-trust" : "coupon-trust-row";
+    return `
+      <div class="${cls}">
+        ${dateLabel ? `<span class="trust-date-badge">✓ ${escapeHtml(dateLabel)}</span>` : compact ? "" : "<span></span>"}
+        ${srcUrl ? `<a class="trust-source-link${isOfficial ? "" : " is-ref"}" href="${escapeHtml(srcUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(srcLabel)} ↗</a>` : ""}
+      </div>`;
   }
 
   function buildRedeemHref(coupon, game) {
+    const safeClaim = sanitizeHttpsUrl(coupon.claim_url);
+    const safeRedeem = sanitizeHttpsUrl(game?.redeem_url);
+    const safeOfficial = isExternalOfficialUrl(game?.official_url) ? sanitizeHttpsUrl(game?.official_url) : null;
     if (coupon.offer_type === "free_claim") {
       if (game?.category === "ai-subscription") {
         return {
@@ -206,23 +315,23 @@
           external: false,
         };
       }
-      const safeOfficial = isExternalOfficialUrl(game?.official_url) ? game.official_url : null;
       return {
-        href: coupon.claim_url || game?.redeem_url || safeOfficial || "#",
+        href: safeClaim || safeRedeem || safeOfficial || `/guide/${game?.slug || coupon.game_id}/`,
         label: "무료 받기",
-        external: true,
+        external: Boolean(safeClaim || safeRedeem || safeOfficial),
       };
     }
-    if (game?.redeem_url_template && coupon.code) {
+    const safeTemplate = sanitizeHttpsUrl(game?.redeem_url_template);
+    if (safeTemplate && coupon.code) {
       return {
-        href: game.redeem_url_template.replace("{code}", encodeURIComponent(coupon.code)),
+        href: safeTemplate.replace("{code}", encodeURIComponent(coupon.code)),
         label: "바로 입력",
         external: true,
       };
     }
-    if (game?.redeem_url) {
+    if (safeRedeem) {
       return {
-        href: game.redeem_url,
+        href: safeRedeem,
         label: "바로 입력",
         external: true,
       };
@@ -448,46 +557,6 @@
           ? `<div class="hub-steam-banner"><img src="${escapeHtml(coverUrl)}" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>`
           : "";
 
-        const renderRowTrustHtml = (coupon, compact = false) => {
-          const rawDate = coupon.last_checked_at || coupon.verified_at;
-          let dateLabel = "";
-          if (rawDate) {
-            const ms = Date.parse(rawDate);
-            if (!Number.isNaN(ms)) {
-              const d = new Date(ms + 9 * 3600 * 1000);
-              const mm = String(d.getUTCMonth() + 1).padStart(2, "0");
-              const dd = String(d.getUTCDate()).padStart(2, "0");
-              dateLabel = `${mm}/${dd} 확인`;
-            }
-          }
-          const srcUrl = coupon.source_url && /^https?:\/\//i.test(coupon.source_url) ? coupon.source_url : "";
-          let srcLabel = "";
-          if (srcUrl) {
-            try {
-              const host = new URL(srcUrl).hostname.toLowerCase();
-              if (host.includes("game.naver.com")) srcLabel = "네이버 라운지";
-              else if (host.includes("epicgames.com")) srcLabel = "에픽 스토어";
-              else if (host.includes("steampowered.com")) srcLabel = "스팀 스토어";
-              else srcLabel = "공식 출처";
-            } catch {
-              srcLabel = "공식 출처";
-            }
-          }
-          if (!dateLabel && !srcUrl) return "";
-          if (compact) {
-            return `
-              <div class="hub-row-trust">
-                ${dateLabel ? `<span class="trust-date-badge">✓ ${escapeHtml(dateLabel)}</span>` : ""}
-                ${srcUrl ? `<a class="trust-source-link" href="${escapeHtml(srcUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(srcLabel)} ↗</a>` : ""}
-              </div>`;
-          }
-          return `
-            <div class="coupon-trust-row">
-              ${dateLabel ? `<span class="trust-date-badge">✓ ${escapeHtml(dateLabel)}</span>` : "<span></span>"}
-              ${srcUrl ? `<a class="trust-source-link" href="${escapeHtml(srcUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(srcLabel)} ↗</a>` : ""}
-            </div>`;
-        };
-
         const rowsHtml = visibleItems
           .map(({ coupon, computedStatus }) => {
             const action = buildRedeemHref(coupon, game);
@@ -544,7 +613,7 @@
                     <span class="hub-countdown" data-countdown="${escapeHtml(coupon.expires_at || "")}" data-permanent="${coupon.is_permanent ? "true" : "false"}">${escapeHtml(formatCountdown(coupon.expires_at, nowMs, coupon.is_permanent === true))}</span>
                   </div>
                   <p class="hub-reward">${escapeHtml(coupon.reward_summary)}</p>
-                  ${renderRowTrustHtml(coupon, true)}
+                  ${formatTrustMeta(coupon, true)}
                 </div>
                 <div class="hub-row-actions">
                   ${rowActions}
@@ -608,39 +677,6 @@
         `;
       })
       .join("");
-  }
-
-  function formatTrustRowFlat(coupon) {
-    const rawDate = coupon.last_checked_at || coupon.verified_at;
-    let dateLabel = "";
-    if (rawDate) {
-      const ms = Date.parse(rawDate);
-      if (!Number.isNaN(ms)) {
-        const d = new Date(ms + 9 * 3600 * 1000);
-        const mm = String(d.getUTCMonth() + 1).padStart(2, "0");
-        const dd = String(d.getUTCDate()).padStart(2, "0");
-        dateLabel = `${mm}/${dd} 확인`;
-      }
-    }
-    const srcUrl = coupon.source_url && /^https?:\/\//i.test(coupon.source_url) ? coupon.source_url : "";
-    let srcLabel = "";
-    if (srcUrl) {
-      try {
-        const host = new URL(srcUrl).hostname.toLowerCase();
-        if (host.includes("game.naver.com")) srcLabel = "네이버 라운지";
-        else if (host.includes("epicgames.com")) srcLabel = "에픽 스토어";
-        else if (host.includes("steampowered.com")) srcLabel = "스팀 스토어";
-        else srcLabel = "공식 출처";
-      } catch {
-        srcLabel = "공식 출처";
-      }
-    }
-    if (!dateLabel && !srcUrl) return "";
-    return `
-      <div class="coupon-trust-row">
-        ${dateLabel ? `<span class="trust-date-badge">✓ ${escapeHtml(dateLabel)}</span>` : "<span></span>"}
-        ${srcUrl ? `<a class="trust-source-link" href="${escapeHtml(srcUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(srcLabel)} ↗</a>` : ""}
-      </div>`;
   }
 
   function renderFlatCards(filtered, nowMs) {
@@ -708,7 +744,7 @@
               <span>남은 시간</span>
               <span class="countdown-timer" data-countdown="${escapeHtml(coupon.expires_at || "")}" data-permanent="${coupon.is_permanent ? "true" : "false"}">${escapeHtml(formatCountdown(coupon.expires_at, nowMs, coupon.is_permanent === true))}</span>
             </div>
-            ${formatTrustRowFlat(coupon)}
+            ${formatTrustMeta(coupon, false)}
             ${codeBlock}
             ${actionsHtml}
           </article>

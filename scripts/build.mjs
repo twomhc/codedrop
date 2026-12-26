@@ -74,13 +74,90 @@ function formatDisplayTitle(coupon) {
   return `${ko} (${rawTitle})`;
 }
 
-function isExternalOfficialUrl(url) {
+function sanitizeHttpsUrl(url) {
   const raw = String(url || "").trim();
-  if (!/^https?:\/\//i.test(raw)) return false;
-  return !/^https?:\/\/(www\.)?(codedropkr\.com|codedrop\.pages\.dev)(\/|$)/i.test(raw);
+  if (!/^https:\/\//i.test(raw)) return null;
+  return raw;
+}
+
+function isExternalOfficialUrl(url) {
+  const safe = sanitizeHttpsUrl(url);
+  if (!safe) return false;
+  return !/^https:\/\/(www\.)?(codedropkr\.com|codedrop\.pages\.dev)(\/|$)/i.test(safe);
+}
+
+const OFFICIAL_SOURCE_DOMAINS = [
+  "game.naver.com",
+  "store.epicgames.com",
+  "store.steampowered.com",
+  "hoyoverse.com",
+  "hoyolab.com",
+  "kurogames.com",
+  "onstove.com",
+  "netmarble.com",
+  "nexon.com",
+  "ncsoft.com",
+  "plaync.com",
+  "kakaogames.com",
+  "pearlabyss.com",
+  "com2us.com",
+  "smilegate.com",
+  "krafton.com",
+  "devsisters.com",
+  "bluepoch.com",
+  "shiftup.co.kr",
+  "neowiz.com",
+  "webzen.co.kr",
+  "gravity.co.kr",
+  "line.games",
+  "wemade.com",
+  "hybeim.com",
+  "haoplays.com",
+  "yostar.co.kr",
+  "yostar.net",
+  "yo-star.com",
+  "blizzard.com",
+  "riotgames.com",
+  "ea.com",
+  "ubisoft.com",
+  "capcom.com",
+  "bandainamcoent.co.jp",
+  "square-enix.com",
+  "mihoyo.com",
+  "nikke-kr.com",
+  "nikke-en.com",
+  "cookierun.com",
+  "chatgpt.com",
+  "openai.com",
+  "anthropic.com",
+  "claude.ai",
+  "perplexity.ai",
+  "cursor.com",
+  "github.com",
+  "youtube.com",
+  "netflix.com",
+  "disneyplus.com",
+];
+
+function isOfficialSourceUrl(url) {
+  const safe = sanitizeHttpsUrl(url);
+  if (!safe) return false;
+  try {
+    const host = new URL(safe).hostname.toLowerCase();
+    return OFFICIAL_SOURCE_DOMAINS.some((d) => host === d || host.endsWith(`.${d}`));
+  } catch {
+    return false;
+  }
+}
+
+function safeJsonLd(obj) {
+  return JSON.stringify(obj).replace(/</g, "\\u003c");
 }
 
 function buildAction(coupon, game, { preferGuide = false } = {}) {
+  const safeClaim = sanitizeHttpsUrl(coupon.claim_url);
+  const safeRedeem = sanitizeHttpsUrl(game?.redeem_url);
+  const safeOfficial = isExternalOfficialUrl(game?.official_url) ? sanitizeHttpsUrl(game?.official_url) : null;
   if (coupon.offer_type === "free_claim") {
     if (game?.category === "ai-subscription") {
       if (preferGuide) {
@@ -90,30 +167,29 @@ function buildAction(coupon, game, { preferGuide = false } = {}) {
           external: false,
         };
       }
-      const safeOfficial = isExternalOfficialUrl(game?.official_url) ? game.official_url : null;
       return {
-        href: coupon.claim_url || game?.redeem_url || safeOfficial || "#",
+        href: safeClaim || safeRedeem || safeOfficial || `/guide/${game?.slug || coupon.game_id}/`,
         label: "공식 요금제·안내",
-        external: true,
+        external: Boolean(safeClaim || safeRedeem || safeOfficial),
       };
     }
-    const safeOfficial = isExternalOfficialUrl(game?.official_url) ? game.official_url : null;
     return {
-      href: coupon.claim_url || game?.redeem_url || safeOfficial || "#",
+      href: safeClaim || safeRedeem || safeOfficial || `/guide/${game?.slug || coupon.game_id}/`,
       label: "무료 받기 바로가기",
-      external: true,
+      external: Boolean(safeClaim || safeRedeem || safeOfficial),
     };
   }
-  if (game?.redeem_url_template && coupon.code) {
+  const safeTemplate = sanitizeHttpsUrl(game?.redeem_url_template);
+  if (safeTemplate && coupon.code) {
     return {
-      href: game.redeem_url_template.replace("{code}", encodeURIComponent(coupon.code)),
+      href: safeTemplate.replace("{code}", encodeURIComponent(coupon.code)),
       label: "바로 입력하기",
       external: true,
     };
   }
-  if (game?.redeem_url) {
+  if (safeRedeem) {
     return {
-      href: game.redeem_url,
+      href: safeRedeem,
       label: "바로 입력하기",
       external: true,
     };
@@ -162,27 +238,28 @@ function formatVerifiedMmDd(coupon) {
 }
 
 function formatSourceLabel(url) {
-  if (!url || !/^https?:\/\//i.test(url)) return "";
+  const safe = sanitizeHttpsUrl(url);
+  if (!safe) return "";
   try {
-    const host = new URL(url).hostname.toLowerCase();
-    if (host.includes("game.naver.com")) return "네이버 라운지";
-    if (host.includes("epicgames.com")) return "에픽 스토어";
-    if (host.includes("steampowered.com")) return "스팀 스토어";
-    return "공식 출처";
+    const host = new URL(safe).hostname.toLowerCase();
+    if (host === "game.naver.com" || host.endsWith(".game.naver.com")) return "네이버 라운지";
+    if (host === "store.epicgames.com" || host.endsWith(".epicgames.com")) return "에픽 스토어";
+    if (host === "store.steampowered.com" || host.endsWith(".steampowered.com")) return "스팀 스토어";
+    return isOfficialSourceUrl(safe) ? "공식 출처" : "참고 출처";
   } catch {
-    return "공식 출처";
+    return "참고 출처";
   }
 }
 
 function renderTrustRow(coupon) {
   const checkedLabel = formatVerifiedMmDd(coupon);
-  const srcUrl = coupon.source_url && /^https?:\/\//i.test(coupon.source_url) ? coupon.source_url : "";
+  const srcUrl = sanitizeHttpsUrl(coupon.source_url) || "";
   const srcLabel = formatSourceLabel(srcUrl);
   if (!checkedLabel && !srcUrl) return "";
   return `
       <div class="coupon-trust-row">
         ${checkedLabel ? `<span class="trust-date-badge">✓ ${escapeHtml(checkedLabel)}</span>` : "<span></span>"}
-        ${srcUrl ? `<a class="trust-source-link" href="${escapeHtml(srcUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(srcLabel)} ↗</a>` : ""}
+        ${srcUrl ? `<a class="trust-source-link${isOfficialSourceUrl(srcUrl) ? "" : " is-ref"}" href="${escapeHtml(srcUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(srcLabel)} ↗</a>` : ""}
       </div>`;
 }
 
@@ -675,8 +752,9 @@ function main() {
       ? `<a href="${escapeHtml(game.official_url)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">공식 홈페이지</a>`
       : "";
 
-    const redeemHeaderBtn = game.redeem_url
-      ? `<a href="${escapeHtml(game.redeem_url)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">공식 리딤 페이지 이동</a>`
+    const safeRedeemHeaderUrl = sanitizeHttpsUrl(game.redeem_url);
+    const redeemHeaderBtn = safeRedeemHeaderUrl
+      ? `<a href="${escapeHtml(safeRedeemHeaderUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">공식 리딤 페이지 이동</a>`
       : `<a href="#redeem-guide" class="btn btn-primary">인게임 입력 방법 보기</a>`;
 
     const stepsHtml = (game.redeem_steps || [])
@@ -708,7 +786,7 @@ function main() {
 
     const faqJsonLd =
       game.faqs && game.faqs.length > 0
-        ? `<script type="application/ld+json">${JSON.stringify({
+        ? `<script type="application/ld+json">${safeJsonLd({
             "@context": "https://schema.org",
             "@type": "FAQPage",
             mainEntity: game.faqs.map((f) => ({

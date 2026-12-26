@@ -5760,7 +5760,7 @@
     "starts_at": "2026-12-25T00:31:01.287Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-25T00:31:01.287Z"
@@ -5777,7 +5777,7 @@
     "starts_at": "2026-12-25T00:31:01.287Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-25T00:31:01.287Z"
@@ -5794,7 +5794,7 @@
     "starts_at": "2026-12-25T00:31:01.287Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-25T00:31:01.287Z"
@@ -5811,7 +5811,7 @@
     "starts_at": "2026-12-25T00:31:01.287Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-25T00:31:01.287Z"
@@ -5828,7 +5828,7 @@
     "starts_at": "2026-12-25T00:31:01.287Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-25T00:31:01.287Z"
@@ -5930,7 +5930,7 @@
     "starts_at": "2026-12-25T00:31:01.287Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-25T00:31:01.287Z"
@@ -5947,7 +5947,7 @@
     "starts_at": "2026-12-25T00:31:01.287Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-25T00:31:01.287Z"
@@ -5964,7 +5964,7 @@
     "starts_at": "2026-12-25T00:30:52.760Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-25T00:30:52.760Z"
@@ -5981,7 +5981,7 @@
     "starts_at": "2026-12-25T00:30:52.760Z",
     "expires_at": "2027-01-11T00:00:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-25T00:30:52.760Z"
@@ -5998,7 +5998,7 @@
     "starts_at": "2026-12-25T00:30:52.760Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-25T00:30:52.760Z"
@@ -6015,7 +6015,7 @@
     "starts_at": "2026-12-25T00:30:52.760Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-25T00:30:52.760Z"
@@ -6032,7 +6032,7 @@
     "starts_at": "2026-12-25T00:30:52.760Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-25T00:30:52.760Z"
@@ -6049,7 +6049,7 @@
     "starts_at": "2026-12-25T00:30:52.760Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-25T00:30:52.760Z"
@@ -6068,7 +6068,7 @@
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
-    "source_url": "https://blog.naver.com/gametory_kr",
+    "source_url": "https://hsr.hoyoverse.com/gift",
     "verified_at": "2026-12-25T00:30:52.760Z"
   },
   {
@@ -6085,7 +6085,7 @@
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
-    "source_url": "https://blog.naver.com/gametory_kr",
+    "source_url": "https://hsr.hoyoverse.com/gift",
     "verified_at": "2026-12-25T00:30:52.760Z"
   },
   {
@@ -6102,7 +6102,7 @@
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
-    "source_url": "https://blog.naver.com/gametory_kr",
+    "source_url": "https://hsr.hoyoverse.com/gift",
     "verified_at": "2026-12-25T00:30:52.760Z"
   },
   {
@@ -6119,7 +6119,7 @@
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
-    "source_url": "https://blog.naver.com/gametory_kr",
+    "source_url": "https://hsr.hoyoverse.com/gift",
     "verified_at": "2026-12-25T00:30:52.760Z"
   },
   {
@@ -6136,7 +6136,7 @@
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
-    "source_url": "https://blog.naver.com/gametory_kr",
+    "source_url": "https://hsr.hoyoverse.com/gift",
     "verified_at": "2026-12-25T00:30:52.760Z",
     "is_permanent": true
   },
@@ -6152,7 +6152,7 @@
     "starts_at": "2026-12-25T00:30:52.760Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-25T00:30:52.760Z"
@@ -6186,7 +6186,7 @@
     "starts_at": "2026-12-25T00:30:52.760Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-25T00:30:52.760Z"
@@ -6203,7 +6203,7 @@
     "starts_at": "2026-12-25T00:30:52.760Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-25T00:30:52.760Z"
@@ -6256,7 +6256,7 @@
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
-    "source_url": "https://blog.naver.com/gametory_kr",
+    "source_url": "https://lostark.game.onstove.com",
     "verified_at": "2026-12-25T00:30:52.760Z"
   },
   {
@@ -7495,7 +7495,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7512,7 +7512,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7529,7 +7529,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7546,7 +7546,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7563,7 +7563,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7580,7 +7580,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": "2026-12-30T00:00:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7597,7 +7597,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": "2026-12-30T00:00:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7614,7 +7614,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": "2026-12-30T00:00:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7631,7 +7631,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": "2026-12-30T00:00:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7648,7 +7648,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": "2026-12-30T00:00:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7665,7 +7665,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": "2026-12-30T00:00:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7682,7 +7682,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": "2026-12-30T00:00:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7699,7 +7699,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": "2026-12-30T00:00:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7716,7 +7716,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": "2026-12-30T00:00:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7733,7 +7733,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7750,7 +7750,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7767,7 +7767,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7784,7 +7784,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7801,7 +7801,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7818,7 +7818,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7886,7 +7886,7 @@
     "starts_at": "2026-12-24T22:56:52.456Z",
     "expires_at": "2027-02-13T00:00:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:52.456Z"
@@ -7903,7 +7903,7 @@
     "starts_at": "2026-12-24T22:56:41.244Z",
     "expires_at": "2027-01-25T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:41.244Z"
@@ -7954,7 +7954,7 @@
     "starts_at": "2026-12-24T22:56:41.244Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:41.244Z"
@@ -7971,7 +7971,7 @@
     "starts_at": "2026-12-24T22:56:41.244Z",
     "expires_at": null,
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:41.244Z"
@@ -8022,7 +8022,7 @@
     "starts_at": "2026-12-24T22:56:41.244Z",
     "expires_at": "2027-02-28T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:41.244Z"
@@ -8039,7 +8039,7 @@
     "starts_at": "2026-12-24T22:56:41.244Z",
     "expires_at": "2027-02-28T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:41.244Z"
@@ -8056,7 +8056,7 @@
     "starts_at": "2026-12-24T22:56:41.244Z",
     "expires_at": "2027-02-28T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:41.244Z"
@@ -8073,7 +8073,7 @@
     "starts_at": "2026-12-24T22:56:41.244Z",
     "expires_at": "2027-02-28T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://blog.naver.com/gametory_kr",
     "verified_at": "2026-12-24T22:56:41.244Z"
@@ -8226,7 +8226,7 @@
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
-    "source_url": "https://blog.naver.com/gametory_kr",
+    "source_url": "https://lostark.game.onstove.com",
     "verified_at": "2026-12-25T00:30:52.760Z"
   },
   {

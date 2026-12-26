@@ -268,10 +268,113 @@ export function loadCoupons() {
 }
 
 export function saveCoupons(coupons) {
-  fs.writeFileSync(COUPONS_PATH, JSON.stringify(coupons, null, 2) + "\n", "utf8");
+  const nextJson = JSON.stringify(coupons, null, 2) + "\n";
+  if (fs.existsSync(COUPONS_PATH)) {
+    const prevJson = fs.readFileSync(COUPONS_PATH, "utf8");
+    if (prevJson === nextJson) return false;
+  }
+  fs.writeFileSync(COUPONS_PATH, nextJson, "utf8");
+  return true;
 }
 
-export function expireOldCoupons(coupons, nowMs = Date.now(), { maxUnverifiedDays = 60 } = {}) {
+const OFFICIAL_SOURCE_DOMAINS = [
+  "game.naver.com",
+  "store.epicgames.com",
+  "store.steampowered.com",
+  "hoyoverse.com",
+  "hoyolab.com",
+  "kurogames.com",
+  "onstove.com",
+  "netmarble.com",
+  "nexon.com",
+  "ncsoft.com",
+  "plaync.com",
+  "kakaogames.com",
+  "pearlabyss.com",
+  "com2us.com",
+  "smilegate.com",
+  "krafton.com",
+  "devsisters.com",
+  "bluepoch.com",
+  "shiftup.co.kr",
+  "neowiz.com",
+  "webzen.co.kr",
+  "gravity.co.kr",
+  "line.games",
+  "wemade.com",
+  "hybeim.com",
+  "haoplays.com",
+  "yostar.co.kr",
+  "yostar.net",
+  "yo-star.com",
+  "blizzard.com",
+  "riotgames.com",
+  "ea.com",
+  "ubisoft.com",
+  "capcom.com",
+  "bandainamcoent.co.jp",
+  "square-enix.com",
+  "mihoyo.com",
+  "nikke-kr.com",
+  "nikke-en.com",
+  "cookierun.com",
+  "chatgpt.com",
+  "openai.com",
+  "anthropic.com",
+  "claude.ai",
+  "perplexity.ai",
+  "cursor.com",
+  "github.com",
+  "youtube.com",
+  "netflix.com",
+  "disneyplus.com",
+];
+
+export function isOfficialSourceUrl(url) {
+  const raw = String(url || "").trim();
+  if (!/^https:\/\//i.test(raw)) return false;
+  try {
+    const host = new URL(raw).hostname.toLowerCase();
+    return OFFICIAL_SOURCE_DOMAINS.some((d) => host === d || host.endsWith(`.${d}`));
+  } catch {
+    return false;
+  }
+}
+
+const SUBSTANTIVE_COUPON_FIELDS = [
+  "id",
+  "game_id",
+  "category",
+  "code",
+  "offer_type",
+  "title",
+  "title_ko",
+  "reward_summary",
+  "note",
+  "expires_at",
+  "is_flash",
+  "is_permanent",
+  "status",
+  "claim_url",
+  "source_url",
+  "image",
+];
+
+function normFieldVal(v) {
+  if (v === undefined || v === null || v === "") return null;
+  return v;
+}
+
+function hasSubstantiveCouponChange(existing, next) {
+  for (const key of SUBSTANTIVE_COUPON_FIELDS) {
+    if (normFieldVal(existing?.[key]) !== normFieldVal(next?.[key])) {
+      return true;
+    }
+  }
+  return false;
+}
+
+export function expireOldCoupons(coupons, nowMs = Date.now(), { maxUnverifiedDays = 21 } = {}) {
   let changed = 0;
   const maxAgeMs = maxUnverifiedDays * 24 * 3600 * 1000;
   for (const c of coupons) {
@@ -339,21 +442,63 @@ export function upsertCoupon(coupons, incoming) {
 
     const primaryIdx = officialIdx !== undefined ? officialIdx : matchingIndices[0];
     const existing = coupons[primaryIdx];
-    const preferIncoming = incomingOfficial || !isOfficialFreeEntry(existing);
-    if (preferIncoming) {
-      coupons[primaryIdx] = {
-        ...existing,
-        ...incoming,
-        id: incomingOfficial ? incoming.id : existing.id,
-        title_ko: incoming.title_ko || existing.title_ko,
-      };
-    } else {
-      coupons[primaryIdx] = {
-        ...incoming,
-        ...existing,
-        title_ko: existing.title_ko || incoming.title_ko,
-      };
+    const existingOfficialSource = isOfficialFreeEntry(existing) || isOfficialSourceUrl(existing.source_url);
+    const incomingOfficialSource = incomingOfficial || isOfficialSourceUrl(incoming.source_url);
+
+    // [P0-2c] 이미 만료된 코드는 '미래 기한이 명시된 공식 출처'일 때만 부활 허용
+    if (existing.status === "expired" && incoming.status !== "expired") {
+      const incExpMs = incoming.expires_at ? Date.parse(incoming.expires_at) : NaN;
+      const hasFutureOfficialExpiry =
+        incomingOfficialSource && !Number.isNaN(incExpMs) && incExpMs > Date.now();
+      if (!hasFutureOfficialExpiry) {
+        return "skipped_expired";
+      }
     }
+
+    const preferIncoming = incomingOfficial || !isOfficialFreeEntry(existing);
+    let candidate = preferIncoming
+      ? {
+          ...existing,
+          ...incoming,
+          id: incomingOfficial ? incoming.id : existing.id,
+          title_ko: incoming.title_ko || existing.title_ko,
+        }
+      : {
+          ...incoming,
+          ...existing,
+          title_ko: existing.title_ko || incoming.title_ko,
+        };
+
+    // [P0-2a] 기존 expires_at이 있을 때 null/빈 값으로 덮어쓰지 않음
+    if (existing.expires_at && !incoming.expires_at) {
+      candidate.expires_at = existing.expires_at;
+    }
+    // [P0-2b] 기존 출처가 공식일 때 비공식 출처로 덮어쓰지 않음 (기한도 보호)
+    if (existingOfficialSource && !incomingOfficialSource) {
+      candidate.source_url = existing.source_url;
+      if (existing.expires_at) {
+        candidate.expires_at = existing.expires_at;
+      }
+    }
+
+    // [P0-3] 실질 변경이 없으면 verified_at / starts_at 유지하고 skip (무의미한 봇 커밋 차단)
+    if (!hasSubstantiveCouponChange(existing, candidate)) {
+      if (matchingIndices.length > 1) {
+        for (let k = matchingIndices.length - 1; k >= 0; k -= 1) {
+          const idxToDrop = matchingIndices[k];
+          if (idxToDrop !== primaryIdx && !isOfficialFreeEntry(coupons[idxToDrop])) {
+            coupons.splice(idxToDrop, 1);
+          }
+        }
+      }
+      return "unchanged";
+    }
+
+    // 실질 변경이 있더라도 기존 starts_at이 있으면 보존
+    if (existing.starts_at) {
+      candidate.starts_at = existing.starts_at;
+    }
+    coupons[primaryIdx] = candidate;
 
     // 공식 항목이 들어왔을 때 기존 비공식 중복이 여러 개 있으면 함께 정리
     if (matchingIndices.length > 1) {
@@ -467,10 +612,10 @@ function normalizeCandidateTitle(rawTitle) {
     .replace(/[^a-z0-9가-힣]/g, "");
 }
 
-function sanitizeExternalUrl(url) {
+export function sanitizeExternalUrl(url) {
   const raw = String(url || "").trim();
-  if (!/^https?:\/\//i.test(raw)) return null;
-  if (/^https?:\/\/(www\.)?(codedropkr\.com|codedrop\.pages\.dev)(\/|$)/i.test(raw)) return null;
+  if (!/^https:\/\//i.test(raw)) return null;
+  if (/^https:\/\/(www\.)?(codedropkr\.com|codedrop\.pages\.dev)(\/|$)/i.test(raw)) return null;
   return raw;
 }
 
@@ -1364,7 +1509,7 @@ function isValidPublicCode(code) {
   return true;
 }
 
-function processGeminiDiscoveryPayload(
+export function processGeminiDiscoveryPayload(
   parsed,
   games,
   {
@@ -1374,6 +1519,7 @@ function processGeminiDiscoveryPayload(
     requireSourceUrl = true,
     blockFreeGames = false,
     groundingUrls = [],
+    sourceCorpus = "",
   } = {}
 ) {
   const validCategories = new Set(["mobile-game", "pc-game", "free-game"]);
@@ -1382,11 +1528,13 @@ function processGeminiDiscoveryPayload(
   const nowMs = Date.now();
   const rawNewGames = Array.isArray(parsed?.new_games) ? parsed.new_games : [];
   const rawCoupons = Array.isArray(parsed?.coupons) ? parsed.coupons : [];
+  const corpusUpper = String(sourceCorpus || "").toUpperCase();
 
   const skippedGames = { alreadyExists: 0, remappedFreeHub: 0, invalidSchema: 0, orphanNewGame: 0 };
   const skippedCoupons = {
     missingFields: 0,
     missingCode: 0,
+    hallucinatedCode: 0,
     missingSourceUrl: 0,
     blockedFreeGame: 0,
     unknownGameId: 0,
@@ -1455,7 +1603,7 @@ function processGeminiDiscoveryPayload(
         developer: String(g.developer || "Official").trim(),
         official_url: sanitizeExternalUrl(g.official_url),
         redeem_url: sanitizeExternalUrl(g.redeem_url),
-        redeem_url_template: g.redeem_url_template || null,
+        redeem_url_template: sanitizeExternalUrl(g.redeem_url_template),
         ...(extractNaverLoungeId(g.official_url) || extractNaverLoungeId(g.redeem_url)
           ? { naver_lounge_id: extractNaverLoungeId(g.official_url) || extractNaverLoungeId(g.redeem_url) }
           : {}),
@@ -1504,6 +1652,12 @@ function processGeminiDiscoveryPayload(
       continue;
     }
 
+    // [P0-2d] AI 추출 코드가 실제 원문 텍스트에 존재하는지 검증 (hallucination 차단)
+    if (safeCode && corpusUpper && !corpusUpper.includes(safeCode.toUpperCase())) {
+      skippedCoupons.hallucinatedCode += 1;
+      continue;
+    }
+
     if (rawItem.expires_at) {
       const expMs = Date.parse(rawItem.expires_at);
       if (!Number.isNaN(expMs) && expMs <= nowMs) {
@@ -1512,11 +1666,12 @@ function processGeminiDiscoveryPayload(
       }
     }
 
+    // [P0-1b] AI 추출 결과에 URL이 없을 때 official_url로 억지 채우는 fallback 제거
     const rawUrl = String(rawItem.source_url || "").trim();
     const validSourceUrl =
       sanitizeExternalUrl(rawUrl) ||
       sanitizeExternalUrl(groundingUrls[0]) ||
-      sanitizeExternalUrl(game.official_url);
+      null;
 
     if (requireSourceUrl && !validSourceUrl) {
       skippedCoupons.missingSourceUrl += 1;
@@ -1665,11 +1820,15 @@ ${JSON.stringify(batch)}`;
       });
       if (!parsed) continue;
 
+      const batchCorpus = batch
+        .map((c) => `${c.title || ""} ${c.body || ""} ${c.snippet || ""} ${c.articleText || ""}`)
+        .join("\n");
       const { newGames, coupons, rawCouponsCount } = processGeminiDiscoveryPayload(parsed, currentGames, {
         isFlash,
         label: batchLabel,
         requireCode: false,
         blockFreeGames: false,
+        sourceCorpus: batchCorpus,
       });
       if (rawCouponsCount === 0) {
         console.log(
@@ -1800,12 +1959,14 @@ ${JSON.stringify(batchPayload)}`;
       });
       if (!parsed) continue;
 
+      const radarCorpus = batchPayload.map((p) => p.text || "").join("\n");
       const { newGames, coupons } = processGeminiDiscoveryPayload(parsed, currentGames, {
         isFlash,
         label,
         requireCode: true,
         requireSourceUrl: false,
         blockFreeGames: true,
+        sourceCorpus: radarCorpus,
       });
 
       const existingNewIds = new Set(allNewGames.map((g) => g.id));

@@ -34,9 +34,26 @@ jobs:
         run: npm run validate
 
       - name: Commit updated data if changed
+        id: commit_data
         run: |
           git config user.name "codedrop-bot"
           git config user.email "bot@codedrop.local"
           git status --short
           git add data/
-          git diff --cached --quiet || (git commit -m "chore: regular coupon sync" && git pull --rebase --autostash origin main && git push)
+          if git diff --cached --quiet; then
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            echo "No substantive data changes; skipping commit and push."
+          else
+            git commit -m "chore: regular coupon sync"
+            git pull --rebase --autostash origin main
+            git push
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build site & ping IndexNow on push
+        if: steps.commit_data.outputs.pushed == 'true'
+        continue-on-error: true
+        run: |
+          npm run build
+          sleep 90
+          node scripts/indexnow-ping.mjs
