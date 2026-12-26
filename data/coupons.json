@@ -11,7 +11,7 @@
     "starts_at": "2026-12-26T00:31:42.178Z",
     "expires_at": "2026-12-27T01:00:00+09:00",
     "is_flash": true,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wNUs1MTdSUDkxUUd6ajhjcU1CNDlTQjlRMS1mMC1jZ056VEpLSktrMVY3M0NpcTZOU0VtNHRqdFZJVDUzZGpXV3lfX0g4Wkp0NXVCaEt0T2FiMjZETWpidk1ZS1FrNEk4ZEhxZFc5ZWU?oc=5",
     "verified_at": "2026-12-26T00:31:42.178Z"
@@ -459,7 +459,7 @@
     "claim_url": "https://store.epicgames.com/ko/p/deathloop",
     "source_track": "regular_scan",
     "source_url": "https://store.epicgames.com/ko/free-games",
-    "verified_at": "2026-12-26T00:28:49.379Z"
+    "verified_at": "2026-12-26T00:51:54.689Z"
   },
   {
     "id": "acecraft-bcgo",
