@@ -125,6 +125,67 @@ function buildAction(coupon, game, { preferGuide = false } = {}) {
   };
 }
 
+const KST_PARTS_FMT = new Intl.DateTimeFormat("en-CA", {
+  timeZone: "Asia/Seoul",
+  month: "2-digit",
+  day: "2-digit",
+  hour: "2-digit",
+  minute: "2-digit",
+  hour12: false,
+});
+
+function getKstParts(ms) {
+  const parts = KST_PARTS_FMT.formatToParts(new Date(ms));
+  const map = {};
+  for (const p of parts) map[p.type] = p.value;
+  return map;
+}
+
+function formatStaticDeadline(coupon) {
+  if (!coupon.expires_at) {
+    return coupon.is_permanent ? "상시" : "기한 미정";
+  }
+  const expMs = Date.parse(coupon.expires_at);
+  if (Number.isNaN(expMs)) return coupon.is_permanent ? "상시" : "기한 미정";
+  if (expMs <= Date.now()) return "만료됨";
+  const p = getKstParts(expMs);
+  return `${p.month}/${p.day} ${p.hour}:${p.minute} 마감`;
+}
+
+function formatVerifiedMmDd(coupon) {
+  const raw = coupon.last_checked_at || coupon.verified_at;
+  if (!raw) return "";
+  const ms = Date.parse(raw);
+  if (Number.isNaN(ms)) return "";
+  const p = getKstParts(ms);
+  return `${p.month}/${p.day} 확인`;
+}
+
+function formatSourceLabel(url) {
+  if (!url || !/^https?:\/\//i.test(url)) return "";
+  try {
+    const host = new URL(url).hostname.toLowerCase();
+    if (host.includes("game.naver.com")) return "네이버 라운지";
+    if (host.includes("epicgames.com")) return "에픽 스토어";
+    if (host.includes("steampowered.com")) return "스팀 스토어";
+    return "공식 출처";
+  } catch {
+    return "공식 출처";
+  }
+}
+
+function renderTrustRow(coupon) {
+  const checkedLabel = formatVerifiedMmDd(coupon);
+  const srcUrl = coupon.source_url && /^https?:\/\//i.test(coupon.source_url) ? coupon.source_url : "";
+  const srcLabel = formatSourceLabel(srcUrl);
+  if (!checkedLabel && !srcUrl) return "";
+  return `
+      <div class="coupon-trust-row">
+        ${checkedLabel ? `<span class="trust-date-badge">✓ ${escapeHtml(checkedLabel)}</span>` : "<span></span>"}
+        ${srcUrl ? `<a class="trust-source-link" href="${escapeHtml(srcUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(srcLabel)} ↗</a>` : ""}
+      </div>`;
+}
+
 function renderCouponCard(coupon, game, catLabel, opts = {}) {
   const status = getStatus(coupon);
   const action = buildAction(coupon, game, opts);
@@ -168,8 +229,9 @@ function renderCouponCard(coupon, game, catLabel, opts = {}) {
       ${coupon.note ? `<p class="coupon-note">${escapeHtml(coupon.note)}</p>` : ""}
       <div class="countdown-row">
         <span>남은 시간</span>
-        <span class="countdown-timer" data-countdown="${escapeHtml(coupon.expires_at || "")}" data-permanent="${coupon.is_permanent ? "true" : "false"}">${coupon.expires_at ? "계산 중..." : coupon.is_permanent ? "상시" : "기한 미정"}</span>
+        <span class="countdown-timer" data-countdown="${escapeHtml(coupon.expires_at || "")}" data-permanent="${coupon.is_permanent ? "true" : "false"}">${escapeHtml(formatStaticDeadline(coupon))}</span>
       </div>
+      ${renderTrustRow(coupon)}
       ${codeBox}
       ${actions}
     </article>
