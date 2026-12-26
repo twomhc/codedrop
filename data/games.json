@@ -4821,5 +4821,238 @@
     "updated_at": "2026-12-26T00:31:31.236Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/ed/23/06ed23ef-2fe3-6299-0e2f-2a9d6a5c7de7/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/37/c3/5d37c346-2485-4959-24c8-40ed83065a5f/0.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "heartquake-chronicles",
+    "slug": "heartquake-chronicles",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "심쿵신궁 연대기",
+    "short_name": "심쿵신궁 연대기",
+    "seo_keywords": [
+      "심쿵신궁 연대기 쿠폰",
+      "심쿵신궁 연대기 리딤코드",
+      "심쿵신궁 연대기 쿠폰번호"
+    ],
+    "developer": "심쿵신궁 연대기",
+    "official_url": "https://game.naver.com/lounge/Heartquake_Chronicles",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Heartquake_Chronicles",
+    "summary": "판타지 연대기 모바일 RPG 게임",
+    "description": "설렘 가득한 판타지 세계관을 배경으로 다양한 영웅을 수집하고 육성하는 모바일 RPG입니다. 공식 라운지를 통해 다양한 이벤트와 쿠폰 소식을 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "황금옥",
+        "typical_amount": "5000",
+        "usage": "재화"
+      },
+      {
+        "item": "SSR 영웅 조각",
+        "typical_amount": "100",
+        "usage": "영웅 조각"
+      }
+    ],
+    "redeem_steps": [
+      "게임 좌측 상단 [프로필 아이콘] 터치",
+      "[설정] 메뉴 이동",
+      "[교환 코드] 입력란에 코드 입력 후 [교환] 터치"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰은 계정당 몇 번 사용할 수 있나요?",
+        "a": "계정당 1회만 사용 가능합니다."
+      }
+    ],
+    "updated_at": "2026-12-26T06:32:22.642Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/5c/44/495c4499-76af-f13b-a254-3825f8b59032/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/80/f5/3a80f5a0-2feb-309f-a6d4-93af87b7b66c/iOS_1179x2556_01.png/320x480bb.jpg"
+  },
+  {
+    "id": "acorn-expedition",
+    "slug": "acorn-expedition",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "도토리 원정대",
+    "short_name": "도토리 원정대",
+    "seo_keywords": [
+      "도토리 원정대 쿠폰",
+      "도토리 원정대 리딤코드",
+      "도토리 원정대 쿠폰번호"
+    ],
+    "developer": "도토리 원정대",
+    "official_url": "https://game.naver.com/lounge/Acorn_Expedition",
+    "redeem_url": "https://workuniverse.co.kr/dotori/coupon/",
+    "redeem_url_template": null,
+    "naver_lounge_id": "Acorn_Expedition",
+    "summary": "동료와 함께 모험을 떠나는 방치형/성장형 모바일 게임",
+    "description": "다양한 동료와 장비를 수집하고 성장시키며 스테이지를 돌파하는 모바일 게임입니다. 업데이트 기념 쿠폰 및 보상 코드를 공식 라운지에서 제공하고 있습니다.",
+    "reward_table": [
+      {
+        "item": "동료권",
+        "typical_amount": "10장~30장",
+        "usage": "동료 소환"
+      },
+      {
+        "item": "보석",
+        "typical_amount": "200~500개",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 오른쪽 위 메뉴에서 [설정] > [계정 번호] 10글자 복사",
+      "쿠폰 페이지(https://workuniverse.co.kr/dotori/coupon/) 접속",
+      "계정 번호와 쿠폰 번호를 입력 후 게임 재실행"
+    ],
+    "faqs": [
+      {
+        "q": "안드로이드에서 게임 내 바로 입력할 수도 있나요?",
+        "a": "안드로이드는 게임 안 설정의 '쿠폰 입력'에 쿠폰 번호만 넣으셔도 됩니다."
+      }
+    ],
+    "updated_at": "2026-12-26T06:32:22.642Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/8b/89/e28b89ae-0ffd-f1e6-2171-da412572d3c7/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/37/c2/ae37c20a-e591-2dd4-27e9-0beffe1399aa/acorn019_ko_01_cover_5e3d2e41.png/320x480bb.jpg"
+  },
+  {
+    "id": "dynasty-warriors-overlords",
+    "slug": "dynasty-warriors-overlords",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "진 삼국무쌍 오버로드",
+    "short_name": "진삼무쌍 오버로드",
+    "seo_keywords": [
+      "진 삼국무쌍 오버로드 쿠폰",
+      "진삼오버로드 리딤코드",
+      "진 삼국무쌍 오버로드 쿠폰번호"
+    ],
+    "developer": "KOEI TECMO / Publisher",
+    "official_url": "https://game.naver.com/lounge/Dynasty_Warriors_Overlords",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Dynasty_Warriors_Overlords",
+    "summary": "진정한 무쌍 액션을 모바일에서 즐기는 진 삼국무쌍 오버로드",
+    "description": "진 삼국무쌍 오버로드는 원작의 타격감과 액션을 그대로 재현한 모바일 액션 RPG입니다. 주말 및 기념일마다 다양한 보상을 제공하는 공용 쿠폰을 지원합니다.",
+    "reward_table": [
+      {
+        "item": "인게임 재화 및 아이템",
+        "typical_amount": "다수",
+        "usage": "캐릭터 육성"
+      }
+    ],
+    "redeem_steps": [
+      "주공 레벨 Lv.12 달성",
+      "게임 내 설정 메뉴로 이동",
+      "쿠폰 입력 메뉴에서 코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 메뉴가 보이지 않아요.",
+        "a": "주공 레벨 12를 달성해야 쿠폰 입력 메뉴가 활성화됩니다."
+      }
+    ],
+    "updated_at": "2026-12-26T06:32:31.797Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/00/ed/fa00ed1b-8b67-ded4-02b1-4b09a4837d2d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/ae/f0/0aaef05d-991d-53c8-3324-78c50ea60df1/1.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "3kingdomsslaves",
+    "slug": "3kingdomsslaves",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "삼국의 노예들",
+    "short_name": "삼국의 노예들",
+    "seo_keywords": [
+      "삼국의 노예들 쿠폰",
+      "삼국의 노예들 리딤코드",
+      "삼국의 노예들 쿠폰번호"
+    ],
+    "developer": "Publisher",
+    "official_url": "https://game.naver.com/lounge/3kingdomsslaves",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "3kingdomsslaves",
+    "summary": "독특한 감성의 삼국지 방치형 RPG 삼국의 노예들",
+    "description": "삼국의 노예들은 삼국지 IP를 기반으로 한 유쾌하고 독창적인 방치형 모바일 게임입니다. 매일 다양한 연속 교환 코드를 통해 원보 등 유용한 보상을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "원보",
+        "typical_amount": "300개",
+        "usage": "소환 및 상점 이용"
+      }
+    ],
+    "redeem_steps": [
+      "메인 화면 왼쪽 상단의 캐릭터 아이콘 터치",
+      "우측 하단의 교환 코드 버튼 선택",
+      "교환 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "교환 코드가 등록되지 않아요.",
+        "a": "띄어쓰기 없이 정확한 코드를 입력했는지 확인하고, 유효기간이 지났는지 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-26T06:32:31.797Z"
+  },
+  {
+    "id": "plantis-zombie-gangsters",
+    "slug": "plantis-zombie-gangsters",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "플랜티스와 좀비깡패",
+    "short_name": "플랜티스와 좀비깡패",
+    "seo_keywords": [
+      "플랜티스와 좀비깡패 쿠폰",
+      "플랜티스와 좀비깡패 리딤코드",
+      "플랜티스 쿠폰번호"
+    ],
+    "developer": "Publisher",
+    "official_url": "https://game.naver.com/lounge/Plantis_Zombie_Gangsters",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Plantis_Zombie_Gangsters",
+    "summary": "식물로 좀비를 소탕하는 타워 디펜스 게임 플랜티스와 좀비깡패",
+    "description": "플랜티스와 좀비깡패는 다양한 식물 유닛을 활용해 밀려오는 좀비들을 막아내는 타워 디펜스 RPG입니다. 주말 특별 선물 코드를 통해 모험을 더욱 쉽게 즐길 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "성장 재화",
+        "typical_amount": "일부",
+        "usage": "타워 강화 및 업그레이드"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 프로필 메뉴 이동",
+      "교환 메뉴 선택",
+      "교환코드 입력 후 즉시 획득"
+    ],
+    "faqs": [
+      {
+        "q": "보상은 어디로 들어오나요?",
+        "a": "교환 즉시 인벤토리 또는 계정에 직접 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-26T06:32:31.797Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/15/db/0415dbfb-c32a-f835-2169-af7c9b8d19e6/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/8b/6b/d48b6bac-2920-0cc0-2c91-ad7a5dd77f7a/1-2.jpg/320x480bb.jpg"
   }
 ]

@@ -2582,5 +2582,298 @@
     "updated_at": "2026-12-26T00:32:43.721Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/38/f2/d838f264-d418-24c5-2b91-7ee5132e8089/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/44/8b/af/448baf18-ea3a-e1b4-2b06-de1850e287f7/d08c4fab-fbb1-4adb-a3e0-54d158fb7c44_1_2208x1242.jpg/406x228bb.jpg"
+  },
+  {
+    "id": "mini-heroes-reborn",
+    "slug": "mini-heroes-reborn",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "미니히어로즈: Reborn",
+    "short_name": "미니히어로즈",
+    "seo_keywords": [
+      "미니히어로즈 Reborn 쿠폰",
+      "미니히어로즈 Reborn 리딤코드",
+      "미니히어로즈 Reborn 쿠폰번호"
+    ],
+    "developer": "미니히어로즈",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "미니히어로즈: Reborn 최신 공용 쿠폰 및 보상 모음",
+    "description": "미니히어로즈: Reborn의 사용 가능한 공용 쿠폰 코드와 보상 정보를 제공합니다. 게임 내 설정에서 간편하게 등록하세요.",
+    "reward_table": [
+      {
+        "item": "게임 아이템",
+        "typical_amount": "다양함",
+        "usage": "캐릭터 성장 및 육성"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속 후 설정 또는 프로필 메뉴로 이동합니다.",
+      "쿠폰 입력 메뉴를 선택합니다.",
+      "쿠폰 코드를 입력하고 우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "미니히어로즈: Reborn 쿠폰은 어디서 입력하나요?",
+        "a": "게임 내 설정 또는 프로필 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-26T06:33:45.080Z"
+  },
+  {
+    "id": "rise-of-kingdoms",
+    "slug": "rise-of-kingdoms",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "라이즈 오브 킹덤즈",
+    "short_name": "라오킹",
+    "seo_keywords": [
+      "라이즈 오브 킹덤즈 쿠폰",
+      "라오킹 리딤코드",
+      "라이즈 오브 킹덤즈 쿠폰번호"
+    ],
+    "developer": "Lilith Games",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "라이즈 오브 킹덤즈 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "라이즈 오브 킹덤즈에서 사용할 수 있는 유효한 공용 쿠폰 코드와 보상 목록입니다. 게임 내 설정에서 코드를 입력하여 다양한 보상을 받으세요.",
+    "reward_table": [
+      {
+        "item": "가속 및 자원",
+        "typical_amount": "다양함",
+        "usage": "성장 및 건설"
+      }
+    ],
+    "redeem_steps": [
+      "왼쪽 위 지도자 프로필 누르기",
+      "설정 → 보상 교환에서 쿠폰 코드 입력",
+      "우편함에서 보상 받기"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 코드가 입력되지 않아요.",
+        "a": "만료된 코드이거나 이미 사용한 코드일 수 있습니다. 대소문자와 띄어쓰기를 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-26T06:33:54.745Z"
+  },
+  {
+    "id": "black-desert",
+    "slug": "black-desert",
+    "entity_type": "game",
+    "category": "pc-game",
+    "platforms": [
+      "PC"
+    ],
+    "name": "검은사막",
+    "short_name": "검은사막",
+    "seo_keywords": [
+      "검은사막 쿠폰",
+      "검은사막 리딤코드",
+      "검은사막 쿠폰번호"
+    ],
+    "developer": "Pearl Abyss",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "검은사막 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "검은사막에서 사용할 수 있는 유효한 공용 쿠폰 코드와 보상 목록입니다. 게임 내 메뉴에서 코드를 등록하고 우편함에서 보상을 수령하세요.",
+    "reward_table": [
+      {
+        "item": "크론석 및 아이템",
+        "typical_amount": "다양함",
+        "usage": "장비 강화 및 모험"
+      }
+    ],
+    "redeem_steps": [
+      "PC 게임 안에서 ESC → F11(모험가 지원센터) → [쿠폰 사용] 선택",
+      "쿠폰 코드 입력",
+      "보상은 편지(B)로 받기"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰은 어디에 입력하나요?",
+        "a": "모험가 지원센터의 쿠폰 사용 메뉴에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-26T06:33:54.745Z"
+  },
+  {
+    "id": "asteal-chronicles-three-seals",
+    "slug": "asteal-chronicles-three-seals",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "아스달 연대기: 세 개의 세력",
+    "short_name": "아스달 연대기",
+    "seo_keywords": [
+      "아스달 연대기 쿠폰",
+      "아스달 연대기 리딤코드",
+      "아스달 연대기 쿠폰번호"
+    ],
+    "developer": "Netmarble",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "아스달 연대기: 세 개의 세력 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "아스달 연대기: 세 개의 세력에서 사용할 수 있는 유효한 공용 쿠폰 코드와 보상 목록입니다.",
+    "reward_table": [
+      {
+        "item": "소환권 및 부적",
+        "typical_amount": "다양함",
+        "usage": "캐릭터 성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 안 설정(또는 프로필) 메뉴에서 '쿠폰' 찾기",
+      "쿠폰 코드 입력",
+      "우편함에서 보상 받기"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 코드가 입력되지 않아요.",
+        "a": "만료된 코드이거나 이미 사용한 코드일 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-26T06:33:54.745Z"
+  },
+  {
+    "id": "berserker-raising",
+    "slug": "berserker-raising",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "광전사 키우기",
+    "short_name": "광전사 키우기",
+    "seo_keywords": [
+      "광전사 키우기 쿠폰",
+      "광전사 키우기 리딤코드",
+      "광전사 키우기 쿠폰번호"
+    ],
+    "developer": "Buff Studio",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "광전사 키우기 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "광전사 키우기에서 사용할 수 있는 유효한 공용 쿠폰 코드와 보상 목록입니다.",
+    "reward_table": [
+      {
+        "item": "다이아 및 티켓",
+        "typical_amount": "다양함",
+        "usage": "소환 및 성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 안 설정(또는 프로필) 메뉴에서 '쿠폰' 찾기",
+      "쿠폰 코드 입력",
+      "우편함에서 보상 받기"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 코드가 입력되지 않아요.",
+        "a": "만료되었거나 이미 사용한 코드인지 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-26T06:33:54.745Z"
+  },
+  {
+    "id": "monster-hunter-outlanders",
+    "slug": "monster-hunter-outlanders",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "몬스터헌터 아웃랜더스",
+    "short_name": "몬헌 아웃랜더스",
+    "seo_keywords": [
+      "몬스터헌터 아웃랜더스 쿠폰",
+      "몬헌 아웃랜더스 리딤코드",
+      "몬스터헌터 아웃랜더스 쿠폰번호"
+    ],
+    "developer": "Garena Online Private Limited",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "몬스터헌터 아웃랜더스 최신 공용 쿠폰 및 보상 정리",
+    "description": "몬스터헌터 아웃랜더스의 유효한 공용 쿠폰 코드와 보상 정보를 제공합니다. 게임 내 이벤트 센터에서 등록할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "루타코인",
+        "typical_amount": "200",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "메인 화면 상단의 이벤트 센터로 이동합니다.",
+      "'CDKey 교환' 메뉴를 선택합니다.",
+      "쿠폰 코드를 입력하고 우편함에서 보상을 확인합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 후 보상이 안 들어와요",
+        "a": "게임 내 우편함을 확인하거나 재접속 후 다시 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-26T06:34:15.123Z"
+  },
+  {
+    "id": "top-road",
+    "slug": "top-road",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "탑 로드",
+    "short_name": "탑로드",
+    "seo_keywords": [
+      "탑 로드 쿠폰",
+      "탑로드 리딤코드",
+      "탑 로드 쿠폰번호"
+    ],
+    "developer": "GAME SPARK",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "탑 로드 최신 공용 쿠폰 및 보상 정보",
+    "description": "탑 로드의 유효한 쿠폰 코드와 보상 내역을 안내합니다. 공식 웹 상점 및 게임 내 계정 메뉴에서 등록할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "광석",
+        "typical_amount": "20개",
+        "usage": "성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 프로필의 계정 항목에서 UID를 복사합니다.",
+      "공식 웹 상점의 교환 페이지에 로그인합니다.",
+      "코드를 입력하여 우편함으로 보상을 받습니다."
+    ],
+    "faqs": [
+      {
+        "q": "UID는 어디서 확인하나요?",
+        "a": "게임 내 프로필 또는 계정 설정에서 확인할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-26T06:34:15.123Z"
   }
 ]
