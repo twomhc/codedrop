@@ -5231,5 +5231,93 @@
       }
     ],
     "updated_at": "2026-12-26T12:29:51.102Z"
+  },
+  {
+    "id": "overtime-dokkaebi",
+    "slug": "overtime-dokkaebi",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "name": "야근 도깨비",
+    "short_name": "야근 도깨비",
+    "seo_keywords": [
+      "야근 도깨비 쿠폰",
+      "야근 도깨비 리딤코드",
+      "야근 도깨비 쿠폰번호"
+    ],
+    "developer": "반트 스튜디오",
+    "official_url": "https://game.naver.com/lounge/Overtime_Dokkaebi/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Overtime_Dokkaebi",
+    "summary": "반트 스튜디오에서 제작한 모바일 RPG 야근 도깨비",
+    "description": "야근 도깨비는 부드러운 전투와 프레임 개선 업데이트를 선보인 모바일 게임입니다. 공용 쿠폰을 통해 보석과 동료권, 황금권 등을 획득할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "보석",
+        "typical_amount": "3,000",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 화면 오른쪽 위 [모음] 선택",
+      "[우편] 및 [쿠폰 입력] 메뉴 이동",
+      "쿠폰 번호 입력 후 우편함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 보상은 어디서 받나요?",
+        "a": "게임 내 우편함에서 수령할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-26T18:25:48.882Z"
+  },
+  {
+    "id": "doodle-magic-wizard-vs-slime",
+    "slug": "doodle-magic-wizard-vs-slime",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "name": "땡땡 마법사",
+    "short_name": "땡땡 마법사",
+    "seo_keywords": [
+      "땡땡 마법사 쿠폰",
+      "땡땡 마법사 리딤코드",
+      "땡땡 마법사 쿠폰번호"
+    ],
+    "developer": "Habby",
+    "official_url": "https://game.naver.com/lounge/Doodle_Magic_Wizard_vs_Slime/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Doodle_Magic_Wizard_vs_Slime",
+    "summary": "슬라임과 맞서 싸우는 로그라이크 디펜스 게임 땡땡 마법사",
+    "description": "땡땡 마법사는 지팡이를 이용해 몰려오는 슬라임을 처치하는 마법사 육성 게임입니다. 주말 선물 교환 코드를 통해 다양한 인게임 보상을 받을 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "게임 재화",
+        "typical_amount": "미정",
+        "usage": "성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 메뉴 진입",
+      "교환코드 입력 메뉴 선택",
+      "코드 입력 후 보상 획득"
+    ],
+    "faqs": [
+      {
+        "q": "교환 코드는 어디서 입력하나요?",
+        "a": "인게임 설정의 교환코드 메뉴에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-26T18:25:48.882Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/39/5e/bb395e58-81ca-0cc1-f954-5bc1ad275342/td_icon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/43/c5/b643c5c5-3d44-e5a4-ddae-116e2194e3a3/01.jpg/320x480bb.jpg"
   }
 ]
