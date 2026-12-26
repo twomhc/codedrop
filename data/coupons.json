@@ -963,7 +963,7 @@
     "starts_at": "2026-12-26T00:30:35.520Z",
     "expires_at": "2026-12-26T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Top_Heroes/board/detail/8601661",
     "verified_at": "2026-12-26T00:30:35.520Z"
