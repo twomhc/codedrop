@@ -72,8 +72,8 @@
     "checked_at": "2026-12-25T03:06:10.603Z"
   },
   "https://couponquest.net/games/rfonlinenext": {
-    "lastmod": "2026-12-25T05:25:02+09:00",
-    "checked_at": "2026-12-24T22:56:31.632Z"
+    "lastmod": "2026-12-26T19:55:01+09:00",
+    "checked_at": "2026-12-26T12:30:21.760Z"
   },
   "https://couponquest.net/games/vampir": {
     "lastmod": "2026-12-25T05:25:02+09:00",
@@ -181,7 +181,7 @@
   },
   "https://gametory.kr/coupon/omg-goddess/": {
     "lastmod": "",
-    "checked_at": "2026-12-25T18:31:59.906Z"
+    "checked_at": "2026-12-26T12:30:05.988Z"
   },
   "https://gametory.kr/coupon/horde-war-avengers-summon/": {
     "lastmod": "",
@@ -241,7 +241,7 @@
   },
   "https://gametory.kr/coupon/gungsin-idle/": {
     "lastmod": "",
-    "checked_at": "2026-12-25T05:38:12.730Z"
+    "checked_at": "2026-12-26T12:30:09.255Z"
   },
   "https://gametory.kr/coupon/z-mergency/": {
     "lastmod": "",
@@ -249,7 +249,7 @@
   },
   "https://gametory.kr/coupon/heartopia/": {
     "lastmod": "",
-    "checked_at": "2026-12-25T05:38:16.120Z"
+    "checked_at": "2026-12-26T12:30:14.310Z"
   },
   "https://gametory.kr/coupon/soul-hunter-idle/": {
     "lastmod": "",
@@ -397,7 +397,7 @@
   },
   "https://gametory.kr/coupon/zenless/": {
     "lastmod": "",
-    "checked_at": "2026-12-25T06:45:08.040Z"
+    "checked_at": "2026-12-26T12:30:04.384Z"
   },
   "https://gametory.kr/coupon/darkeden-r/": {
     "lastmod": "",
@@ -588,8 +588,8 @@
     "checked_at": "2026-12-26T00:32:09.643Z"
   },
   "https://couponquest.net/games/com-xykr-az": {
-    "lastmod": "2026-12-26T11:08:54+09:00",
-    "checked_at": "2026-12-26T06:33:04.522Z"
+    "lastmod": "2026-12-26T19:35:01+09:00",
+    "checked_at": "2026-12-26T12:30:23.520Z"
   },
   "https://gametory.kr/coupon/top-heroes/": {
     "lastmod": "",
@@ -626,5 +626,61 @@
   "https://couponquest.net/games/com-gamespark-topking-gp": {
     "lastmod": "2026-12-26T04:55:01+09:00",
     "checked_at": "2026-12-26T06:33:20.556Z"
+  },
+  "https://gametory.kr/coupon/silver-palace/": {
+    "lastmod": "",
+    "checked_at": "2026-12-26T12:30:02.709Z"
+  },
+  "https://gametory.kr/coupon/ttukkapet/": {
+    "lastmod": "",
+    "checked_at": "2026-12-26T12:30:07.651Z"
+  },
+  "https://gametory.kr/coupon/apex-girls/": {
+    "lastmod": "",
+    "checked_at": "2026-12-26T12:30:10.977Z"
+  },
+  "https://gametory.kr/coupon/watcher-of-realms/": {
+    "lastmod": "",
+    "checked_at": "2026-12-26T12:30:12.546Z"
+  },
+  "https://gametory.kr/coupon/max-level-idle/": {
+    "lastmod": "",
+    "checked_at": "2026-12-26T12:30:16.012Z"
+  },
+  "https://gametory.kr/coupon/immortal-adventure-wukong/": {
+    "lastmod": "",
+    "checked_at": "2026-12-26T12:30:17.712Z"
+  },
+  "https://couponquest.net/games/lordnine": {
+    "lastmod": "2026-12-26T21:05:02+09:00",
+    "checked_at": "2026-12-26T12:30:19.991Z"
+  },
+  "https://couponquest.net/games/com-ddup-zombiewaves-zw": {
+    "lastmod": "2026-12-03T16:35:01+09:00",
+    "checked_at": "2026-12-26T12:30:25.288Z"
+  },
+  "https://couponquest.net/games/lineagem": {
+    "lastmod": "2026-12-03T12:05:01+09:00",
+    "checked_at": "2026-12-26T12:30:27.052Z"
+  },
+  "https://couponquest.net/games/dokkaebi": {
+    "lastmod": "2026-12-02T23:59:00+09:00",
+    "checked_at": "2026-12-26T12:30:28.810Z"
+  },
+  "https://couponquest.net/games/policewar": {
+    "lastmod": "2026-12-02T23:59:00+09:00",
+    "checked_at": "2026-12-26T12:30:30.583Z"
+  },
+  "https://couponquest.net/games/ssbhckr": {
+    "lastmod": "2026-12-01T21:55:01+09:00",
+    "checked_at": "2026-12-26T12:30:32.351Z"
+  },
+  "https://couponquest.net/games/com-survivor-ace": {
+    "lastmod": "2026-11-30T23:59:00+09:00",
+    "checked_at": "2026-12-26T12:30:34.110Z"
+  },
+  "https://couponquest.net/games/goddess-of-victory-nikke": {
+    "lastmod": "2026-11-30T23:59:00+09:00",
+    "checked_at": "2026-12-26T12:30:35.876Z"
   }
 }

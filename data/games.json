@@ -5054,5 +5054,182 @@
     "updated_at": "2026-12-26T06:32:31.797Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/15/db/0415dbfb-c32a-f835-2169-af7c9b8d19e6/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/8b/6b/d48b6bac-2920-0cc0-2c91-ad7a5dd77f7a/1-2.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "mini-heroes-reborn",
+    "slug": "mini-heroes-reborn",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "미니히어로즈: Reborn",
+    "short_name": "미니히어로즈",
+    "seo_keywords": [
+      "미니히어로즈 Reborn 쿠폰",
+      "미니히어로즈 Reborn 리딤코드",
+      "미니히어로즈 Reborn 쿠폰번호"
+    ],
+    "developer": "미니히어로즈",
+    "official_url": "https://game.naver.com/lounge/MiniHeroesReborn/board/detail/8628544",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "미니히어로즈: Reborn 최신 공용 쿠폰 및 보상 모음",
+    "description": "미니히어로즈: Reborn의 사용 가능한 공용 쿠폰 코드와 보상 정보를 제공합니다. 게임 내 설정에서 간편하게 등록하세요.",
+    "reward_table": [
+      {
+        "item": "게임 아이템",
+        "typical_amount": "다양함",
+        "usage": "캐릭터 성장 및 육성"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속 후 설정 또는 프로필 메뉴로 이동합니다.",
+      "쿠폰 입력 메뉴를 선택합니다.",
+      "쿠폰 코드를 입력하고 우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "미니히어로즈: Reborn 쿠폰은 어디서 입력하나요?",
+        "a": "게임 내 설정 또는 프로필 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-26T06:33:45.080Z",
+    "naver_lounge_id": "MiniHeroesReborn",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/66/f7/b1/66f7b1c5-ece0-f3d7-9724-3d4846e0cafc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/d3/49/1dd34962-2347-a642-dbc6-fa1b645d6fa8/5.png/320x480bb.jpg"
+  },
+  {
+    "id": "ballistic-hero",
+    "slug": "ballistic-hero",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "각도와 바람의 전쟁",
+    "short_name": "각도와바람의전쟁",
+    "seo_keywords": [
+      "각도와바람의전쟁 쿠폰",
+      "각도와바람의전쟁 리딤코드",
+      "Ballistic Hero 쿠폰"
+    ],
+    "developer": "VNG Games",
+    "official_url": "https://game.naver.com/lounge/Ballistic_Hero/home",
+    "redeem_url": "https://giftcode.vnggames.com/all/redeem/647",
+    "redeem_url_template": null,
+    "naver_lounge_id": "Ballistic_Hero",
+    "summary": "각도와 바람을 계산해 즐기는 슈팅 액션 모바일 게임",
+    "description": "각도와 바람의 전쟁은 슈터들이 모여 실력을 겨루는 모바일 슈팅 게임입니다. 공식 리딤코드를 통해 다양한 인게임 선물을 획득할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "크리스마스 선물 보상",
+        "typical_amount": "1개",
+        "usage": "성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "공식 쿠폰 입력 페이지 접속",
+      "계정 정보 및 쿠폰 코드 입력",
+      "우편함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력은 어디서 하나요?",
+        "a": "공식 웹사이트의 쿠폰 입력 페이지에서 가능합니다."
+      }
+    ],
+    "updated_at": "2026-12-26T12:29:51.102Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/85/d4/4f85d4c0-a7c4-b38b-35b1-c44fb7eddad5/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/14/ff/2514ff56-d68e-2846-c2d1-265a6448db21/01_ext_intro.png/320x480bb.jpg"
+  },
+  {
+    "id": "dunjeonpang",
+    "slug": "dunjeonpang",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "손가락 나갔다: 던전팡팡",
+    "short_name": "던전팡팡",
+    "seo_keywords": [
+      "던전팡팡 쿠폰",
+      "손가락나갔다던전팡팡 리딤코드"
+    ],
+    "developer": "GM Tonya",
+    "official_url": "https://game.naver.com/lounge/dunjeonpang/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "dunjeonpang",
+    "summary": "혼자서 레벨업하며 던전을 지배하는 방치형 모바일 RPG",
+    "description": "미친 드롭템과 시원한 사냥을 즐길 수 있는 손가락 나갔다: 던전팡팡입니다. 인게임 설정을 통해 보상을 교환할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "주말 꿀템 보상",
+        "typical_amount": "1개",
+        "usage": "장비 및 재화 강화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 메뉴 이동",
+      "보상 교환 클릭",
+      "쿠폰 코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "코드가 등록되지 않아요.",
+        "a": "입력한 코드의 대소문자와 공백을 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-26T12:29:51.102Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/52/67/a65267a8-827b-294e-4db9-39a824f67e55/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/82/1a/24821a26-65b9-ab8c-f6c0-e8ca6c253520/01.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "abyss-three-kingdoms",
+    "slug": "abyss-three-kingdoms",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "심연 삼국 -2222 무료 뽑기",
+    "short_name": "심연삼국",
+    "seo_keywords": [
+      "심연삼국 쿠폰",
+      "심연삼국 리딤코드",
+      "심연삼국2222무료뽑기 쿠폰"
+    ],
+    "developer": "삼국지 SLG",
+    "official_url": "https://game.naver.com/lounge/Abyss_Three_Kingdoms/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Abyss_Three_Kingdoms",
+    "summary": "풍성한 뽑기와 전략을 즐기는 심연 삼국 모바일 게임",
+    "description": "심연 삼국 -2222 무료 뽑기는 주공들을 위한 다양한 이벤트를 제공하는 전략 게임입니다. 프로필 설정에서 코드를 입력해 보상을 받을 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "주말 선물 패키지",
+        "typical_amount": "1개",
+        "usage": "영웅 소환 및 성장"
+      }
+    ],
+    "redeem_steps": [
+      "좌측 상단 프로필 클릭",
+      "정보 페이지 내 [설정] 선택",
+      "[패키지 교환] 메뉴에서 코드 입력"
+    ],
+    "faqs": [
+      {
+        "q": "보상은 어디로 지급되나요?",
+        "a": "교환 즉시 가방으로 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-26T12:29:51.102Z"
   }
 ]

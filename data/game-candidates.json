@@ -2584,48 +2584,6 @@
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/44/8b/af/448baf18-ea3a-e1b4-2b06-de1850e287f7/d08c4fab-fbb1-4adb-a3e0-54d158fb7c44_1_2208x1242.jpg/406x228bb.jpg"
   },
   {
-    "id": "mini-heroes-reborn",
-    "slug": "mini-heroes-reborn",
-    "entity_type": "game",
-    "category": "mobile-game",
-    "platforms": [
-      "iOS",
-      "Android"
-    ],
-    "name": "미니히어로즈: Reborn",
-    "short_name": "미니히어로즈",
-    "seo_keywords": [
-      "미니히어로즈 Reborn 쿠폰",
-      "미니히어로즈 Reborn 리딤코드",
-      "미니히어로즈 Reborn 쿠폰번호"
-    ],
-    "developer": "미니히어로즈",
-    "official_url": null,
-    "redeem_url": null,
-    "redeem_url_template": null,
-    "summary": "미니히어로즈: Reborn 최신 공용 쿠폰 및 보상 모음",
-    "description": "미니히어로즈: Reborn의 사용 가능한 공용 쿠폰 코드와 보상 정보를 제공합니다. 게임 내 설정에서 간편하게 등록하세요.",
-    "reward_table": [
-      {
-        "item": "게임 아이템",
-        "typical_amount": "다양함",
-        "usage": "캐릭터 성장 및 육성"
-      }
-    ],
-    "redeem_steps": [
-      "게임 접속 후 설정 또는 프로필 메뉴로 이동합니다.",
-      "쿠폰 입력 메뉴를 선택합니다.",
-      "쿠폰 코드를 입력하고 우편함에서 보상을 수령합니다."
-    ],
-    "faqs": [
-      {
-        "q": "미니히어로즈: Reborn 쿠폰은 어디서 입력하나요?",
-        "a": "게임 내 설정 또는 프로필 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
-      }
-    ],
-    "updated_at": "2026-12-26T06:33:45.080Z"
-  },
-  {
     "id": "rise-of-kingdoms",
     "slug": "rise-of-kingdoms",
     "entity_type": "game",
@@ -2875,5 +2833,298 @@
       }
     ],
     "updated_at": "2026-12-26T06:34:15.123Z"
+  },
+  {
+    "id": "apex-girls",
+    "slug": "apex-girls",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "에이펙스 걸스",
+    "short_name": "에이펙스 걸스",
+    "seo_keywords": [
+      "에이펙스 걸스 쿠폰",
+      "에이펙스 걸스 리딤코드",
+      "에이펙스 걸스 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "에이펙스 걸스 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "에이펙스 걸스에서 사용할 수 있는 유효한 공용 쿠폰 번호와 보상 목록을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "1,000",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "왼쪽 위 프로필 사진 누르기",
+      "오른쪽 아래 시스템 설정 선택",
+      "쿠폰 코드 입력 후 확인"
+    ],
+    "faqs": [
+      {
+        "q": "에이펙스 걸스 쿠폰은 어디에 입력하나요?",
+        "a": "프로필 사진 → 시스템 설정 → 쿠폰 코드 입력 순서로 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-26T12:30:50.009Z"
+  },
+  {
+    "id": "goklak",
+    "slug": "goklak",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "극락",
+    "short_name": "극락",
+    "seo_keywords": [
+      "극락 쿠폰",
+      "극락 리딤코드",
+      "극락 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "극락 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "극락 (Immortal Adventure: Wukong)에서 사용 가능한 유효한 공용 쿠폰과 보상 정보를 확인하세요.",
+    "reward_table": [
+      {
+        "item": "골드",
+        "typical_amount": "600",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 안 설정 또는 프로필 메뉴 열기",
+      "쿠폰 메뉴 선택",
+      "쿠폰 코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "극락 쿠폰은 어디에 입력하나요?",
+        "a": "게임 내 설정 메뉴의 쿠폰 항목에서 코드를 입력하여 보상을 받을 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-26T12:30:50.009Z"
+  },
+  {
+    "id": "zombie-waves",
+    "slug": "zombie-waves",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "좀비 웨이브스",
+    "short_name": "좀비웨이브스",
+    "seo_keywords": [
+      "좀비 웨이브스 쿠폰",
+      "좀비 웨이브스 리딤코드",
+      "좀비 웨이브스 쿠폰번호"
+    ],
+    "developer": "Fun Formula",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "좀비 웨이브스 최신 공용 쿠폰 및 보상 정보",
+    "description": "좀비 웨이브스에서 사용할 수 있는 유효한 공용 쿠폰 코드와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "장비 뽑기권 및 코인",
+        "typical_amount": "1개",
+        "usage": "캐릭터 성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 메인 화면 좌측 상단의 캐릭터 아이콘을 누릅니다.",
+      "[Bundle Code] 메뉴를 선택합니다.",
+      "쿠폰 코드를 입력하고 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 후 보상이 안 들어오나요?",
+        "a": "게임 내 우편함을 확인하거나 재접속 후 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-26T12:30:59.216Z"
+  },
+  {
+    "id": "dokkaebi-no-segye",
+    "slug": "dokkaebi-no-segye",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "도깨비의세계",
+    "short_name": "도깨비의세계",
+    "seo_keywords": [
+      "도깨비의세계 쿠폰",
+      "도깨비의세계 리딤코드",
+      "도깨비의세계 쿠폰번호"
+    ],
+    "developer": "Kakao Games Corp.",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "도깨비의세계 최신 공용 쿠폰 및 보상 정리",
+    "description": "도깨비의세계에서 사용할 수 있는 유효한 공용 쿠폰 코드와 보상 목록을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "요혼석",
+        "typical_amount": "다양함",
+        "usage": "소환 및 성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 우측 상단 메뉴의 [설정]으로 이동합니다.",
+      "[계정] 탭을 선택합니다.",
+      "[쿠폰 등록]을 눌러 코드를 입력하고 우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 후 보상이 안 들어오나요?",
+        "a": "우편함 보관 기간을 확인하거나 게임을 재시작해 보세요."
+      }
+    ],
+    "updated_at": "2026-12-26T12:31:10.721Z"
+  },
+  {
+    "id": "police-chief",
+    "slug": "police-chief",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "폴리스 치프",
+    "short_name": "폴리스치프",
+    "seo_keywords": [
+      "폴리스 치프 쿠폰",
+      "폴리스 치프 리딤코드",
+      "폴리스 치프 쿠폰번호"
+    ],
+    "developer": "VoyagerOne IE",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "폴리스 치프 최신 공용 쿠폰 및 보상 정리",
+    "description": "폴리스 치프에서 사용할 수 있는 유효한 공용 쿠폰 코드와 보상 목록을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "젬",
+        "typical_amount": "다양함",
+        "usage": "성장 및 소환 재화"
+      }
+    ],
+    "redeem_steps": [
+      "화면 좌측 상단 프로필 아이콘을 누릅니다.",
+      "[설정] 메뉴로 이동합니다.",
+      "[교환 코드]에 코드를 입력하고 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력이 안 되나요?",
+        "a": "만료된 코드이거나 대소문자 입력이 잘못되었는지 확인하세요."
+      }
+    ],
+    "updated_at": "2026-12-26T12:31:10.721Z"
+  },
+  {
+    "id": "my-chic-mall",
+    "slug": "my-chic-mall",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "마이 시크 몰",
+    "short_name": "마이시크몰",
+    "seo_keywords": [
+      "마이 시크 몰 쿠폰",
+      "마이 시크 몰 리딤코드",
+      "마이 시크 몰 쿠폰번호"
+    ],
+    "developer": "Game",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "마이 시크 몰 최신 공용 쿠폰 및 보상 정리",
+    "description": "마이 시크 몰에서 사용할 수 있는 유효한 공용 쿠폰 코드와 보상 목록을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "게임 아이템",
+        "typical_amount": "선물 꾸러미",
+        "usage": "초반 성장에 사용"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 쿠폰 입력 메뉴를 확인합니다.",
+      "코드를 입력하고 우편함을 확인합니다."
+    ],
+    "faqs": [
+      {
+        "q": "입력 메뉴를 찾을 수 없나요?",
+        "a": "튜토리얼 진행 후 메뉴가 해금되는지 확인해 보세요."
+      }
+    ],
+    "updated_at": "2026-12-26T12:31:10.721Z"
+  },
+  {
+    "id": "tang-tang-ace",
+    "slug": "tang-tang-ace",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "탕탕 에이스",
+    "short_name": "탕탕에이스",
+    "seo_keywords": [
+      "탕탕 에이스 쿠폰",
+      "탕탕 에이스 리딤코드",
+      "탕탕 에이스 쿠폰번호"
+    ],
+    "developer": "Gorilla Studio",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "탕탕 에이스 최신 공용 쿠폰 및 보상 정리",
+    "description": "탕탕 에이스에서 사용할 수 있는 유효한 공용 쿠폰 코드와 보상 목록을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "다이아/보석",
+        "typical_amount": "다양함",
+        "usage": "상점 구매 및 소환"
+      }
+    ],
+    "redeem_steps": [
+      "메인 화면의 [설정] 메뉴로 이동합니다.",
+      "[쿠폰 코드] 항목을 선택합니다.",
+      "코드를 입력하고 우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "코드가 등록되지 않나요?",
+        "a": "이미 사용한 코드이거나 유효기간이 지난 코드인지 확인해 보세요."
+      }
+    ],
+    "updated_at": "2026-12-26T12:31:10.721Z"
   }
 ]
