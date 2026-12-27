@@ -2499,8 +2499,8 @@ a:hover {
 }
 
 .codi-tip-avatar {
-  width: 28px;
-  height: 28px;
+  width: 34px;
+  height: 34px;
   border-radius: 999px;
   object-fit: cover;
   flex-shrink: 0;
