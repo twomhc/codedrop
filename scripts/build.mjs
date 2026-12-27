@@ -793,9 +793,12 @@ function renderLayout(layout, vars) {
     YEAR: String(new Date().getFullYear()),
   };
   const merged = { ...defaults, ...vars };
-  for (const [k, v] of Object.entries(merged)) {
+  const { BUILD_VER: buildVer, YEAR: year, ...rest } = merged;
+  for (const [k, v] of Object.entries(rest)) {
     html = html.replaceAll(`{{${k}}}`, v ?? "");
   }
+  html = html.replaceAll("{{BUILD_VER}}", buildVer ?? "");
+  html = html.replaceAll("{{YEAR}}", year ?? "");
   return html;
 }
 
