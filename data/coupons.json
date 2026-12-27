@@ -575,7 +575,7 @@
     "starts_at": "2026-12-26T06:32:31.797Z",
     "expires_at": "2026-12-27T23:59:00+09:00",
     "is_flash": true,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Plantis_Zombie_Gangsters/board/detail/8628669",
     "verified_at": "2026-12-26T06:32:31.797Z"
@@ -1479,7 +1479,7 @@
     "starts_at": "2026-12-26T00:31:01.246Z",
     "expires_at": "2026-12-27T23:59:59+09:00",
     "is_flash": true,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Horde_War_Avengers_Summon/board/detail/8626953",
     "verified_at": "2026-12-26T06:31:24.036Z"
@@ -2040,7 +2040,7 @@
     "starts_at": "2026-12-26T00:30:17.133Z",
     "expires_at": "2026-12-27T23:59:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Ghostvengers/board/detail/8608481",
     "verified_at": "2026-12-27T12:27:54.522Z"
@@ -2057,7 +2057,7 @@
     "starts_at": "2026-12-26T00:30:17.133Z",
     "expires_at": "2026-12-27T23:59:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/OMG_Goddess/board/detail/8626956",
     "verified_at": "2026-12-26T00:30:17.133Z"
