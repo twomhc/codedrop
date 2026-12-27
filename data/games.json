@@ -5364,5 +5364,94 @@
     "updated_at": "2026-12-27T06:33:38.811Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/e7/b0/47e7b09f-2be5-0bb8-7c9f-7b564d66a00b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/68/67/03686767-a12e-6f1d-2a78-2a7af1e52263/1.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "dragon-knight-raising",
+    "slug": "dragon-knight-raising",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "드래곤 나이트 키우기 : 방치형 RPG",
+    "short_name": "드래곤나이트키우기",
+    "seo_keywords": [
+      "드래곤 나이트 키우기 쿠폰",
+      "드래곤 나이트 키우기 리딤코드",
+      "드래곤 나이트 키우기 쿠폰번호"
+    ],
+    "developer": "RyongGames",
+    "official_url": "https://game.naver.com/lounge/Dragon_Knight_Idle/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "드래곤 나이트 키우기 : 방치형 RPG 최신 공용 쿠폰 및 보상 정보",
+    "description": "드래곤 나이트 키우기 : 방치형 RPG의 사용 가능한 공용 쿠폰 코드와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "100,000개 이상",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 우측 상단 설정 메뉴로 이동합니다.",
+      "계정 탭의 쿠폰 등록을 선택합니다.",
+      "쿠폰 코드를 입력하고 우편함에서 보상을 확인합니다."
+    ],
+    "faqs": [
+      {
+        "q": "보상은 어디로 지급되나요?",
+        "a": "게임 내 우편함으로 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-25T12:30:59.768Z",
+    "naver_lounge_id": "Dragon_Knight_Idle",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjEwMTRfNTgg/MDAxNzkxOTY5OTAzODY3.wk7YcLgiJQCUX9Po5yaCOs0Sefleq1zPgPv9Mq9jJpwg.nFOLZQtrmr6JslQQQuwx7DvT5pr3aCWZbhVYj9NLO8Eg.PNG/2.png"
+  },
+  {
+    "id": "ragnarok-m-classic",
+    "slug": "ragnarok-m-classic",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "라그나로크M: Classic",
+    "short_name": "라그나로크M 클래식",
+    "seo_keywords": [
+      "라그나로크M 클래식 쿠폰",
+      "ROM Classic 리딤코드",
+      "라그나로크M 쿠폰번호"
+    ],
+    "developer": "GRAVITY Co., Ltd.",
+    "official_url": "https://game.naver.com/lounge/Ragnarok_M_Classic/board/detail/8632320",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "그라비티의 모바일 MMORPG 라그나로크M: Classic 최신 공용 쿠폰 정보",
+    "description": "라그나로크M: Classic 게임 내 설정에서 선물 교환을 통해 등록 가능한 유효 쿠폰 코드를 안내합니다.",
+    "reward_table": [
+      {
+        "item": "향상 결정 및 놀란 카드",
+        "typical_amount": "1개 / 150개",
+        "usage": "장비 강화 및 성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속 후 우측 상단 메뉴에서 [설정]으로 이동합니다.",
+      "[선물 교환] 메뉴를 선택합니다.",
+      "쿠폰 코드를 입력하여 우편함 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "보상은 어디로 지급되나요?",
+        "a": "코드 입력 즉시 게임 내 우편함으로 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-25T18:33:05.484Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/73/0c/60730c38-a26a-5586-ff2a-81d7d5b4b0ee/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/ce/30/86ce30ca-478a-870a-7567-0758ad8a83e6/_U4e94_U56fe_U6539_2796x1290_Uff08_U7ea2_U8272_Uff09.jpg/320x480bb.jpg",
+    "naver_lounge_id": "Ragnarok_M_Classic"
   }
 ]

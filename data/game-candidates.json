@@ -1810,50 +1810,6 @@
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/80/29/1480297b-600b-f996-ab8f-7e7a87cc5c2f/02_2208x1242.png/406x228bb.png"
   },
   {
-    "id": "dragon-knight-raising",
-    "slug": "dragon-knight-raising",
-    "entity_type": "game",
-    "category": "mobile-game",
-    "platforms": [
-      "iOS",
-      "Android"
-    ],
-    "name": "드래곤 나이트 키우기 : 방치형 RPG",
-    "short_name": "드래곤나이트키우기",
-    "seo_keywords": [
-      "드래곤 나이트 키우기 쿠폰",
-      "드래곤 나이트 키우기 리딤코드",
-      "드래곤 나이트 키우기 쿠폰번호"
-    ],
-    "developer": "RyongGames",
-    "official_url": "https://game.naver.com/lounge/Dragon_Knight_Idle/home",
-    "redeem_url": null,
-    "redeem_url_template": null,
-    "summary": "드래곤 나이트 키우기 : 방치형 RPG 최신 공용 쿠폰 및 보상 정보",
-    "description": "드래곤 나이트 키우기 : 방치형 RPG의 사용 가능한 공용 쿠폰 코드와 보상 정보를 확인할 수 있습니다.",
-    "reward_table": [
-      {
-        "item": "다이아",
-        "typical_amount": "100,000개 이상",
-        "usage": "재화"
-      }
-    ],
-    "redeem_steps": [
-      "게임 내 우측 상단 설정 메뉴로 이동합니다.",
-      "계정 탭의 쿠폰 등록을 선택합니다.",
-      "쿠폰 코드를 입력하고 우편함에서 보상을 확인합니다."
-    ],
-    "faqs": [
-      {
-        "q": "보상은 어디로 지급되나요?",
-        "a": "게임 내 우편함으로 지급됩니다."
-      }
-    ],
-    "updated_at": "2026-12-25T12:30:59.768Z",
-    "naver_lounge_id": "Dragon_Knight_Idle",
-    "image": "https://nng-phinf.pstatic.net/MjAyNjEwMTRfNTgg/MDAxNzkxOTY5OTAzODY3.wk7YcLgiJQCUX9Po5yaCOs0Sefleq1zPgPv9Mq9jJpwg.nFOLZQtrmr6JslQQQuwx7DvT5pr3aCWZbhVYj9NLO8Eg.PNG/2.png"
-  },
-  {
     "id": "battlegrounds",
     "slug": "battlegrounds",
     "entity_type": "game",
@@ -2406,50 +2362,6 @@
     "updated_at": "2026-12-25T18:33:05.484Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/d3/cd/90d3cd15-6ca4-3bb1-5ca6-f0133ce86ebd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6d/be/e6/6dbee623-dee8-21ad-1b9e-62cdf212969d/2778x1284_IMGN__Ub7f0_Uce6d_01.jpg/320x480bb.jpg"
-  },
-  {
-    "id": "ragnarok-m-classic",
-    "slug": "ragnarok-m-classic",
-    "entity_type": "game",
-    "category": "mobile-game",
-    "platforms": [
-      "iOS",
-      "Android"
-    ],
-    "name": "라그나로크M: Classic",
-    "short_name": "라그나로크M 클래식",
-    "seo_keywords": [
-      "라그나로크M 클래식 쿠폰",
-      "ROM Classic 리딤코드",
-      "라그나로크M 쿠폰번호"
-    ],
-    "developer": "GRAVITY Co., Ltd.",
-    "official_url": null,
-    "redeem_url": null,
-    "redeem_url_template": null,
-    "summary": "그라비티의 모바일 MMORPG 라그나로크M: Classic 최신 공용 쿠폰 정보",
-    "description": "라그나로크M: Classic 게임 내 설정에서 선물 교환을 통해 등록 가능한 유효 쿠폰 코드를 안내합니다.",
-    "reward_table": [
-      {
-        "item": "향상 결정 및 놀란 카드",
-        "typical_amount": "1개 / 150개",
-        "usage": "장비 강화 및 성장"
-      }
-    ],
-    "redeem_steps": [
-      "게임 접속 후 우측 상단 메뉴에서 [설정]으로 이동합니다.",
-      "[선물 교환] 메뉴를 선택합니다.",
-      "쿠폰 코드를 입력하여 우편함 보상을 수령합니다."
-    ],
-    "faqs": [
-      {
-        "q": "보상은 어디로 지급되나요?",
-        "a": "코드 입력 즉시 게임 내 우편함으로 지급됩니다."
-      }
-    ],
-    "updated_at": "2026-12-25T18:33:05.484Z",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/73/0c/60730c38-a26a-5586-ff2a-81d7d5b4b0ee/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/ce/30/86ce30ca-478a-870a-7567-0758ad8a83e6/_U4e94_U56fe_U6539_2796x1290_Uff08_U7ea2_U8272_Uff09.jpg/320x480bb.jpg"
   },
   {
     "id": "cooptd",
@@ -3459,5 +3371,299 @@
       }
     ],
     "updated_at": "2026-12-27T06:34:44.906Z"
+  },
+  {
+    "id": "love-and-deepspace",
+    "slug": "love-and-deepspace",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "러브앤딥스페이스",
+    "short_name": "러브앤딥스페이스",
+    "seo_keywords": [
+      "러브앤딥스페이스 쿠폰",
+      "러브앤딥스페이스 리딤코드",
+      "러브앤딥스페이스 쿠폰번호"
+    ],
+    "developer": "Infold Games",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "러브앤딥스페이스 최신 공용 쿠폰 및 보상 정보",
+    "description": "러브앤딥스페이스에서 사용할 수 있는 유효한 공용 리딤 코드와 보상 목록을 안내합니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "200개",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "설정 및 쿠폰 메뉴 이동",
+      "쿠폰 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력이 안 되나요?",
+        "a": "대소문자 및 만료일을 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-27T12:30:47.054Z"
+  },
+  {
+    "id": "sword-king-raising",
+    "slug": "sword-king-raising",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "왕검 키우기 : 방치형 RPG",
+    "short_name": "왕검 키우기",
+    "seo_keywords": [
+      "왕검 키우기 쿠폰",
+      "왕검 키우기 리딤코드",
+      "왕검 키우기 쿠폰번호"
+    ],
+    "developer": "스튜디오",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "왕검 키우기 : 방치형 RPG 최신 공용 쿠폰 및 보상 정보",
+    "description": "왕검 키우기 : 방치형 RPG에서 사용할 수 있는 유효한 공용 리딤 코드와 보상 목록을 안내합니다.",
+    "reward_table": [
+      {
+        "item": "루비",
+        "typical_amount": "다량",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "설정 및 쿠폰 메뉴 이동",
+      "쿠폰 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력이 안 되나요?",
+        "a": "대소문자 및 만료일을 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-27T12:30:47.054Z"
+  },
+  {
+    "id": "dk-mobile-reborn",
+    "slug": "dk-mobile-reborn",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "DK모바일 리본",
+    "short_name": "DK모바일 리본",
+    "seo_keywords": [
+      "DK모바일 리본 쿠폰",
+      "DK모바일 리본 리딤코드",
+      "DK모바일 리본 쿠폰번호"
+    ],
+    "developer": "NTRANCE CORP.",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "DK모바일 리본 최신 공용 쿠폰 및 보상 정보",
+    "description": "DK모바일 리본에서 사용할 수 있는 유효한 공용 리딤 코드와 보상 목록을 안내합니다.",
+    "reward_table": [
+      {
+        "item": "플로린",
+        "typical_amount": "1,000,000",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 우측 상단 [메뉴]의 [설정] 이동",
+      "[정보] 탭 선택",
+      "[쿠폰 입력] 창에 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력이 안 되나요?",
+        "a": "대소문자 및 만료일을 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-27T12:30:47.054Z"
+  },
+  {
+    "id": "animoo",
+    "slug": "animoo",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "애니모",
+    "short_name": "애니모",
+    "seo_keywords": [
+      "애니모 쿠폰",
+      "애니모 리딤코드",
+      "애니모 쿠폰번호"
+    ],
+    "developer": "CouponQuest",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "애니모 최신 공용 쿠폰 및 보상 정보 모음",
+    "description": "모바일 게임 애니모에서 사용할 수 있는 유효한 공용 쿠폰 코드와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "쥬얼",
+        "typical_amount": "300",
+        "usage": "소환 및 재화 구매"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "설정 또는 쿠폰 메뉴로 이동",
+      "쿠폰 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력이 안 되나요?",
+        "a": "대소문자를 정확히 입력했는지 확인하고 이미 사용한 코드인지 체크해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-27T12:30:56.100Z"
+  },
+  {
+    "id": "sol-enchant",
+    "slug": "sol-enchant",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "솔 인챈트",
+    "short_name": "솔인챈트",
+    "seo_keywords": [
+      "솔 인챈트 쿠폰",
+      "솔 인챈트 리딤코드",
+      "솔 인챈트 쿠폰번호"
+    ],
+    "developer": "Netmarble",
+    "official_url": "https://coupon.netmarble.com/sol",
+    "redeem_url": "https://coupon.netmarble.com/sol",
+    "redeem_url_template": null,
+    "summary": "솔 인챈트 최신 공용 쿠폰 및 보상 정보 모음",
+    "description": "넷마블 솔 인챈트의 유효한 공용 쿠폰 코드와 공식 웹 등록 방법을 안내합니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "300",
+        "usage": "게임 내 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 넷마블 공식 쿠폰 등록 페이지 접속",
+      "계정 로그인 및 쿠폰 번호 입력",
+      "우편함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "웹에서 쿠폰을 어떻게 등록하나요?",
+        "a": "넷마블 공식 쿠폰 페이지에 로그인 후 계정 정보와 코드를 입력하면 됩니다."
+      }
+    ],
+    "updated_at": "2026-12-27T12:30:56.100Z"
+  },
+  {
+    "id": "nanman-sss-exorcist",
+    "slug": "nanman-sss-exorcist",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "나만 SSS급 퇴마사",
+    "short_name": "나만퇴마사",
+    "seo_keywords": [
+      "나만 SSS급 퇴마사 쿠폰",
+      "나만 SSS급 퇴마사 리딤코드",
+      "나만 SSS급 퇴마사 쿠폰번호"
+    ],
+    "developer": "Stardome Game",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "나만 SSS급 퇴마사 최신 공용 쿠폰 및 보상 정보 모음",
+    "description": "나만 SSS급 퇴마사 게임 내에서 사용할 수 있는 사용 가능 쿠폰 코드를 안내합니다.",
+    "reward_table": [
+      {
+        "item": "성장 재화",
+        "typical_amount": "일부",
+        "usage": "캐릭터 육성"
+      }
+    ],
+    "redeem_steps": [
+      "게임 메인 화면 우측 상단 [혜택] 메뉴 이동",
+      "[교환 코드] 선택",
+      "쿠폰 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 메뉴는 어디에 있나요?",
+        "a": "메인 화면 우측 상단의 혜택 메뉴에서 교환 코드를 찾을 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-27T12:30:56.100Z"
+  },
+  {
+    "id": "kartrider-rush-plus",
+    "slug": "kartrider-rush-plus",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "카트라이더 러쉬플러스",
+    "short_name": "카러플",
+    "seo_keywords": [
+      "카트라이더 러쉬플러스 쿠폰",
+      "카러플 쿠폰",
+      "카트라이더 러쉬플러스 리딤코드"
+    ],
+    "developer": "NEXON Company",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "카트라이더 러쉬플러스 최신 공용 쿠폰 및 보상 정보 모음",
+    "description": "카러플 유저를 위한 최신 공용 쿠폰 번호와 입력 방법을 정리했습니다.",
+    "reward_table": [
+      {
+        "item": "잠재력 스키 교환권",
+        "typical_amount": "1",
+        "usage": "아이템 교환"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 [설정] > [계정 관리] > [쿠폰 코드] 메뉴 이동",
+      "번호 입력",
+      "우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "아이폰(iOS)은 어떻게 입력하나요?",
+        "a": "공식 쿠폰 등록 페이지에서 회원 번호와 함께 코드를 입력해야 합니다."
+      }
+    ],
+    "updated_at": "2026-12-27T12:30:56.100Z"
   }
 ]
