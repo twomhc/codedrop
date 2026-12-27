@@ -195,8 +195,35 @@ a:hover {
 .bento-content {
   position: relative;
   z-index: 2;
-  padding: 24px;
+  padding: 24px 204px 24px 24px;
   width: 100%;
+}
+
+.bento-codi {
+  position: absolute;
+  right: 14px;
+  bottom: 0;
+  z-index: 1;
+  width: 174px;
+  height: 232px;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 14px 14px 0 0;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(to top, rgba(0, 0, 0, 0.25) 0%, #000 22%);
+  mask-image: linear-gradient(to top, rgba(0, 0, 0, 0.25) 0%, #000 22%);
+}
+
+@media (max-width: 760px) {
+  .bento-content {
+    padding: 18px 104px 18px 18px;
+  }
+  .bento-codi {
+    width: 88px;
+    height: 118px;
+    right: 8px;
+    opacity: 0.92;
+  }
 }
 
 .hero-eyebrow {
@@ -2085,11 +2112,79 @@ a:hover {
 /* Empty State */
 .empty-state {
   text-align: center;
-  padding: 40px 20px;
+  padding: 36px 20px;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   color: var(--text-muted);
+}
+
+.empty-codi {
+  display: block;
+  width: 96px;
+  height: 96px;
+  margin: 0 auto 12px;
+  border-radius: 18px;
+  object-fit: cover;
+  border: 1px solid var(--border-strong);
+}
+
+@media (max-width: 640px) {
+  .empty-codi {
+    width: 76px;
+    height: 76px;
+  }
+}
+
+.codi-inline-avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  vertical-align: middle;
+}
+
+.codi-inline-avatar.is-urgent {
+  border-color: rgba(244, 63, 94, 0.65);
+}
+
+.troubleshooter-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.about-codi-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px;
+  margin: 10px 0 18px;
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.about-codi-img {
+  width: 96px;
+  height: 128px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.about-codi-body p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .about-codi-card {
+    flex-direction: column;
+    text-align: center;
+  }
 }
 
 /* Footer */

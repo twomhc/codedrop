@@ -713,7 +713,7 @@ function buildExpiringWidgetHtml(coupons, gameMap, nowMs = Date.now()) {
 <section id="expiringWidget" class="container expiring-widget" aria-label="오늘 및 곧 마감 혜택">
   <div class="expiring-box">
     <div class="expiring-head">
-      <span class="expiring-title">⏰ 오늘 · 곧 마감 혜택 <strong class="expiring-count">(<span id="expiringWidgetCount">${soon.length}</span>)</strong></span>
+      <span class="expiring-title"><img class="codi-inline-avatar is-urgent" src="/codi-urgent.webp?v=${BUILD_VER}" alt="코디 알람" width="26" height="26" loading="lazy" decoding="async" /> 오늘 · 곧 마감 혜택 <strong class="expiring-count">(<span id="expiringWidgetCount">${soon.length}</span>)</strong></span>
       <a href="/calendar/" class="expiring-cal-link">마감 캘린더 &rarr;</a>
     </div>
     <div class="expiring-list">
