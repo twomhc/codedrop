@@ -5319,5 +5319,50 @@
     "updated_at": "2026-12-26T18:25:48.882Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/39/5e/bb395e58-81ca-0cc1-f954-5bc1ad275342/td_icon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/43/c5/b643c5c5-3d44-e5a4-ddae-116e2194e3a3/01.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "gumballs-dungeons",
+    "slug": "gumballs-dungeons",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "검볼앤던전",
+    "short_name": "검볼앤던전",
+    "seo_keywords": [
+      "검볼앤던전 쿠폰",
+      "검볼앤던전 리딤코드",
+      "검볼앤던전 쿠폰번호"
+    ],
+    "developer": "레이징비스트",
+    "official_url": "https://game.naver.com/lounge/Gumballs_Dungeons",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Gumballs_Dungeons",
+    "summary": "신개념 어드벤처 퍼즐 RPG 검볼앤던전",
+    "description": "다양한 검볼을 수집하고 던전을 탐험하는 퍼즐 RPG 게임입니다. 공식 라운지를 통해 비밀지령 쿠폰이 정기적으로 배포됩니다.",
+    "reward_table": [
+      {
+        "item": "비밀지령 보상",
+        "typical_amount": "1개",
+        "usage": "성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "설정 또는 이벤트 메뉴 이동",
+      "비밀지령 코드 입력"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰은 어디서 입력하나요?",
+        "a": "게임 내 설정 메뉴에서 쿠폰 번호를 입력하여 수령할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-27T06:33:38.811Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/e7/b0/47e7b09f-2be5-0bb8-7c9f-7b564d66a00b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/68/67/03686767-a12e-6f1d-2a78-2a7af1e52263/1.jpg/320x480bb.jpg"
   }
 ]
