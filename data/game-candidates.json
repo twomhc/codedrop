@@ -3665,5 +3665,88 @@
       }
     ],
     "updated_at": "2026-12-27T12:30:56.100Z"
+  },
+  {
+    "id": "chuno-growing",
+    "slug": "chuno-growing",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "추노 키우기",
+    "short_name": "추노키우기",
+    "seo_keywords": [
+      "추노 키우기 쿠폰",
+      "추노 키우기 리딤코드",
+      "추노 키우기 쿠폰번호"
+    ],
+    "developer": "DwG",
+    "official_url": "https://cafe.naver.com/chunorpg",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "추노 키우기 최신 공용 쿠폰 및 보상 모음",
+    "description": "추노 키우기의 사용 가능한 공용 쿠폰 코드와 보상 정보를 제공합니다. 게임 내 설정에서 간편하게 등록할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "성장 재화",
+        "typical_amount": "각종 패키지",
+        "usage": "캐릭터 육성"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속 후 우측 상단의 메뉴를 엽니다.",
+      "쿠폰입력 메뉴를 선택합니다.",
+      "코드를 입력하고 우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰이 등록되지 않아요.",
+        "a": "이미 사용했거나 만료된 코드인지 확인하고, 대소문자를 정확히 입력했는지 확인해 보세요."
+      }
+    ],
+    "updated_at": "2026-12-27T18:28:34.641Z"
+  },
+  {
+    "id": "rogue-legend-roguelike-rpg",
+    "slug": "rogue-legend-roguelike-rpg",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "로그 레전드: 로그라이크 RPG",
+    "short_name": "로그레전드",
+    "seo_keywords": [
+      "로그 레전드 쿠폰",
+      "로그 레전드 리딤코드",
+      "로그 레전드 쿠폰번호"
+    ],
+    "developer": "Game",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "로그 레전드: 로그라이크 RPG 최신 공용 쿠폰 및 보상 모음",
+    "description": "로그 레전드: 로그라이크 RPG에서 사용할 수 있는 유효한 공용 쿠폰과 보상 정보를 안내합니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "80",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 쿠폰 입력 메뉴로 이동합니다.",
+      "쿠폰 코드를 입력하고 보상을 확인합니다."
+    ],
+    "faqs": [
+      {
+        "q": "보상은 어디서 받나요?",
+        "a": "쿠폰 입력 후 게임 내 우편함에서 지급된 보상을 수령할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-27T18:28:34.641Z"
   }
 ]

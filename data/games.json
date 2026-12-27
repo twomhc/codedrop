@@ -5453,5 +5453,49 @@
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/73/0c/60730c38-a26a-5586-ff2a-81d7d5b4b0ee/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/ce/30/86ce30ca-478a-870a-7567-0758ad8a83e6/_U4e94_U56fe_U6539_2796x1290_Uff08_U7ea2_U8272_Uff09.jpg/320x480bb.jpg",
     "naver_lounge_id": "Ragnarok_M_Classic"
+  },
+  {
+    "id": "fortress3-blue",
+    "slug": "fortress3-blue",
+    "entity_type": "game",
+    "category": "pc-game",
+    "platforms": [
+      "PC"
+    ],
+    "name": "포트리스3 BLUE",
+    "short_name": "포트리스3BLUE",
+    "seo_keywords": [
+      "포트리스3 BLUE 쿠폰",
+      "포트리스3 블루 쿠폰번호",
+      "포트리스3 리딤코드"
+    ],
+    "developer": "포트리스3 BLUE 팀",
+    "official_url": "https://game.naver.com/lounge/Fortress3_BLUE/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Fortress3_BLUE",
+    "summary": "각 잡힌 전설의 귀환, 포트리스3 BLUE",
+    "description": "포트리스3 BLUE 공식 라운지를 통해 제공되는 새해 카운트다운 기념 공용 쿠폰을 등록하고 보상을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "크링",
+        "typical_amount": "2,000",
+        "usage": "게임 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "메뉴 > 환경설정 > 일반 > 쿠폰 번호 입력",
+      "코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 방법은?",
+        "a": "게임 내 환경설정의 일반 탭에서 쿠폰 번호를 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-27T18:26:52.556Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/c2/23/52c22391-1bdf-9987-7137-8a683379b77c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/1e/00/261e001a-e782-93c7-cce1-2adac4cd5dfe/_Ud3ec_Ud2b8_Ub9ac_Uc2a43BLUE__Ub860_Uce6d_Ucea0_Ud398_Uc778__Uc571_Uc2a4_Ud1a0_Uc5b4__Uc18c_Uac1c__Uc774_Ubbf8_Uc9c0_2_2778_x_1284_iPhone.jpg/320x480bb.jpg"
   }
 ]
