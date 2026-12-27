@@ -3291,5 +3291,47 @@
       }
     ],
     "updated_at": "2026-12-26T18:27:34.461Z"
+  },
+  {
+    "id": "com2us-pro-baseball-2026",
+    "slug": "com2us-pro-baseball-2026",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "컴투스프로야구2026",
+    "short_name": "컴프야2026",
+    "seo_keywords": [
+      "컴투스프로야구2026 쿠폰",
+      "컴투스프로야구2026 리딤코드",
+      "컴투스프로야구2026 쿠폰번호"
+    ],
+    "developer": "Com2uS",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "컴투스프로야구2026 최신 공용 쿠폰 번호 및 보상 정보 정리",
+    "description": "모바일 야구 게임 컴투스프로야구2026의 최신 쿠폰 코드와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "선수팩",
+        "typical_amount": "1개",
+        "usage": "선수 영입"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 하단 메뉴의 새소식으로 이동합니다.",
+      "이벤트 쿠폰 교환소 배너를 선택합니다.",
+      "쿠폰 번호를 입력하고 우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력은 어디서 하나요?",
+        "a": "게임 내 새소식 메뉴의 이벤트 쿠폰 교환소 배너에서 입력 가능합니다."
+      }
+    ],
+    "updated_at": "2026-12-27T00:30:58.025Z"
   }
 ]
