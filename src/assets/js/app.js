@@ -787,52 +787,56 @@
     }
   }
 
+  const KST_DAY_FMT = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Seoul",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  });
+
+  function calcKstDayDiff(targetMs, nowMs) {
+    const a = Date.parse(`${KST_DAY_FMT.format(new Date(targetMs))}T00:00:00+09:00`);
+    const b = Date.parse(`${KST_DAY_FMT.format(new Date(nowMs))}T00:00:00+09:00`);
+    return Math.round((a - b) / 86400000);
+  }
+
   function renderExpiringWidget() {
     if (!els.expiringWidget) return;
+    const items = els.expiringWidget.querySelectorAll(".expiring-item[data-expiring-exp]");
+    if (!items.length) return;
+
     const nowMs = Date.now();
-    const soon = state.coupons
-      .filter((c) => {
-        const st = getCouponStatus(c, nowMs);
-        if (st === "expired" || !c.expires_at) return false;
-        const diff = Date.parse(c.expires_at) - nowMs;
-        return !Number.isNaN(diff) && diff > 0 && diff <= 7 * 24 * 3600 * 1000;
-      })
-      .sort((a, b) => Date.parse(a.expires_at) - Date.parse(b.expires_at))
-      .slice(0, 4);
+    let visibleCount = 0;
+    items.forEach((item) => {
+      const expStr = item.getAttribute("data-expiring-exp");
+      const expMs = expStr ? Date.parse(expStr) : NaN;
+      if (Number.isNaN(expMs) || expMs <= nowMs) {
+        item.hidden = true;
+        return;
+      }
+      const dayDiff = calcKstDayDiff(expMs, nowMs);
+      if (dayDiff > 7) {
+        item.hidden = true;
+        return;
+      }
+      item.hidden = false;
+      visibleCount += 1;
 
-    if (!soon.length) {
-      els.expiringWidget.hidden = true;
-      els.expiringWidget.innerHTML = "";
-      return;
-    }
+      const badge = item.querySelector("[data-dday-exp]");
+      if (badge) {
+        const diffMs = expMs - nowMs;
+        const label = dayDiff <= 0
+          ? (diffMs < 6 * 3600 * 1000 ? `${Math.max(1, Math.ceil(diffMs / 3600000))}시간 남음` : "오늘 마감")
+          : `D-${dayDiff}`;
+        if (badge.textContent !== label) badge.textContent = label;
+        badge.classList.toggle("is-today", dayDiff <= 0);
+        badge.classList.toggle("is-soon", dayDiff > 0 && dayDiff <= 2);
+      }
+    });
 
-    els.expiringWidget.hidden = false;
-    els.expiringWidget.innerHTML = `
-      <div class="expiring-box">
-        <div class="expiring-head">
-          <span>⏰ 오늘 · 곧 마감 혜택 (${soon.length})</span>
-          <a href="/calendar/" class="expiring-cal-link">마감 캘린더 전체 보기 &rarr;</a>
-        </div>
-        <div class="expiring-list">
-          ${soon.map((c) => {
-            const game = state.gamesMap.get(c.game_id);
-            const diffDays = Math.floor((Date.parse(c.expires_at) - nowMs) / 86400000);
-            const dday = diffDays <= 0 ? "오늘 마감" : `D-${diffDays}`;
-            const copyVal = c.code || c.claim_url || `${location.origin}/guide/${game?.slug || c.game_id}/`;
-            const btnLabel = c.code ? "코드 복사" : "링크 복사";
-            return `
-              <div class="expiring-item">
-                <div class="expiring-info">
-                  <span class="expiring-dday">${escapeHtml(dday)}</span>
-                  <span class="expiring-name">${escapeHtml(game?.short_name || c.game_id)} · ${escapeHtml(formatDisplayTitle(c))}</span>
-                </div>
-                <button type="button" class="btn btn-secondary btn-xs js-copy-btn" data-code="${escapeHtml(copyVal)}">${btnLabel}</button>
-              </div>
-            `;
-          }).join("")}
-        </div>
-      </div>
-    `;
+    const countEl = document.getElementById("expiringWidgetCount");
+    if (countEl) countEl.textContent = String(visibleCount);
+    els.expiringWidget.hidden = visibleCount === 0;
   }
 
   function tickCountdowns() {
@@ -842,6 +846,7 @@
       const isPerm = el.getAttribute("data-permanent") === "true";
       el.textContent = formatCountdown(exp || null, nowMs, isPerm);
     });
+    renderExpiringWidget();
   }
 
   async function copyText(text, btn) {

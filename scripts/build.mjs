@@ -646,6 +646,144 @@ function buildCalendarContent(coupons, gameMap) {
   return { statsHtml, monthsHtml, timelineHtml, alwaysHtml };
 }
 
+function buildExpiringWidgetHtml(coupons, gameMap, nowMs = Date.now()) {
+  const MAX_ITEMS = 8;
+  const seen = new Set();
+  const soon = coupons
+    .filter((c) => {
+      if (getStatus(c, nowMs) === "expired" || !c.expires_at) return false;
+      const expMs = Date.parse(c.expires_at);
+      if (Number.isNaN(expMs) || expMs <= nowMs) return false;
+      const diff = kstDayDiff(expMs, nowMs);
+      return diff >= 0 && diff <= 7;
+    })
+    .sort((a, b) => Date.parse(a.expires_at) - Date.parse(b.expires_at))
+    .filter((c) => {
+      const isCode = c.offer_type === "redeem_code" && Boolean(c.code);
+      const dedupKey = isCode
+        ? `${c.game_id}|code|${String(c.code).trim().toLowerCase()}`
+        : `${c.game_id}|title|${String(c.title_ko || c.title || c.id).trim().toLowerCase()}`;
+      if (seen.has(dedupKey)) return false;
+      seen.add(dedupKey);
+      return true;
+    })
+    .slice(0, MAX_ITEMS);
+
+  if (soon.length === 0) {
+    return {
+      count: 0,
+      html: `<section id="expiringWidget" class="container expiring-widget" aria-label="오늘 및 곧 마감 혜택" hidden></section>`,
+    };
+  }
+
+  const rowsHtml = soon
+    .map((c) => {
+      const game = gameMap.get(c.game_id);
+      const slug = game?.slug || c.game_id;
+      const gameName = game?.short_name || c.game_id;
+      const expMs = Date.parse(c.expires_at);
+      const dayDiff = kstDayDiff(expMs, nowMs);
+      const ddayText = ddayLabel(expMs, nowMs);
+      const ddayCls = dayDiff <= 0 ? " is-today" : dayDiff <= 2 ? " is-soon" : "";
+      const isCode = c.offer_type === "redeem_code" && Boolean(c.code);
+      const action = buildAction(c, game, { preferGuide: false });
+
+      const detailHtml = isCode
+        ? `<code class="expiring-code">${escapeHtml(c.code)}</code><span class="expiring-summary">${escapeHtml(c.reward_summary || formatDisplayTitle(c))}</span>`
+        : `<span class="expiring-summary is-free">${escapeHtml(c.title_ko || formatDisplayTitle(c))}${c.reward_summary ? ` · ${escapeHtml(c.reward_summary)}` : ""}</span>`;
+
+      const actionHtml = isCode
+        ? `<button type="button" class="btn btn-secondary btn-xs js-copy-btn expiring-action-btn" data-code="${escapeHtml(c.code)}" data-coupon-id="${escapeHtml(c.id)}">복사</button>`
+        : `<a class="btn btn-primary btn-xs expiring-action-btn" href="${escapeHtml(action.href)}" ${action.external ? 'target="_blank" rel="noopener noreferrer"' : ""}>바로가기</a>`;
+
+      return `
+        <div class="expiring-item" data-expiring-exp="${escapeHtml(c.expires_at)}">
+          <div class="expiring-info">
+            <span class="expiring-dday${ddayCls}" data-dday-exp="${escapeHtml(c.expires_at)}">${escapeHtml(ddayText)}</span>
+            <a class="expiring-game-link" href="/guide/${escapeHtml(slug)}/">${escapeHtml(gameName)}</a>
+            <div class="expiring-detail">${detailHtml}</div>
+          </div>
+          ${actionHtml}
+        </div>
+      `;
+    })
+    .join("\n");
+
+  const html = `
+<section id="expiringWidget" class="container expiring-widget" aria-label="오늘 및 곧 마감 혜택">
+  <div class="expiring-box">
+    <div class="expiring-head">
+      <span class="expiring-title">⏰ 오늘 · 곧 마감 혜택 <strong class="expiring-count">(<span id="expiringWidgetCount">${soon.length}</span>)</strong></span>
+      <a href="/calendar/" class="expiring-cal-link">마감 캘린더 &rarr;</a>
+    </div>
+    <div class="expiring-list">
+      ${rowsHtml}
+    </div>
+  </div>
+</section>`;
+
+  return { count: soon.length, html };
+}
+
+function buildExpiredArchiveSection(game, expiredCoupons) {
+  if (!expiredCoupons || expiredCoupons.length === 0) return "";
+
+  const sorted = [...expiredCoupons].sort((a, b) => {
+    const ae = a.expires_at ? Date.parse(a.expires_at) : 0;
+    const be = b.expires_at ? Date.parse(b.expires_at) : 0;
+    return (Number.isNaN(be) ? 0 : be) - (Number.isNaN(ae) ? 0 : ae);
+  });
+
+  const rowsHtml = sorted
+    .map((c) => {
+      const expDate = c.expires_at && !Number.isNaN(Date.parse(c.expires_at)) ? kstDateKey(Date.parse(c.expires_at)) : "-";
+      const isCode = c.offer_type === "redeem_code" && Boolean(c.code);
+      const codeCell = isCode
+        ? `<span class="archive-code-dim">${escapeHtml(c.code)}</span>${c.title ? `<span class="archive-sub-title">${escapeHtml(formatDisplayTitle(c))}</span>` : ""}`
+        : `<span class="archive-title-dim">${escapeHtml(formatDisplayTitle(c))}</span>`;
+      return `
+        <tr class="archive-row-expired">
+          <td class="archive-code-cell">${codeCell}</td>
+          <td class="archive-reward-cell">${escapeHtml(c.reward_summary || "-")}</td>
+          <td class="archive-status-cell">
+            <span class="archive-exp-date">${escapeHtml(expDate)}</span>
+            <span class="badge badge-expired">만료됨</span>
+          </td>
+        </tr>`;
+    })
+    .join("\n");
+
+  const openAttr = sorted.length <= 8 ? " open" : "";
+
+  return `
+  <section id="expired-archive" class="detail-section card expired-archive-section" aria-labelledby="expired-archive-title">
+    <details class="expired-archive-details"${openAttr}>
+      <summary class="expired-archive-summary">
+        <span class="expired-archive-heading">
+          <h2 id="expired-archive-title">만료 코드 아카이브</h2>
+          <span class="badge badge-expired">${sorted.length}건</span>
+        </span>
+        <span class="expired-archive-chevron" aria-hidden="true"></span>
+      </summary>
+      <div class="table-wrap expired-archive-table-wrap">
+        <table class="reward-table expired-archive-table">
+          <thead>
+            <tr>
+              <th>코드 / 혜택</th>
+              <th>보상</th>
+              <th>만료일 / 상태</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rowsHtml}
+          </tbody>
+        </table>
+      </div>
+    </details>
+    <p class="expired-archive-notice">만료된 코드는 입력되지 않을 수 있으며, 새 공식 코드가 올라오면 상단에 자동 갱신됩니다.</p>
+  </section>`;
+}
+
 function renderLayout(layout, vars) {
   let html = layout;
   const defaults = {
@@ -720,10 +858,13 @@ function main() {
     })
     .join("\n");
 
+  const expiringWidget = buildExpiringWidgetHtml(coupons, gameMap);
+
   const indexContent = indexTpl
     .replaceAll("{{STAT_ACTIVE_COUNT}}", String(activeCoupons.length))
     .replaceAll("{{STAT_EXPIRING_COUNT}}", String(expiringCoupons.length))
     .replaceAll("{{STAT_GAME_COUNT}}", String(games.length))
+    .replaceAll("{{EXPIRING_WIDGET_HTML}}", expiringWidget.html)
     .replaceAll("{{INITIAL_COUPON_CARDS}}", initialCards)
     .replaceAll("{{GUIDE_DIRECTORY_CARDS}}", guideCards);
 
@@ -737,6 +878,7 @@ function main() {
   writeOut("index.html", indexHtml);
 
   let noindexGuideCount = 0;
+  let expiredArchiveGameCount = 0;
 
   // 2. Detail Pages (/guide/<slug>/index.html)
   for (const game of games) {
@@ -799,32 +941,8 @@ function main() {
 
     const seo = buildSeoCopy(game, gameCoupons);
     const expiredCoupons = gameCoupons.filter((c) => getStatus(c) === "expired");
-    const expiredArchiveHtml = expiredCoupons.length
-      ? `<div class="table-wrap">
-          <table class="reward-table">
-            <thead>
-              <tr>
-                <th>코드 / 배포명</th>
-                <th>보상 요약</th>
-                <th>만료일</th>
-                <th>비고</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${expiredCoupons.map((c) => {
-                const expDate = c.expires_at ? String(c.expires_at).slice(0, 10) : "-";
-                const codeOrTitle = c.code ? `${c.code} (${formatDisplayTitle(c)})` : formatDisplayTitle(c);
-                return `<tr>
-                  <td class="archive-code">${escapeHtml(codeOrTitle)}</td>
-                  <td>${escapeHtml(c.reward_summary)}</td>
-                  <td>${escapeHtml(expDate)}</td>
-                  <td>${escapeHtml(c.note || "-")}</td>
-                </tr>`;
-              }).join("\n")}
-            </tbody>
-          </table>
-        </div>`
-      : `<p class="muted">아직 만료된 코드나 지난 무료 배포 기록이 없습니다.</p>`;
+    if (expiredCoupons.length > 0) expiredArchiveGameCount += 1;
+    const expiredArchiveSection = buildExpiredArchiveSection(game, expiredCoupons);
 
     const relatedPerksHtml = buildRelatedPerksHtml(game, { coupons, games, gameMap });
 
@@ -848,7 +966,7 @@ function main() {
       .replaceAll("{{REDEEM_STEPS_HTML}}", stepsHtml)
       .replaceAll("{{REWARD_TABLE_ROWS}}", rewardRows)
       .replaceAll("{{FAQ_ITEMS_HTML}}", faqHtml)
-      .replaceAll("{{EXPIRED_ARCHIVE_HTML}}", expiredArchiveHtml);
+      .replaceAll("{{EXPIRED_ARCHIVE_SECTION}}", expiredArchiveSection);
 
     const isEmptyGuide = gameCoupons.length === 0;
     const pageUrl = `${SITE_URL}/guide/${game.slug}/`;
@@ -920,7 +1038,7 @@ ${sitemapUrls.map((u) => `  <url><loc>${escapeHtml(u)}</loc></url>`).join("\n")}
 `;
   writeOut("sitemap.xml", sitemap);
 
-  console.log(`Built ${games.length} guide pages (${noindexGuideCount} noindex), /calendar/ page, ${sitemapUrls.length} sitemap URLs, and ${coupons.length} coupons into dist/`);
+  console.log(`Built ${games.length} guide pages (${noindexGuideCount} noindex, ${expiredArchiveGameCount} with expired archive), expiring widget (${expiringWidget.count} items), /calendar/ page, ${sitemapUrls.length} sitemap URLs, and ${coupons.length} coupons into dist/`);
 }
 
 main();
