@@ -5497,5 +5497,463 @@
     "updated_at": "2026-12-27T18:26:52.556Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/c2/23/52c22391-1bdf-9987-7137-8a683379b77c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/1e/00/261e001a-e782-93c7-cce1-2adac4cd5dfe/_Ud3ec_Ud2b8_Ub9ac_Uc2a43BLUE__Ub860_Uce6d_Ucea0_Ud398_Uc778__Uc571_Uc2a4_Ud1a0_Uc5b4__Uc18c_Uac1c__Uc774_Ubbf8_Uc9c0_2_2778_x_1284_iPhone.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "god-kkaebi-raising",
+    "slug": "god-kkaebi-raising",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "갓깨비 키우기",
+    "short_name": "갓깨비키우기",
+    "seo_keywords": [
+      "갓깨비 키우기 쿠폰",
+      "갓깨비 키우기 리딤코드",
+      "갓깨비 키우기 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": "https://game.naver.com/lounge/godkkaebi/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "갓깨비 키우기 모바일 게임 공용 쿠폰 정보",
+    "description": "갓깨비 키우기의 최신 공용 쿠폰 번호와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "이벤트 보상",
+        "typical_amount": "1개",
+        "usage": "성장 지원"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 프로필 메뉴 이동",
+      "쿠폰 메뉴 선택",
+      "쿠폰 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "갓깨비 키우기 쿠폰은 어디에 입력하나요?",
+        "a": "게임 내 설정이나 프로필 메뉴의 쿠폰 항목에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T05:38:46.906Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/46/a9/e146a9f0-11eb-d87a-c627-22de91f7ea55/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/4a/ab/9e4aabd2-81cd-5bef-6c7c-5b2f8af15561/0.jpg/320x480bb.jpg",
+    "naver_lounge_id": "godkkaebi"
+  },
+  {
+    "id": "eternal-evolution",
+    "slug": "eternal-evolution",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "이터널 에볼루션",
+    "short_name": "이터널에볼루션",
+    "seo_keywords": [
+      "이터널 에볼루션 쿠폰",
+      "이터널에볼루션 리딤코드",
+      "이터널 에볼루션 쿠폰번호"
+    ],
+    "developer": "Hero Entertainment",
+    "official_url": "https://game.naver.com/lounge/eternalevolution/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "eternalevolution",
+    "summary": "이터널 에볼루션 주간 선물 코드",
+    "description": "SF 판타지 세계관을 배경으로 펼쳐지는 방치형 RPG 이터널 에볼루션의 공식 주간 선물 코드 정보입니다.",
+    "reward_table": [
+      {
+        "item": "주간 선물 보상",
+        "typical_amount": "1개",
+        "usage": "성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "인게임 메뉴 또는 설정에서 선물 코드 입력 메뉴로 이동",
+      "코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 코드는 어디서 입력하나요?",
+        "a": "게임 내 프로필 또는 설정 메뉴의 선물/교환 코드 입력란에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-28T06:55:49.688Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/a0/90/37a090c8-88fe-cba3-1075-c9d8790443c6/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/ba/30/9eba30fd-b62f-d16b-c98d-5dfe320225b5/_U2_KR_P__U5546_U5e97_U56fe01_U9996_U56fe_LSZ_2778x1284_JLY_PRE.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "waste-gunstar-idle-rpg",
+    "slug": "waste-gunstar-idle-rpg",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "웨이스트 건스타 : Idle RPG",
+    "short_name": "웨이스트건스타",
+    "seo_keywords": [
+      "웨이스트 건스타 쿠폰",
+      "웨이스트건스타 리딤코드",
+      "웨이스트 건스타 쿠폰번호"
+    ],
+    "developer": "개발사",
+    "official_url": "https://game.naver.com/lounge/Waste_Gunstar_Idle_RPG/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Waste_Gunstar_Idle_RPG",
+    "summary": "웨이스트 건스타 : Idle RPG 주간 혜택 패키지 코드",
+    "description": "황폐화된 세계를 배경으로 펼쳐지는 방치형 RPG 웨이스트 건스타의 주간 혜택 쿠폰 정보입니다.",
+    "reward_table": [
+      {
+        "item": "혜택 패키지",
+        "typical_amount": "1개",
+        "usage": "게임 내 아이템"
+      }
+    ],
+    "redeem_steps": [
+      "메인 화면 좌측 상단 프로필 클릭",
+      "교환코드 메뉴 선택",
+      "쿠폰번호 입력 후 교환"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 사용 방법이 어떻게 되나요?",
+        "a": "메인 화면 좌측 상단의 프로필을 누른 뒤 교환코드 메뉴에서 입력하실 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-28T06:55:49.688Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/e0/75/49e075e1-5e5f-d503-82ea-2c43fcbf3846/AppIcon-0-0-1x_U007epad-0-4-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/8f/56/aa8f56c9-5d4d-9ad8-4196-dbd1e0a51810/1._U8e0f_U788e_U5c38_U6f6e_U0028_U548c_U8c10_U7248_U0029.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "dream-garden-cozy-lite-management",
+    "slug": "dream-garden-cozy-lite-management",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "드림 가든: 추억의 힐링 경영",
+    "short_name": "드림가든",
+    "seo_keywords": [
+      "드림 가든 쿠폰",
+      "드림가든 리딤코드",
+      "드림 가든 쿠폰번호"
+    ],
+    "developer": "개발사",
+    "official_url": "https://game.naver.com/lounge/Dream_Garden_Cozy_Lite_Management/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Dream_Garden_Cozy_Lite_Management",
+    "summary": "드림 가든 매주 혜택 대방출 쿠폰 코드",
+    "description": "아기자기한 정원을 가꾸며 힐링을 즐기는 드림 가든의 주간 특별 쿠폰 보상 정보입니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "50개",
+        "usage": "유료 재화"
+      },
+      {
+        "item": "플라워 코인",
+        "typical_amount": "20개",
+        "usage": "성장 재화"
+      },
+      {
+        "item": "벚꽃 꽃잎",
+        "typical_amount": "20개",
+        "usage": "성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속 후 숲 메인 화면 우측 상단의 세 줄 아이콘 클릭",
+      "메뉴 중 [쿠폰 코드] 선택",
+      "쿠폰 코드 입력 후 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 시 대소문자를 구분하나요?",
+        "a": "네, 영문 대소문자에 유의하여 입력해야 합니다."
+      }
+    ],
+    "updated_at": "2026-12-28T06:55:49.688Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/2b/93/7f2b935c-3048-73fc-2c5d-f2580afc9fa8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0d/6d/d2/0d6dd245-654f-06bf-5176-bada01614667/2208x1242-KV.jpg/406x228bb.jpg"
+  },
+  {
+    "id": "beastlord-the-new-land",
+    "slug": "beastlord-the-new-land",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "비스트 로드: The New Land",
+    "short_name": "비스트로드",
+    "seo_keywords": [
+      "비스트 로드 쿠폰",
+      "비스트로드 리딤코드",
+      "비스트 로드 쿠폰번호"
+    ],
+    "developer": "StarUnion",
+    "official_url": "https://beastlord.allstarcluster.com/",
+    "redeem_url": "https://beastlord.allstarcluster.com/ko/convert",
+    "redeem_url_template": null,
+    "summary": "비스트 로드 금주 교환 코드",
+    "description": "야생 동물을 수집하고 영토를 확장하는 전략 시뮬레이션 비스트 로드의 주간 교환 코드 정보입니다.",
+    "reward_table": [
+      {
+        "item": "주간 교환 보상",
+        "typical_amount": "1개",
+        "usage": "성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "공식 교환 링크 접속",
+      "계정 정보 및 교환 코드 입력",
+      "우편함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "코드는 어디서 교환하나요?",
+        "a": "공식 웹사이트의 쿠폰 교환 페이지를 통해 입력하실 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-28T06:55:49.688Z",
+    "naver_lounge_id": "BeastLord_TheNewLand",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/ba/0b/1dba0bd2-4ab2-18fd-e43c-49ef14d72a1d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/fe/cf/19fecf07-a5b8-6eca-a8d6-3206f8f58aea/KR001.png/320x480bb.jpg"
+  },
+  {
+    "id": "kurobas-sr",
+    "slug": "kurobas-sr",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "쿠로코의 농구 Street Rivals",
+    "short_name": "쿠로코의농구",
+    "seo_keywords": [
+      "쿠로코의 농구 쿠폰",
+      "쿠로코의농구 리딤코드",
+      "쿠로코의 농구 쿠폰번호"
+    ],
+    "developer": "개발사",
+    "official_url": "https://game.naver.com/lounge/kurobas_sr/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "kurobas_sr",
+    "summary": "쿠로코의 농구 Street Rivals 주간 선물 쿠폰",
+    "description": "인기 애니메이션 IP 기반의 농구 모바일 게임 쿠로코의 농구 스트리트 라이벌스의 주간 쿠폰 정보입니다.",
+    "reward_table": [
+      {
+        "item": "주간 보상",
+        "typical_amount": "1개",
+        "usage": "게임 내 아이템"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "이벤트 홀 이동",
+      "혜택 이벤트 > 쿠폰 교환 메뉴에서 입력"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 교환 메뉴는 어디에 있나요?",
+        "a": "이벤트 홀 내의 혜택 이벤트 카테고리에서 쿠폰 교환 메뉴를 찾으실 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-28T06:55:49.688Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/20/6b/42206bdf-e71d-5229-376e-48b143fcc042/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/1e/0c/f91e0cc0-5f23-4912-e1e7-5e46d57e7f54/2796x1290_4_U4ee3__U9752_U5cf0_U4e94_U56fe_KR.png/320x480bb.jpg"
+  },
+  {
+    "id": "merge-seasons",
+    "slug": "merge-seasons",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "머지 시즌스",
+    "short_name": "머지시즌스",
+    "seo_keywords": [
+      "머지 시즌스 쿠폰",
+      "머지시즌스 리딤코드",
+      "머지 시즌스 쿠폰번호"
+    ],
+    "developer": "개발사",
+    "official_url": "https://game.naver.com/lounge/Merge_Seasons/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Merge_Seasons",
+    "summary": "머지 시즌스 차바오의 12월 5주차 매주 선물 코드",
+    "description": "사계절의 힐링을 담은 퍼즐 머지 게임 머지 시즌스의 주간 특별 보급품 쿠폰 정보입니다.",
+    "reward_table": [
+      {
+        "item": "주간 보급품",
+        "typical_amount": "1개",
+        "usage": "성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 메인 화면 접속",
+      "왼쪽 상단 노란색 삼각형 아이콘(설정) 터치",
+      "[교환 코드] 메뉴에서 코드 입력"
+    ],
+    "faqs": [
+      {
+        "q": "설정 메뉴는 어떻게 들어가나요?",
+        "a": "메인 화면 왼쪽 상단의 노란색 삼각형 아이콘을 누르면 설정으로 진입할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-28T06:55:49.688Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/ff/5e/a3ff5e0f-9b8a-ca3b-f425-9bedaa56686c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/86/12/4586129f-7a82-ebfb-8d98-35ccbc6de3a4/a.png/320x480bb.jpg"
+  },
+  {
+    "id": "potatozombie",
+    "slug": "potatozombie",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "감자슉슈슉",
+    "short_name": "감자슉슈슉",
+    "seo_keywords": [
+      "감자슉슈슉 쿠폰",
+      "감자슉슈슉 리딤코드",
+      "감자슉슈슉 쿠폰번호"
+    ],
+    "developer": "개발사",
+    "official_url": "https://game.naver.com/lounge/potatozombie/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "potatozombie",
+    "summary": "감자슉슈슉 GM감자슉터 주간 특별 쿠폰",
+    "description": "싹부터 다른 3D 좀비 슈팅 RPG 감자슉슈슉의 주간 특별 보급 쿠폰 정보입니다.",
+    "reward_table": [
+      {
+        "item": "주간 보급품",
+        "typical_amount": "1개",
+        "usage": "성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "좌측 상단의 캐릭터 프로필 클릭",
+      "[교환코드] 버튼 클릭",
+      "쿠폰코드 입력 후 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰은 어디서 입력하나요?",
+        "a": "좌측 상단의 프로필 아이콘을 누른 후 교환코드 메뉴에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-28T06:55:49.688Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/55/74/52557453-1413-fec9-042e-1abe39c0f518/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/63/f1/2763f1a0-96ac-7477-f745-66c8cf1a6fbc/6dde793e-b1d3-4184-b64a-937b8aa50e67_1-_U4e0a_U7ebf_U798f_U5229.jpg/406x228bb.jpg"
+  },
+  {
+    "id": "samgukji-kingdom",
+    "slug": "samgukji-kingdom",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "삼국지: 킹덤",
+    "short_name": "삼국지킹덤",
+    "seo_keywords": [
+      "삼국지 킹덤 쿠폰",
+      "삼국지킹덤 리딤코드",
+      "삼국지 킹덤 쿠폰번호"
+    ],
+    "developer": "개발사",
+    "official_url": "https://game.naver.com/lounge/Samgukji_Kingdom/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Samgukji_Kingdom",
+    "summary": "삼국지: 킹덤 주간 선물 코드 안내",
+    "description": "서사적인 삼국 패업을 재현하는 SLG 삼국지: 킹덤의 주간 선물 코드 정보입니다.",
+    "reward_table": [
+      {
+        "item": "주간 선물",
+        "typical_amount": "1개",
+        "usage": "성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속 후 좌측 상단의 프로필 아이콘 클릭",
+      "[선물 교환] 선택",
+      "[선물 코드] 입력 후 확인"
+    ],
+    "faqs": [
+      {
+        "q": "선물 교환은 어디서 하나요?",
+        "a": "좌측 상단의 프로필 아이콘을 눌러 기본 정보 화면으로 이동한 뒤 선물 교환 메뉴를 이용하세요."
+      }
+    ],
+    "updated_at": "2026-12-28T06:55:49.688Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/7a/b8/cb7ab834-d88c-668a-432f-ee4ac1008351/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/ba/54/deba54c1-4825-6653-8336-8f689c8dcf15/01-KV_U9ec3_U7248-2622x1206.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "mookhon",
+    "slug": "mookhon",
+    "entity_type": "game",
+    "category": "pc-game",
+    "platforms": [
+      "PC"
+    ],
+    "name": "묵혼",
+    "short_name": "묵혼",
+    "seo_keywords": [
+      "묵혼 쿠폰",
+      "묵혼 리딤코드",
+      "묵혼 쿠폰번호",
+      "묵혼 크리스마스 쿠폰"
+    ],
+    "developer": "개발사",
+    "official_url": "https://game.naver.com/lounge/MOOKHON/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "MOOKHON",
+    "summary": "묵혼 크리스마스 기념 선물 코드 안내",
+    "description": "무림 고수들의 무대를 그린 무협 MMORPG 묵혼의 크리스마스 및 신년 이벤트 기념 선물 코드 정보입니다.",
+    "reward_table": [
+      {
+        "item": "크리스마스 선물",
+        "typical_amount": "1개",
+        "usage": "이벤트 아이템"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "쿠폰 입력 메뉴로 이동",
+      "쿠폰 코드 입력 후 수령"
+    ],
+    "faqs": [
+      {
+        "q": "크리스마스 쿠폰 입력 기한은 언제까지인가요?",
+        "a": "XMAS2026 코드는 2026년 12월 31일(목) 23:59까지만 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-28T06:55:49.688Z"
   }
 ]

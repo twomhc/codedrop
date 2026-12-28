@@ -617,51 +617,6 @@
     "image": "https://www.google.com/s2/favicons?domain=maplestory.nexon.com&sz=128"
   },
   {
-    "id": "god-kkaebi-raising",
-    "slug": "god-kkaebi-raising",
-    "entity_type": "game",
-    "category": "mobile-game",
-    "platforms": [
-      "iOS",
-      "Android"
-    ],
-    "name": "갓깨비 키우기",
-    "short_name": "갓깨비키우기",
-    "seo_keywords": [
-      "갓깨비 키우기 쿠폰",
-      "갓깨비 키우기 리딤코드",
-      "갓깨비 키우기 쿠폰번호"
-    ],
-    "developer": "게임토리",
-    "official_url": "https://game.naver.com/lounge/godkkaebi/home",
-    "redeem_url": null,
-    "redeem_url_template": null,
-    "summary": "갓깨비 키우기 모바일 게임 공용 쿠폰 정보",
-    "description": "갓깨비 키우기의 최신 공용 쿠폰 번호와 보상 정보를 확인할 수 있습니다.",
-    "reward_table": [
-      {
-        "item": "이벤트 보상",
-        "typical_amount": "1개",
-        "usage": "성장 지원"
-      }
-    ],
-    "redeem_steps": [
-      "게임 내 설정 또는 프로필 메뉴 이동",
-      "쿠폰 메뉴 선택",
-      "쿠폰 코드 입력 후 보상 수령"
-    ],
-    "faqs": [
-      {
-        "q": "갓깨비 키우기 쿠폰은 어디에 입력하나요?",
-        "a": "게임 내 설정이나 프로필 메뉴의 쿠폰 항목에서 입력할 수 있습니다."
-      }
-    ],
-    "updated_at": "2026-12-25T05:38:46.906Z",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/46/a9/e146a9f0-11eb-d87a-c627-22de91f7ea55/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/4a/ab/9e4aabd2-81cd-5bef-6c7c-5b2f8af15561/0.jpg/320x480bb.jpg",
-    "naver_lounge_id": "godkkaebi"
-  },
-  {
     "id": "gungs-idle-rpg",
     "slug": "gungs-idle-rpg",
     "entity_type": "game",
@@ -3831,5 +3786,131 @@
       }
     ],
     "updated_at": "2026-12-28T00:34:51.610Z"
+  },
+  {
+    "id": "lords-mobile",
+    "slug": "lords-mobile",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "로드모바일: 킹덤 워즈",
+    "short_name": "로드모바일",
+    "seo_keywords": [
+      "로드모바일 쿠폰",
+      "로드모바일 리딤코드",
+      "로드모바일 쿠폰번호"
+    ],
+    "developer": "IGG",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "로드모바일: 킹덤 워즈 최신 공용 쿠폰 번호 및 입력 방법 안내",
+    "description": "로드모바일: 킹덤 워즈 게임에서 사용할 수 있는 유효한 공용 리딤 코드와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "젬",
+        "typical_amount": "2,000",
+        "usage": "캐시 재화"
+      }
+    ],
+    "redeem_steps": [
+      "화면 아래 설정(톱니바퀴) 아이콘을 누릅니다.",
+      "'교환 코드'를 선택합니다.",
+      "코드를 입력하고 우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "로드모바일 교환 코드는 어디서 입력하나요?",
+        "a": "설정 메뉴의 교환 코드 항목에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-28T06:56:52.427Z"
+  },
+  {
+    "id": "sd-gundam-g-generation-eternal",
+    "slug": "sd-gundam-g-generation-eternal",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "SD건담 지 제네레이션 이터널",
+    "short_name": "SD건담 G제네",
+    "seo_keywords": [
+      "SD건담 지 제네레이션 이터널 쿠폰",
+      "SD건담 G제네 리딤코드",
+      "SD건담 쿠폰번호"
+    ],
+    "developer": "Bandai Namco Entertainment Inc.",
+    "official_url": "https://jp.gget-promo.jp",
+    "redeem_url": "https://jp.gget-promo.jp",
+    "redeem_url_template": null,
+    "summary": "SD건담 지 제네레이션 이터널 최신 쿠폰 및 보상 정보 정리",
+    "description": "SD건담 지 제네레이션 이터널에서 사용할 수 있는 유효한 공용 쿠폰 코드와 보상 목록을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "프리미엄 뽑기 티켓",
+        "typical_amount": "1장",
+        "usage": "유닛 소환"
+      }
+    ],
+    "redeem_steps": [
+      "게임 데이터 연동 메뉴에서 반다이남코 ID와 계정을 연동합니다.",
+      "반다이남코 공식 프로모션 코드 입력 페이지에 로그인합니다.",
+      "PROMOTIONCODE 메뉴에 코드를 입력하여 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 페이지 로그인이 안 돼요",
+        "a": "게임 계정과 연동된 반다이남코 ID가 올바른지 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-28T06:57:51.458Z"
+  },
+  {
+    "id": "last-war-survival",
+    "slug": "last-war-survival",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "라스트 워: 서바이벌",
+    "short_name": "라스트 워",
+    "seo_keywords": [
+      "라스트 워 서바이벌 쿠폰",
+      "라스트워 리딤코드",
+      "라스트워 쿠폰번호"
+    ],
+    "developer": "FirstFun",
+    "official_url": "https://lastwar-h5.lastwargame.com/platform/cdkey",
+    "redeem_url": "https://lastwar-h5.lastwargame.com/platform/cdkey",
+    "redeem_url_template": null,
+    "summary": "라스트 워: 서바이벌 최신 쿠폰 및 보상 정보 정리",
+    "description": "라스트 워: 서바이벌에서 사용할 수 있는 유효한 공용 쿠폰 코드와 보상 목록을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "골드 및 경험치 부품",
+        "typical_amount": "다량",
+        "usage": "성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 아바타를 눌러 16자리 UID를 확인합니다.",
+      "공식 쿠폰 등록 페이지에 UID로 로그인합니다.",
+      "쿠폰 코드를 입력하고 우편함에서 보상을 확인합니다."
+    ],
+    "faqs": [
+      {
+        "q": "코드가 만료되었다고 나와요",
+        "a": "라스트 워 쿠폰은 공개 후 유효기간이 짧을 수 있으니 빠르게 등록해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-28T06:57:51.458Z"
   }
 ]
