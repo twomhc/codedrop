@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { execFileSync } from "node:child_process";
 
 const ROOT = process.cwd();
 const DIST = path.join(ROOT, "dist");
@@ -802,6 +803,42 @@ function renderLayout(layout, vars) {
   return html;
 }
 
+// YYYY-MM-DD (KST) of the latest valid timestamp among the given values; null if none.
+function lastmodOf(...values) {
+  let max = 0;
+  for (const v of values) {
+    if (!v) continue;
+    const t = Date.parse(v);
+    if (!Number.isNaN(t) && t > max) max = t;
+  }
+  return max > 0 ? new Date(max + 9 * 3600 * 1000).toISOString().slice(0, 10) : null;
+}
+
+// Last commit date (YYYY-MM-DD KST) of a source file; null when git history is unavailable
+// or the clone is shallow (boundary commit dates would mark every file as changed today).
+let shallowRepo = null;
+function gitLastmod(relPath) {
+  try {
+    if (shallowRepo === null) {
+      const flag = execFileSync("git", ["rev-parse", "--is-shallow-repository"], {
+        cwd: ROOT,
+        encoding: "utf8",
+        stdio: ["ignore", "pipe", "ignore"],
+      }).trim();
+      shallowRepo = flag === "true";
+    }
+    if (shallowRepo) return null;
+    const out = execFileSync("git", ["log", "-1", "--format=%cI", "--", relPath], {
+      cwd: ROOT,
+      encoding: "utf8",
+      stdio: ["ignore", "pipe", "ignore"],
+    }).trim();
+    return out ? lastmodOf(out) : null;
+  } catch {
+    return null;
+  }
+}
+
 function main() {
   fs.rmSync(DIST, { recursive: true, force: true });
   fs.mkdirSync(DIST, { recursive: true });
@@ -822,7 +859,11 @@ function main() {
   const detailTpl = readText("src/templates/guide-detail.html");
   const calendarTpl = readText("src/templates/calendar.html");
 
-  const sitemapUrls = [`${SITE_URL}/`];
+  const latestDataDate = lastmodOf(
+    ...coupons.map((c) => c.verified_at),
+    ...games.map((g) => g.updated_at)
+  );
+  const sitemapEntries = [{ loc: `${SITE_URL}/`, lastmod: latestDataDate }];
 
   // 1. Index Page
   const activeCoupons = coupons.filter((c) => getStatus(c) !== "expired");
@@ -976,7 +1017,10 @@ function main() {
     if (isEmptyGuide) {
       noindexGuideCount += 1;
     } else {
-      sitemapUrls.push(pageUrl);
+      sitemapEntries.push({
+        loc: pageUrl,
+        lastmod: lastmodOf(game.updated_at, ...gameCoupons.map((c) => c.verified_at)),
+      });
     }
 
     const robotsMeta = isEmptyGuide ? `<meta name="robots" content="noindex, follow">\n  ` : "";
@@ -1001,7 +1045,7 @@ function main() {
     .replaceAll("{{CAL_TIMELINE}}", calendar.timelineHtml)
     .replaceAll("{{CAL_ALWAYS}}", calendar.alwaysHtml);
   const calendarUrl = `${SITE_URL}/calendar/`;
-  sitemapUrls.push(calendarUrl);
+  sitemapEntries.push({ loc: calendarUrl, lastmod: latestDataDate });
   const calendarHtml = renderLayout(layout, {
     TITLE: "게임 쿠폰·리딤코드 마감 캘린더 | CodeDrop (코드드랍)",
     DESCRIPTION:
@@ -1023,7 +1067,7 @@ function main() {
   for (const page of staticPages) {
     const content = readText(`src/pages/${page.file}`);
     const pageUrl = `${SITE_URL}/${page.file.replace(/\.html$/, "")}`;
-    sitemapUrls.push(pageUrl);
+    sitemapEntries.push({ loc: pageUrl, lastmod: gitLastmod(`src/pages/${page.file}`) });
     const html = renderLayout(layout, {
       TITLE: page.title,
       DESCRIPTION: page.desc,
@@ -1036,12 +1080,18 @@ function main() {
   // 4. Sitemap
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${sitemapUrls.map((u) => `  <url><loc>${escapeHtml(u)}</loc></url>`).join("\n")}
+${sitemapEntries
+    .map((e) =>
+      e.lastmod
+        ? `  <url><loc>${escapeHtml(e.loc)}</loc><lastmod>${e.lastmod}</lastmod></url>`
+        : `  <url><loc>${escapeHtml(e.loc)}</loc></url>`
+    )
+    .join("\n")}
 </urlset>
 `;
   writeOut("sitemap.xml", sitemap);
 
-  console.log(`Built ${games.length} guide pages (${noindexGuideCount} noindex, ${expiredArchiveGameCount} with expired archive), expiring widget (${expiringWidget.count} items), /calendar/ page, ${sitemapUrls.length} sitemap URLs, and ${coupons.length} coupons into dist/`);
+  console.log(`Built ${games.length} guide pages (${noindexGuideCount} noindex, ${expiredArchiveGameCount} with expired archive), expiring widget (${expiringWidget.count} items), /calendar/ page, ${sitemapEntries.length} sitemap URLs, and ${coupons.length} coupons into dist/`);
 }
 
 main();
