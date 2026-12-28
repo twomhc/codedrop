@@ -3748,5 +3748,88 @@
       }
     ],
     "updated_at": "2026-12-27T18:28:34.641Z"
+  },
+  {
+    "id": "eternal-return",
+    "slug": "eternal-return",
+    "entity_type": "game",
+    "category": "pc-game",
+    "platforms": [
+      "PC"
+    ],
+    "name": "이터널 리턴",
+    "short_name": "이터널 리턴",
+    "seo_keywords": [
+      "이터널 리턴 쿠폰",
+      "이터널 리턴 리딤코드",
+      "이터널 리턴 쿠폰번호"
+    ],
+    "developer": "Nimble Neuron",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "이터널 리턴 최신 공용 쿠폰 및 리딤코드 정보",
+    "description": "이터널 리턴에서 사용할 수 있는 유효한 공용 쿠폰 번호와 보상 목록을 안내합니다.",
+    "reward_table": [
+      {
+        "item": "NP / 부스트",
+        "typical_amount": "각종",
+        "usage": "캐릭터 및 아이템 구매"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 프로필 메뉴 이동",
+      "쿠폰 메뉴 선택",
+      "쿠폰 코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "이터널 리턴 쿠폰은 어디서 입력하나요?",
+        "a": "게임 내 설정 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-28T00:34:09.883Z"
+  },
+  {
+    "id": "nba-dunk-city",
+    "slug": "nba-dunk-city",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "NBA 덩크 시티",
+    "short_name": "NBA 덩크 시티",
+    "seo_keywords": [
+      "NBA 덩크 시티 쿠폰",
+      "NBA 덩크시티 리딤코드",
+      "NBA 덩크 시티 쿠폰번호"
+    ],
+    "developer": "Exptional Global",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "NBA 덩크 시티 최신 공용 쿠폰 및 보상 모음",
+    "description": "NBA 덩크 시티의 사용 가능한 공용 쿠폰 코드와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "스타즈 집결 쿠폰 보급 상자",
+        "typical_amount": "1개",
+        "usage": "아이템"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 메인 화면에서 설정 메뉴로 이동합니다.",
+      "기프트 교환 또는 쿠폰 입력 메뉴를 선택합니다.",
+      "코드를 입력하면 우편함으로 보상이 지급됩니다."
+    ],
+    "faqs": [
+      {
+        "q": "일반 쿠폰과 초대 코드가 다르나요?",
+        "a": "입력 메뉴가 서로 달라 구분해서 입력해야 합니다."
+      }
+    ],
+    "updated_at": "2026-12-28T00:34:51.610Z"
   }
 ]
