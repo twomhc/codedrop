@@ -1581,7 +1581,7 @@
     "starts_at": "2026-12-26T00:31:31.236Z",
     "expires_at": "2026-12-29T00:00:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/boneagain/board/detail/8628447",
     "verified_at": "2026-12-28T12:41:48.125Z"
@@ -1802,7 +1802,7 @@
     "starts_at": "2026-12-26T00:29:56.519Z",
     "expires_at": "2026-12-28T23:59:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/BrownDust2/board/detail/8625957",
     "verified_at": "2026-12-26T00:29:56.519Z"
@@ -7449,7 +7449,7 @@
     "starts_at": "2026-12-26T00:30:08.910Z",
     "expires_at": "2026-12-28T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Devil_2M/board/detail/8608960",
     "verified_at": "2026-12-28T00:31:37.270Z"
