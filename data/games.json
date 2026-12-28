@@ -6003,5 +6003,48 @@
       }
     ],
     "updated_at": "2026-12-28T12:42:52.716Z"
+  },
+  {
+    "id": "the-warrior-returns-afk",
+    "slug": "the-warrior-returns-afk",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "용사가 돌아왔다 키우기",
+    "short_name": "용사가돌아왔다키우기",
+    "seo_keywords": [
+      "용사가 돌아왔다 키우기 쿠폰",
+      "용사가돌아왔다키우기 리딤코드"
+    ],
+    "developer": "용사가 돌아왔다 키우기 개발팀",
+    "official_url": "https://game.naver.com/lounge/The_Warrior_Returns_AFK",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "The_Warrior_Returns_AFK",
+    "summary": "인기 웹툰 기반 방치형 RPG",
+    "description": "원작 웹툰 '용사가 돌아왔다' IP를 활용한 방치형 키우기 게임으로, 다양한 용사와 성유물을 소환해 성장할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "여신의 크리스탈 / 소환 티켓",
+        "typical_amount": "300~10,000개",
+        "usage": "용사 및 성유물 소환"
+      }
+    ],
+    "redeem_steps": [
+      "1. 게임 접속 후 설정 또는 프로필 메뉴로 이동합니다.",
+      "2. 쿠폰 입력 메뉴에 코드를 입력합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 기한이 있나요?",
+        "a": "각 쿠폰마다 사용 기간이 정해져 있으니 기간 내에 입력해야 합니다."
+      }
+    ],
+    "updated_at": "2026-12-28T18:37:14.689Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/a3/d0/b2a3d0c3-b211-5d09-dcef-45c54bb072ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/14/d7/6014d7d4-5ab6-419b-e918-5570cdb232d9/KR_1242x2688.jpg/320x480bb.jpg"
   }
 ]

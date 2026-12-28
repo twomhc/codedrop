@@ -4116,5 +4116,183 @@
       }
     ],
     "updated_at": "2026-12-28T12:44:30.533Z"
+  },
+  {
+    "id": "titan-rush-survival",
+    "slug": "titan-rush-survival",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "타이탄 러쉬: 서바이벌",
+    "short_name": "타이탄 러쉬",
+    "seo_keywords": [
+      "타이탄 러쉬: 서바이벌 쿠폰",
+      "타이탄 러쉬: 서바이벌 리딤코드",
+      "타이탄 러쉬: 서바이벌 쿠폰번호"
+    ],
+    "developer": "미상",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "타이탄 러쉬: 서바이벌 최신 공용 쿠폰 및 보상 정보",
+    "description": "타이탄 러쉬: 서바이벌에서 사용할 수 있는 유효한 쿠폰 코드와 보상 수령 방법을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "스킬 보급권",
+        "typical_amount": "3",
+        "usage": "스킬 획득"
+      },
+      {
+        "item": "다이아",
+        "typical_amount": "50",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "인게임 설정 또는 쿠폰 메뉴 진입",
+      "쿠폰 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 후 보상이 안 들어와요.",
+        "a": "우편함을 확인하거나 게임을 재시작해 보세요."
+      }
+    ],
+    "updated_at": "2026-12-28T18:39:04.612Z"
+  },
+  {
+    "id": "dave-the-diver",
+    "slug": "dave-the-diver",
+    "entity_type": "game",
+    "category": "pc-game",
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "name": "데이브 더 다이버",
+    "short_name": "데이브더다이버",
+    "seo_keywords": [
+      "데이브 더 다이버 쿠폰",
+      "데이브 더 다이버 리딤코드",
+      "데이브 더 다이버 쿠폰번호"
+    ],
+    "developer": "MINTROCKET",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "데이브 더 다이버 최신 공용 쿠폰 및 보상 정보",
+    "description": "데이브 더 다이버에서 사용할 수 있는 유효한 쿠폰 코드와 보상 수령 방법을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "키링 및 보트 페인팅",
+        "typical_amount": "1",
+        "usage": "꾸미기"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "인게임 메뉴 내 쿠폰 입력란 진입",
+      "코드 입력 후 보상 획득"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 위치가 어디인가요?",
+        "a": "게임 내 메뉴 또는 스마트폰 설정에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-28T18:39:04.612Z"
+  },
+  {
+    "id": "avatar-x-blade",
+    "slug": "avatar-x-blade",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "변신 키우기",
+    "short_name": "변신키우기",
+    "seo_keywords": [
+      "변신 키우기 쿠폰",
+      "변신 키우기 리딤코드",
+      "변신 키우기 쿠폰번호"
+    ],
+    "developer": "미상",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "변신 키우기 최신 공용 쿠폰 및 보상 정보",
+    "description": "변신 키우기에서 사용할 수 있는 유효한 쿠폰 코드와 보상 수령 방법을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "2,000",
+        "usage": "재화"
+      },
+      {
+        "item": "계약권",
+        "typical_amount": "50",
+        "usage": "소환"
+      }
+    ],
+    "redeem_steps": [
+      "게임 실행",
+      "설정 또는 프로필 메뉴 선택",
+      "쿠폰 코드 입력 후 확인"
+    ],
+    "faqs": [
+      {
+        "q": "코드가 등록되지 않아요.",
+        "a": "대소문자 및 만료 여부를 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-28T18:39:04.612Z"
+  },
+  {
+    "id": "samgukji-cheonha-gyeoljeon",
+    "slug": "samgukji-cheonha-gyeoljeon",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "삼국지: 천하결전",
+    "short_name": "삼국지천하결전",
+    "seo_keywords": [
+      "삼국지: 천하결전 쿠폰",
+      "삼국지: 천하결전 리딤코드",
+      "삼국지: 천하결전 쿠폰번호"
+    ],
+    "developer": "BILIBILI",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "삼국지: 천하결전 최신 공용 쿠폰 및 보상 정보",
+    "description": "삼국지: 천하결전에서 사용할 수 있는 유효한 쿠폰 코드와 보상 수령 방법을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "원보 및 장수 모집권",
+        "typical_amount": "미상",
+        "usage": "성장 자원"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "설정 또는 프로필 메뉴의 '교환 코드' 선택",
+      "쿠폰 번호 입력"
+    ],
+    "faqs": [
+      {
+        "q": "보상은 어디로 지급되나요?",
+        "a": "우편함으로 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-28T18:39:04.612Z"
   }
 ]
