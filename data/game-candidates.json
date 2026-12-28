@@ -3912,5 +3912,209 @@
       }
     ],
     "updated_at": "2026-12-28T06:57:51.458Z"
+  },
+  {
+    "id": "cheonjigeop",
+    "slug": "cheonjigeop",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "천지겁",
+    "short_name": "천지겁",
+    "seo_keywords": [
+      "천지겁 쿠폰",
+      "천지겁 리딤코드",
+      "천지겁 쿠폰번호"
+    ],
+    "developer": "Zilong Game Limited",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "천지겁 모바일 게임 공용 쿠폰 번호 및 입력 방법을 안내합니다.",
+    "description": "천지겁은 무협 세계관을 배경으로 한 모바일 RPG 게임입니다. 게임 내 설정을 통해 다양한 보상 코드를 입력할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "금화 및 재화",
+        "typical_amount": "다양함",
+        "usage": "성장 및 강화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 안 설정(또는 프로필) 메뉴에서 '쿠폰' 찾기",
+      "쿠폰 코드 입력",
+      "우편함에서 보상 받기"
+    ],
+    "faqs": [
+      {
+        "q": "천지겁 쿠폰은 어디에 입력하나요?",
+        "a": "게임 내 설정 메뉴의 쿠폰 메뉴에서 코드를 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-28T12:44:00.349Z"
+  },
+  {
+    "id": "today-flower",
+    "slug": "today-flower",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "오늘의 꽃",
+    "short_name": "오늘의꽃",
+    "seo_keywords": [
+      "오늘의꽃 쿠폰",
+      "오늘의꽃 리딤코드",
+      "오늘의꽃 쿠폰번호"
+    ],
+    "developer": "Ujoy Games",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "아기자기한 정원을 가꾸고 성장시키는 힐링 경영 시뮬레이션 게임입니다.",
+    "description": "다양한 꽃과 작물을 키우며 재화를 모으고 정원을 확장해 나가는 즐거움을 느낄 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "금괴 및 재화",
+        "usage": "성장 및 가속"
+      }
+    ],
+    "redeem_steps": [
+      "게임 화면 우측 상단의 메뉴를 엽니다.",
+      "설정으로 진입합니다.",
+      "교환 코드 항목을 선택해 코드를 입력합니다."
+    ],
+    "faqs": [
+      {
+        "q": "교환 코드는 어디서 입력하나요?",
+        "a": "설정 메뉴 내 교환 코드 항목에서 입력 가능합니다."
+      }
+    ],
+    "updated_at": "2026-12-28T12:44:30.533Z"
+  },
+  {
+    "id": "merge-cooking-theme-restaurant",
+    "slug": "merge-cooking-theme-restaurant",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "머지 쿠킹 테마 레스토랑",
+    "short_name": "머지쿠킹",
+    "seo_keywords": [
+      "머지쿠킹 쿠폰",
+      "머지쿠킹 리딤코드",
+      "머지쿠킹 쿠폰번호"
+    ],
+    "developer": "Happibits Game",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "아이템을 합쳐 요리를 완성하고 레스토랑을 운영하는 머지 퍼즐 게임입니다.",
+    "description": "다양한 레시피를 조합하고 레스토랑을 꾸미며 스테이지를 클리어하는 재미를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "가속 포인트",
+        "usage": "진행 촉진"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 메뉴로 이동합니다.",
+      "기프트 코드 항목을 선택합니다.",
+      "쿠폰 코드를 입력하고 보상을 받습니다."
+    ],
+    "faqs": [
+      {
+        "q": "기프트 코드는 어디에 입력하나요?",
+        "a": "설정 메뉴의 기프트 코드 항목에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-28T12:44:30.533Z"
+  },
+  {
+    "id": "brawl-stars",
+    "slug": "brawl-stars",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "브롤스타즈",
+    "short_name": "브롤스타즈",
+    "seo_keywords": [
+      "브롤스타즈 쿠폰",
+      "브롤스타즈 리딤코드",
+      "브롤스타즈 쿠폰번호"
+    ],
+    "developer": "Supercell",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "다양한 브롤러와 모드로 즐기는 실시간 슈팅 액션 게임입니다.",
+    "description": "친구들과 팀을 이루어 다양한 전장에서 전투를 벌이고 트로피를 획득할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "꾸미기 아이템",
+        "usage": "커스터마이징"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 메뉴를 확인합니다.",
+      "쿠폰 입력 메뉴를 통해 코드를 등록합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰은 어디서 입력하나요?",
+        "a": "게임 내 안내에 따라 쿠폰 입력 메뉴에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-28T12:44:30.533Z"
+  },
+  {
+    "id": "lineage-classic",
+    "slug": "lineage-classic",
+    "entity_type": "game",
+    "category": "pc-game",
+    "platforms": [
+      "PC"
+    ],
+    "name": "리니지 클래식",
+    "short_name": "리니지클래식",
+    "seo_keywords": [
+      "리니지클래식 쿠폰",
+      "리니지클래식 리딤코드",
+      "리니지클래식 쿠폰번호"
+    ],
+    "developer": "NCSoft",
+    "official_url": "https://nshop.plaync.com/shop/linclassic/coupon?locale=ko",
+    "redeem_url": "https://nshop.plaync.com/shop/linclassic/coupon?locale=ko",
+    "redeem_url_template": null,
+    "summary": "원작의 감성을 담은 클래식 MMORPG 게임입니다.",
+    "description": "정통 MMORPG의 재미를 느끼며 서버와 캐릭터를 선택해 다양한 보상을 수령할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "상자 및 버프 아이템",
+        "usage": "성장 지원"
+      }
+    ],
+    "redeem_steps": [
+      "공식 홈페이지에 로그인합니다.",
+      "마이페이지 내 쿠폰함으로 이동합니다.",
+      "코드를 입력하고 수령할 서버와 캐릭터를 선택합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰은 어디서 등록하나요?",
+        "a": "공식 홈페이지 마이페이지의 쿠폰함에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-28T12:44:30.533Z"
   }
 ]

@@ -5955,5 +5955,53 @@
       }
     ],
     "updated_at": "2026-12-28T06:55:49.688Z"
+  },
+  {
+    "id": "kaion-m",
+    "slug": "kaion-m",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "카이온M",
+    "short_name": "카이온M",
+    "seo_keywords": [
+      "카이온M 쿠폰",
+      "카이온M 리딤코드",
+      "카이온M 송년 쿠폰"
+    ],
+    "developer": "카이온M",
+    "official_url": "https://game.naver.com/lounge/Kaion_M",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Kaion_M",
+    "summary": "카이온M 송년 기념 공용 리딤코드 배포",
+    "description": "카이온M 2026년 송년 기념 공용 쿠폰이 공개되었습니다. 설정 메뉴의 정보 & 쿠폰 탭에서 코드를 입력하여 다양한 성장 재화를 획득하세요.",
+    "reward_table": [
+      {
+        "item": "인피니티",
+        "typical_amount": "126개",
+        "usage": "성장 및 강화"
+      },
+      {
+        "item": "영웅 제작도면(형상)",
+        "typical_amount": "1개",
+        "usage": "아이템 제작"
+      }
+    ],
+    "redeem_steps": [
+      "1. 게임 내 세부 메뉴의 '설정' 터치",
+      "2. [정보 & 쿠폰] 탭 선택",
+      "3. [쿠폰 사용] 란에 쿠폰 번호 입력 후 등록"
+    ],
+    "faqs": [
+      {
+        "q": "서버 중복 사용이 가능한가요?",
+        "a": "계정당 1회만 사용 가능하며, 최초 사용한 서버를 제외한 다른 서버에서 중복 사용이 불가능합니다."
+      }
+    ],
+    "updated_at": "2026-12-28T12:42:52.716Z"
   }
 ]
