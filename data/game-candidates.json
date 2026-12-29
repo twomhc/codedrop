@@ -4336,5 +4336,46 @@
       }
     ],
     "updated_at": "2026-12-29T00:59:31.335Z"
+  },
+  {
+    "id": "grand-chase-raising",
+    "slug": "grand-chase-raising",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "그랑사가 키우기: 나이츠x나이츠",
+    "short_name": "그랑사가키우기",
+    "seo_keywords": [
+      "그랑사가 키우기 쿠폰",
+      "나이츠x나이츠 리딤코드"
+    ],
+    "developer": "게임 퍼블리셔",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "그랑사가 키우기: 나이츠x나이츠 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "그랑사가 키우기: 나이츠x나이츠의 유효한 공용 쿠폰 번호와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "소환권 및 보상",
+        "typical_amount": "각종 보상",
+        "usage": "캐릭터 성장"
+      }
+    ],
+    "redeem_steps": [
+      "공식 쿠폰 등록 페이지를 엽니다.",
+      "회원번호와 쿠폰 코드를 입력합니다.",
+      "게임 내 우편함에서 보상을 확인합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 후 보상이 안 들어와요.",
+        "a": "우편함을 새로고침하거나 재접속 후 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-29T07:04:42.106Z"
   }
 ]

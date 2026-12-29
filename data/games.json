@@ -6046,5 +6046,100 @@
     "updated_at": "2026-12-28T18:37:14.689Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/a3/d0/b2a3d0c3-b211-5d09-dcef-45c54bb072ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/14/d7/6014d7d4-5ab6-419b-e918-5570cdb232d9/KR_1242x2688.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "sword-immortal",
+    "slug": "sword-immortal",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "검선귀환",
+    "short_name": "검선귀환",
+    "seo_keywords": [
+      "검선귀환 쿠폰",
+      "검선귀환 리딤코드",
+      "검선귀환 쿠폰번호"
+    ],
+    "developer": "LTGames Global",
+    "official_url": "https://game.naver.com/lounge/SwordImmortal",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "SwordImmortal",
+    "summary": "수련과 성장을 즐기는 모바일 무협 RPG 검선귀환",
+    "description": "검선귀환은 다양한 수련 콘텐츠와 이벤트를 즐길 수 있는 무협 모바일 게임입니다. 최신 공용 쿠폰을 통해 다양한 보상을 획득할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "선옥 및 재화",
+        "typical_amount": "다양함",
+        "usage": "성장 및 소환"
+      }
+    ],
+    "redeem_steps": [
+      "1단계: 게임 접속",
+      "2단계: 설정 또는 프로필 메뉴 이동",
+      "3단계: 쿠폰 입력란에 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력은 어디서 하나요?",
+        "a": "게임 내 설정 메뉴에서 쿠폰 번호를 입력하여 보상을 받을 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-29T07:03:50.856Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/dc/40/cadc404e-0f82-0f3b-6d50-206879b34f2c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/51/24/5c5124e8-c006-44a5-e5e9-c0813f2e26a1/_U95ee_U5251_U957f_U751f_2688x1242_U65b0_U90aa_U4fee_U7248_U672c2KR.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "9up-probaseball",
+    "slug": "9up-probaseball",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "9UP 프로야구",
+    "short_name": "9UP프로야구",
+    "seo_keywords": [
+      "9UP프로야구 쿠폰",
+      "9UP 프로야구 리딤코드",
+      "9UP 쿠폰번호"
+    ],
+    "developer": "ACEproject",
+    "official_url": "https://game.naver.com/lounge/9UP_Probaseball",
+    "redeem_url": "https://9up.aceproject.co.kr/coupon",
+    "redeem_url_template": null,
+    "naver_lounge_id": "9UP_Probaseball",
+    "summary": "KBO 선수들과 함께하는 리얼 야구 게임 9UP 프로야구",
+    "description": "9UP 프로야구는 생생한 KBO 데이터를 바탕으로 나만의 구단을 운영하는 야구 모바일 게임입니다. 공식 쿠폰을 통해 다양한 선수 팩과 육성 재화를 획득하세요.",
+    "reward_table": [
+      {
+        "item": "파이브스타 퍼팩트 팩",
+        "typical_amount": "1개",
+        "usage": "선수 영입"
+      },
+      {
+        "item": "경험치 아이템",
+        "typical_amount": "202,700",
+        "usage": "선수 육성"
+      }
+    ],
+    "redeem_steps": [
+      "1단계: 공식 쿠폰 등록 페이지 접속",
+      "2단계: 구단 계정 정보 및 쿠폰 번호 입력",
+      "3단계: 인게임 우편함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 보상은 어디로 들어오나요?",
+        "a": "쿠폰 등록 후 게임 내 우편함에서 즉시 확인할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-29T07:03:50.856Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/4f/6e/8e4f6e3c-b6e9-ea0b-7827-5432726a9e36/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/d5/3d/97/d53d9706-29da-07c0-57e3-7ff5fd0b310f/557113c0-0593-4d15-8fcd-d830689bf311_9up_2208_1242_kr_01.png/406x228bb.png"
   }
 ]
