@@ -1598,7 +1598,7 @@
     "starts_at": "2026-12-26T18:25:23.458Z",
     "expires_at": "2026-12-29T23:59:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/dunjeonpang/board/detail/8625847",
     "verified_at": "2026-12-29T12:42:01.972Z"
@@ -1669,7 +1669,7 @@
     "starts_at": "2026-12-26T12:29:51.102Z",
     "expires_at": "2026-12-29T23:59:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/dunjeonpang/board/detail/8628671",
     "verified_at": "2026-12-29T12:42:01.972Z"
@@ -1703,7 +1703,7 @@
     "starts_at": "2026-12-26T12:29:30.088Z",
     "expires_at": "2026-12-29T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Plantis_Zombie_Gangsters/board/detail/8625845",
     "verified_at": "2026-12-29T07:02:56.291Z"
@@ -10105,7 +10105,7 @@
     "starts_at": "2026-12-26T00:29:59.699Z",
     "expires_at": "2026-12-29T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/hiki/board/detail/8621171",
     "verified_at": "2026-12-29T12:40:29.543Z"
