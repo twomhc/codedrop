@@ -6280,5 +6280,68 @@
     "updated_at": "2026-12-29T12:43:21.522Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/33/e9/1b33e9a4-1ae1-2969-ffb4-470cce7e596b/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/70/13/7f7013d1-5fa4-9cf7-6906-8af4ae438b5d/screen_1.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "galaxy-express",
+    "slug": "galaxy-express",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "은하열차 키우기",
+    "short_name": "은하열차 키우기",
+    "seo_keywords": [
+      "은하열차 키우기 쿠폰",
+      "은하열차 키우기 리딤코드",
+      "은하열차 키우기 쿠폰번호"
+    ],
+    "developer": "코코닷게임즈",
+    "official_url": "https://game.naver.com/lounge/galaxyexpress",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "galaxyexpress",
+    "summary": "은하열차 키우기 오픈 기념 공용 쿠폰 배포",
+    "description": "코코닷게임즈의 모바일 방치형 게임 '은하열차 키우기' 오픈 기념 공용 쿠폰 정보입니다.",
+    "reward_table": [
+      {
+        "item": "보석",
+        "typical_amount": "30,000개",
+        "usage": "재화"
+      },
+      {
+        "item": "일반 도트봇 설계도",
+        "typical_amount": "20장",
+        "usage": "성장"
+      },
+      {
+        "item": "고급 도트봇 설계도",
+        "typical_amount": "10장",
+        "usage": "성장"
+      },
+      {
+        "item": "봉인된 초대 티켓",
+        "typical_amount": "20장",
+        "usage": "소환"
+      },
+      {
+        "item": "유실 기술 복원 키",
+        "typical_amount": "10개",
+        "usage": "성장"
+      }
+    ],
+    "redeem_steps": [
+      "1. 게임 접속 후 설정 또는 메뉴로 이동합니다.",
+      "2. 쿠폰 입력 메뉴를 선택합니다.",
+      "3. 공용 쿠폰 번호를 입력하여 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 사용 기한이 있나요?",
+        "a": "상시 사용 가능하며 기한이 없습니다."
+      }
+    ],
+    "updated_at": "2026-12-29T18:39:41.035Z"
   }
 ]
