@@ -6141,5 +6141,144 @@
     "updated_at": "2026-12-29T07:03:50.856Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/4f/6e/8e4f6e3c-b6e9-ea0b-7827-5432726a9e36/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/d5/3d/97/d53d9706-29da-07c0-57e3-7ff5fd0b310f/557113c0-0593-4d15-8fcd-d830689bf311_9up_2208_1242_kr_01.png/406x228bb.png"
+  },
+  {
+    "id": "fantasy-for-u",
+    "slug": "fantasy-for-u",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "판타지포유",
+    "short_name": "판타지포유",
+    "seo_keywords": [
+      "판타지포유 쿠폰",
+      "판타지포유 리딤코드",
+      "판타지포유 쿠폰번호"
+    ],
+    "developer": "GNISoft",
+    "official_url": "https://game.naver.com/lounge/F4U/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "판타지포유 최신 공용 쿠폰 번호 및 보상 정리",
+    "description": "판타지포유에서 사용할 수 있는 유효한 공용 쿠폰 코드와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "업데이트 보급품",
+        "typical_amount": "1",
+        "usage": "성장 아이템"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "쿠폰 입력 메뉴 이동",
+      "코드 입력"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력은 어디서 하나요?",
+        "a": "게임 내 쿠폰 입력 메뉴를 통해 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T06:46:10.314Z",
+    "naver_lounge_id": "F4U",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjAxMDVfMTcw/MDAxNzY3NTg1MzA3Nzg4.gDGOxk6h7BOoQBaiKbf-xSRHG2ijYo7oQZhy72s6zoAg.5H9LwbWqmdkBJyPdOUcUvlMHNeaU0oO7TylU9iS9Fp8g.PNG/%EB%9D%BC%EC%9A%B4%EC%A7%80_%EB%8C%80%ED%91%9C_%EC%9D%B4%EB%AF%B8%EC%A7%80_300x300_-_%EB%B0%95%EB%B2%94%EC%84%9D.png"
+  },
+  {
+    "id": "raising-souls",
+    "slug": "raising-souls",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "영혼 키우기 : 두 얼굴의 소녀들",
+    "short_name": "영혼 키우기",
+    "seo_keywords": [
+      "영혼 키우기 쿠폰",
+      "영혼 키우기 두 얼굴의 소녀들 리딤코드",
+      "영혼 키우기 쿠폰번호"
+    ],
+    "developer": "개발사",
+    "official_url": "https://game.naver.com/lounge/Raising_Souls",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Raising_Souls",
+    "summary": "달콤살벌 소녀들과 함께하는 방치형 성장 RPG",
+    "description": "소녀일까, 괴물일까? 달콤살벌 소녀들의 반전 가득한 스토리를 즐길 수 있는 방치형 모바일 RPG입니다.",
+    "reward_table": [
+      {
+        "item": "SS급 영혼 부스러기 상자",
+        "typical_amount": "10개",
+        "usage": "영혼 성장 및 강화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속 후 메인 화면 진입",
+      "채팅창 진입",
+      "'/coupon [쿠폰번호]' 입력 후 등록"
+    ],
+    "faqs": [
+      {
+        "q": "iOS 기기에서 쿠폰은 어떻게 입력하나요?",
+        "a": "게임 내 채팅창에 '/coupon 쿠폰번호'를 입력하여 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-29T12:43:18.364Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/96/26/97/962697d4-1608-e620-b10e-2f1e392c10d0/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/0a/52/1f0a5275-db9a-1660-b8e6-4f74107b94a9/_Uc560_Ud50c__Uba54_Ud0c0__Uccab_Ubc88_Uc9f8_Uc774_Ubbf8_Uc9c0.png/320x480bb.jpg"
+  },
+  {
+    "id": "squirrel-sheriff",
+    "slug": "squirrel-sheriff",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "다람쥐 키우기",
+    "short_name": "다람쥐키우기",
+    "seo_keywords": [
+      "다람쥐 키우기 쿠폰",
+      "다람쥐키우기 리딤코드",
+      "다람쥐 키우기 쿠폰번호"
+    ],
+    "developer": "다람쥐키우기",
+    "official_url": "https://game.naver.com/lounge/Squirrel_Sheriff",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Squirrel_Sheriff",
+    "summary": "다람쥐 키우기 미지의 세계 오픈 기념 공용 쿠폰",
+    "description": "다람쥐 키우기 공식 라운지에서 제공하는 신규 공용 쿠폰 번호 및 보상 정보입니다. 설정창에서 코드를 입력하여 보상을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "보석",
+        "typical_amount": "1,000개",
+        "usage": "재화"
+      },
+      {
+        "item": "황금 도토리",
+        "typical_amount": "500개",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속 후 왼쪽 위 프로필 터치",
+      "[설정] 탭 선택",
+      "'쿠폰 코드 입력' 칸에 코드 입력 후 교환"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 방법은 무엇인가요?",
+        "a": "프로필 -> 설정 -> 쿠폰 코드 입력 칸에 코드를 입력하면 우편함으로 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-29T12:43:21.522Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/33/e9/1b33e9a4-1ae1-2969-ffb4-470cce7e596b/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/70/13/7f7013d1-5fa4-9cf7-6906-8af4ae438b5d/screen_1.jpg/320x480bb.jpg"
   }
 ]

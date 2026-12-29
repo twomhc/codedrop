@@ -1546,50 +1546,6 @@
     "image": "https://nng-phinf.pstatic.net/MjAyMzAzMTZfMTEw/MDAxNjc4OTMxNTQ3MjYw.ILYbukhJt11PMHv6NE7VK17yOdtIbDnJZHiyjKJvH0wg.F9psAhLmY6gLKmfOzQ1mkUbXPpbJKDHvz8wVykdPKzIg.PNG/512x512_%EA%B5%AC%EA%B8%80%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4%ED%86%A0%EC%96%B4_19%EC%84%B8%EC%9A%A9.png"
   },
   {
-    "id": "fantasy-for-u",
-    "slug": "fantasy-for-u",
-    "entity_type": "game",
-    "category": "mobile-game",
-    "platforms": [
-      "iOS",
-      "Android"
-    ],
-    "name": "판타지포유",
-    "short_name": "판타지포유",
-    "seo_keywords": [
-      "판타지포유 쿠폰",
-      "판타지포유 리딤코드",
-      "판타지포유 쿠폰번호"
-    ],
-    "developer": "GNISoft",
-    "official_url": "https://game.naver.com/lounge/F4U/home",
-    "redeem_url": null,
-    "redeem_url_template": null,
-    "summary": "판타지포유 최신 공용 쿠폰 번호 및 보상 정리",
-    "description": "판타지포유에서 사용할 수 있는 유효한 공용 쿠폰 코드와 보상 정보를 제공합니다.",
-    "reward_table": [
-      {
-        "item": "업데이트 보급품",
-        "typical_amount": "1",
-        "usage": "성장 아이템"
-      }
-    ],
-    "redeem_steps": [
-      "게임 접속",
-      "쿠폰 입력 메뉴 이동",
-      "코드 입력"
-    ],
-    "faqs": [
-      {
-        "q": "쿠폰 입력은 어디서 하나요?",
-        "a": "게임 내 쿠폰 입력 메뉴를 통해 등록할 수 있습니다."
-      }
-    ],
-    "updated_at": "2026-12-25T06:46:10.314Z",
-    "naver_lounge_id": "F4U",
-    "image": "https://nng-phinf.pstatic.net/MjAyNjAxMDVfMTcw/MDAxNzY3NTg1MzA3Nzg4.gDGOxk6h7BOoQBaiKbf-xSRHG2ijYo7oQZhy72s6zoAg.5H9LwbWqmdkBJyPdOUcUvlMHNeaU0oO7TylU9iS9Fp8g.PNG/%EB%9D%BC%EC%9A%B4%EC%A7%80_%EB%8C%80%ED%91%9C_%EC%9D%B4%EB%AF%B8%EC%A7%80_300x300_-_%EB%B0%95%EB%B2%94%EC%84%9D.png"
-  },
-  {
     "id": "stoneage-raising",
     "slug": "stoneage-raising",
     "entity_type": "game",
