@@ -4294,5 +4294,47 @@
       }
     ],
     "updated_at": "2026-12-28T18:39:04.612Z"
+  },
+  {
+    "id": "gray-saga",
+    "slug": "gray-saga",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "그레이 사가",
+    "short_name": "그레이사가",
+    "seo_keywords": [
+      "그레이 사가 쿠폰",
+      "그레이사가 리딤코드",
+      "그레이 사가 쿠폰번호"
+    ],
+    "developer": "Leniu Technology",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "그레이 사가 최신 쿠폰 번호 및 보상 정보 모음",
+    "description": "Leniu Technology에서 서비스하는 모바일 게임 그레이 사가의 사용 가능한 공용 쿠폰 및 입력 방법을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "이벤트 보상",
+        "typical_amount": "종류별 상이",
+        "usage": "캐릭터 성장 및 아이템 획득"
+      }
+    ],
+    "redeem_steps": [
+      "그레이 사가 게임을 실행합니다.",
+      "게임 내 설정 메뉴로 이동합니다.",
+      "쿠폰 입력란에 코드를 입력하고 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰은 어디서 입력하나요?",
+        "a": "게임 내 설정 메뉴의 쿠폰 입력란에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-29T00:59:31.335Z"
   }
 ]
