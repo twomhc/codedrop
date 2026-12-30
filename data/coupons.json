@@ -177,14 +177,14 @@
     "offer_type": "redeem_code",
     "title": "원신 스페셜 EP 리딤 코드",
     "reward_summary": "원석 x30, 영웅의 경험 x2, 모라 x20,000",
-    "note": "유효기간 내 공식 홈페이지 또는 인게임에서 교환 가능",
+    "note": "게임 내 우편으로 지급 (유효기간 30일)",
     "starts_at": "2026-12-30T08:51:14.899Z",
     "expires_at": "2027-01-31T01:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "flash_watcher",
     "source_url": "https://www.youtube.com/watch?v=SxHfR-ubt_A",
-    "verified_at": "2026-12-30T14:35:58.847Z"
+    "verified_at": "2026-12-30T15:29:11.644Z"
   },
   {
     "id": "samgukji-nanse-gyekjeon-park666",
@@ -385,7 +385,7 @@
     "starts_at": "2026-12-29T18:38:55.051Z",
     "expires_at": "2026-12-30T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Raising_Souls/board/detail/8635499",
     "verified_at": "2026-12-30T12:36:30.523Z"
@@ -643,7 +643,7 @@
     "starts_at": "2026-12-29T07:03:50.856Z",
     "expires_at": "2026-12-30T23:59:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/SwordImmortal/board/detail/8638104",
     "verified_at": "2026-12-30T12:36:25.358Z"
@@ -966,7 +966,7 @@
     "starts_at": "2026-12-28T18:36:31.973Z",
     "expires_at": "2026-12-31T00:00:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Dream_Garden_Cozy_Lite_Management/board/detail/8622036",
     "verified_at": "2026-12-30T12:36:15.159Z"
@@ -1856,7 +1856,7 @@
     "starts_at": "2026-12-26T18:25:48.882Z",
     "expires_at": "2026-12-30T23:59:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Doodle_Magic_Wizard_vs_Slime/board/detail/8628670",
     "verified_at": "2026-12-30T06:48:36.540Z"
@@ -3103,7 +3103,7 @@
     "starts_at": "2026-12-26T00:31:04.991Z",
     "expires_at": "2026-12-31T00:00:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Nostalgic_Corner_Store/board/detail/8626827",
     "verified_at": "2026-12-30T12:35:27.885Z"
@@ -10465,7 +10465,7 @@
     "starts_at": "2026-12-26T00:29:59.699Z",
     "expires_at": "2026-12-31T00:00:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/samgukji_origin2/board/detail/8621170",
     "verified_at": "2026-12-30T12:34:08.823Z"
@@ -10533,7 +10533,7 @@
     "starts_at": "2026-12-26T00:29:59.699Z",
     "expires_at": "2026-12-30T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/hiki/board/detail/8619988",
     "verified_at": "2026-12-30T12:34:06.311Z"
