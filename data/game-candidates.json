@@ -4289,5 +4289,47 @@
       }
     ],
     "updated_at": "2026-12-29T07:04:42.106Z"
+  },
+  {
+    "id": "legend-of-mushroom",
+    "slug": "legend-of-mushroom",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "버섯커 키우기",
+    "short_name": "버섯커",
+    "seo_keywords": [
+      "버섯커 키우기 쿠폰",
+      "버섯커키우기 리딤코드",
+      "버섯커 키우기 쿠폰번호"
+    ],
+    "developer": "Joy Net Games",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "버섯커 키우기 최신 공용 쿠폰 코드 및 보상 정보 모음",
+    "description": "Joy Net Games의 방치형 RPG 버섯커 키우기의 유효한 공용 쿠폰 코드와 보상, 등록 방법을 안내합니다.",
+    "reward_table": [
+      {
+        "item": "동료 소환권",
+        "typical_amount": "30장",
+        "usage": "소환"
+      }
+    ],
+    "redeem_steps": [
+      "좌측 상단 프로필 아이콘 클릭",
+      "교환 코드 버튼 선택",
+      "코드 입력 후 혜택 수령"
+    ],
+    "faqs": [
+      {
+        "q": "게스트 계정에서도 쿠폰을 쓸 수 있나요?",
+        "a": "일부 코드는 계정 연동이 필요할 수 있으므로 구글이나 애플 계정 연동 후 시도해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-30T18:40:20.053Z"
   }
 ]
