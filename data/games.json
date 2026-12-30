@@ -6342,6 +6342,262 @@
         "a": "상시 사용 가능하며 기한이 없습니다."
       }
     ],
-    "updated_at": "2026-12-29T18:39:41.035Z"
+    "updated_at": "2026-12-29T18:39:41.035Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/94/90/dd949043-d8ba-67ea-0452-a7e069cb1a89/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/84/3a/ca843aed-d649-6208-1679-ec2ddd804cca/01-fleet.png/320x480bb.jpg"
+  },
+  {
+    "id": "wwm",
+    "slug": "wwm",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "연운",
+    "short_name": "연운",
+    "seo_keywords": [
+      "연운 쿠폰",
+      "연운 리딤코드",
+      "연운 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": "https://game.naver.com/lounge/WWM/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "연운 모바일 게임 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "연운에서 사용 가능한 활성 쿠폰 코드와 보상 목록을 안내합니다.",
+    "reward_table": [
+      {
+        "item": "장명옥 등",
+        "typical_amount": "수량 상이",
+        "usage": "아이템 교환 및 강화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 프로필 메뉴 이동",
+      "쿠폰 메뉴 선택",
+      "코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "연운 쿠폰은 어디서 등록하나요?",
+        "a": "게임 안 설정 또는 프로필 메뉴의 쿠폰 항목에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T06:43:18.297Z",
+    "naver_lounge_id": "WWM",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjExMTFfODgg/MDAxNzk0MzkyMDc1OTQ0.nfJVY3wwgTrX3Wa8R7036v9FemQ3LUH-2OwEjTgnvHMg.Dy5HOSV5khNPd5OEIoU55GMAhbsg2Oa383gq9aqzPR8g.PNG/400-%E9%9F%A9%E8%AF%AD.png"
+  },
+  {
+    "id": "chosun-classic",
+    "slug": "chosun-classic",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "조선협객전 클래식",
+    "short_name": "조선협객전 클래식",
+    "seo_keywords": [
+      "조선협객전 클래식 쿠폰",
+      "조선협객전 클래식 리딤코드",
+      "조선협객전 클래식 쿠폰번호"
+    ],
+    "developer": "조선협객전 클래식",
+    "official_url": "https://game.naver.com/lounge/chosunclassic",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "chosunclassic",
+    "summary": "조선협객전 클래식 새해 기념 공용 리딤코드 정보",
+    "description": "조선협객전 클래식 공식 네이버 라운지를 통해 배포된 새해 기념 공용 쿠폰 번호 및 보상 정보입니다.",
+    "reward_table": [
+      {
+        "item": "신비한 기령 상자(10회)",
+        "typical_amount": "2",
+        "usage": "소환"
+      },
+      {
+        "item": "신비한 투패 상자(10회)",
+        "typical_amount": "2",
+        "usage": "소환"
+      },
+      {
+        "item": "무혼의 원석(귀속)",
+        "typical_amount": "300",
+        "usage": "성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "인게임 메뉴 → 설정 → 정보 이동",
+      "쿠폰 입력란에 코드 입력"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력이 안 됩니다.",
+        "a": "영문 대소문자를 구분하지 않으며 계정당 1회만 사용할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-30T06:50:33.838Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/9a/d4/ea9ad4bc-61b0-ba16-c6d0-f0022b0106aa/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/91/ee/7091eefe-f42c-6c03-e29a-c076e9dc731f/2688x1242_00.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "my-little-goddess",
+    "slug": "my-little-goddess",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "마이 리틀 가디스: 방치형 RPG",
+    "short_name": "마이 리틀 가디스",
+    "seo_keywords": [
+      "마이 리틀 가디스 쿠폰",
+      "마이 리틀 가디스 리딤코드",
+      "마이 리틀 가디스 쿠폰번호"
+    ],
+    "developer": "마이 리틀 가디스",
+    "official_url": "https://game.naver.com/lounge/MyLittleGoddess",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "MyLittleGoddess",
+    "summary": "마이 리틀 가디스 새해 및 정식 공용 쿠폰 정보",
+    "description": "마이 리틀 가디스: 방치형 RPG 공식 라운지에서 공개된 새해 기념 및 기본 공용 쿠폰 코드 정보입니다.",
+    "reward_table": [
+      {
+        "item": "픽업 영웅 소환권",
+        "typical_amount": "20~30",
+        "usage": "소환"
+      },
+      {
+        "item": "다이아몬드",
+        "typical_amount": "3000",
+        "usage": "재화"
+      },
+      {
+        "item": "SSR 기본 영웅 선택권",
+        "typical_amount": "1",
+        "usage": "영웅 획득"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "인게임 쿠폰 입력 메뉴 또는 공식 쿠폰 등록 페이지 접속",
+      "쿠폰 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 사용 기한은 언제까지인가요?",
+        "a": "각 쿠폰마다 지정된 만료일(UTC+9 기준)이 다르므로 확인 후 사용하세요."
+      }
+    ],
+    "updated_at": "2026-12-30T06:50:33.838Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/97/af/4c97afdf-f207-a893-dc0c-c1729087e2e6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/72/94/d17294ab-fd26-4a38-999d-7101160139a6/v08_ko_1320x2868_01.png/320x480bb.jpg"
+  },
+  {
+    "id": "valhalla-survival",
+    "slug": "valhalla-survival",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "발할라 서바이벌",
+    "short_name": "발할라 서바이벌",
+    "seo_keywords": [
+      "발할라 서바이벌 쿠폰",
+      "발할라 서바이벌 리딤코드",
+      "발할라 서바이벌 쿠폰번호"
+    ],
+    "developer": "발할라 서바이벌",
+    "official_url": "https://game.naver.com/lounge/valhallasurvival",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "valhallasurvival",
+    "summary": "발할라 서바이벌 1월 월간 쿠폰 정보",
+    "description": "발할라 서바이벌 공식 라운지를 통해 공개된 1월 성장 지원 월간 쿠폰 코드 및 보상 정보입니다.",
+    "reward_table": [
+      {
+        "item": "영웅 조각 랜덤 상자",
+        "typical_amount": "20",
+        "usage": "성장"
+      },
+      {
+        "item": "희귀 무기 소환권",
+        "typical_amount": "10",
+        "usage": "소환"
+      },
+      {
+        "item": "영광의 보석 1회 소환권",
+        "typical_amount": "10",
+        "usage": "소환"
+      }
+    ],
+    "redeem_steps": [
+      "공식 홈페이지 쿠폰 입력 페이지 또는 게임 설정 이동",
+      "계정 설정 내 쿠폰 입력 메뉴 선택",
+      "쿠폰 번호 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "보상은 어디로 지급되나요?",
+        "a": "쿠폰 등록 시 외부 우편함으로 즉시 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-30T06:50:33.838Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/b6/f6/58b6f61f-221e-7d97-e2e9-dd29d541a40c/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/46/7e/ca467ebe-5f09-932c-60fb-3fc26c4ac25b/IMG_1096.PNG/320x480bb.jpg"
+  },
+  {
+    "id": "samgukji-nanse-gyekjeon",
+    "slug": "samgukji-nanse-gyekjeon",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "삼국지: 난세격전",
+    "short_name": "삼국지: 난세격전",
+    "seo_keywords": [
+      "삼국지 난세격전 쿠폰",
+      "삼국지 난세격전 리딤코드",
+      "삼국지 난세격전 쿠폰번호"
+    ],
+    "developer": "삼국지: 난세격전",
+    "official_url": "https://game.naver.com/lounge/Samgukwar2027",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Samgukwar2027",
+    "summary": "삼국지: 난세격전 홍보 모델 공개 기념 특별 쿠폰 정보",
+    "description": "삼국지: 난세격전 공식 라운지에서 홍보 모델(배우 박성웅) 공개를 기념하여 미리 공개한 사전 쿠폰 코드입니다.",
+    "reward_table": [
+      {
+        "item": "인게임 보상",
+        "typical_amount": "1종",
+        "usage": "성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 정식 런칭 후 접속",
+      "인게임 [설정-계정-선물코드] 메뉴 이동",
+      "쿠폰 코드 입력 후 보상 획득"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰은 언제 사용할 수 있나요?",
+        "a": "게임 정식 런칭 이후부터 입력하여 사용하실 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-30T06:50:33.838Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/d5/2a/bdd52a0a-ac63-9bd9-f754-c52999c46f80/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/0b/c6/1f0bc643-8716-6e10-def9-c28e94019421/2208x1242-0.jpg/406x228bb.jpg"
   }
 ]
