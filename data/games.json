@@ -6599,5 +6599,95 @@
     "updated_at": "2026-12-30T06:50:33.838Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/d5/2a/bdd52a0a-ac63-9bd9-f754-c52999c46f80/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/0b/c6/1f0bc643-8716-6e10-def9-c28e94019421/2208x1242-0.jpg/406x228bb.jpg"
+  },
+  {
+    "id": "star-sailors",
+    "slug": "star-sailors",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "스타 세일러",
+    "short_name": "스타세일러",
+    "seo_keywords": [
+      "스타 세일러 쿠폰",
+      "스타세일러 리딤코드",
+      "스타 세일러 쿠폰번호"
+    ],
+    "developer": "Star Sailors",
+    "official_url": "https://game.naver.com/lounge/Star_Sailors",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Star_Sailors",
+    "summary": "우주 항해를 배경으로 하는 모바일 수집형 게임",
+    "description": "스타 세일러는 모험가들이 다양한 우주를 탐험하며 동료를 모으고 항해를 이어가는 모바일 게임입니다. 공식 라운지를 통해 다양한 이벤트와 쿠폰 소식을 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "골드 및 재화",
+        "typical_amount": "202,700 골드 등",
+        "usage": "성장 및 강화"
+      }
+    ],
+    "redeem_steps": [
+      "1. 게임 접속 후 프로필 또는 설정 메뉴로 이동합니다.",
+      "2. 쿠폰 입력 메뉴를 선택합니다.",
+      "3. 쿠폰 코드를 입력하고 우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 보상은 어디로 지급되나요?",
+        "a": "입력하신 쿠폰 보상은 게임 내 우편함으로 즉시 지급됩니다."
+      }
+    ],
+    "updated_at": "2026-12-30T12:37:23.538Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/b0/13/79b013ad-8274-1f9b-74d0-14c4286260e4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/07/59/760759ce-5e7e-b778-6b25-90e2b1ca3f31/iphone_2688x1242_ko_01.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "tree-world",
+    "slug": "tree-world",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "숲의 소환단:방치형 판타지 수집 RPG",
+    "short_name": "숲의소환단",
+    "seo_keywords": [
+      "숲의 소환단 쿠폰",
+      "숲의소환단 리딤코드",
+      "숲의 소환단 쿠폰번호"
+    ],
+    "developer": "숲의 소환단 팀",
+    "official_url": "https://game.naver.com/lounge/Tree_World",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Tree_World",
+    "summary": "방치형 판타지 수집 RPG 모바일 게임",
+    "description": "숲의 소환단은 아기자기한 그래픽과 손쉬운 성장이 특징인 방치형 판타지 수집 RPG입니다. 다양한 영웅들을 소환하고 육성하여 모험을 즐길 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "이벤트 보상",
+        "typical_amount": "연말 및 새해 특별 선물",
+        "usage": "영웅 소환 및 성장"
+      }
+    ],
+    "redeem_steps": [
+      "1. 게임 내 설정 또는 이벤트 메뉴로 이동합니다.",
+      "2. 쿠폰 입력 창에 코드를 입력합니다.",
+      "3. 우편함에서 보상을 확인합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 사용 기한이 있나요?",
+        "a": "네, 각 쿠폰마다 지정된 사용 기한 내에만 등록이 가능합니다."
+      }
+    ],
+    "updated_at": "2026-12-30T12:37:23.538Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/cb/90/a5cb90b5-0ec1-979c-2887-46014f0a341d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/f9/11/9ef9111b-b371-6f01-208c-b7bc8a6add46/iphone_2688x1242_ko_01.png/320x480bb.jpg"
   }
 ]
