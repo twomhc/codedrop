@@ -2741,15 +2741,7 @@ a:hover {
   }
 }
 
-/* Coupon Card Checked-Date & Conditional Server Badges */
-.badge-checked {
-  background: rgba(56, 189, 248, 0.08);
-  color: #7dd3fc;
-  border: 1px solid rgba(56, 189, 248, 0.22);
-  font-weight: 600;
-  white-space: nowrap;
-}
-
+/* Coupon Card Conditional Server Badge */
 .badge-server {
   background: rgba(99, 102, 241, 0.14);
   color: #a5b4fc;
@@ -2757,7 +2749,6 @@ a:hover {
   white-space: nowrap;
 }
 
-.hub-row-top .badge-checked,
 .hub-row-top .badge-server {
   font-size: 0.68rem;
   padding: 1px 6px;

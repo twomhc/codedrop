@@ -308,17 +308,6 @@
       </div>`;
   }
 
-  function formatCheckedBadgeHtml(coupon) {
-    const rawDate = coupon.last_checked_at || coupon.verified_at || coupon.updated_at;
-    if (!rawDate) return "";
-    const ms = Date.parse(rawDate);
-    if (Number.isNaN(ms)) return "";
-    const d = new Date(ms + 9 * 3600 * 1000);
-    const mm = String(d.getUTCMonth() + 1).padStart(2, "0");
-    const dd = String(d.getUTCDate()).padStart(2, "0");
-    return `<span class="badge badge-checked" title="마지막 확인일">확인 ${mm}/${dd}</span>`;
-  }
-
   function formatServerBadgeHtml(coupon) {
     const raw = String(coupon.server || coupon.region || "").trim();
     if (!raw) return "";
@@ -700,7 +689,6 @@
                     ${statusDot}
                     ${newBadge}
                     ${mainLabel}
-                    ${formatCheckedBadgeHtml(coupon)}
                     ${formatServerBadgeHtml(coupon)}
                     ${redeemedBadge}
                     <span class="hub-countdown" data-countdown="${escapeHtml(coupon.expires_at || "")}" data-permanent="${coupon.is_permanent ? "true" : "false"}">${escapeHtml(formatCountdown(coupon.expires_at, nowMs, coupon.is_permanent === true))}</span>
@@ -828,7 +816,6 @@
               <div class="badge-group">
                 ${statusBadge}
                 <span class="badge badge-category">${escapeHtml(catObj?.label || coupon.category)}</span>
-                ${formatCheckedBadgeHtml(coupon)}
                 ${formatServerBadgeHtml(coupon)}
               </div>
             </div>

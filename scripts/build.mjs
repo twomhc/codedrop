@@ -238,15 +238,6 @@ function formatVerifiedMmDd(coupon) {
   return `${p.month}/${p.day} 확인`;
 }
 
-function formatCheckedBadgeHtml(coupon) {
-  const raw = coupon.last_checked_at || coupon.verified_at || coupon.updated_at;
-  if (!raw) return "";
-  const ms = Date.parse(raw);
-  if (Number.isNaN(ms)) return "";
-  const p = getKstParts(ms);
-  return `<span class="badge badge-checked" title="마지막 확인일">확인 ${p.month}/${p.day}</span>`;
-}
-
 function formatServerBadgeHtml(coupon) {
   const raw = String(coupon.server || coupon.region || "").trim();
   if (!raw) return "";
@@ -320,7 +311,6 @@ function renderCouponCard(coupon, game, catLabel, opts = {}) {
       : status === "expired"
         ? `<span class="badge badge-expired">만료됨</span>`
         : `<span class="badge badge-active">진행 중</span>`;
-  const checkedBadge = formatCheckedBadgeHtml(coupon);
   const serverBadge = formatServerBadgeHtml(coupon);
 
   const codeBox =
@@ -349,7 +339,6 @@ function renderCouponCard(coupon, game, catLabel, opts = {}) {
         <div class="badge-group">
           ${statusBadge}
           <span class="badge badge-category">${escapeHtml(catLabel)}</span>
-          ${checkedBadge}
           ${serverBadge}
         </div>
       </div>
