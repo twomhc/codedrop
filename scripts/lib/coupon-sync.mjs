@@ -1434,9 +1434,33 @@ export async function fetchCouponRadarPages(
   return pages;
 }
 
+const GEMINI_RETRY_BACKOFF_MS = [3000, 8000, 20000, 45000];
+
+function parseRetryAfterMs(headerValue) {
+  if (!headerValue) return null;
+  const trimmed = String(headerValue).trim();
+  if (!trimmed) return null;
+  if (/^\d+(?:\.\d+)?$/.test(trimmed)) {
+    const sec = Number(trimmed);
+    return Number.isFinite(sec) ? Math.max(0, Math.ceil(sec * 1000)) : null;
+  }
+  const dateMs = Date.parse(trimmed);
+  if (!Number.isNaN(dateMs)) {
+    return Math.max(0, dateMs - Date.now());
+  }
+  return null;
+}
+
+function getGeminiBackoffMs(attempt) {
+  const baseMs =
+    GEMINI_RETRY_BACKOFF_MS[Math.min(attempt, GEMINI_RETRY_BACKOFF_MS.length - 1)];
+  const jitterMs = Math.floor(Math.random() * 1001);
+  return baseMs + jitterMs;
+}
+
 export async function callGeminiJson(
   prompt,
-  { retries = 2, timeoutMs = 25000, temperature = 0.1, label = "" } = {}
+  { retries = 4, timeoutMs = 25000, temperature = 0.1, label = "" } = {}
 ) {
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) return null;
@@ -1460,8 +1484,13 @@ export async function callGeminiJson(
         const errBody = await res.text().catch(() => "");
         lastErr = new Error(`Gemini HTTP ${res.status} (model=${model}): ${errBody.slice(0, 200)}`);
         if (attempt < retries) {
-          const waitMs = 1500 * (attempt + 1);
-          console.warn(`[Gemini retry ${attempt + 1}/${retries}] HTTP ${res.status} (model=${model}), waiting ${waitMs}ms...`);
+          const retryAfterMs =
+            res.status === 429 ? parseRetryAfterMs(res.headers?.get?.("retry-after")) : null;
+          const waitMs = retryAfterMs !== null ? retryAfterMs : getGeminiBackoffMs(attempt);
+          const waitSource = retryAfterMs !== null ? " (Retry-After)" : "";
+          console.warn(
+            `[Gemini retry ${attempt + 1}/${retries}] HTTP ${res.status} (model=${model}), waiting ${waitMs}ms${waitSource}...`
+          );
           await sleep(waitMs);
           continue;
         }
@@ -1469,7 +1498,9 @@ export async function callGeminiJson(
       }
       if (!res.ok) {
         const errBody = await res.text().catch(() => "");
-        throw new Error(`Gemini HTTP ${res.status} (model=${model}): ${errBody.slice(0, 300)}`);
+        const err = new Error(`Gemini HTTP ${res.status} (model=${model}): ${errBody.slice(0, 300)}`);
+        err.nonRetryable = true;
+        throw err;
       }
       const data = await res.json();
       const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "{}";
@@ -1480,8 +1511,12 @@ export async function callGeminiJson(
       return parsed;
     } catch (err) {
       lastErr = err;
-      if (attempt < retries && /503|429|timeout/i.test(String(err?.message || ""))) {
-        const waitMs = 1500 * (attempt + 1);
+      if (
+        !err?.nonRetryable &&
+        attempt < retries &&
+        /503|429|timeout/i.test(String(err?.message || ""))
+      ) {
+        const waitMs = getGeminiBackoffMs(attempt);
         console.warn(`[Gemini retry ${attempt + 1}/${retries}] (model=${model}) ${err.message}, waiting ${waitMs}ms...`);
         await sleep(waitMs);
         continue;
