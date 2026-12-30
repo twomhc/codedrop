@@ -230,12 +230,59 @@ function formatStaticDeadline(coupon) {
 }
 
 function formatVerifiedMmDd(coupon) {
-  const raw = coupon.last_checked_at || coupon.verified_at;
+  const raw = coupon.last_checked_at || coupon.verified_at || coupon.updated_at;
   if (!raw) return "";
   const ms = Date.parse(raw);
   if (Number.isNaN(ms)) return "";
   const p = getKstParts(ms);
   return `${p.month}/${p.day} 확인`;
+}
+
+function formatCheckedBadgeHtml(coupon) {
+  const raw = coupon.last_checked_at || coupon.verified_at || coupon.updated_at;
+  if (!raw) return "";
+  const ms = Date.parse(raw);
+  if (Number.isNaN(ms)) return "";
+  const p = getKstParts(ms);
+  return `<span class="badge badge-checked" title="마지막 확인일">확인 ${p.month}/${p.day}</span>`;
+}
+
+function formatServerBadgeHtml(coupon) {
+  const raw = String(coupon.server || coupon.region || "").trim();
+  if (!raw) return "";
+  const key = raw.toLowerCase();
+  const labelMap = {
+    kr: "한섭",
+    korea: "한섭",
+    kor: "한섭",
+    한국: "한섭",
+    한국서버: "한섭",
+    한섭: "한섭",
+    global: "글섭",
+    gl: "글섭",
+    glb: "글섭",
+    글로벌: "글섭",
+    글로벌서버: "글섭",
+    글섭: "글섭",
+    jp: "일섭",
+    japan: "일섭",
+    일본: "일섭",
+    일섭: "일섭",
+    asia: "아시아",
+    아시아: "아시아",
+    na: "북미",
+    us: "북미",
+    북미: "북미",
+    eu: "유럽",
+    유럽: "유럽",
+    tw: "대만",
+    대만: "대만",
+    cn: "중섭",
+    중국: "중섭",
+    중섭: "중섭",
+  };
+  const label = labelMap[key] || raw;
+  return `<span class="badge badge-server">${escapeHtml(label)}</span>`;
 }
 
 function formatSourceLabel(url) {
@@ -273,6 +320,8 @@ function renderCouponCard(coupon, game, catLabel, opts = {}) {
       : status === "expired"
         ? `<span class="badge badge-expired">만료됨</span>`
         : `<span class="badge badge-active">진행 중</span>`;
+  const checkedBadge = formatCheckedBadgeHtml(coupon);
+  const serverBadge = formatServerBadgeHtml(coupon);
 
   const codeBox =
     coupon.offer_type === "redeem_code" && coupon.code
@@ -300,6 +349,8 @@ function renderCouponCard(coupon, game, catLabel, opts = {}) {
         <div class="badge-group">
           ${statusBadge}
           <span class="badge badge-category">${escapeHtml(catLabel)}</span>
+          ${checkedBadge}
+          ${serverBadge}
         </div>
       </div>
       <h3 class="coupon-title">${escapeHtml(formatDisplayTitle(coupon))}</h3>
@@ -866,8 +917,26 @@ function main() {
   const sitemapEntries = [{ loc: `${SITE_URL}/`, lastmod: latestDataDate }];
 
   // 1. Index Page
-  const activeCoupons = coupons.filter((c) => getStatus(c) !== "expired");
-  const expiringCoupons = coupons.filter((c) => getStatus(c) === "expiring");
+  const nowMs = Date.now();
+  const todayKstKey = kstDateKey(nowMs);
+  const activeCoupons = coupons.filter((c) => getStatus(c, nowMs) !== "expired");
+  const expiringCoupons = coupons.filter((c) => getStatus(c, nowMs) === "expiring");
+  const newTodayCount = activeCoupons.filter((c) => {
+    const raw = c.discovered_at || c.created_at || c.starts_at || c.updated_at;
+    if (!raw) return false;
+    const ms = Date.parse(raw);
+    return !Number.isNaN(ms) && kstDateKey(ms) === todayKstKey;
+  }).length;
+  const expiringTodayCount = activeCoupons.filter((c) => {
+    if (!c.expires_at) return false;
+    const ms = Date.parse(c.expires_at);
+    return !Number.isNaN(ms) && ms > nowMs && kstDateKey(ms) === todayKstKey;
+  }).length;
+  const expiring3dCount = activeCoupons.filter((c) => {
+    if (!c.expires_at) return false;
+    const ms = Date.parse(c.expires_at);
+    return !Number.isNaN(ms) && ms > nowMs && ms <= nowMs + 72 * 3600 * 1000;
+  }).length;
 
   const initialCards = activeCoupons
     .slice(0, 24)
@@ -908,6 +977,9 @@ function main() {
     .replaceAll("{{STAT_ACTIVE_COUNT}}", String(activeCoupons.length))
     .replaceAll("{{STAT_EXPIRING_COUNT}}", String(expiringCoupons.length))
     .replaceAll("{{STAT_GAME_COUNT}}", String(games.length))
+    .replaceAll("{{STAT_NEW_TODAY_COUNT}}", String(newTodayCount))
+    .replaceAll("{{STAT_EXPIRING_TODAY_COUNT}}", String(expiringTodayCount))
+    .replaceAll("{{STAT_EXPIRING_3D_COUNT}}", String(expiring3dCount))
     .replaceAll("{{EXPIRING_WIDGET_HTML}}", expiringWidget.html)
     .replaceAll("{{INITIAL_COUPON_CARDS}}", initialCards)
     .replaceAll("{{GUIDE_DIRECTORY_CARDS}}", guideCards);

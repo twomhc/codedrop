@@ -61,6 +61,7 @@
     prevVisitMs: loadLastVisitMs(),
     selectedCategory: "all",
     selectedStatus: "active",
+    summaryFilter: null,
     viewMode: "grouped",
     searchQuery: "",
     expandedGroups: new Set(),
@@ -71,6 +72,7 @@
     clearSearch: document.getElementById("clearSearch"),
     categoryFilters: document.getElementById("categoryFilters"),
     statusFilters: document.getElementById("statusFilters"),
+    summaryChipsBar: document.getElementById("summaryChipsBar"),
     viewToggle: document.querySelector(".view-toggle"),
     couponGrid: document.getElementById("couponGrid"),
     listHeading: document.getElementById("listHeading"),
@@ -85,6 +87,9 @@
     statActiveCount: document.getElementById("statActiveCount"),
     statExpiringCount: document.getElementById("statExpiringCount"),
     statGameCount: document.getElementById("statGameCount"),
+    statNewTodayCount: document.getElementById("statNewTodayCount"),
+    statExpiringTodayCount: document.getElementById("statExpiringTodayCount"),
+    statExpiring3dCount: document.getElementById("statExpiring3dCount"),
     guideGrid: document.getElementById("guideGrid"),
     toggleAllGuidesBtn: document.getElementById("toggleAllGuidesBtn"),
     toast: document.getElementById("toast"),
@@ -268,7 +273,7 @@
   }
 
   function formatTrustMeta(coupon, compact = false) {
-    const rawDate = coupon.last_checked_at || coupon.verified_at;
+    const rawDate = coupon.last_checked_at || coupon.verified_at || coupon.updated_at;
     let dateLabel = "";
     if (rawDate) {
       const ms = Date.parse(rawDate);
@@ -301,6 +306,55 @@
         ${dateLabel ? `<span class="trust-date-badge">✓ ${escapeHtml(dateLabel)}</span>` : compact ? "" : "<span></span>"}
         ${srcUrl ? `<a class="trust-source-link${isOfficial ? "" : " is-ref"}" href="${escapeHtml(srcUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(srcLabel)} ↗</a>` : ""}
       </div>`;
+  }
+
+  function formatCheckedBadgeHtml(coupon) {
+    const rawDate = coupon.last_checked_at || coupon.verified_at || coupon.updated_at;
+    if (!rawDate) return "";
+    const ms = Date.parse(rawDate);
+    if (Number.isNaN(ms)) return "";
+    const d = new Date(ms + 9 * 3600 * 1000);
+    const mm = String(d.getUTCMonth() + 1).padStart(2, "0");
+    const dd = String(d.getUTCDate()).padStart(2, "0");
+    return `<span class="badge badge-checked" title="마지막 확인일">확인 ${mm}/${dd}</span>`;
+  }
+
+  function formatServerBadgeHtml(coupon) {
+    const raw = String(coupon.server || coupon.region || "").trim();
+    if (!raw) return "";
+    const key = raw.toLowerCase();
+    const labelMap = {
+      kr: "한섭",
+      korea: "한섭",
+      kor: "한섭",
+      한국: "한섭",
+      한국서버: "한섭",
+      한섭: "한섭",
+      global: "글섭",
+      gl: "글섭",
+      glb: "글섭",
+      글로벌: "글섭",
+      글로벌서버: "글섭",
+      글섭: "글섭",
+      jp: "일섭",
+      japan: "일섭",
+      일본: "일섭",
+      일섭: "일섭",
+      asia: "아시아",
+      아시아: "아시아",
+      na: "북미",
+      us: "북미",
+      북미: "북미",
+      eu: "유럽",
+      유럽: "유럽",
+      tw: "대만",
+      대만: "대만",
+      cn: "중섭",
+      중국: "중섭",
+      중섭: "중섭",
+    };
+    const label = labelMap[key] || raw;
+    return `<span class="badge badge-server">${escapeHtml(label)}</span>`;
   }
 
   function buildRedeemHref(coupon, game) {
@@ -376,22 +430,54 @@
     els.categoryFilters.innerHTML = chips.join("");
   }
 
+  function isNewTodayKst(coupon, todayKstKey) {
+    const raw = coupon.discovered_at || coupon.created_at || coupon.starts_at || coupon.updated_at;
+    if (!raw) return false;
+    const ms = Date.parse(raw);
+    return !Number.isNaN(ms) && KST_DAY_FMT.format(new Date(ms)) === todayKstKey;
+  }
+
+  function isExpiringTodayKst(coupon, nowMs, todayKstKey) {
+    if (!coupon.expires_at) return false;
+    const ms = Date.parse(coupon.expires_at);
+    return !Number.isNaN(ms) && ms > nowMs && KST_DAY_FMT.format(new Date(ms)) === todayKstKey;
+  }
+
+  function isExpiringWithin72h(coupon, nowMs) {
+    if (!coupon.expires_at) return false;
+    const ms = Date.parse(coupon.expires_at);
+    return !Number.isNaN(ms) && ms > nowMs && ms <= nowMs + 72 * 3600 * 1000;
+  }
+
   function updateHeroStats() {
     const nowMs = Date.now();
+    const todayKstKey = KST_DAY_FMT.format(new Date(nowMs));
     let activeCount = 0;
     let expiringCount = 0;
+    let newTodayCount = 0;
+    let expiringTodayCount = 0;
+    let expiring3dCount = 0;
     for (const c of state.coupons) {
       const st = getCouponStatus(c, nowMs);
-      if (st !== "expired") activeCount += 1;
+      if (st !== "expired") {
+        activeCount += 1;
+        if (isNewTodayKst(c, todayKstKey)) newTodayCount += 1;
+        if (isExpiringTodayKst(c, nowMs, todayKstKey)) expiringTodayCount += 1;
+        if (isExpiringWithin72h(c, nowMs)) expiring3dCount += 1;
+      }
       if (st === "expiring") expiringCount += 1;
     }
     if (els.statActiveCount) els.statActiveCount.textContent = String(activeCount);
     if (els.statExpiringCount) els.statExpiringCount.textContent = String(expiringCount);
     if (els.statGameCount) els.statGameCount.textContent = String(state.gamesMap.size);
+    if (els.statNewTodayCount) els.statNewTodayCount.textContent = String(newTodayCount);
+    if (els.statExpiringTodayCount) els.statExpiringTodayCount.textContent = String(expiringTodayCount);
+    if (els.statExpiring3dCount) els.statExpiring3dCount.textContent = String(expiring3dCount);
   }
 
   function getFilteredCoupons(nowMs) {
     const q = state.searchQuery.trim().toLowerCase();
+    const todayKstKey = KST_DAY_FMT.format(new Date(nowMs));
     const rank = { expiring: 0, active: 1, expired: 2 };
 
     return state.coupons
@@ -400,7 +486,12 @@
         if (state.selectedCategory !== "all" && coupon.category !== state.selectedCategory) {
           return false;
         }
-        if (state.selectedStatus === "active") {
+        if (state.summaryFilter) {
+          if (computedStatus === "expired") return false;
+          if (state.summaryFilter === "new-today" && !isNewTodayKst(coupon, todayKstKey)) return false;
+          if (state.summaryFilter === "expiring-today" && !isExpiringTodayKst(coupon, nowMs, todayKstKey)) return false;
+          if (state.summaryFilter === "expiring-3d" && !isExpiringWithin72h(coupon, nowMs)) return false;
+        } else if (state.selectedStatus === "active") {
           if (computedStatus === "expired") return false;
         } else if (state.selectedStatus !== "all" && computedStatus !== state.selectedStatus) {
           return false;
@@ -609,6 +700,8 @@
                     ${statusDot}
                     ${newBadge}
                     ${mainLabel}
+                    ${formatCheckedBadgeHtml(coupon)}
+                    ${formatServerBadgeHtml(coupon)}
                     ${redeemedBadge}
                     <span class="hub-countdown" data-countdown="${escapeHtml(coupon.expires_at || "")}" data-permanent="${coupon.is_permanent ? "true" : "false"}">${escapeHtml(formatCountdown(coupon.expires_at, nowMs, coupon.is_permanent === true))}</span>
                   </div>
@@ -629,7 +722,7 @@
             : "";
 
         const latestVerifiedMs = items.reduce((max, x) => {
-          const t = Date.parse(x.coupon.last_checked_at || x.coupon.verified_at || 0);
+          const t = Date.parse(x.coupon.last_checked_at || x.coupon.verified_at || x.coupon.updated_at || 0);
           return !Number.isNaN(t) && t > max ? t : max;
         }, 0);
         let verifiedBadgeHtml = "";
@@ -735,6 +828,8 @@
               <div class="badge-group">
                 ${statusBadge}
                 <span class="badge badge-category">${escapeHtml(catObj?.label || coupon.category)}</span>
+                ${formatCheckedBadgeHtml(coupon)}
+                ${formatServerBadgeHtml(coupon)}
               </div>
             </div>
             <h3 class="coupon-title">${escapeHtml(formatDisplayTitle(coupon))}</h3>
@@ -755,13 +850,18 @@
 
   function updateSectionHeading(count) {
     if (!els.listHeading) return;
+    const summaryLabels = {
+      "new-today": "오늘 신규 쿠폰 & 무료 배포",
+      "expiring-today": "오늘 만료 예정 혜택",
+      "expiring-3d": "3일 내 만료 예정 혜택",
+    };
     const labels = {
       active: "진행 중 쿠폰 & 무료 배포",
       expiring: "긴급 마감 임박 혜택",
       expired: "만료된 쿠폰 아카이브",
       all: "전체 쿠폰 및 무료 배포",
     };
-    const title = labels[state.selectedStatus] || labels.active;
+    const title = (state.summaryFilter && summaryLabels[state.summaryFilter]) || labels[state.selectedStatus] || labels.active;
     els.listHeading.innerHTML = `${title} (<span id="resultCount">${count}</span>)`;
     els.resultCount = document.getElementById("resultCount");
   }
@@ -895,9 +995,37 @@
       renderCoupons();
     });
 
+    function syncSummaryChipUI() {
+      els.summaryChipsBar?.querySelectorAll("[data-summary-filter]").forEach((chip) => {
+        const active = chip.getAttribute("data-summary-filter") === state.summaryFilter;
+        chip.classList.toggle("active", active);
+        chip.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+    }
+
+    els.summaryChipsBar?.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-summary-filter]");
+      if (!btn) return;
+      const next = btn.getAttribute("data-summary-filter");
+      state.summaryFilter = state.summaryFilter === next ? null : next;
+      if (state.summaryFilter) {
+        state.selectedStatus = "active";
+        els.statusFilters?.querySelectorAll(".chip").forEach((c) => {
+          c.classList.toggle("active", c.getAttribute("data-status") === "active");
+        });
+      }
+      syncSummaryChipUI();
+      renderCoupons();
+      if (state.summaryFilter && els.listHeading) {
+        els.listHeading.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    });
+
     els.statusFilters?.addEventListener("click", (e) => {
       const btn = e.target.closest("[data-status]");
       if (!btn) return;
+      state.summaryFilter = null;
+      syncSummaryChipUI();
       state.selectedStatus = btn.getAttribute("data-status") || "active";
       els.statusFilters.querySelectorAll(".chip").forEach((c) => c.classList.remove("active"));
       btn.classList.add("active");
@@ -922,6 +1050,8 @@
     els.resetFiltersBtn?.addEventListener("click", () => {
       state.selectedCategory = "all";
       state.selectedStatus = "active";
+      state.summaryFilter = null;
+      syncSummaryChipUI();
       state.searchQuery = "";
       if (els.searchInput) els.searchInput.value = "";
       if (els.clearSearch) els.clearSearch.hidden = true;

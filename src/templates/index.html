@@ -103,6 +103,21 @@
   </div>
 </section>
 
+<section id="summaryChipsBar" class="container summary-chips-bar" aria-label="오늘의 쿠폰 현황">
+  <button type="button" class="summary-chip is-new" data-summary-filter="new-today" aria-pressed="false">
+    <span class="summary-chip-label">오늘 신규</span>
+    <strong class="summary-chip-value" id="statNewTodayCount">{{STAT_NEW_TODAY_COUNT}}</strong>
+  </button>
+  <button type="button" class="summary-chip is-today" data-summary-filter="expiring-today" aria-pressed="false">
+    <span class="summary-chip-label">오늘 만료</span>
+    <strong class="summary-chip-value" id="statExpiringTodayCount">{{STAT_EXPIRING_TODAY_COUNT}}</strong>
+  </button>
+  <button type="button" class="summary-chip is-soon" data-summary-filter="expiring-3d" aria-pressed="false">
+    <span class="summary-chip-label">3일 내 만료</span>
+    <strong class="summary-chip-value" id="statExpiring3dCount">{{STAT_EXPIRING_3D_COUNT}}</strong>
+  </button>
+</section>
+
 <section class="container content-section">
   <div class="section-head">
     <h2 id="listHeading">진행 중 쿠폰 &amp; 무료 배포 (<span id="resultCount">{{STAT_ACTIVE_COUNT}}</span>)</h2>

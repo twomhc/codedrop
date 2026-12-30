@@ -2644,3 +2644,123 @@ a:hover {
   color: #fff;
   background: var(--surface-muted);
 }
+
+/* Top Summary Chips (KST) */
+.summary-chips-bar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.summary-chip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-soft);
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, transform 0.12s;
+}
+
+.summary-chip:hover {
+  background: var(--surface-hover);
+  border-color: var(--border-strong);
+}
+
+.summary-chip-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.summary-chip-value {
+  font-size: 1.02rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.summary-chip.is-new .summary-chip-value {
+  color: var(--primary);
+}
+
+.summary-chip.is-today .summary-chip-value {
+  color: var(--flash);
+}
+
+.summary-chip.is-soon .summary-chip-value {
+  color: var(--warn);
+}
+
+.summary-chip.is-new.active {
+  background: var(--primary-soft);
+  border-color: rgba(56, 189, 248, 0.5);
+  color: #fff;
+}
+
+.summary-chip.is-today.active {
+  background: var(--flash-bg);
+  border-color: var(--flash-border);
+  color: #fff;
+}
+
+.summary-chip.is-soon.active {
+  background: var(--warn-bg);
+  border-color: rgba(251, 191, 36, 0.45);
+  color: #fff;
+}
+
+@media (max-width: 560px) {
+  .summary-chips-bar {
+    gap: 6px;
+  }
+
+  .summary-chip {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+    padding: 8px 10px;
+  }
+
+  .summary-chip-label {
+    font-size: 0.72rem;
+  }
+
+  .summary-chip-value {
+    font-size: 0.96rem;
+  }
+}
+
+/* Coupon Card Checked-Date & Conditional Server Badges */
+.badge-checked {
+  background: rgba(56, 189, 248, 0.08);
+  color: #7dd3fc;
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badge-server {
+  background: rgba(99, 102, 241, 0.14);
+  color: #a5b4fc;
+  border: 1px solid rgba(99, 102, 241, 0.32);
+  white-space: nowrap;
+}
+
+.hub-row-top .badge-checked,
+.hub-row-top .badge-server {
+  font-size: 0.68rem;
+  padding: 1px 6px;
+  line-height: 1.35;
+}
+
