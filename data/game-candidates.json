@@ -704,44 +704,6 @@
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/67/0c/8b670cee-decd-5335-081c-838b190160f9/01-seoul-horde.png/320x480bb.jpg"
   },
   {
-    "id": "soul-hunter-raising",
-    "slug": "soul-hunter-raising",
-    "entity_type": "game",
-    "category": "mobile-game",
-    "platforms": [
-      "iOS",
-      "Android"
-    ],
-    "name": "소울 헌터 키우기",
-    "short_name": "소울헌터키우기",
-    "seo_keywords": [
-      "소울 헌터 키우기 쿠폰",
-      "소울 헌터 키우기 리딤코드",
-      "소울 헌터 키우기 쿠폰번호"
-    ],
-    "developer": "개발사 미상",
-    "official_url": "https://game.naver.com/lounge/Soul_Hunter_Idle/home",
-    "redeem_url": null,
-    "redeem_url_template": null,
-    "summary": "소울 헌터 키우기 최신 공용 쿠폰 및 리딤 코드 정보",
-    "description": "소울 헌터 키우기의 사용 가능한 공용 쿠폰 번호와 입력 방법을 안내합니다.",
-    "reward_table": [],
-    "redeem_steps": [
-      "게임 안 설정 → 계정 → 쿠폰 메뉴 선택(아이폰은 채팅창에 /coupon 코드 입력)",
-      "쿠폰 코드 입력",
-      "우편함에서 보상 받기"
-    ],
-    "faqs": [
-      {
-        "q": "소울 헌터 키우기 쿠폰은 어디에 입력하나요?",
-        "a": "게임 내 설정의 계정 메뉴 또는 아이폰 채팅창 명령어를 통해 입력할 수 있습니다."
-      }
-    ],
-    "updated_at": "2026-12-25T05:38:58.395Z",
-    "naver_lounge_id": "Soul_Hunter_Idle",
-    "image": "https://nng-phinf.pstatic.net/MjAyNTEyMDFfMzYg/MDAxNzY0NTU1MTg3MTQx.BlGlI2COdDaNWL4E7WyR1ObRwWatdXteCG0oWDcZB2Mg.NDfRxAUzLhGXtOX-73vtqjt9vzJQFUBMwW8AQploP7Ug.PNG/full_-_Ryong_Game.png"
-  },
-  {
     "id": "epic-seven",
     "slug": "epic-seven",
     "entity_type": "game",
@@ -1280,50 +1242,6 @@
     "image": "https://nng-phinf.pstatic.net/MjAyMzExMzBfMTQ0/MDAxNzAxMzIzMjIyNTA0.4E0cTusddDFO2pjXk0GV5NQ6GLYzgVNVeo7Jgha-deMg.jmb9oXmYm8EF_P9HJCE0uSx7DlQUtHyv9WjHyPPZT5Eg.PNG/2.png"
   },
   {
-    "id": "samgukji-jeonkipan",
-    "slug": "samgukji-jeonkipan",
-    "entity_type": "game",
-    "category": "mobile-game",
-    "platforms": [
-      "iOS",
-      "Android"
-    ],
-    "name": "삼국지 전기판",
-    "short_name": "삼국지 전기판",
-    "seo_keywords": [
-      "삼국지 전기판 쿠폰",
-      "삼국지 전기판 리딤코드",
-      "삼국지 전기판 쿠폰번호"
-    ],
-    "developer": "QOOKKA GAMES",
-    "official_url": "https://game.naver.com/lounge/THREE_KINGDOMS_SENKIBAN/home",
-    "redeem_url": null,
-    "redeem_url_template": null,
-    "summary": "삼국지 전기판 최신 공용 쿠폰 번호 및 보상 정리",
-    "description": "삼국지 전기판에서 사용할 수 있는 유효한 공용 쿠폰 코드와 보상 정보를 제공합니다.",
-    "reward_table": [
-      {
-        "item": "금화",
-        "typical_amount": "80",
-        "usage": "게임 재화"
-      }
-    ],
-    "redeem_steps": [
-      "게임 실행",
-      "설정 메뉴 이동",
-      "교환 코드 입력란에 번호 입력"
-    ],
-    "faqs": [
-      {
-        "q": "쿠폰 입력은 어디서 하나요?",
-        "a": "게임 실행 후 설정 메뉴의 교환 코드 입력란에서 등록할 수 있습니다."
-      }
-    ],
-    "updated_at": "2026-12-25T06:46:10.314Z",
-    "naver_lounge_id": "THREE_KINGDOMS_SENKIBAN",
-    "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDFfMjU2/MDAxNzk2MDg5MDM3OTY0.l9UiYF_jmLgLtHA05dT1UYPASD9LRMOsV-OCFN9h-v0g.QbLkIPmsRwGn1DqjsB7zdtASqmn-kSSu-SU2yzUE6OAg.PNG/%E5%8F%8C%E4%BA%BAicon_1024x1024.png"
-  },
-  {
     "id": "night-crows",
     "slug": "night-crows",
     "entity_type": "game",
@@ -1630,50 +1548,6 @@
     "updated_at": "2026-12-25T15:03:02.849Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/2e/21/4a2e2141-3d72-7bb2-a6a3-c064d1ea88c6/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/49/04/8249047b-c54d-a417-7ff8-1d8f0a2da5d9/en-1-_U6388_U6743.jpg/320x480bb.jpg"
-  },
-  {
-    "id": "hoododeok-survival",
-    "slug": "hoododeok-survival",
-    "entity_type": "game",
-    "category": "mobile-game",
-    "platforms": [
-      "iOS",
-      "Android"
-    ],
-    "name": "후더덕 서바이벌-777뽑기 증정",
-    "short_name": "후더덕 서바이벌",
-    "seo_keywords": [
-      "후더덕 서바이벌 쿠폰",
-      "후더덕 서바이벌 리딤코드",
-      "후더덕 쿠폰번호"
-    ],
-    "developer": "Joy Nice Games",
-    "official_url": null,
-    "redeem_url": null,
-    "redeem_url_template": null,
-    "summary": "후더덕 서바이벌-777뽑기 증정 공용 쿠폰 및 보상 정보",
-    "description": "후더덕 서바이벌-777뽑기 증정에서 사용할 수 있는 유효한 공용 리딤 코드와 보상 정보를 제공합니다.",
-    "reward_table": [
-      {
-        "item": "다이아 및 장비 도면",
-        "typical_amount": "다수",
-        "usage": "캐릭터 육성 및 장비 제작"
-      }
-    ],
-    "redeem_steps": [
-      "게임 메인 화면 좌측 상단의 프로필 아이콘을 누릅니다.",
-      "[교환코드] 메뉴를 선택합니다.",
-      "쿠폰 코드를 입력하고 확인을 누르면 보상이 지급됩니다."
-    ],
-    "faqs": [
-      {
-        "q": "쿠폰 입력은 어디서 하나요?",
-        "a": "게임 내 프로필 아이콘 내 교환코드 메뉴에서 입력할 수 있습니다."
-      }
-    ],
-    "updated_at": "2026-12-25T15:03:02.849Z",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/5d/21/845d2198-e711-b4fa-379b-7facea054c3b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/82/df/b182df2f-e0fa-a0a8-c833-445dab0beb5c/_U6a2a_U72482622_U00d71206_G.jpg/320x480bb.jpg"
   },
   {
     "id": "tile-survival",
@@ -4370,5 +4244,131 @@
       }
     ],
     "updated_at": "2026-12-31T12:41:32.435Z"
+  },
+  {
+    "id": "master-of-munchkin",
+    "slug": "master-of-munchkin",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "마스터 오브 먼치킨",
+    "short_name": "먼치킨",
+    "seo_keywords": [
+      "마스터 오브 먼치킨 쿠폰",
+      "마스터 오브 먼치킨 리딤코드",
+      "마스터 오브 먼치킨 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "마스터 오브 먼치킨 최신 공용 쿠폰 및 등록 방법 안내",
+    "description": "마스터 오브 먼치킨의 사용 가능한 공용 리딤 코드와 보상 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "보석",
+        "typical_amount": "10만",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 메뉴 접속",
+      "설정에서 쿠폰코드 선택",
+      "쿠폰 코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "마스터 오브 먼치킨 쿠폰은 어디서 입력하나요?",
+        "a": "게임 메뉴 → 설정 → 쿠폰코드에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-31T18:37:13.204Z"
+  },
+  {
+    "id": "jeongryeong-solsa",
+    "slug": "jeongryeong-solsa",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "변신해라! 정령술사",
+    "short_name": "정령술사",
+    "seo_keywords": [
+      "변신해라! 정령술사 쿠폰",
+      "변신해라! 정령술사 리딤코드",
+      "변신해라! 정령술사 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "변신해라! 정령술사 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "변신해라! 정령술사의 사용 가능한 공용 쿠폰 번호와 보상 목록을 제공합니다. 게임 내 메뉴에서 코드를 입력하여 보상을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "루비",
+        "typical_amount": "100,000",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 메뉴 실행",
+      "설정 메뉴 이동",
+      "쿠폰코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰은 어디서 입력하나요?",
+        "a": "게임 메뉴의 설정에서 쿠폰코드를 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-31T18:37:18.538Z"
+  },
+  {
+    "id": "gonyang-mabeopsa",
+    "slug": "gonyang-mabeopsa",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "고냥이 마법사",
+    "short_name": "고냥이마법사",
+    "seo_keywords": [
+      "고냥이 마법사 쿠폰",
+      "고냥이 마법사 리딤코드",
+      "고냥이 마법사 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "고냥이 마법사 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "고냥이 마법사의 사용 가능한 공용 쿠폰 번호와 보상 목록을 제공합니다. 게임 내 메뉴에서 코드를 입력하여 보상을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "츄르 및 통조림",
+        "typical_amount": "다양함",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 메뉴 실행",
+      "설정 메뉴 이동",
+      "쿠폰코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰은 어디서 입력하나요?",
+        "a": "게임 메뉴의 설정에서 쿠폰코드를 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-31T18:37:18.538Z"
   }
 ]

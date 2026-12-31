@@ -7435,5 +7435,517 @@
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/20/d2/3220d2e1-639f-f579-7a56-ca1f09e603f4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/bf/7f/78bf7f74-dead-ce15-cbff-92b21d5c4908/4ea68288-3f25-4c77-98d0-1316650d007b__Uc571_Uc2a45.png/406x228bb.png",
     "naver_lounge_id": "Trickcal"
+  },
+  {
+    "id": "soul-hunter-raising",
+    "slug": "soul-hunter-raising",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "소울 헌터 키우기",
+    "short_name": "소울헌터키우기",
+    "seo_keywords": [
+      "소울 헌터 키우기 쿠폰",
+      "소울 헌터 키우기 리딤코드",
+      "소울 헌터 키우기 쿠폰번호"
+    ],
+    "developer": "개발사 미상",
+    "official_url": "https://game.naver.com/lounge/Soul_Hunter_Idle/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "소울 헌터 키우기 최신 공용 쿠폰 및 리딤 코드 정보",
+    "description": "소울 헌터 키우기의 사용 가능한 공용 쿠폰 번호와 입력 방법을 안내합니다.",
+    "reward_table": [],
+    "redeem_steps": [
+      "게임 안 설정 → 계정 → 쿠폰 메뉴 선택(아이폰은 채팅창에 /coupon 코드 입력)",
+      "쿠폰 코드 입력",
+      "우편함에서 보상 받기"
+    ],
+    "faqs": [
+      {
+        "q": "소울 헌터 키우기 쿠폰은 어디에 입력하나요?",
+        "a": "게임 내 설정의 계정 메뉴 또는 아이폰 채팅창 명령어를 통해 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T05:38:58.395Z",
+    "naver_lounge_id": "Soul_Hunter_Idle",
+    "image": "https://nng-phinf.pstatic.net/MjAyNTEyMDFfMzYg/MDAxNzY0NTU1MTg3MTQx.BlGlI2COdDaNWL4E7WyR1ObRwWatdXteCG0oWDcZB2Mg.NDfRxAUzLhGXtOX-73vtqjt9vzJQFUBMwW8AQploP7Ug.PNG/full_-_Ryong_Game.png"
+  },
+  {
+    "id": "samgukji-jeonkipan",
+    "slug": "samgukji-jeonkipan",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "삼국지 전기판",
+    "short_name": "삼국지 전기판",
+    "seo_keywords": [
+      "삼국지 전기판 쿠폰",
+      "삼국지 전기판 리딤코드",
+      "삼국지 전기판 쿠폰번호"
+    ],
+    "developer": "QOOKKA GAMES",
+    "official_url": "https://game.naver.com/lounge/THREE_KINGDOMS_SENKIBAN/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "삼국지 전기판 최신 공용 쿠폰 번호 및 보상 정리",
+    "description": "삼국지 전기판에서 사용할 수 있는 유효한 공용 쿠폰 코드와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "금화",
+        "typical_amount": "80",
+        "usage": "게임 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 실행",
+      "설정 메뉴 이동",
+      "교환 코드 입력란에 번호 입력"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력은 어디서 하나요?",
+        "a": "게임 실행 후 설정 메뉴의 교환 코드 입력란에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T06:46:10.314Z",
+    "naver_lounge_id": "THREE_KINGDOMS_SENKIBAN",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDFfMjU2/MDAxNzk2MDg5MDM3OTY0.l9UiYF_jmLgLtHA05dT1UYPASD9LRMOsV-OCFN9h-v0g.QbLkIPmsRwGn1DqjsB7zdtASqmn-kSSu-SU2yzUE6OAg.PNG/%E5%8F%8C%E4%BA%BAicon_1024x1024.png"
+  },
+  {
+    "id": "hoododeok-survival",
+    "slug": "hoododeok-survival",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "후더덕 서바이벌-777뽑기 증정",
+    "short_name": "후더덕 서바이벌",
+    "seo_keywords": [
+      "후더덕 서바이벌 쿠폰",
+      "후더덕 서바이벌 리딤코드",
+      "후더덕 쿠폰번호"
+    ],
+    "developer": "Joy Nice Games",
+    "official_url": "https://game.naver.com/lounge/Duck_Survival/board/detail/8647307",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "후더덕 서바이벌-777뽑기 증정 공용 쿠폰 및 보상 정보",
+    "description": "후더덕 서바이벌-777뽑기 증정에서 사용할 수 있는 유효한 공용 리딤 코드와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "다이아 및 장비 도면",
+        "typical_amount": "다수",
+        "usage": "캐릭터 육성 및 장비 제작"
+      }
+    ],
+    "redeem_steps": [
+      "게임 메인 화면 좌측 상단의 프로필 아이콘을 누릅니다.",
+      "[교환코드] 메뉴를 선택합니다.",
+      "쿠폰 코드를 입력하고 확인을 누르면 보상이 지급됩니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력은 어디서 하나요?",
+        "a": "게임 내 프로필 아이콘 내 교환코드 메뉴에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T15:03:02.849Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/5d/21/845d2198-e711-b4fa-379b-7facea054c3b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/82/df/b182df2f-e0fa-a0a8-c833-445dab0beb5c/_U6a2a_U72482622_U00d71206_G.jpg/320x480bb.jpg",
+    "naver_lounge_id": "Duck_Survival"
+  },
+  {
+    "id": "heart-of-valor",
+    "slug": "heart-of-valor",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "부족 또 전쟁 : 무한루프 RPG",
+    "short_name": "부족 또 전쟁",
+    "seo_keywords": [
+      "부족또전쟁 쿠폰",
+      "부족또전쟁 리딤코드",
+      "부족또전쟁 쿠폰번호"
+    ],
+    "developer": "부족 또 전쟁",
+    "official_url": "https://game.naver.com/lounge/Heart_of_Valor/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Heart_of_Valor",
+    "summary": "부족 또 전쟁 : 무한루프 RPG 공식 커뮤니티 및 신년 쿠폰 정보",
+    "description": "부족 또 전쟁 : 무한루프 RPG의 공용 쿠폰 및 이벤트 정보를 확인할 수 있는 공식 라운지입니다.",
+    "reward_table": [
+      {
+        "item": "신년 선물 보상",
+        "typical_amount": "1개",
+        "usage": "인게임 아이템"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "설정 또는 쿠폰 입력 메뉴로 이동",
+      "쿠폰 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력이 안 되나요?",
+        "a": "쿠폰 코드를 띄어쓰기 없이 정확히 입력했는지 확인해주세요."
+      }
+    ],
+    "updated_at": "2026-12-31T18:36:18.840Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/8f/dd/128fddb7-ff86-3e9c-3550-027866d76e90/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/42/28/70422853-e743-a656-3184-2504865750f7/KR_00_U9996_U56fe_FINAL-v1_2556x1179.png/320x480bb.jpg"
+  },
+  {
+    "id": "crazy-arcade-survival",
+    "slug": "crazy-arcade-survival",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "크아 서바이벌",
+    "short_name": "크아 서바이벌",
+    "seo_keywords": [
+      "크아서바이벌 쿠폰",
+      "크아서바이벌 리딤코드",
+      "크아서바이벌 쿠폰번호"
+    ],
+    "developer": "크아 서바이벌",
+    "official_url": "https://game.naver.com/lounge/Crazy_Arcade_Survival/home",
+    "redeem_url": "https://storage.thebackend.io/1ea3f14d34e89530ea88b3245bc82dc17d5f52ce1554049f19fce9219a847cfce18bb8891d9caa95b434bdb9a3e882d965c5513c1e8600ae9b080ba6bfd7fdea4835647e7638841ee49a7146d7/coupon.html?lng=ko",
+    "redeem_url_template": null,
+    "naver_lounge_id": "Crazy_Arcade_Survival",
+    "summary": "크아 서바이벌 공식 쿠폰 및 이벤트 안내",
+    "description": "크아 서바이벌의 신년 이벤트 쿠폰 및 게임 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "젬",
+        "typical_amount": "500개",
+        "usage": "재화"
+      },
+      {
+        "item": "영웅 알",
+        "typical_amount": "3개",
+        "usage": "소환"
+      },
+      {
+        "item": "장비 구슬",
+        "typical_amount": "3개",
+        "usage": "장비 강화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 설정 -> 계정에서 UID 복사",
+      "쿠폰 페이지 접속",
+      "UID와 쿠폰 코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "우편이 안 와요",
+        "a": "게임을 완전히 종료 후 재접속해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-31T18:36:18.840Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/b3/8f/4bb38fc3-9d2b-10b1-2870-e9524ebe1a52/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/f6/23/5ff62337-b25c-75e2-c89a-174d302b5efe/01.png/320x480bb.jpg"
+  },
+  {
+    "id": "crazy-arcade-idle",
+    "slug": "crazy-arcade-idle",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "크아 키우기",
+    "short_name": "크아 키우기",
+    "seo_keywords": [
+      "크아키우기 쿠폰",
+      "크아키우기 리딤코드",
+      "크아키우기 쿠폰번호"
+    ],
+    "developer": "크아 키우기",
+    "official_url": "https://game.naver.com/lounge/Crazy_Arcade_Idle/home",
+    "redeem_url": "https://storage.thebackend.io/1ea3f14d34e89530ea88b3245bc82dc17d5f52ce1554049f19fce9219a847cfce18bb8891eccf290e662e3b9a3ebd3db68c5513c1e8600ae990f59a6bf84f7ee4936382b753a871be49a7143d5/coupon.html?lng=ko",
+    "redeem_url_template": null,
+    "naver_lounge_id": "Crazy_Arcade_Idle",
+    "summary": "크아 키우기 공식 쿠폰 및 이벤트 안내",
+    "description": "크아 키우기의 신년 이벤트 쿠폰 및 게임 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "1,000개",
+        "usage": "재화"
+      },
+      {
+        "item": "뽑기권",
+        "typical_amount": "10장",
+        "usage": "소환"
+      }
+    ],
+    "redeem_steps": [
+      "게임 메뉴 -> 계정에서 UID 복사",
+      "쿠폰 페이지 접속",
+      "UID와 쿠폰 코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "우편이 안 와요",
+        "a": "게임을 완전히 종료 후 재접속해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-31T18:36:18.840Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/a8/c4/6ea8c419-8432-d0c9-e11b-843015303bda/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/84/e0/0284e091-305f-ba6a-bfa7-4a496406432b/01.png/320x480bb.jpg"
+  },
+  {
+    "id": "demon-sorceress",
+    "slug": "demon-sorceress",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "데몬 소서리스 키우기",
+    "short_name": "데몬소서리스",
+    "seo_keywords": [
+      "데몬소서리스키우기 쿠폰",
+      "데몬소서리스 리딤코드",
+      "데몬소서리스 쿠폰번호"
+    ],
+    "developer": "데몬 소서리스 키우기",
+    "official_url": "https://game.naver.com/lounge/Demon_Sorceress/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Demon_Sorceress",
+    "summary": "데몬 소서리스 키우기 공식 쿠폰 및 이벤트 안내",
+    "description": "데몬 소서리스 키우기의 새해맞이 쿠폰 번호 및 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "보석",
+        "typical_amount": "500,000개",
+        "usage": "재화"
+      },
+      {
+        "item": "지팡이 뽑기권",
+        "typical_amount": "500개",
+        "usage": "소환"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "설정 또는 쿠폰 메뉴로 이동",
+      "쿠폰 번호 입력"
+    ],
+    "faqs": [
+      {
+        "q": "유효기간이 언제인가요?",
+        "a": "2027년 1월 7일까지 사용 가능합니다."
+      }
+    ],
+    "updated_at": "2026-12-31T18:36:18.840Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/0a/76/1c0a76d0-7e69-ecd4-a4fc-d89c4c97ef20/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/03/4f/86034f07-f748-7dd0-2425-fc9fc9148ca9/04e884bd-52e7-403e-8dfa-75562e4934fe_AppStore55_1.png/392x696bb.png"
+  },
+  {
+    "id": "cheonsammu",
+    "slug": "cheonsammu",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "천마지만 삼국지에서 무쌍중입니다",
+    "short_name": "천삼무",
+    "seo_keywords": [
+      "천삼무 쿠폰",
+      "천마지만 삼국지에서 무쌍중입니다 쿠폰",
+      "천삼무 리딤코드"
+    ],
+    "developer": "천마지만 삼국지에서 무쌍중입니다",
+    "official_url": "https://game.naver.com/lounge/CheonSamMu/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "CheonSamMu",
+    "summary": "천마지만 삼국지에서 무쌍중입니다 공식 쿠폰 및 이벤트 안내",
+    "description": "천마지만 삼국지에서 무쌍중입니다의 2027년 새해맞이 쿠폰 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "금자",
+        "typical_amount": "10,000개",
+        "usage": "재화"
+      },
+      {
+        "item": "검 소환권",
+        "typical_amount": "300개",
+        "usage": "소환"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "쿠폰 입력 화면으로 이동",
+      "쿠폰 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 사용 기한은?",
+        "a": "2027년 1월 7일까지입니다."
+      }
+    ],
+    "updated_at": "2026-12-31T18:36:18.840Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/17/19/cd171948-7ade-48a4-9e7a-24cbf2428f1c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/c9/f0/f4c9f095-a941-eab3-2f0f-9fb585b1c845/ScreenShot_65_8.png/320x480bb.jpg"
+  },
+  {
+    "id": "miracleswordm",
+    "slug": "miracleswordm",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "기적의 검",
+    "short_name": "기적의검",
+    "seo_keywords": [
+      "기적의검 쿠폰",
+      "기적의검 리딤코드",
+      "기적의검 쿠폰번호"
+    ],
+    "developer": "기적의 검",
+    "official_url": "https://game.naver.com/lounge/MiracleSwordM/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "MiracleSwordM",
+    "summary": "기적의 검 공식 쿠폰 및 이벤트 안내",
+    "description": "기적의 검 1월 1주차 인게임 이벤트 및 특별 쿠폰 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "인게임 아이템",
+        "typical_amount": "1개",
+        "usage": "이벤트 보상"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "쿠폰 입력 메뉴 이동",
+      "쿠폰 코드 입력"
+    ],
+    "faqs": [
+      {
+        "q": "특별 쿠폰 코드가 무엇인가요?",
+        "a": "공지에 안내된 NewYear를 입력하세요."
+      }
+    ],
+    "updated_at": "2026-12-31T18:36:18.840Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/db/41/d5db410f-c777-6450-6d4e-250572a5890c/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/a1/c6/c2/a1c6c270-d064-8905-ecf9-8250d38c894d/49d78a51-6da2-4ead-a044-a88ad59f05a4_1.jpg/406x228bb.jpg"
+  },
+  {
+    "id": "moe",
+    "slug": "moe",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "모에라이: 운명의 계약",
+    "short_name": "모에라이",
+    "seo_keywords": [
+      "모에라이 쿠폰",
+      "모에라이 리딤코드",
+      "모에라이 운명의 계약 쿠폰번호"
+    ],
+    "developer": "모에라이",
+    "official_url": "https://game.naver.com/lounge/moe/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "moe",
+    "summary": "여신들의 플러팅 속으로 접속하는 모에라이: 운명의 계약 특별 쿠폰 정보",
+    "description": "모에라이: 운명의 계약에서 제공하는 신년 및 1월 특별 공용 쿠폰 정보입니다. 게임 내 프로필 메뉴의 교환 쿠폰에서 등록할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "특별 보상",
+        "typical_amount": "1개",
+        "usage": "성장 및 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속 후 로비 화면 왼쪽 상단 프로필 클릭",
+      "유저정보 화면에서 [교환 쿠폰] 버튼 선택",
+      "쿠폰 입력창에 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 교환 메뉴가 안 보여요.",
+        "a": "쿠폰 교환 기능은 단장 레벨 20레벨 달성 시 해제됩니다."
+      }
+    ],
+    "updated_at": "2026-12-31T18:36:25.190Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/81/8b/58818bff-42e1-0c62-c635-373cce20fcfa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/60/6c/36606c66-5435-2462-026a-c98d4a5253aa/_Uc0ac_Uc804_B_2796x1290_01.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "jojo-dream",
+    "slug": "jojo-dream",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "조조의 꿈: 디펜스의 서막",
+    "short_name": "조조의 꿈",
+    "seo_keywords": [
+      "조조의 꿈 쿠폰",
+      "조조의 꿈 디펜스의 서막 쿠폰번호",
+      "조조의 꿈 리딤코드"
+    ],
+    "developer": "조조의 꿈",
+    "official_url": "https://game.naver.com/lounge/JoJo_Dream/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "JoJo_Dream",
+    "summary": "조조의 꿈: 디펜스의 서막 1월 및 새해 기념 공용 쿠폰 모음",
+    "description": "조조의 꿈: 디펜스의 서막에서 제공하는 새해 및 1월 특별 쿠폰 정보입니다. 게임 내 프로필 메뉴의 [쿠폰교환]에서 입력할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "이벤트 보상",
+        "typical_amount": "1개",
+        "usage": "인게임 성장"
+      }
+    ],
+    "redeem_steps": [
+      "조조의 꿈 게임에 접속",
+      "프로필 메뉴 선택",
+      "[쿠폰교환] 메뉴에서 쿠폰 코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력은 어디서 하나요?",
+        "a": "게임 내 프로필 메뉴 내 [쿠폰교환]을 통해 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-31T18:36:25.190Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/bb/10/09bb1022-e0ae-eac0-f051-980944a46e96/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/ad/a5/d0ada5d0-37c5-f2c9-d906-34aaf3751c75/iPhone-6_U002c9-1.jpg/320x480bb.jpg"
   }
 ]
