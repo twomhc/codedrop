@@ -781,51 +781,6 @@
     "stove_id": "epicseven"
   },
   {
-    "id": "trickcal-revive",
-    "slug": "trickcal-revive",
-    "entity_type": "game",
-    "category": "mobile-game",
-    "platforms": [
-      "iOS",
-      "Android"
-    ],
-    "name": "트릭컬 리바이브",
-    "short_name": "트릭컬",
-    "seo_keywords": [
-      "트릭컬 리바이브 쿠폰",
-      "트릭컬 리코드",
-      "트릭컬 리바이브 쿠폰번호"
-    ],
-    "developer": "EPIDGames",
-    "official_url": "https://game.naver.com/lounge/Trickcal/home",
-    "redeem_url": null,
-    "redeem_url_template": null,
-    "summary": "트릭컬 리바이브 최신 공용 쿠폰 코드와 보상 정보",
-    "description": "트릭컬 리바이브에서 사용할 수 있는 유효한 공용 쿠폰 코드 모음입니다. 게임 내 설정 메뉴에서 코드를 입력하여 보상을 수령할 수 있습니다.",
-    "reward_table": [
-      {
-        "item": "엘리프 / 사도 모집 티켓",
-        "typical_amount": "다량",
-        "usage": "캐릭터 소환 및 재화"
-      }
-    ],
-    "redeem_steps": [
-      "게임에 접속합니다.",
-      "설정 메뉴로 이동합니다.",
-      "쿠폰 입력란에 코드를 입력하고 보상을 받습니다."
-    ],
-    "faqs": [
-      {
-        "q": "쿠폰 입력 후 보상이 안 들어와요",
-        "a": "우편함 또는 게임 재접속 후 확인해 주세요."
-      }
-    ],
-    "updated_at": "2026-12-25T05:39:05.899Z",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/20/d2/3220d2e1-639f-f579-7a56-ca1f09e603f4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/bf/7f/78bf7f74-dead-ce15-cbff-92b21d5c4908/4ea68288-3f25-4c77-98d0-1316650d007b__Uc571_Uc2a45.png/406x228bb.png",
-    "naver_lounge_id": "Trickcal"
-  },
-  {
     "id": "samgukji-go-idle",
     "slug": "samgukji-go-idle",
     "entity_type": "game",
@@ -912,50 +867,6 @@
     "updated_at": "2026-12-25T05:39:21.755Z",
     "naver_lounge_id": "Kingshot",
     "image": "https://nng-phinf.pstatic.net/MjAyNTA2MjVfNTUg/MDAxNzUwODE1MTEwODM0.jZU14u8g-7axwGptNLWyAPTZ-QM3t8C58fngREuK7KAg.JLLzvQLmWpOtgGJtgrPHLklM8eYlVyFnKNKnn2YWJwkg.PNG/%EB%A1%9C%EA%B3%A0.png"
-  },
-  {
-    "id": "cheonma-avengers",
-    "slug": "cheonma-avengers",
-    "entity_type": "game",
-    "category": "mobile-game",
-    "platforms": [
-      "iOS",
-      "Android"
-    ],
-    "name": "천마: 복수자들",
-    "short_name": "천마: 복수자들",
-    "seo_keywords": [
-      "천마 복수자들 쿠폰",
-      "천마 복수자들 리딤코드",
-      "천마 복수자들 쿠폰번호"
-    ],
-    "developer": "게임토리",
-    "official_url": "https://game.naver.com/lounge/CHEONMA/home",
-    "redeem_url": null,
-    "redeem_url_template": null,
-    "summary": "천마: 복수자들 최신 공용 쿠폰 및 입력 방법 안내",
-    "description": "천마: 복수자들에서 사용할 수 있는 유효한 공용 쿠폰 코드를 모았습니다. 게임 내 메뉴에서 간편하게 등록하고 보상을 획득하세요.",
-    "reward_table": [
-      {
-        "item": "게임 재화 및 아이템",
-        "typical_amount": "다양함",
-        "usage": "캐릭터 성장"
-      }
-    ],
-    "redeem_steps": [
-      "게임 안 '보너스' 메뉴 열기",
-      "'패키지 코드 교환'에 코드 입력 (대소문자 그대로)",
-      "보상 수령"
-    ],
-    "faqs": [
-      {
-        "q": "천마: 복수자들 쿠폰은 어디에 입력하나요?",
-        "a": "게임 안 '보너스' 메뉴를 열고 '패키지 코드 교환'에서 코드를 입력하면 됩니다."
-      }
-    ],
-    "updated_at": "2026-12-25T06:43:01.958Z",
-    "naver_lounge_id": "CHEONMA",
-    "image": "https://nng-phinf.pstatic.net/MjAyNjExMDRfMTA3/MDAxNzkzNzYwMTQwMzY1.djC8J81Mj7G9mLvN3--F1IuddXb-jkl4TZEI9cpUCL8g.tqkbms8lCNlFwCPNRwIi9hnE5jaHJsvdn_GgWIj5jaEg.PNG/icon.png"
   },
   {
     "id": "log-w-remains-of-god",
@@ -4371,5 +4282,93 @@
       }
     ],
     "updated_at": "2026-12-31T06:51:57.496Z"
+  },
+  {
+    "id": "immortal-adventure-wukong",
+    "slug": "immortal-adventure-wukong",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "극락 (Immortal Adventure: Wukong)",
+    "short_name": "극락",
+    "seo_keywords": [
+      "극락 쿠폰",
+      "Immortal Adventure Wukong 리딤코드",
+      "극락 쿠폰번호"
+    ],
+    "developer": "개발사 미공개",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "서유기 세계관을 배경으로 한 모바일 RPG 극락 쿠폰 정보",
+    "description": "극락(Immortal Adventure: Wukong)에서 사용할 수 있는 유효한 공용 리딤 코드와 보상 정보를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "고급 인형 랜덤 상자",
+        "typical_amount": "1",
+        "usage": "캐릭터 성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 프로필 메뉴 접속",
+      "쿠폰 입력 메뉴 선택",
+      "쿠폰 코드 입력 후 우편함에서 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "극락 쿠폰은 어디서 입력하나요?",
+        "a": "게임 내 설정이나 프로필의 쿠폰 메뉴에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-31T12:41:27.826Z"
+  },
+  {
+    "id": "ember-knight-idle",
+    "slug": "ember-knight-idle",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "잔불의 기사 키우기: 방치형 RPG",
+    "short_name": "잔불의 기사",
+    "seo_keywords": [
+      "잔불의 기사 키우기 쿠폰",
+      "잔불의 기사 리딤코드",
+      "잔불의 기사 쿠폰번호"
+    ],
+    "developer": "개발사",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "잔불의 기사 키우기: 방치형 RPG 최신 공용 쿠폰 및 리딤코드 정보",
+    "description": "잔불의 기사 키우기: 방치형 RPG에서 사용할 수 있는 유효한 공용 쿠폰 번호와 보상 목록을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "레드 다이아",
+        "typical_amount": "20,260",
+        "usage": "재화"
+      },
+      {
+        "item": "캐릭터 소환권",
+        "usage": "캐릭터 뽑기"
+      }
+    ],
+    "redeem_steps": [
+      "게임 안 설정(또는 프로필) 메뉴에서 '쿠폰' 찾기",
+      "쿠폰 코드 입력",
+      "우편함에서 보상 받기"
+    ],
+    "faqs": [
+      {
+        "q": "잔불의 기사 쿠폰은 어디에 입력하나요?",
+        "a": "게임 내 설정 또는 프로필 메뉴의 쿠폰 입력란에 코드를 입력하면 됩니다."
+      }
+    ],
+    "updated_at": "2026-12-31T12:41:32.435Z"
   }
 ]

@@ -7089,5 +7089,351 @@
     "updated_at": "2026-12-31T06:51:13.377Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/f6/5b/ccf65b29-a31c-d9da-7388-d347f46e0221/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/32/8b/f4328b4e-8cfb-a561-8295-462ffc3241c0/KR_1320x2868_1.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "cheonma-avengers",
+    "slug": "cheonma-avengers",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "천마: 복수자들",
+    "short_name": "천마: 복수자들",
+    "seo_keywords": [
+      "천마 복수자들 쿠폰",
+      "천마 복수자들 리딤코드",
+      "천마 복수자들 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": "https://game.naver.com/lounge/CHEONMA/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "천마: 복수자들 최신 공용 쿠폰 및 입력 방법 안내",
+    "description": "천마: 복수자들에서 사용할 수 있는 유효한 공용 쿠폰 코드를 모았습니다. 게임 내 메뉴에서 간편하게 등록하고 보상을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "게임 재화 및 아이템",
+        "typical_amount": "다양함",
+        "usage": "캐릭터 성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 안 '보너스' 메뉴 열기",
+      "'패키지 코드 교환'에 코드 입력 (대소문자 그대로)",
+      "보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "천마: 복수자들 쿠폰은 어디에 입력하나요?",
+        "a": "게임 안 '보너스' 메뉴를 열고 '패키지 코드 교환'에서 코드를 입력하면 됩니다."
+      }
+    ],
+    "updated_at": "2026-12-25T06:43:01.958Z",
+    "naver_lounge_id": "CHEONMA",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjExMDRfMTA3/MDAxNzkzNzYwMTQwMzY1.djC8J81Mj7G9mLvN3--F1IuddXb-jkl4TZEI9cpUCL8g.tqkbms8lCNlFwCPNRwIi9hnE5jaHJsvdn_GgWIj5jaEg.PNG/icon.png"
+  },
+  {
+    "id": "enchantresses-reborn",
+    "slug": "enchantresses-reborn",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
+    "name": "욕망의 소녀들:Reborn",
+    "short_name": "욕망의 소녀들",
+    "seo_keywords": [
+      "욕망의 소녀들 쿠폰",
+      "욕망의 소녀들 리딤코드",
+      "Enchantresses Reborn 쿠폰"
+    ],
+    "developer": "운영팀",
+    "official_url": "https://game.naver.com/lounge/EnchantressesReborn",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "EnchantressesReborn",
+    "summary": "다양한 매력의 소녀들과 함께하는 수집형 RPG",
+    "description": "욕망의 소녀들:Reborn은 다양한 소녀들을 만나 나만의 조합을 완성하고 모험을 즐기는 수집형 RPG 게임입니다. 공식 라운지를 통해 다양한 보상과 이벤트 쿠폰을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "1225개",
+        "usage": "재화"
+      },
+      {
+        "item": "기도 코인",
+        "typical_amount": "5개",
+        "usage": "소환"
+      }
+    ],
+    "redeem_steps": [
+      "1단계: 게임 접속",
+      "2단계: 설정 또는 프로필 메뉴 이동",
+      "3단계: 쿠폰 입력창에 코드 입력 후 보상 수령"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰은 어디서 입력하나요?",
+        "a": "게임 내 설정 또는 교환 코드 메뉴에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-31T12:40:39.519Z"
+  },
+  {
+    "id": "jjk-phantom-parade",
+    "slug": "jjk-phantom-parade",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "주술회전 팬텀 퍼레이드",
+    "short_name": "주술회전",
+    "seo_keywords": [
+      "주술회전 팬텀 퍼레이드 쿠폰",
+      "주술회전 쿠폰",
+      "JJKPP 쿠폰"
+    ],
+    "developer": "Sumzap",
+    "official_url": "https://game.naver.com/lounge/jjkphanparakr",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "jjkphanparakr",
+    "summary": "인기 애니메이션 주술회전 기반 모바일 RPG",
+    "description": "주술회전 팬텀 퍼레이드는 원작 애니메이션의 스토리를 즐기며 캐릭터를 육성하고 전투를 벌이는 RPG 게임입니다. 특별 이벤트와 방송을 통해 다양한 교환 코드를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "회주",
+        "typical_amount": "1000개",
+        "usage": "소환 및 재화"
+      },
+      {
+        "item": "AP 패키지",
+        "typical_amount": "1개",
+        "usage": "행동력 회복"
+      }
+    ],
+    "redeem_steps": [
+      "1단계: 게임 내 메뉴 접속",
+      "2단계: 교환 코드 메뉴 선택",
+      "3단계: 쿠폰 번호 입력 후 보상 획득"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 유효기간은 어디서 확인하나요?",
+        "a": "공식 라운지 및 인게임 공지사항에서 확인할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-31T12:40:39.519Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/be/dd/52bedd27-5086-d6f9-b74d-3683e7fe168a/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/56/7a/6f567acd-910f-a146-a136-0e2d1c98e5af/42beafa6-c594-450e-a8ad-a466d2c0033e_2208x1242-1.jpg/406x228bb.jpg"
+  },
+  {
+    "id": "mech-assemble-zombie-swarm",
+    "slug": "mech-assemble-zombie-swarm",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "메카 어셈블:좀비 스웜",
+    "short_name": "메카 어셈블",
+    "seo_keywords": [
+      "메카 어셈블 쿠폰",
+      "메카어셈블 리딤코드"
+    ],
+    "developer": "퍼블리셔",
+    "official_url": "https://game.naver.com/lounge/Mech_Assemble_Zombie_Swarm",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Mech_Assemble_Zombie_Swarm",
+    "summary": "좀비와 맞서는 메카닉 전략 생존 게임",
+    "description": "메카 어셈블:좀비 스웜은 강력한 메카닉 유닛을 조합하여 밀려오는 좀비 무리에 맞서는 전략 생존 게임입니다. 공식 라운지를 통해 기프트 코드를 배포합니다.",
+    "reward_table": [
+      {
+        "item": "겨울 보급품",
+        "typical_amount": "1개",
+        "usage": "성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "1단계: 게임 접속 후 프로필 또는 설정 이동",
+      "2단계: 교환 코드 메뉴 선택",
+      "3단계: 기프트 코드 입력"
+    ],
+    "faqs": [
+      {
+        "q": "코드는 어디서 확인하나요?",
+        "a": "공식 라운지 기프트 코드 게시판에서 확인할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-31T12:40:39.519Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/c4/73/17c4730b-50ce-a83a-c3e2-566b4982e588/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/00/64/0900647b-7f38-67c1-dbb9-6ee48ca880f2/1-_U89d2_U8272_U5c55_U793a.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "saintess",
+    "slug": "saintess",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "성녀 키우기",
+    "short_name": "성녀키우기",
+    "seo_keywords": [
+      "성녀키우기 쿠폰",
+      "성녀키우기 리딤코드",
+      "성녀 키우기 쿠폰번호"
+    ],
+    "developer": "성녀 키우기",
+    "official_url": "https://game.naver.com/lounge/saintess",
+    "redeem_url": "https://game.naver.com/lounge/saintess",
+    "redeem_url_template": null,
+    "naver_lounge_id": "saintess",
+    "summary": "악에 물든 세계를 구원하는 방치형 모바일 RPG",
+    "description": "성녀 키우기는 악에 물든 세계를 구원하기 위해 모험을 떠나는 방치형 RPG입니다. 풍부한 소환권과 다이아 보상을 제공하는 다양한 쿠폰을 사용할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "202만 7000개",
+        "usage": "재화"
+      },
+      {
+        "item": "무기 소환권",
+        "typical_amount": "270개",
+        "usage": "장비 뽑기"
+      },
+      {
+        "item": "방어구 소환권",
+        "typical_amount": "270개",
+        "usage": "장비 뽑기"
+      },
+      {
+        "item": "코스튬 에센스",
+        "typical_amount": "20만 2700개",
+        "usage": "성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "안드로이드: 게임 내 설정 -> [계정] -> [쿠폰등록]에서 쿠폰 코드 입력",
+      "아이폰/아이패드: 공식 쿠폰 입력 페이지에서 닉네임과 쿠폰 코드 입력"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 후 보상이 안 들어와요",
+        "a": "우편함을 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-31T12:40:43.200Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/57/ba/8757ba6f-438b-b0cd-c92e-e5474c7e7c2e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/a6/b2/62a6b23c-9d2e-2279-89f3-8843a4df4e9b/IPhone6.7_screen_2nd.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "awakening",
+    "slug": "awakening",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "잠룡 : 무협 도트 RPG",
+    "short_name": "잠룡",
+    "seo_keywords": [
+      "잠룡 쿠폰",
+      "잠룡 리딤코드",
+      "잠룡 무협 도트 RPG 쿠폰번호"
+    ],
+    "developer": "잠룡",
+    "official_url": "https://game.naver.com/lounge/Awakening",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Awakening",
+    "summary": "무협 도트 감성의 방치형 RPG 게임",
+    "description": "잠룡 : 무협 도트 RPG는 매력적인 도트 그래픽의 무협 세계관을 즐길 수 있는 모바일 게임입니다. 레벨 20 이상 달성 시 인게임에서 다양한 쿠폰을 등록할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "금두꺼비",
+        "typical_amount": "5개",
+        "usage": "성장 재화"
+      },
+      {
+        "item": "무공 소환권",
+        "typical_amount": "30개",
+        "usage": "소환"
+      },
+      {
+        "item": "영물 소환권",
+        "typical_amount": "30개",
+        "usage": "소환"
+      }
+    ],
+    "redeem_steps": [
+      "레벨 20 이상 달성",
+      "인게임 [메뉴] -> [설정] -> [일반] 이동",
+      "쿠폰 번호 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 레벨 제한이 있나요?",
+        "a": "레벨 20 이상부터 쿠폰 입력이 가능합니다."
+      }
+    ],
+    "updated_at": "2026-12-31T12:40:43.200Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/fa/b3/e4fab39b-6490-8237-ede1-37e5d833bb1a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/2c/78/c02c7808-356f-4a7e-43b6-7a16740d280d/01._iPhone_6.9_Uc778_Uce58__U00282868_x_1320_U0029_KR.png/320x480bb.jpg"
+  },
+  {
+    "id": "trickcal-revive",
+    "slug": "trickcal-revive",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "트릭컬 리바이브",
+    "short_name": "트릭컬",
+    "seo_keywords": [
+      "트릭컬 리바이브 쿠폰",
+      "트릭컬 리코드",
+      "트릭컬 리바이브 쿠폰번호"
+    ],
+    "developer": "EPIDGames",
+    "official_url": "https://game.naver.com/lounge/Trickcal/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "트릭컬 리바이브 최신 공용 쿠폰 코드와 보상 정보",
+    "description": "트릭컬 리바이브에서 사용할 수 있는 유효한 공용 쿠폰 코드 모음입니다. 게임 내 설정 메뉴에서 코드를 입력하여 보상을 수령할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "엘리프 / 사도 모집 티켓",
+        "typical_amount": "다량",
+        "usage": "캐릭터 소환 및 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임에 접속합니다.",
+      "설정 메뉴로 이동합니다.",
+      "쿠폰 입력란에 코드를 입력하고 보상을 받습니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 후 보상이 안 들어와요",
+        "a": "우편함 또는 게임 재접속 후 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-25T05:39:05.899Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/20/d2/3220d2e1-639f-f579-7a56-ca1f09e603f4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/bf/7f/78bf7f74-dead-ce15-cbff-92b21d5c4908/4ea68288-3f25-4c77-98d0-1316650d007b__Uc571_Uc2a45.png/406x228bb.png",
+    "naver_lounge_id": "Trickcal"
   }
 ]

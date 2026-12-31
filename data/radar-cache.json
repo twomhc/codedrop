@@ -25,7 +25,7 @@
   },
   "https://gametory.kr/coupon/samgukji-origin2/": {
     "lastmod": "",
-    "checked_at": "2026-12-25T12:29:56.621Z"
+    "checked_at": "2026-12-31T12:41:09.748Z"
   },
   "https://gametory.kr/coupon/evernight-rebirth/": {
     "lastmod": "",
@@ -60,8 +60,8 @@
     "checked_at": "2026-12-26T06:33:11.515Z"
   },
   "https://couponquest.net/games/google": {
-    "lastmod": "2026-12-29T17:05:01+09:00",
-    "checked_at": "2026-12-29T12:43:57.781Z"
+    "lastmod": "2026-12-31T20:25:01+09:00",
+    "checked_at": "2026-12-31T12:41:17.225Z"
   },
   "https://couponquest.net/games/reverse": {
     "lastmod": "2026-12-27T05:35:11+09:00",
@@ -189,7 +189,7 @@
   },
   "https://gametory.kr/coupon/cheonsangbi-m2/": {
     "lastmod": "",
-    "checked_at": "2026-12-25T18:32:03.425Z"
+    "checked_at": "2026-12-31T12:41:08.106Z"
   },
   "https://gametory.kr/coupon/sword-and-frontier/": {
     "lastmod": "",
@@ -265,7 +265,7 @@
   },
   "https://gametory.kr/coupon/toy-samguk/": {
     "lastmod": "",
-    "checked_at": "2026-12-25T05:38:22.969Z"
+    "checked_at": "2026-12-31T12:41:14.682Z"
   },
   "https://couponquest.net/games/trickcal": {
     "lastmod": "2026-12-28T19:35:01+09:00",
@@ -341,7 +341,7 @@
   },
   "https://gametory.kr/coupon/rogw/": {
     "lastmod": "",
-    "checked_at": "2026-12-29T12:43:40.188Z"
+    "checked_at": "2026-12-31T12:41:06.385Z"
   },
   "https://gametory.kr/coupon/kingshot/": {
     "lastmod": "",
@@ -397,7 +397,7 @@
   },
   "https://gametory.kr/coupon/zenless/": {
     "lastmod": "",
-    "checked_at": "2026-12-30T18:38:55.294Z"
+    "checked_at": "2026-12-31T12:41:04.695Z"
   },
   "https://gametory.kr/coupon/darkeden-r/": {
     "lastmod": "",
@@ -480,8 +480,8 @@
     "checked_at": "2026-12-25T12:30:07.808Z"
   },
   "https://couponquest.net/games/maplestory-idle-rpg": {
-    "lastmod": "2026-12-15T23:59:00+09:00",
-    "checked_at": "2026-12-25T12:30:09.935Z"
+    "lastmod": "2026-12-31T17:25:01+09:00",
+    "checked_at": "2026-12-31T12:41:18.929Z"
   },
   "https://couponquest.net/games/summoners-war-sky-arena": {
     "lastmod": "2026-12-15T07:45:01+09:00",
@@ -641,7 +641,7 @@
   },
   "https://gametory.kr/coupon/watcher-of-realms/": {
     "lastmod": "",
-    "checked_at": "2026-12-31T00:34:45.999Z"
+    "checked_at": "2026-12-31T12:41:12.971Z"
   },
   "https://gametory.kr/coupon/max-level-idle/": {
     "lastmod": "",
@@ -649,7 +649,7 @@
   },
   "https://gametory.kr/coupon/immortal-adventure-wukong/": {
     "lastmod": "",
-    "checked_at": "2026-12-27T12:29:27.305Z"
+    "checked_at": "2026-12-31T12:40:59.846Z"
   },
   "https://couponquest.net/games/lordnine": {
     "lastmod": "2026-12-26T23:59:00+09:00",
@@ -845,7 +845,7 @@
   },
   "https://gametory.kr/coupon/kalpa-of-universe/": {
     "lastmod": "",
-    "checked_at": "2026-12-30T12:37:56.688Z"
+    "checked_at": "2026-12-31T12:41:03.086Z"
   },
   "https://gametory.kr/coupon/wanggeom-idle/": {
     "lastmod": "",
@@ -926,5 +926,13 @@
   "https://gametory.kr/coupon/whiteout-survival/": {
     "lastmod": "",
     "checked_at": "2026-12-31T06:51:39.661Z"
+  },
+  "https://gametory.kr/coupon/maple-idle/": {
+    "lastmod": "",
+    "checked_at": "2026-12-31T12:41:01.469Z"
+  },
+  "https://gametory.kr/coupon/embers-knight-idle/": {
+    "lastmod": "",
+    "checked_at": "2026-12-31T12:41:11.381Z"
   }
 }
