@@ -350,14 +350,14 @@
     "offer_type": "redeem_code",
     "title": "원신 스페셜 EP 리딤 코드",
     "reward_summary": "원석 x30, 영웅의 경험 x2, 모라 x20,000",
-    "note": "게임 내 우편으로 지급 (유효기간 30일)",
+    "note": "게임 내 우편으로 지급, 우편 유효기간 30일",
     "starts_at": "2026-12-30T08:51:14.899Z",
     "expires_at": "2027-01-31T01:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "flash_watcher",
     "source_url": "https://www.youtube.com/watch?v=SxHfR-ubt_A",
-    "verified_at": "2026-12-31T01:26:00.080Z"
+    "verified_at": "2026-12-31T02:28:11.932Z"
   },
   {
     "id": "samgukji-nanse-gyekjeon-park666",
