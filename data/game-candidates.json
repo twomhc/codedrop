@@ -958,50 +958,6 @@
     "image": "https://nng-phinf.pstatic.net/MjAyNjExMDRfMTA3/MDAxNzkzNzYwMTQwMzY1.djC8J81Mj7G9mLvN3--F1IuddXb-jkl4TZEI9cpUCL8g.tqkbms8lCNlFwCPNRwIi9hnE5jaHJsvdn_GgWIj5jaEg.PNG/icon.png"
   },
   {
-    "id": "immortal-rising",
-    "slug": "immortal-rising",
-    "entity_type": "game",
-    "category": "mobile-game",
-    "platforms": [
-      "iOS",
-      "Android"
-    ],
-    "name": "이모탈 라이징: 불멸의 각성",
-    "short_name": "이모탈 라이징",
-    "seo_keywords": [
-      "이모탈 라이징 쿠폰",
-      "이모탈 라이징 리딤코드",
-      "이모탈 라이징 쿠폰번호"
-    ],
-    "developer": "게임토리",
-    "official_url": "https://game.naver.com/lounge/ImmortalRising/home",
-    "redeem_url": null,
-    "redeem_url_template": null,
-    "summary": "이모탈 라이징: 불멸의 각성 최신 공용 쿠폰 정보",
-    "description": "이모탈 라이징: 불멸의 각성에서 사용 가능한 공용 쿠폰 코드 목록입니다. 프로필 메뉴를 통해 간편하게 등록하세요.",
-    "reward_table": [
-      {
-        "item": "성장 재화",
-        "typical_amount": "다양함",
-        "usage": "전투력 강화"
-      }
-    ],
-    "redeem_steps": [
-      "메인 화면 왼쪽 위 프로필 누르기",
-      "[교환 코드] 선택 후 코드 입력",
-      "우편함에서 보상 받기"
-    ],
-    "faqs": [
-      {
-        "q": "이모탈 라이징 쿠폰은 어디에 입력하나요?",
-        "a": "메인 화면 좌측 상단의 프로필을 누른 뒤 [교환 코드] 메뉴에서 입력할 수 있습니다."
-      }
-    ],
-    "updated_at": "2026-12-25T06:43:01.958Z",
-    "naver_lounge_id": "ImmortalRising",
-    "image": "https://nng-phinf.pstatic.net/MjAyNjA4MThfMjc1/MDAxNzg3MDI4ODEwNTIy.opU4uNYUT3yqpxSa90o_1tHsC67CwMSVzQdZ-MLX5WQg.rOWY0TqZXDIefXaWYqWo2jN5W_GcvO3wJ5_c5jmWN8Ag.JPEG/3-%E5%A5%B6%E7%89%9B%E6%94%B9-512.jpg"
-  },
-  {
     "id": "log-w-remains-of-god",
     "slug": "log-w-remains-of-god",
     "entity_type": "game",
@@ -4331,5 +4287,89 @@
       }
     ],
     "updated_at": "2026-12-30T18:40:20.053Z"
+  },
+  {
+    "id": "soul-strike",
+    "slug": "soul-strike",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "소울 스트라이크",
+    "short_name": "소울스트라이크",
+    "seo_keywords": [
+      "소울 스트라이크 쿠폰",
+      "소울 스트라이크 리딤코드",
+      "소울 스트라이크 쿠폰번호"
+    ],
+    "developer": "Com2uS",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "방치형 핵앤슬래시 RPG 소울 스트라이크의 최신 공용 쿠폰 정보입니다.",
+    "description": "다양한 스킬과 액션을 즐길 수 있는 소울 스트라이크의 공용 쿠폰 코드를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "게임 보상",
+        "typical_amount": "미확인",
+        "usage": "성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 안 메뉴에서 설정 및 계정 탭으로 이동합니다.",
+      "CS code를 복사한 후 공식 쿠폰 등록 페이지에 접속합니다.",
+      "CS code와 쿠폰 코드를 입력하고 우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "소울 스트라이크 쿠폰은 어디에 입력하나요?",
+        "a": "게임 내 설정의 계정 탭에서 CS 코드를 확인한 뒤 공식 등록 페이지에서 입력하시면 됩니다."
+      }
+    ],
+    "updated_at": "2026-12-31T06:51:57.496Z"
+  },
+  {
+    "id": "pixel-slash-endless-adventure",
+    "slug": "pixel-slash-endless-adventure",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "픽셀슬래쉬 : 끝없는 모험",
+    "short_name": "픽셀슬래쉬",
+    "seo_keywords": [
+      "픽셀슬래쉬 쿠폰",
+      "픽셀슬래쉬 리딤코드",
+      "픽셀슬래쉬 쿠폰번호"
+    ],
+    "developer": "미확인",
+    "official_url": null,
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "픽셀 그래픽의 모험을 즐기는 픽셀슬래쉬 : 끝없는 모험의 유효 쿠폰 정보입니다.",
+    "description": "구글 플레이 인기 게임 1위 기념 등 다양한 보상을 받을 수 있는 쿠폰 코드를 제공합니다.",
+    "reward_table": [
+      {
+        "item": "기념 보상",
+        "typical_amount": "미확인",
+        "usage": "성장 재화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 프로필 메뉴를 엽니다.",
+      "쿠폰 입력 메뉴를 선택합니다.",
+      "코드를 입력하고 우편함에서 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰이 입력되지 않아요.",
+        "a": "만료된 코드이거나 이미 사용한 코드일 수 있으니 대소문자를 확인해 주세요."
+      }
+    ],
+    "updated_at": "2026-12-31T06:51:57.496Z"
   }
 ]

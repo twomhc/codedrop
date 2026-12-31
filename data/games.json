@@ -6805,5 +6805,289 @@
     "updated_at": "2026-12-30T18:38:24.159Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/cc/1e/b4cc1e2e-178b-679b-9775-f48c121569a9/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/e7/82/59e78239-894e-29ec-13e2-117b520ad253/_Uc544_Uc774_Ud3f0_2868x1320-copy-3.png/320x480bb.jpg"
+  },
+  {
+    "id": "immortal-rising",
+    "slug": "immortal-rising",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "이모탈 라이징: 불멸의 각성",
+    "short_name": "이모탈 라이징",
+    "seo_keywords": [
+      "이모탈 라이징 쿠폰",
+      "이모탈 라이징 리딤코드",
+      "이모탈 라이징 쿠폰번호"
+    ],
+    "developer": "게임토리",
+    "official_url": "https://game.naver.com/lounge/ImmortalRising/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "이모탈 라이징: 불멸의 각성 최신 공용 쿠폰 정보",
+    "description": "이모탈 라이징: 불멸의 각성에서 사용 가능한 공용 쿠폰 코드 목록입니다. 프로필 메뉴를 통해 간편하게 등록하세요.",
+    "reward_table": [
+      {
+        "item": "성장 재화",
+        "typical_amount": "다양함",
+        "usage": "전투력 강화"
+      }
+    ],
+    "redeem_steps": [
+      "메인 화면 왼쪽 위 프로필 누르기",
+      "[교환 코드] 선택 후 코드 입력",
+      "우편함에서 보상 받기"
+    ],
+    "faqs": [
+      {
+        "q": "이모탈 라이징 쿠폰은 어디에 입력하나요?",
+        "a": "메인 화면 좌측 상단의 프로필을 누른 뒤 [교환 코드] 메뉴에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T06:43:01.958Z",
+    "naver_lounge_id": "ImmortalRising",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjA4MThfMjc1/MDAxNzg3MDI4ODEwNTIy.opU4uNYUT3yqpxSa90o_1tHsC67CwMSVzQdZ-MLX5WQg.rOWY0TqZXDIefXaWYqWo2jN5W_GcvO3wJ5_c5jmWN8Ag.JPEG/3-%E5%A5%B6%E7%89%9B%E6%94%B9-512.jpg"
+  },
+  {
+    "id": "skill-wizard-idle",
+    "slug": "skill-wizard-idle",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "스킬 마법사 키우기",
+    "short_name": "스마키",
+    "seo_keywords": [
+      "스킬 마법사 키우기 쿠폰",
+      "스마키 리딤코드",
+      "스킬 마법사 키우기 쿠폰번호"
+    ],
+    "developer": "스마키 개발팀",
+    "official_url": "https://game.naver.com/lounge/Skill_Wizard_Idle",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Skill_Wizard_Idle",
+    "summary": "스킬 마법사 키우기 방치형 RPG",
+    "description": "스킬 마법사 키우기는 다양한 던전과 소환을 즐길 수 있는 방치형 게임입니다. 마법사와 함께 성장의 즐거움을 느껴보세요.",
+    "reward_table": [
+      {
+        "item": "루비",
+        "typical_amount": "20000",
+        "usage": "재화"
+      },
+      {
+        "item": "무기 소환권",
+        "typical_amount": "100",
+        "usage": "소환"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "우측 상단 버튼 - 설정 - 계정",
+      "쿠폰 사용 버튼을 통해 입력"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력은 어디서 하나요?",
+        "a": "설정 내 계정 탭에서 쿠폰 사용 버튼을 통해 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-31T06:51:13.377Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/7d/06/aa7d0656-f5ca-18f2-40c8-7a696ee98aeb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/ae/65/9eae6563-ced3-a4f2-6044-88230dee8d4d/iphone_banner_001.png/320x480bb.jpg"
+  },
+  {
+    "id": "spirit-king",
+    "slug": "spirit-king",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "정령킹 키우기",
+    "short_name": "정령킹",
+    "seo_keywords": [
+      "정령킹 키우기 쿠폰",
+      "정령킹 리딤코드",
+      "정령킹 키우기 쿠폰번호"
+    ],
+    "developer": "정령킹 개발팀",
+    "official_url": "https://game.naver.com/lounge/Spirit_King",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Spirit_King",
+    "summary": "귀여운 정령들과 함께하는 힐링 판타지 방치형 RPG",
+    "description": "정령킹 키우기는 귀여운 정령들과 함께 모험을 떠나는 힐링 판타지 게임입니다. 다양한 상자와 다이아 보상을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "500",
+        "usage": "재화"
+      },
+      {
+        "item": "신비한 상자",
+        "typical_amount": "100",
+        "usage": "아이템 상자"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "프로필 메뉴 이동",
+      "쿠폰 입력 선택 후 코드 등록"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력 방법이 어떻게 되나요?",
+        "a": "[프로필] > [쿠폰 입력]을 통해 사용하실 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-31T06:51:13.377Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/be/34/02be34ac-1030-4c2a-33cc-c9abb4ada76e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/fc/64/38fc6425-50b1-2f1b-ef29-81af45567178/SK_1222_iOS_Normal_KR.png/406x228bb.png"
+  },
+  {
+    "id": "demon-sword",
+    "slug": "demon-sword",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "요도봉인기",
+    "short_name": "요도봉인기",
+    "seo_keywords": [
+      "요도봉인기 쿠폰",
+      "요도봉인기 리딤코드",
+      "요도봉인기 쿠폰번호"
+    ],
+    "developer": "요도봉인기 개발팀",
+    "official_url": "https://game.naver.com/lounge/Demon_Sword",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Demon_Sword",
+    "summary": "무사들의 모험을 그린 액션 RPG",
+    "description": "요도봉인기는 무사들과 함께 기연을 찾아 떠나는 모바일 RPG 게임입니다.",
+    "reward_table": [
+      {
+        "item": "기연의 황금 열쇠",
+        "typical_amount": "5",
+        "usage": "아이템"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "설정 또는 쿠폰 메뉴",
+      "쿠폰 번호 입력"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 사용 기간은 언제까지인가요?",
+        "a": "무제한으로 사용하실 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-31T06:51:13.377Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/87/52/ab875272-50a1-6559-eb7e-e119ed2c32a8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c6/19/6c/c6196ce6-2aa5-6425-5959-a157df0dded7/9c3fded4-746d-4113-9cd1-8773353682ec_1242x2208_1_kor.jpg/392x696bb.jpg"
+  },
+  {
+    "id": "soul-eater-idle",
+    "slug": "soul-eater-idle",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "소울이터 키우기",
+    "short_name": "소울이터",
+    "seo_keywords": [
+      "소울이터 키우기 쿠폰",
+      "소울이터 리딤코드",
+      "소울이터 키우기 쿠폰번호"
+    ],
+    "developer": "크라켄게임즈",
+    "official_url": "https://game.naver.com/lounge/SoulEater_Idle",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "SoulEater_Idle",
+    "summary": "크라켄게임즈의 방치형 RPG 소울이터 키우기",
+    "description": "소울이터 키우기는 다양한 미궁과 성장을 즐길 수 있는 방치형 RPG 게임입니다. 새해 첫 개발자 노트 쿠폰을 만나보세요.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "6,000,000",
+        "usage": "재화"
+      },
+      {
+        "item": "소탕 의뢰서 묶음",
+        "typical_amount": "40",
+        "usage": "아이템"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "설정 메뉴 이동",
+      "쿠폰 입력란에 코드 입력"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 기한이 어떻게 되나요?",
+        "a": "일부 쿠폰은 기한 제한이 없으며, soul202701은 2027년 2월 1일 0시까지 사용 가능합니다."
+      }
+    ],
+    "updated_at": "2026-12-31T06:51:13.377Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/49/d1/0249d166-eb5d-97ff-32b1-2402726eae39/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/38/d9/9f38d997-89fb-9b47-4e2c-b4296adecfeb/01.png/320x480bb.jpg"
+  },
+  {
+    "id": "topisekai",
+    "slug": "topisekai",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "성녀전쟁",
+    "short_name": "성녀전쟁",
+    "seo_keywords": [
+      "성녀전쟁 쿠폰",
+      "성녀전쟁 리딤코드",
+      "성녀전쟁 선물코드"
+    ],
+    "developer": "성녀전쟁 개발팀",
+    "official_url": "https://game.naver.com/lounge/topisekai",
+    "redeem_url": "https://official.topisekai.com/welfare",
+    "redeem_url_template": null,
+    "naver_lounge_id": "topisekai",
+    "summary": "전생자들과 함께하는 성녀전쟁 모바일 RPG",
+    "description": "성녀전쟁은 전생자들을 위한 다양한 모험과 이벤트가 준비된 모바일 RPG입니다.",
+    "reward_table": [
+      {
+        "item": "신년 기념 특별 보상",
+        "typical_amount": "1",
+        "usage": "이벤트 보상"
+      }
+    ],
+    "redeem_steps": [
+      "공식 사이트 접속 후 로그인",
+      "우측 상단 메뉴 → 선물 코드 교환 클릭",
+      "유저 ID와 선물 코드 입력 후 사용"
+    ],
+    "faqs": [
+      {
+        "q": "선물 코드는 어디서 입력하나요?",
+        "a": "공식 홈페이지의 선물 코드 교환 페이지에서 입력하실 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-31T06:51:13.377Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/f6/5b/ccf65b29-a31c-d9da-7388-d347f46e0221/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/32/8b/f4328b4e-8cfb-a561-8295-462ffc3241c0/KR_1320x2868_1.jpg/320x480bb.jpg"
   }
 ]
