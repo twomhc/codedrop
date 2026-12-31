@@ -45,7 +45,7 @@
     "starts_at": "2026-12-31T12:40:54.547Z",
     "expires_at": null,
     "is_flash": true,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GejQzZ3RJaUNNOFFCdDBCb056TFpieEszejFBNXlUTG9Ma1FHcWFoR3hVUWZkVHFicGE1TGRHY1hyZklsUE1PRWhqZFZIdFBjUzllMlpCd1XSAVtBVV95cUxPYllJcU1idW9aQk9hblhUVjZHX25LcEpNaDU5eDRkMmxGVFEzUHU5cEJfb3FBSDY5aGxaV1dRVDg0YnU2QlhZTGRsRmZUMHNROHNpdk5NcFpxOExv?oc=5",
     "verified_at": "2026-12-31T12:40:54.547Z"
@@ -1064,14 +1064,14 @@
     "offer_type": "redeem_code",
     "title": "원신 스페셜 EP 리딤 코드",
     "reward_summary": "원석 x30, 영웅의 경험 x2, 모라 x20,000",
-    "note": "우편함으로 보상 지급 (유효기간 30일)",
+    "note": "게임 내 우편으로 지급 (유효기간 30일)",
     "starts_at": "2026-12-30T08:51:14.899Z",
     "expires_at": "2027-01-31T01:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "flash_watcher",
     "source_url": "https://www.youtube.com/watch?v=SxHfR-ubt_A",
-    "verified_at": "2026-12-31T11:42:23.349Z"
+    "verified_at": "2026-12-31T12:49:28.539Z"
   },
   {
     "id": "samgukji-nanse-gyekjeon-park666",
