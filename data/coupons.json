@@ -5,16 +5,16 @@
     "category": "mobile-game",
     "code": "GENSHIN2026RADIO",
     "offer_type": "redeem_code",
-    "title": "원신 2026 특별 라디오 리딤코드",
+    "title": "원신 특별 라디오 리딤코드",
     "reward_summary": "원석 x30, 영웅의 경험 x3, 정제용 마법 광물 x3",
-    "note": "우편함으로 지급, 우편 유효기간 30일",
+    "note": "교환 가능 수량 소진 시 조기 마감될 수 있음",
     "starts_at": "2026-12-31T13:57:06.841Z",
     "expires_at": "2027-01-14T00:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "flash_watcher",
     "source_url": "https://www.youtube.com/watch?v=UMBscyHucDE",
-    "verified_at": "2026-12-31T14:51:40.106Z"
+    "verified_at": "2026-12-31T15:44:57.617Z"
   },
   {
     "id": "trickcal-revive-1798720854547",
@@ -861,7 +861,7 @@
     "starts_at": "2026-12-30T18:37:42.778Z",
     "expires_at": "2026-12-31T23:59:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Star_Sailors/board/detail/8622653",
     "verified_at": "2026-12-30T18:37:42.778Z"
@@ -1079,16 +1079,16 @@
     "category": "mobile-game",
     "code": "TSARITSA",
     "offer_type": "redeem_code",
-    "title": "원신 스페셜 EP 「And the Snow Falls」 리딤코드",
+    "title": "원신 스페셜 EP MV 리딤코드",
     "reward_summary": "원석 x30, 영웅의 경험 x2, 모라 x20,000",
-    "note": "우편함으로 지급, 우편 유효기간 30일",
+    "note": "우편 유효 기간 30일",
     "starts_at": "2026-12-30T08:51:14.899Z",
     "expires_at": "2027-01-31T01:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "flash_watcher",
     "source_url": "https://www.youtube.com/watch?v=SxHfR-ubt_A",
-    "verified_at": "2026-12-31T14:51:40.106Z"
+    "verified_at": "2026-12-31T15:44:57.617Z"
   },
   {
     "id": "samgukji-nanse-gyekjeon-park666",
@@ -1377,7 +1377,7 @@
     "starts_at": "2026-12-29T12:43:18.364Z",
     "expires_at": "2026-12-31T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Raising_Souls/board/detail/8638934",
     "verified_at": "2026-12-31T06:50:25.304Z"
@@ -2196,7 +2196,7 @@
     "starts_at": "2026-12-28T06:55:49.688Z",
     "expires_at": "2026-12-31T23:59:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/MOOKHON/board/detail/8634804",
     "verified_at": "2026-12-30T12:36:15.159Z"
@@ -2519,7 +2519,7 @@
     "starts_at": "2026-12-28T06:54:00.240Z",
     "expires_at": "2026-12-31T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/DragonW/board/detail/8634235",
     "verified_at": "2026-12-31T12:38:02.171Z"
@@ -2692,7 +2692,7 @@
     "starts_at": "2026-12-27T06:32:06.336Z",
     "expires_at": "2026-12-31T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/DragonW/board/detail/8631304",
     "verified_at": "2026-12-31T12:38:02.171Z"
@@ -2984,7 +2984,7 @@
     "starts_at": "2026-12-26T12:29:51.102Z",
     "expires_at": "2027-01-01T00:00:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/MiniHeroesReborn/board/detail/8628544",
     "verified_at": "2026-12-31T06:49:51.801Z"
@@ -3188,7 +3188,7 @@
     "starts_at": "2026-12-26T06:32:31.797Z",
     "expires_at": "2026-12-31T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Dynasty_Warriors_Overlords/board/detail/8628983",
     "verified_at": "2026-12-31T06:49:46.352Z"
@@ -3528,7 +3528,7 @@
     "starts_at": "2026-12-26T06:30:12.480Z",
     "expires_at": "2026-12-31T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/DragonW/board/detail/8628668",
     "verified_at": "2026-12-31T12:38:02.171Z"
@@ -3613,7 +3613,7 @@
     "starts_at": "2026-12-26T00:31:09.271Z",
     "expires_at": "2026-12-31T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Max_Level_Idle/board/detail/8626385",
     "verified_at": "2026-12-27T12:28:41.507Z"
@@ -3630,7 +3630,7 @@
     "starts_at": "2026-12-26T00:31:04.991Z",
     "expires_at": "2027-01-01T00:00:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Nostalgic_Corner_Store/board/detail/8621725",
     "verified_at": "2026-12-31T00:32:19.731Z"
@@ -3715,7 +3715,7 @@
     "starts_at": "2026-12-26T00:30:59.548Z",
     "expires_at": "2026-12-31T23:59:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Watcher_of_Realms/board/detail/8613190",
     "verified_at": "2026-12-27T00:28:19.955Z"
@@ -3817,7 +3817,7 @@
     "starts_at": "2026-12-26T00:31:13.321Z",
     "expires_at": "2026-12-31T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/bbhero/board/detail/8625652",
     "verified_at": "2026-12-31T12:39:12.020Z"
@@ -3902,7 +3902,7 @@
     "starts_at": "2026-12-25T18:30:41.341Z",
     "expires_at": "2026-12-31T23:59:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/wuxia/board/detail/8623261",
     "verified_at": "2026-12-31T06:48:36.987Z"
@@ -4041,7 +4041,7 @@
     "starts_at": "2026-12-26T00:31:04.991Z",
     "expires_at": "2026-12-31T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Flower_Town_Story/board/detail/8626934",
     "verified_at": "2026-12-26T00:31:04.991Z"
@@ -4109,7 +4109,7 @@
     "starts_at": "2026-12-26T00:30:59.548Z",
     "expires_at": "2026-12-31T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/ACECRAFT/board/detail/8627123",
     "verified_at": "2026-12-31T06:49:09.207Z"
@@ -4194,7 +4194,7 @@
     "starts_at": "2026-12-25T15:01:39.105Z",
     "expires_at": "2026-12-31T23:59:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Age_of_Empires_Mobile/board/detail/8627561",
     "verified_at": "2026-12-28T00:32:01.351Z"
@@ -4585,7 +4585,7 @@
     "starts_at": "2026-12-26T00:30:20.897Z",
     "expires_at": "2026-12-31T23:59:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Inferno_Nine/board/detail/8621427",
     "verified_at": "2026-12-28T18:34:29.865Z"
@@ -4602,7 +4602,7 @@
     "starts_at": "2026-12-26T00:30:20.897Z",
     "expires_at": "2026-12-31T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Ghostvengers/board/detail/8601673",
     "verified_at": "2026-12-26T00:30:20.897Z"
@@ -4738,7 +4738,7 @@
     "starts_at": "2026-12-26T00:30:05.510Z",
     "expires_at": "2026-12-31T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/DragonW/board/detail/8625844",
     "verified_at": "2026-12-31T12:38:02.171Z"
@@ -6081,7 +6081,7 @@
     "starts_at": "2026-12-26T00:30:17.133Z",
     "expires_at": "2026-12-31T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/cheonsangbim2/board/detail/8625387",
     "verified_at": "2026-12-26T06:30:44.161Z"
@@ -7067,7 +7067,7 @@
     "starts_at": "2026-12-26T00:30:12.677Z",
     "expires_at": "2026-12-31T23:59:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Origin_of_Chaos/board/detail/8624799",
     "verified_at": "2026-12-31T12:38:17.512Z"
@@ -9839,7 +9839,7 @@
     "starts_at": "2026-12-24T22:57:14.003Z",
     "expires_at": "2026-12-31T23:59:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://coupon.netmarble.com/rfnext",
     "verified_at": "2026-12-24T22:57:14.003Z"
@@ -10893,7 +10893,7 @@
     "starts_at": "2026-12-26T00:30:05.510Z",
     "expires_at": "2026-12-31T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/DragonW/board/detail/8601668",
     "verified_at": "2026-12-26T00:30:05.510Z"
@@ -10910,7 +10910,7 @@
     "starts_at": "2026-12-26T00:30:05.510Z",
     "expires_at": "2026-12-31T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/DragonW/board/detail/8604911",
     "verified_at": "2026-12-27T00:27:29.975Z"
@@ -10927,7 +10927,7 @@
     "starts_at": "2026-12-26T00:30:05.510Z",
     "expires_at": "2026-12-31T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/DragonW/board/detail/8608629",
     "verified_at": "2026-12-28T00:31:32.347Z"
