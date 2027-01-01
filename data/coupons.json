@@ -1453,16 +1453,16 @@
     "category": "mobile-game",
     "code": "GENSHIN2026RADIO",
     "offer_type": "redeem_code",
-    "title": "원신 특별 라디오 리딤 코드",
-    "reward_summary": "원석 x30, 영웅의 경험 x3, 정제용 마법 광물 x3",
-    "note": "교환 가능 수량 제한으로 조기 종료될 수 있음",
+    "title": "원신 2026 특별 라디오 리딤코드",
+    "reward_summary": "원석x30, 영웅의 경험x3, 정제용 마법 광물x3",
+    "note": "교환 가능 수량이 제한되어 있어 조기 종료될 수 있습니다.",
     "starts_at": "2026-12-31T13:57:06.841Z",
     "expires_at": "2027-01-14T00:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "flash_watcher",
     "source_url": "https://www.youtube.com/watch?v=UMBscyHucDE",
-    "verified_at": "2027-01-01T11:25:38.204Z"
+    "verified_at": "2027-01-01T12:22:48.676Z"
   },
   {
     "id": "trickcal-revive-1798720854547",
