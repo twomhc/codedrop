@@ -743,50 +743,6 @@
     "stove_id": "epicseven"
   },
   {
-    "id": "samgukji-go-idle",
-    "slug": "samgukji-go-idle",
-    "entity_type": "game",
-    "category": "mobile-game",
-    "platforms": [
-      "iOS",
-      "Android"
-    ],
-    "name": "삼국지 GO! : 방치형 키우기 RPG",
-    "short_name": "삼국지GO",
-    "seo_keywords": [
-      "삼국지 GO 쿠폰",
-      "삼국지GO 방치형 쿠폰",
-      "삼국지GO 코드"
-    ],
-    "developer": "highbrow",
-    "official_url": "https://game.naver.com/lounge/Three_Kingdoms_Go/home",
-    "redeem_url": null,
-    "redeem_url_template": null,
-    "summary": "삼국지 GO! : 방치형 키우기 RPG 최신 공용 쿠폰 코드와 보상 정보",
-    "description": "삼국지 GO! : 방치형 키우기 RPG에서 사용 가능한 유효한 공용 쿠폰 코드 모음입니다. 설정 메뉴에서 간편하게 등록할 수 있습니다.",
-    "reward_table": [
-      {
-        "item": "장수 소환권",
-        "typical_amount": "다량",
-        "usage": "장수 획득"
-      }
-    ],
-    "redeem_steps": [
-      "게임에 접속합니다.",
-      "설정 메뉴를 엽니다.",
-      "쿠폰 입력란에 코드를 입력하고 보상을 수령합니다."
-    ],
-    "faqs": [
-      {
-        "q": "쿠폰 입력은 어디서 하나요?",
-        "a": "게임 내 설정 메뉴에서 쿠폰 코드를 입력할 수 있습니다."
-      }
-    ],
-    "updated_at": "2026-12-25T05:39:05.899Z",
-    "naver_lounge_id": "Three_Kingdoms_Go",
-    "image": "https://nng-phinf.pstatic.net/MjAyNjExMTFfMTM4/MDAxNzk0Mzc2ODU1Mjg3.IHesIEJeTaJCb-_XoHelSFLWTKL6U4Wpf3DSEOCD3tQg.Wb-yRwOi8yfPJYa4LlbTNemTZoS7JatWOzvxtMQehwMg.PNG/16_icon_512x512.png"
-  },
-  {
     "id": "kingshot",
     "slug": "kingshot",
     "entity_type": "game",

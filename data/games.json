@@ -7947,5 +7947,184 @@
     "updated_at": "2026-12-31T18:36:25.190Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/bb/10/09bb1022-e0ae-eac0-f051-980944a46e96/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/ad/a5/d0ada5d0-37c5-f2c9-d906-34aaf3751c75/iPhone-6_U002c9-1.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "samgukji-go-idle",
+    "slug": "samgukji-go-idle",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "삼국지 GO! : 방치형 키우기 RPG",
+    "short_name": "삼국지GO",
+    "seo_keywords": [
+      "삼국지 GO 쿠폰",
+      "삼국지GO 방치형 쿠폰",
+      "삼국지GO 코드"
+    ],
+    "developer": "highbrow",
+    "official_url": "https://game.naver.com/lounge/Three_Kingdoms_Go/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "summary": "삼국지 GO! : 방치형 키우기 RPG 최신 공용 쿠폰 코드와 보상 정보",
+    "description": "삼국지 GO! : 방치형 키우기 RPG에서 사용 가능한 유효한 공용 쿠폰 코드 모음입니다. 설정 메뉴에서 간편하게 등록할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "장수 소환권",
+        "typical_amount": "다량",
+        "usage": "장수 획득"
+      }
+    ],
+    "redeem_steps": [
+      "게임에 접속합니다.",
+      "설정 메뉴를 엽니다.",
+      "쿠폰 입력란에 코드를 입력하고 보상을 수령합니다."
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력은 어디서 하나요?",
+        "a": "게임 내 설정 메뉴에서 쿠폰 코드를 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2026-12-25T05:39:05.899Z",
+    "naver_lounge_id": "Three_Kingdoms_Go",
+    "image": "https://nng-phinf.pstatic.net/MjAyNjExMTFfMTM4/MDAxNzk0Mzc2ODU1Mjg3.IHesIEJeTaJCb-_XoHelSFLWTKL6U4Wpf3DSEOCD3tQg.Wb-yRwOi8yfPJYa4LlbTNemTZoS7JatWOzvxtMQehwMg.PNG/16_icon_512x512.png"
+  },
+  {
+    "id": "dragonnest-world",
+    "slug": "dragonnest-world",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "드래곤네스트 월드",
+    "short_name": "드래곤네스트월드",
+    "seo_keywords": [
+      "드래곤네스트 월드 쿠폰",
+      "드래곤네스트 월드 리딤코드",
+      "드래곤네스트 월드 쿠폰번호"
+    ],
+    "developer": "개발사 미정",
+    "official_url": "https://game.naver.com/lounge/DragonnestWorld",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "DragonnestWorld",
+    "summary": "드래곤네스트 월드 공식 주간 및 새해 기념 리딤코드 정보",
+    "description": "인기 모바일 게임 드래곤네스트 월드의 공용 쿠폰 및 리딤코드 정보를 제공합니다. 게임 내 혜택 메뉴에서 코드를 입력하여 다양한 보상을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "강화석 / 잠재력 원석",
+        "typical_amount": "200개",
+        "usage": "장비 강화 및 성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 상단 [혜택] 메뉴 진입",
+      "좌측 [코드 입력 보상] 탭 선택",
+      "교환 코드 입력 후 [받기] 버튼 클릭"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력은 어디서 하나요?",
+        "a": "게임 내 상단 '혜택' 메뉴의 '코드 입력 보상'에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2027-01-01T00:35:14.625Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/81/d4/0f81d47a-7726-cd60-bb38-efb7ffae120f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/97/cb/2f97cbb7-5ab7-aa7f-e3b3-ab1caed7a3b6/_U6d77_U62a52868x1320_01.png/320x480bb.jpg"
+  },
+  {
+    "id": "hero-clash",
+    "slug": "hero-clash",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "히어로 클래시",
+    "short_name": "히어로클래시",
+    "seo_keywords": [
+      "히어로 클래시 쿠폰",
+      "히어로 클래시 리딤코드",
+      "히어로클래시 쿠폰번호"
+    ],
+    "developer": "Q1",
+    "official_url": "https://game.naver.com/lounge/Hero_Clash",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Hero_Clash",
+    "summary": "히어로 클래시 1월 특별 깜짝 선물 교환 코드",
+    "description": "방치형 RPG 히어로 클래시의 신년 기념 공용 교환 코드 정보입니다. 프로필 메뉴를 통해 코드를 입력하고 보상을 받으세요.",
+    "reward_table": [
+      {
+        "item": "이벤트 재화",
+        "typical_amount": "1개",
+        "usage": "성장 및 소환"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 프로필 사진 클릭",
+      "교환 코드 메뉴 선택",
+      "교환 코드 입력 후 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 유효기간은 언제까지인가요?",
+        "a": "1월 31일까지 사용 가능합니다."
+      }
+    ],
+    "updated_at": "2027-01-01T00:35:14.625Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/13/0e/fd130e4b-66e1-9c74-8216-79df30f33e6a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/ee/d7/2eeed7bd-6646-cc23-1ae7-580fe231c377/_U753b_U677f_1.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "samguk-origin",
+    "slug": "samguk-origin",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "삼국지 오리진",
+    "short_name": "삼국지오리진",
+    "seo_keywords": [
+      "삼국지 오리진 쿠폰",
+      "삼국지 오리진 리딤코드",
+      "삼국지오리진 쿠폰번호"
+    ],
+    "developer": "개발사 미정",
+    "official_url": "https://game.naver.com/lounge/Samguk_Origin",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Samguk_Origin",
+    "summary": "삼국지 오리진 신정 기념 교환 코드",
+    "description": "전략 시뮬레이션 게임 삼국지 오리진의 신년 맞이 교환 코드입니다. 황금 및 다양한 아이템을 획득할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "황금",
+        "typical_amount": "300",
+        "usage": "상점 구매 및 가속"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 이벤트 메뉴 진입",
+      "교환 코드 입력 탭 선택",
+      "코드 입력 후 수령"
+    ],
+    "faqs": [
+      {
+        "q": "교환코드 사용 기한은 언제인가요?",
+        "a": "1월 4일 00:00까지 사용 가능합니다."
+      }
+    ],
+    "updated_at": "2027-01-01T00:35:14.625Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/87/4f/93874fdf-6842-3703-c2ea-40980a83afc1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/ee/10/11ee10e4-2e97-e6c2-05c0-41afe641c420/krpt-E9-20241219-1242x2688-1.jpg/320x480bb.jpg"
   }
 ]
