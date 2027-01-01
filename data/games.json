@@ -8126,5 +8126,291 @@
     "updated_at": "2027-01-01T00:35:14.625Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/87/4f/93874fdf-6842-3703-c2ea-40980a83afc1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/ee/10/11ee10e4-2e97-e6c2-05c0-41afe641c420/krpt-E9-20241219-1242x2688-1.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "survivorio",
+    "slug": "survivorio",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "탕탕특공대",
+    "short_name": "탕탕특공대",
+    "seo_keywords": [
+      "탕탕특공대 쿠폰",
+      "탕탕특공대 기프트코드"
+    ],
+    "developer": "Habby",
+    "official_url": "https://game.naver.com/lounge/Survivorio",
+    "redeem_url": "https://gift.survivorio.com/",
+    "redeem_url_template": null,
+    "naver_lounge_id": "Survivorio",
+    "summary": "몰려오는 적들을 물리치는 로그라이크 생존 게임",
+    "description": "탕탕특공대는 수많은 몬스터 사이에서 살아남는 인기 모바일 로그라이크 게임입니다. 시즌별 기프트코드를 공식 라운지를 통해 제공합니다.",
+    "reward_table": [
+      {
+        "item": "보석",
+        "typical_amount": "200개",
+        "usage": "재화"
+      },
+      {
+        "item": "이령 조각",
+        "typical_amount": "3개",
+        "usage": "캐릭터 조각"
+      },
+      {
+        "item": "특별 행동권",
+        "typical_amount": "10개",
+        "usage": "행동력"
+      }
+    ],
+    "redeem_steps": [
+      "공식 교환 페이지 방문",
+      "특공대 ID(플레이어 ID) 입력",
+      "기프트코드 및 인증번호 입력 후 교환"
+    ],
+    "faqs": [
+      {
+        "q": "코드가 입력되지 않아요.",
+        "a": "영문 대소문자를 정확히 구분했는지 확인하고 브라우저를 변경해 시도해 보세요."
+      }
+    ],
+    "updated_at": "2027-01-01T06:54:36.144Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/43/f2/2243f20a-c7a5-e22a-61b6-7179e7f70877/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/bf/90/ebbf9039-d9bd-4647-92aa-4f07a428c765/ec44fc1a-fcd7-4c5f-b8e0-856aff98e6b9_1.png/392x696bb.png"
+  },
+  {
+    "id": "yulgang-return",
+    "slug": "yulgang-return",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "열혈강호:귀환",
+    "short_name": "열혈강호귀환",
+    "seo_keywords": [
+      "열혈강호귀환 쿠폰",
+      "열혈강호귀환 교환코드"
+    ],
+    "developer": "Yulgang Return",
+    "official_url": "https://game.naver.com/lounge/yulgangreturn",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "yulgangreturn",
+    "summary": "무협 세계관을 배경으로 한 MMORPG",
+    "description": "열혈강호:귀환은 원작 무협의 감성을 살린 모바일 MMORPG입니다. 새해 맞이 등 다양한 이벤트를 통해 성장에 필요한 아이템을 쿠폰으로 제공합니다.",
+    "reward_table": [
+      {
+        "item": "현무환",
+        "typical_amount": "3개",
+        "usage": "성장 재화"
+      },
+      {
+        "item": "귀속 강호전",
+        "typical_amount": "8,888개",
+        "usage": "게임 화폐"
+      }
+    ],
+    "redeem_steps": [
+      "메인 화면의 이벤트 메뉴 이동",
+      "교환코드 및 선물 코드 교환 선택",
+      "쿠폰 코드 입력 후 우편함 확인"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 교환이 안 될 때가 있나요?",
+        "a": "통합 서버에서는 교환이 불가능할 수 있으므로 현발파 지도에서 교환하는 것을 권장합니다."
+      }
+    ],
+    "updated_at": "2027-01-01T06:54:36.144Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/95/37/f195374c-e743-acd0-3ac5-bec623f0bfce/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/66/57/cb6657ac-c84b-1957-be92-234871a6fe47/kv.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "japtemrpg",
+    "slug": "japtemrpg",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "잡템키우기 RPG",
+    "short_name": "잡템키우기",
+    "seo_keywords": [
+      "잡템키우기 쿠폰",
+      "잡템키우기 RPG 리딤코드"
+    ],
+    "developer": "Japtem RPG",
+    "official_url": "https://game.naver.com/lounge/japtemrpg",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "japtemrpg",
+    "summary": "끊임없이 아이템을 파밍하고 성장하는 방치형 RPG",
+    "description": "잡템키우기 RPG는 다양한 아이템 파밍과 캐릭터 성장의 재미를 주는 방치형 모바일 게임입니다. 특별 이벤트 쿠폰을 통해 루비 및 장비 뽑기권을 지급합니다.",
+    "reward_table": [
+      {
+        "item": "루비",
+        "typical_amount": "300개",
+        "usage": "재화"
+      },
+      {
+        "item": "외형 뽑기권",
+        "typical_amount": "10장",
+        "usage": "외형 획득"
+      },
+      {
+        "item": "강화석",
+        "typical_amount": "100개",
+        "usage": "장비 강화"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속 후 메뉴 선택",
+      "설정 내 쿠폰 입력 메뉴 이동",
+      "쿠폰 코드 입력"
+    ],
+    "faqs": [
+      {
+        "q": "대소문자 구분이 있나요?",
+        "a": "쿠폰 코드는 대소문자를 구별하지 않습니다."
+      }
+    ],
+    "updated_at": "2027-01-01T06:54:36.144Z"
+  },
+  {
+    "id": "fate-war",
+    "slug": "fate-war",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "페이트 워",
+    "short_name": "페이트 워",
+    "seo_keywords": [
+      "페이트 워 쿠폰",
+      "페이트 워 패키지코드"
+    ],
+    "developer": "IGG",
+    "official_url": "https://game.naver.com/lounge/Fate_War",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Fate_War",
+    "summary": "신화 속 위협에 맞서는 생존 전략 SLG 게임",
+    "description": "페이트 워는 천지변화와 신화적 위협 속에서 부족을 이끌며 생존하는 전략 시뮬레이션 모바일 게임입니다. 신년 혜택 코드를 통해 게임 플레이를 지원합니다.",
+    "reward_table": [
+      {
+        "item": "성장 및 자원 패키지",
+        "typical_amount": "1개",
+        "usage": "건설 및 출정"
+      }
+    ],
+    "redeem_steps": [
+      "개인 프로필 탭 이동",
+      "설정 메뉴 선택 후 패키지 코드 입력",
+      "iOS 유저는 공식 웹 교환 링크 이용"
+    ],
+    "faqs": [
+      {
+        "q": "iOS 기기에서는 코드를 어떻게 쓰나요?",
+        "a": "공식 라운지에 안내된 별도의 iOS 코드 사용 링크를 통해 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2027-01-01T06:54:36.144Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/0b/1d/570b1d45-c42f-f352-d7e4-7239a14ffad0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/b3/b6/fcb3b6d7-0ff7-405f-2eb9-c188f01f8f4e/kr-_U771f_U5b9e_U6c14_U5019.jpg/392x696bb.jpg"
+  },
+  {
+    "id": "viking-rise",
+    "slug": "viking-rise",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "바이킹 라이즈",
+    "short_name": "바이킹 라이즈",
+    "seo_keywords": [
+      "바이킹 라이즈 쿠폰",
+      "바이킹 라이즈 선물코드"
+    ],
+    "developer": "IGG",
+    "official_url": "https://game.naver.com/lounge/Viking_Rise",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Viking_Rise",
+    "summary": "발할라의 영광을 향해 항해하는 바이킹 전략 게임",
+    "description": "바이킹 라이즈는 북유럽 신화와 바이킹 문화를 바탕으로 한 전략 시뮬레이션 게임입니다. 새해 기념 선물 코드를 통해 다양한 혜택을 제공합니다.",
+    "reward_table": [
+      {
+        "item": "새해 선물 패키지",
+        "typical_amount": "1개",
+        "usage": "성장 지원"
+      }
+    ],
+    "redeem_steps": [
+      "메인 인터페이스 왼쪽 상단 프로필 탭",
+      "설정 메뉴 선택",
+      "선물 코드 교환 메뉴에서 코드 입력"
+    ],
+    "faqs": [
+      {
+        "q": "선물 코드는 계정당 몇 번 쓸 수 있나요?",
+        "a": "족장 ID당 1회만 선착순으로 사용 가능합니다."
+      }
+    ],
+    "updated_at": "2027-01-01T06:54:36.144Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/d4/f3/3bd4f3d9-a232-f326-094f-23fc4b44cd93/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/17/3f/ca173f5a-0db8-0b79-b135-a4c20f572205/2778_U00d71284KR.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "nba-basketball-world-2026",
+    "slug": "nba-basketball-world-2026",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "NBA Basketball World 2026",
+    "short_name": "NBA 바스켓볼 월드",
+    "seo_keywords": [
+      "NBA Basketball World 2026 쿠폰",
+      "NBA 바스켓볼 월드 기프트코드"
+    ],
+    "developer": "NBA Basketball World",
+    "official_url": "https://game.naver.com/lounge/NBABW2026",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "NBABW2026",
+    "summary": "코트 위에서 즐기는 실사형 농구 모바일 게임",
+    "description": "NBA Basketball World 2026은 농구 팬들을 위한 실감 나는 모바일 스포츠 게임입니다. 새해를 맞아 기프트 코드를 배포하여 유저들의 플레이를 돕습니다.",
+    "reward_table": [
+      {
+        "item": "새해 선물 상자",
+        "typical_amount": "1개",
+        "usage": "인게임 보상"
+      }
+    ],
+    "redeem_steps": [
+      "게임 내 설정 또는 이벤트 메뉴 접속",
+      "기프트 코드 입력 창에서 코드 입력"
+    ],
+    "faqs": [
+      {
+        "q": "교환 마감일은 언제인가요?",
+        "a": "1월 15일까지 교환할 수 있습니다."
+      }
+    ],
+    "updated_at": "2027-01-01T06:54:36.144Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/c5/9d/56c59d10-4dcb-5cfe-21a5-3019c8116f40/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/7b/4b/fc7b4b5c-b891-b03c-3818-44186f3ad8fb/1.jpg/320x480bb.jpg"
   }
 ]
