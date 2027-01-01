@@ -8412,5 +8412,65 @@
     "updated_at": "2027-01-01T06:54:36.144Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/c5/9d/56c59d10-4dcb-5cfe-21a5-3019c8116f40/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/7b/4b/fc7b4b5c-b891-b03c-3818-44186f3ad8fb/1.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "stella-knights",
+    "slug": "stella-knights",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "스텔라 나이츠",
+    "short_name": "스텔라나이츠",
+    "seo_keywords": [
+      "스텔라 나이츠 쿠폰",
+      "스텔라 나이츠 리딤코드",
+      "스텔라 나이츠 쿠폰번호"
+    ],
+    "developer": "스텔라 나이츠 개발사",
+    "official_url": "https://game.naver.com/lounge/Stella_Knights",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Stella_Knights",
+    "summary": "빛과 어둠이 뒤섞인 별들의 바다를 배경으로 펼쳐지는 수집형 모바일 RPG",
+    "description": "스텔라 나이츠는 아름다운 그래픽과 매력적인 캐릭터들과 함께 별들의 여정을 떠나는 모바일 게임입니다. 공식 라운지를 통해 다양한 보상을 제공하는 쿠폰 이벤트를 진행하고 있습니다.",
+    "reward_table": [
+      {
+        "item": "아르카나 소환권",
+        "typical_amount": "5",
+        "usage": "캐릭터 및 아이템 소환"
+      },
+      {
+        "item": "별의 결정(무료)",
+        "typical_amount": "300",
+        "usage": "재화"
+      },
+      {
+        "item": "모라",
+        "typical_amount": "30,000",
+        "usage": "골드 재화"
+      },
+      {
+        "item": "스태미나",
+        "typical_amount": "30",
+        "usage": "행동력"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "게임설정 메뉴 이동",
+      "계정 탭 내 쿠폰 등록 메뉴 선택 및 입력"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰은 계정당 몇 번 쓸 수 있나요?",
+        "a": "계정당 1회만 사용할 수 있습니다."
+      }
+    ],
+    "updated_at": "2027-01-01T12:41:41.957Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/56/7a/47567a4f-0f76-0389-b0b3-8da3e29bd7cd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4b/18/8b/4b188b7c-97f7-47b7-8d42-ccb4260fbed6/SK_I_KR_ASO1_2608_2688x1242.jpg/320x480bb.jpg"
   }
 ]
