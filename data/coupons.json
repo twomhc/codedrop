@@ -773,16 +773,16 @@
     "category": "mobile-game",
     "code": "GENSHIN2026RADIO",
     "offer_type": "redeem_code",
-    "title": "원신 특별 라디오 리딤코드",
+    "title": "원신 2026 특별 라디오 리딤코드",
     "reward_summary": "원석 x30, 영웅의 경험 x3, 정제용 마법 광물 x3",
-    "note": "교환 가능 수량 제한으로 조기 종료될 수 있음",
+    "note": "교환 가능 수량 제한 조기 종료 가능",
     "starts_at": "2026-12-31T13:57:06.841Z",
     "expires_at": "2027-01-14T00:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "flash_watcher",
     "source_url": "https://www.youtube.com/watch?v=UMBscyHucDE",
-    "verified_at": "2027-01-01T02:00:06.238Z"
+    "verified_at": "2027-01-01T02:53:35.551Z"
   },
   {
     "id": "trickcal-revive-1798720854547",
@@ -1847,16 +1847,16 @@
     "category": "mobile-game",
     "code": "TSARITSA",
     "offer_type": "redeem_code",
-    "title": "원신 스페셜 EP MV 리딤코드",
+    "title": "원신 스페셜 EP 「And the Snow Falls」 리딤코드",
     "reward_summary": "원석 x30, 영웅의 경험 x2, 모라 x20,000",
-    "note": "우편 유효 기간 30일",
+    "note": "유효기간 내 사용 가능",
     "starts_at": "2026-12-30T08:51:14.899Z",
     "expires_at": "2027-01-31T01:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "flash_watcher",
     "source_url": "https://www.youtube.com/watch?v=SxHfR-ubt_A",
-    "verified_at": "2027-01-01T02:00:06.238Z"
+    "verified_at": "2027-01-01T02:53:35.551Z"
   },
   {
     "id": "samgukji-nanse-gyekjeon-park666",
