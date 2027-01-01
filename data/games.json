@@ -8472,5 +8472,95 @@
     "updated_at": "2027-01-01T12:41:41.957Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/56/7a/47567a4f-0f76-0389-b0b3-8da3e29bd7cd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4b/18/8b/4b188b7c-97f7-47b7-8d42-ccb4260fbed6/SK_I_KR_ASO1_2608_2688x1242.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "hero-adventure",
+    "slug": "hero-adventure",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "히어로 모험단",
+    "short_name": "히어로모험단",
+    "seo_keywords": [
+      "히어로 모험단 쿠폰",
+      "히어로 모험단 리딤코드",
+      "히어로 모험단 쿠폰번호"
+    ],
+    "developer": "개발사",
+    "official_url": "https://game.naver.com/lounge/adventureofheroes",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "adventureofheroes",
+    "summary": "히어로 모험단 모바일 게임",
+    "description": "히어로 모험단의 다양한 모험과 보상을 즐길 수 있는 모바일 게임입니다. 공식 라운지를 통해 최신 이벤트와 쿠폰 정보를 확인할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "레이드 던전권",
+        "typical_amount": "100",
+        "usage": "던전 입장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "설정 메뉴 이동",
+      "교환 코드 입력"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰은 어디서 입력하나요?",
+        "a": "게임 내 설정 -> 교환 코드 메뉴에서 입력할 수 있습니다."
+      }
+    ],
+    "updated_at": "2027-01-01T18:30:52.565Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/ef/e2/4fefe29b-006f-6fde-b9a2-c6c77d96c73a/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/4c/de/164cde19-1ad3-7763-aec1-75ed34dc8675/MXT-KV1-2688x1242.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "lucky-plant-defense",
+    "slug": "lucky-plant-defense",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "식물 운빨 디펜스",
+    "short_name": "식물운빨디펜스",
+    "seo_keywords": [
+      "식물 운빨 디펜스 쿠폰",
+      "식물 운빨 디펜스 리딤코드",
+      "식물 운빨 디펜스 쿠폰번호"
+    ],
+    "developer": "개발사",
+    "official_url": "https://game.naver.com/lounge/Lucky_Plant_Defense",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Lucky_Plant_Defense",
+    "summary": "식물 운빨 디펜스 모바일 게임",
+    "description": "운빨로 식물을 뽑고 디펜스를 즐기는 모바일 게임입니다. 다양한 유닛과 전략을 통해 스테이지를 클리어하세요.",
+    "reward_table": [
+      {
+        "item": "체력",
+        "typical_amount": "100",
+        "usage": "전투 플레이"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "설정 또는 쿠폰 메뉴 이동",
+      "쿠폰 번호 입력"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 보상은 어디로 지급되나요?",
+        "a": "게임 내 우편함으로 즉시 지급됩니다."
+      }
+    ],
+    "updated_at": "2027-01-01T18:30:52.565Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/e8/99/ebe899ae-fc23-bafb-990f-a94fb9de247d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/a0/02/08a002b9-106a-e0c4-9280-a17a690a23f9/_Uc81c_Ubaa9__Uc5c6_Uc74c-1.png/320x480bb.jpg"
   }
 ]
