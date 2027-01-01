@@ -1589,16 +1589,16 @@
     "category": "mobile-game",
     "code": "GENSHIN2026RADIO",
     "offer_type": "redeem_code",
-    "title": "원신 2026 특별 라디오 리딤 코드",
-    "reward_summary": "원석x30, 영웅의 경험x3, 정제용 마법 광물x3",
-    "note": "특별 리딤코드는 교환 가능 수량이 제한되어 있어 조기 종료될 수 있습니다.",
+    "title": "원신 2026 특별 라디오 리딤코드",
+    "reward_summary": "원석 x30, 영웅의 경험 x3, 정제용 마법 광물 x3",
+    "note": "특별 리딤코드는 교환 가능 수량이 제한되어 조기 종료될 수 있습니다.",
     "starts_at": "2026-12-31T13:57:06.841Z",
     "expires_at": "2027-01-14T00:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "flash_watcher",
     "source_url": "https://www.youtube.com/watch?v=UMBscyHucDE",
-    "verified_at": "2027-01-01T14:46:54.915Z"
+    "verified_at": "2027-01-01T15:45:09.184Z"
   },
   {
     "id": "trickcal-revive-1798720854547",
@@ -2550,7 +2550,7 @@
     "starts_at": "2026-12-30T12:36:30.523Z",
     "expires_at": "2027-01-01T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Raising_Souls/board/detail/8642240",
     "verified_at": "2027-01-01T12:40:09.215Z"
@@ -3114,7 +3114,7 @@
     "starts_at": "2026-12-29T07:03:50.856Z",
     "expires_at": "2027-01-01T23:59:59+09:00",
     "is_flash": true,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/24manru3/board/detail/8637607",
     "verified_at": "2026-12-29T07:03:50.856Z"
@@ -5231,7 +5231,7 @@
     "starts_at": "2026-12-26T00:31:04.991Z",
     "expires_at": "2027-01-01T23:59:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/HerosLandM/board/detail/8626073",
     "verified_at": "2026-12-31T06:49:29.965Z"
@@ -6016,7 +6016,7 @@
     "starts_at": "2026-12-25T18:30:34.367Z",
     "expires_at": "2027-01-01T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/INFINITE_Awakening/board/detail/8625909",
     "verified_at": "2026-12-25T18:30:34.367Z"
