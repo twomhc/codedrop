@@ -8562,5 +8562,145 @@
     "updated_at": "2027-01-01T18:30:52.565Z",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/e8/99/ebe899ae-fc23-bafb-990f-a94fb9de247d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/a0/02/08a002b9-106a-e0c4-9280-a17a690a23f9/_Uc81c_Ubaa9__Uc5c6_Uc74c-1.png/320x480bb.jpg"
+  },
+  {
+    "id": "archwitch-idle-rpg",
+    "slug": "archwitch-idle-rpg",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "최고의 마녀가 되자",
+    "short_name": "최고의마녀",
+    "seo_keywords": [
+      "최고의 마녀가 되자 쿠폰",
+      "최고의 마녀가 되자 리딤코드",
+      "최고의마녀 쿠폰번호"
+    ],
+    "developer": "Archwitch Studio",
+    "official_url": "https://game.naver.com/lounge/Archwitch_Idle_RPG/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Archwitch_Idle_RPG",
+    "summary": "마녀 육성 방치형 RPG 게임",
+    "description": "다양한 마녀를 소환하고 성장시키는 방치형 RPG 게임입니다. 신년맞이 특별 공용 쿠폰을 사용하여 풍성한 보상을 획득할 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "다이아",
+        "typical_amount": "2,027개",
+        "usage": "재화"
+      },
+      {
+        "item": "지팡이 소환권",
+        "typical_amount": "500개",
+        "usage": "소환"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "설정 또는 메뉴 이동",
+      "쿠폰 입력창에 코드 입력"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 입력은 어디서 하나요?",
+        "a": "게임 내 설정 메뉴의 쿠폰 입력창에서 등록할 수 있습니다."
+      }
+    ],
+    "updated_at": "2027-01-02T06:34:12.938Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/ea/df/f1eadffd-622e-e0c9-0c1a-d3552249bc3e/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/ca/de/f0cade30-811c-2171-3399-198383810323/iphone_1.png/320x480bb.jpg"
+  },
+  {
+    "id": "shiba-quest",
+    "slug": "shiba-quest",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "시바 모험단",
+    "short_name": "시바모험단",
+    "seo_keywords": [
+      "시바 모험단 쿠폰",
+      "시바 모험단 리딤코드",
+      "시바모험단 쿠폰번호"
+    ],
+    "developer": "Shiba Game",
+    "official_url": "https://game.naver.com/lounge/Shiba_Quest/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Shiba_Quest",
+    "summary": "귀여운 시바견들과 함께하는 모험 RPG",
+    "description": "귀여운 캐릭터들과 함께 모험을 떠나는 방치형 RPG 게임입니다. 이벤트 쿠폰을 통해 보석 등 다양한 보상을 받을 수 있습니다.",
+    "reward_table": [
+      {
+        "item": "보석",
+        "typical_amount": "20,000개",
+        "usage": "재화"
+      }
+    ],
+    "redeem_steps": [
+      "인게임 접속",
+      "커뮤니티 -> 좌측 상단 메뉴(≡) 선택",
+      "쿠폰 교환소에서 코드 입력"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 보상은 어디로 들어오나요?",
+        "a": "우편함을 통해 지급됩니다."
+      }
+    ],
+    "updated_at": "2027-01-02T06:34:12.938Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/7e/6b/907e6bb8-a4f8-157a-3253-1c172886c6b7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/2e/91/bf2e9127-f46e-906e-6613-4fbcbff28a1c/_Uc2a4_Ud06c_Ub9b0_Uc0f7_01_2796x1290.jpg/320x480bb.jpg"
+  },
+  {
+    "id": "become-a-lord",
+    "slug": "become-a-lord",
+    "entity_type": "game",
+    "category": "mobile-game",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "name": "펭귄 대모험 : 꽁꽁 방어전",
+    "short_name": "펭귄대모험",
+    "seo_keywords": [
+      "펭귄 대모험 쿠폰",
+      "펭귄대모험 꽁꽁방어전 리딤코드",
+      "펭귄대모험 쿠폰번호"
+    ],
+    "developer": "Popjoy",
+    "official_url": "https://game.naver.com/lounge/Become_a_lord/home",
+    "redeem_url": null,
+    "redeem_url_template": null,
+    "naver_lounge_id": "Become_a_lord",
+    "summary": "겨울 세계를 배경으로 펼쳐지는 방어전 디펜스 게임",
+    "description": "펭귄들과 함께 적의 공격을 막아내는 방어전 게임입니다. 주간 쿠폰을 통해 성장에 필요한 아이템을 획득하세요.",
+    "reward_table": [
+      {
+        "item": "주간 보상 패키지",
+        "typical_amount": "1개",
+        "usage": "성장"
+      }
+    ],
+    "redeem_steps": [
+      "게임 접속",
+      "설정 또는 프로필 메뉴 이동",
+      "쿠폰 번호 입력"
+    ],
+    "faqs": [
+      {
+        "q": "쿠폰 유효기간은 언제까지인가요?",
+        "a": "안내된 이벤트 기간 내에만 사용 가능합니다."
+      }
+    ],
+    "updated_at": "2027-01-02T06:34:12.938Z",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/1b/7e/151b7e81-fa0e-a700-2e16-13f101bcad59/AppIcon-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
+    "banner": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/60/20/25602017-d063-0db5-8540-1a415ab2c01c/1.jpg/320x480bb.jpg"
   }
 ]
