@@ -1,20 +1,71 @@
 [
   {
+    "id": "become-a-lord-festday2633",
+    "game_id": "become-a-lord",
+    "category": "mobile-game",
+    "code": "FESTDAY2633",
+    "offer_type": "redeem_code",
+    "title": "펭귄대모험 신년 쿠폰",
+    "reward_summary": "게임 내 보상",
+    "note": "새해 기념 쿠폰",
+    "starts_at": "2027-01-02T12:32:00.671Z",
+    "expires_at": null,
+    "is_flash": false,
+    "status": "active",
+    "source_track": "regular_scan",
+    "source_url": "https://game.naver.com/lounge/Become_a_lord/board/detail/8649302",
+    "verified_at": "2027-01-02T12:32:00.671Z"
+  },
+  {
+    "id": "archwitch-idle-rpg-lounge",
+    "game_id": "archwitch-idle-rpg",
+    "category": "mobile-game",
+    "code": "LOUNGE",
+    "offer_type": "redeem_code",
+    "title": "최고의마녀 라운지 쿠폰",
+    "reward_summary": "다이아 1,000개, 지팡이 소환권 30장",
+    "note": "계정당 1회 사용 가능",
+    "starts_at": "2027-01-02T12:32:00.671Z",
+    "expires_at": "2027-01-31T23:59:59+09:00",
+    "is_flash": false,
+    "status": "active",
+    "source_track": "regular_scan",
+    "source_url": "https://game.naver.com/lounge/Archwitch_Idle_RPG/board/detail/8654015",
+    "verified_at": "2027-01-02T12:32:00.671Z"
+  },
+  {
+    "id": "samgukji-kingdom-ny777",
+    "game_id": "samgukji-kingdom",
+    "category": "mobile-game",
+    "code": "NY777",
+    "offer_type": "redeem_code",
+    "title": "신년 선물 쿠폰",
+    "reward_summary": "신년 기념 보상",
+    "note": "게임 내 선물 교환 메뉴에서 입력",
+    "starts_at": "2027-01-02T12:29:42.552Z",
+    "expires_at": null,
+    "is_flash": false,
+    "status": "active",
+    "source_track": "regular_scan",
+    "source_url": "https://game.naver.com/lounge/Samgukji_Kingdom/board/detail/8653305",
+    "verified_at": "2027-01-02T12:29:42.552Z"
+  },
+  {
     "id": "become-a-lord-weeklycdk2711",
     "game_id": "become-a-lord",
     "category": "mobile-game",
     "code": "WEEKLYCDK2711",
     "offer_type": "redeem_code",
-    "title": "펭귄 대모험 주간 쿠폰",
-    "reward_summary": "게임 아이템 보상",
-    "note": "기간 내 사용 필수",
+    "title": "펭귄대모험 주간 쿠폰",
+    "reward_summary": "게임 내 보상",
+    "note": "유효기간 내 사용 가능",
     "starts_at": "2027-01-02T06:34:12.938Z",
     "expires_at": "2027-01-06T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Become_a_lord/board/detail/8652978",
-    "verified_at": "2027-01-02T06:34:12.938Z"
+    "verified_at": "2027-01-02T12:32:00.671Z"
   },
   {
     "id": "shiba-quest-ch874gj2",
@@ -23,15 +74,15 @@
     "code": "ch874gj2",
     "offer_type": "redeem_code",
     "title": "시바 모험단 치카의 선물 쿠폰",
-    "reward_summary": "보석 x20,000",
-    "note": "우편함에서 24시간 이내 수령",
+    "reward_summary": "보석 20,000개",
+    "note": "계정당 1회 사용 가능",
     "starts_at": "2027-01-02T06:34:12.938Z",
     "expires_at": "2027-01-21T09:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Shiba_Quest/board/detail/8653002",
-    "verified_at": "2027-01-02T06:34:12.938Z"
+    "verified_at": "2027-01-02T12:32:00.671Z"
   },
   {
     "id": "archwitch-idle-rpg-goodbye2026",
@@ -39,7 +90,7 @@
     "category": "mobile-game",
     "code": "GOODBYE2026",
     "offer_type": "redeem_code",
-    "title": "최고의 마녀가 되자 2027 신년 특별 쿠폰 2",
+    "title": "최고의마녀 2027 신년 쿠폰 2",
     "reward_summary": "다이아 2,026개, 각성석 100개, 축복석 20개, 모래시계 500개",
     "note": "계정당 1회 사용 가능",
     "starts_at": "2027-01-02T06:34:12.938Z",
@@ -47,8 +98,8 @@
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
-    "source_url": "https://game.naver.com/lounge/Archwitch_Idle_RPG/board/detail/8653190",
-    "verified_at": "2027-01-02T06:34:12.938Z"
+    "source_url": "https://game.naver.com/lounge/Archwitch_Idle_RPG/board/detail/8654015",
+    "verified_at": "2027-01-02T12:32:00.671Z"
   },
   {
     "id": "archwitch-idle-rpg-welcome2027",
@@ -56,16 +107,16 @@
     "category": "mobile-game",
     "code": "WELCOME2027",
     "offer_type": "redeem_code",
-    "title": "최고의 마녀가 되자 2027 신년 특별 쿠폰 1",
-    "reward_summary": "다이아 2,027개, 지팡이 소환권 500개, 주문 소환권 120개",
+    "title": "최고의마녀 2027 신년 쿠폰 1",
+    "reward_summary": "다이아 2,027개, 지팡이 소환권 500장, 주문 소환권 120장",
     "note": "계정당 1회 사용 가능",
     "starts_at": "2027-01-02T06:34:12.938Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
-    "source_url": "https://game.naver.com/lounge/Archwitch_Idle_RPG/board/detail/8653190",
-    "verified_at": "2027-01-02T06:34:12.938Z"
+    "source_url": "https://game.naver.com/lounge/Archwitch_Idle_RPG/board/detail/8654015",
+    "verified_at": "2027-01-02T12:32:00.671Z"
   },
   {
     "id": "doodle-magic-wizard-vs-slime-fsya6d",
@@ -73,16 +124,16 @@
     "category": "mobile-game",
     "code": "FSYA6D",
     "offer_type": "redeem_code",
-    "title": "주말 선물 코드",
+    "title": "주말 선물 쿠폰",
     "reward_summary": "주말 선물 보상",
     "note": "게임 내 설정-교환코드에서 입력",
     "starts_at": "2027-01-02T06:32:25.171Z",
-    "expires_at": "2027-01-06T23:59:59+09:00",
+    "expires_at": "2027-01-06T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Doodle_Magic_Wizard_vs_Slime/board/detail/8652436",
-    "verified_at": "2027-01-02T06:32:25.171Z"
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "abyss-three-kingdoms-mzf1334",
@@ -90,16 +141,16 @@
     "category": "mobile-game",
     "code": "MZF1334",
     "offer_type": "redeem_code",
-    "title": "주말 선물 코드",
-    "reward_summary": "주말 선물 보상",
-    "note": "프로필 → 설정 → 패키지 교환에서 입력",
+    "title": "주말 선물",
+    "reward_summary": "주말 특별 선물 보상",
+    "note": "게임 내 설정 -> 패키지 교환에서 입력",
     "starts_at": "2027-01-02T06:32:25.171Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Abyss_Three_Kingdoms/board/detail/8652627",
-    "verified_at": "2027-01-02T06:32:25.171Z"
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "dunjeonpang-sah4az",
@@ -108,15 +159,15 @@
     "code": "SAH4AZ",
     "offer_type": "redeem_code",
     "title": "주말 꿀템 선물",
-    "reward_summary": "주말 선물 보상",
-    "note": "게임 내 설정 → 보상 교환에서 입력",
+    "reward_summary": "주말 꿀템 보상",
+    "note": "설정 -> 보상 교환에서 입력",
     "starts_at": "2027-01-02T06:32:21.672Z",
     "expires_at": "2027-01-05T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/dunjeonpang/board/detail/8652437",
-    "verified_at": "2027-01-02T06:32:21.672Z"
+    "verified_at": "2027-01-02T12:29:26.352Z"
   },
   {
     "id": "mini-heroes-reborn-tufc7l",
@@ -143,14 +194,14 @@
     "offer_type": "redeem_code",
     "title": "주말 선물 쿠폰",
     "reward_summary": "주말 선물 보상",
-    "note": "주공 레벨 Lv.12 달성 후 사용 가능",
+    "note": "주공 레벨 Lv.12 이상 사용 가능",
     "starts_at": "2027-01-02T06:32:21.672Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Dynasty_Warriors_Overlords/board/detail/8652934",
-    "verified_at": "2027-01-02T06:32:21.672Z"
+    "verified_at": "2027-01-02T12:29:26.352Z"
   },
   {
     "id": "mir-2-revolution-weekmir123",
@@ -158,16 +209,16 @@
     "category": "mobile-game",
     "code": "weekmir123",
     "offer_type": "redeem_code",
-    "title": "미르의 전설2 레볼루션 주말 선물",
-    "reward_summary": "주말 선물",
-    "note": "주말 기념 선물 코드",
+    "title": "미르의 전설2 레볼루션 주말 선물 쿠폰",
+    "reward_summary": "용사님을 위한 주말 선물 보상",
+    "note": "주말 선물 코드",
     "starts_at": "2027-01-02T06:31:26.807Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/INFINITE_Awakening/board/detail/8652834",
-    "verified_at": "2027-01-02T06:31:26.807Z"
+    "verified_at": "2027-01-02T12:28:22.988Z"
   },
   {
     "id": "undead-war-pang-week3h8j",
@@ -176,15 +227,15 @@
     "code": "WEEK3H8J",
     "offer_type": "redeem_code",
     "title": "01.02 교환 코드",
-    "reward_summary": "주말 혜택 패키지",
-    "note": "게임 화면 우측 상단 [메뉴]>[설정]>[교환 코드]에서 입력",
+    "reward_summary": "주말 혜택 패키지 보상",
+    "note": "유효기간 2027년 6월 30일까지",
     "starts_at": "2027-01-02T06:31:17.911Z",
     "expires_at": "2027-06-30T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Undead_War_Minion_Pop/board/detail/8652435",
-    "verified_at": "2027-01-02T06:31:17.911Z"
+    "verified_at": "2027-01-02T12:28:12.303Z"
   },
   {
     "id": "dungeon-hunter-6-d9kkfqa",
@@ -193,7 +244,7 @@
     "code": "d9kkfqa",
     "offer_type": "redeem_code",
     "title": "1/2 주말 쿠폰",
-    "reward_summary": "다이아 200, 장비 탐색 토큰 10, 선택 장비 돌파 스톤 2",
+    "reward_summary": "다이아 200개, 장비 탐색 토큰 10개, 선택 장비 돌파 스톤 2개",
     "note": "20레벨 이상 사용 가능",
     "starts_at": "2027-01-02T06:31:17.911Z",
     "expires_at": "2027-02-28T23:59:59+09:00",
@@ -201,7 +252,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Dungeon_Hunter6_Awakening/board/detail/8652445",
-    "verified_at": "2027-01-02T06:31:17.911Z"
+    "verified_at": "2027-01-02T12:28:12.303Z"
   },
   {
     "id": "log-w-mj34nfq",
@@ -210,7 +261,7 @@
     "code": "mj34nfq",
     "offer_type": "redeem_code",
     "title": "1/2 주말 쿠폰",
-    "reward_summary": "레전드 꽃씨 2개, 보랏빛 영액 5개",
+    "reward_summary": "레전드 꽃씨×2, 보랏빛 영액×5",
     "note": "캐릭터 당 1회 사용 가능",
     "starts_at": "2027-01-02T06:31:12.974Z",
     "expires_at": "2027-03-31T23:59:59+09:00",
@@ -218,7 +269,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/ROGW_Remains_Of_Gods/board/detail/8652443",
-    "verified_at": "2027-01-02T06:31:12.974Z"
+    "verified_at": "2027-01-02T12:28:09.706Z"
   },
   {
     "id": "dragon-w-r4f8t1m6",
@@ -226,16 +277,16 @@
     "category": "mobile-game",
     "code": "R4F8T1M6",
     "offer_type": "redeem_code",
-    "title": "1/2 주말 쿠폰",
+    "title": "드래곤W 1/2 주말 쿠폰",
     "reward_summary": "초급 보물지도*1, 곰젤리*2, 펫 경험치*1000",
-    "note": "13레벨 이상 캐릭터당 1회 사용 가능",
+    "note": "메인 화면 좌측 상단 [혜택] - [교환코드] - [쿠폰 입력] (13레벨 이상)",
     "starts_at": "2027-01-02T06:31:09.604Z",
-    "expires_at": "2027-01-07T00:00:00+09:00",
+    "expires_at": "2027-01-07T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/DragonW/board/detail/8652444",
-    "verified_at": "2027-01-02T06:31:09.604Z"
+    "verified_at": "2027-01-02T12:28:07.803Z"
   },
   {
     "id": "ballistic-hero-welcome2027",
@@ -261,15 +312,15 @@
     "code": "PLANT2027",
     "offer_type": "redeem_code",
     "title": "식물 운빨 디펜스 2027년 새해 기념 쿠폰",
-    "reward_summary": "체력 100, 식물 보물상자 열쇠 20개, 에픽 식물 조각 27개, 랜덤 속성 비료 100개",
-    "note": "우편함 확인",
+    "reward_summary": "체력 x100, 식물 보물상자 열쇠 x20, 에픽 식물 조각 x27, 랜덤 속성 비료 x100",
+    "note": "게임 내 우편함 지급",
     "starts_at": "2027-01-01T18:30:52.565Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Lucky_Plant_Defense/board/detail/8651074",
-    "verified_at": "2027-01-01T18:30:52.565Z"
+    "verified_at": "2027-01-02T12:31:27.260Z"
   },
   {
     "id": "hero-adventure-hello2027",
@@ -277,16 +328,16 @@
     "category": "mobile-game",
     "code": "HELLO2027",
     "offer_type": "redeem_code",
-    "title": "27년 새해 쿠폰",
+    "title": "히어로모험단 27년 새해 쿠폰",
     "reward_summary": "레이드 던전권 x100, 심연권 x30, 룬 쿠폰 x5",
-    "note": "레이드 던전권과 심연권은 매주 월요일 14시 기간 만료",
+    "note": "레이드 던전권과 심연권은 매주 월요일 14시에 기간 만료",
     "starts_at": "2027-01-01T18:30:52.565Z",
-    "expires_at": "2027-01-08T23:59:59+09:00",
+    "expires_at": "2027-01-08T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/adventureofheroes/board/detail/8649303",
-    "verified_at": "2027-01-02T06:33:31.237Z"
+    "verified_at": "2027-01-02T12:31:27.260Z"
   },
   {
     "id": "cheonsammu-9pmh4clwy",
@@ -328,16 +379,16 @@
     "category": "mobile-game",
     "code": "2027START",
     "offer_type": "redeem_code",
-    "title": "신정 페스티벌 2일차 쿠폰",
+    "title": "2027 신정 페스티벌 일일 쿠폰 (1/2)",
     "reward_summary": "황금×500, 일구×20, 내정 스킬책·2×30",
-    "note": "캐릭터 당 1회 사용 가능",
+    "note": "캐릭터 당 1회",
     "starts_at": "2027-01-01T18:27:09.486Z",
     "expires_at": "2027-01-08T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/samgukji_origin2/board/detail/8648243",
-    "verified_at": "2027-01-02T06:31:06.759Z"
+    "verified_at": "2027-01-02T12:28:06.326Z"
   },
   {
     "id": "heroes-raising-hiki2027",
@@ -362,16 +413,16 @@
     "category": "mobile-game",
     "code": "HAPPYSTELLAYEAR",
     "offer_type": "redeem_code",
-    "title": "새해 기념 쿠폰 이벤트",
+    "title": "스텔라 나이츠 새해 기념 쿠폰",
     "reward_summary": "아르카나 소환권 x5, 별의 결정(무료) x300, 모라 x30,000, 스태미나 x30",
     "note": "계정당 1회 사용 가능",
     "starts_at": "2027-01-01T12:41:41.957Z",
-    "expires_at": "2027-01-15T23:59:59+09:00",
+    "expires_at": "2027-01-15T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Stella_Knights/board/detail/8648231",
-    "verified_at": "2027-01-02T00:32:31.552Z"
+    "verified_at": "2027-01-02T12:31:27.260Z"
   },
   {
     "id": "dragonnest-world-happyweekly1010m",
@@ -396,16 +447,16 @@
     "category": "mobile-game",
     "code": "GIFTcwY6YW",
     "offer_type": "redeem_code",
-    "title": "추억의 잡화점 주간 혜택 쿠폰",
+    "title": "추억의잡화점 주간 혜택 쿠폰",
     "reward_summary": "추첨권 5, 작은 인삼 10, 계산기 10, 필름 30",
-    "note": "대소문자 구분, 설정에서 입력",
+    "note": "대소문자 구분 필수",
     "starts_at": "2027-01-01T12:39:08.238Z",
     "expires_at": "2027-01-08T00:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Nostalgic_Corner_Store/board/detail/8649960",
-    "verified_at": "2027-01-02T06:32:13.207Z"
+    "verified_at": "2027-01-02T12:29:18.598Z"
   },
   {
     "id": "dragonheir-silent-gods-dragon2027",
@@ -413,7 +464,7 @@
     "category": "mobile-game",
     "code": "DRAGON2027",
     "offer_type": "redeem_code",
-    "title": "2027 새해 기념 특별 선물",
+    "title": "2027년 새해 기념 특별 선물",
     "reward_summary": "용수석 500개, 순금 복권 2개, 극소형 체력빵 1개, 골드 5,000,000",
     "note": "계정당 1회 사용 가능",
     "starts_at": "2027-01-01T12:39:02.823Z",
@@ -422,7 +473,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Dragonheir_Silent_Gods/board/detail/8650412",
-    "verified_at": "2027-01-02T06:32:09.117Z"
+    "verified_at": "2027-01-02T12:29:09.435Z"
   },
   {
     "id": "acecraft-newyear27",
@@ -431,15 +482,15 @@
     "code": "NEWYEAR27",
     "offer_type": "redeem_code",
     "title": "2027년 새해 첫 선물 교환 코드",
-    "reward_summary": "6시간 골드 20개, 에이스 모집 카드 2개, 희귀 열쇠 7개",
-    "note": "2027년 새해 기념 교환 코드",
+    "reward_summary": "6시간 골드*20, 에이스 모집 카드*2, 희귀 열쇠*7",
+    "note": "KST 기준 1월 15일 23:59까지",
     "starts_at": "2027-01-01T12:39:02.823Z",
     "expires_at": "2027-01-15T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/ACECRAFT/board/detail/8650411",
-    "verified_at": "2027-01-02T06:32:04.946Z"
+    "verified_at": "2027-01-02T12:29:08.227Z"
   },
   {
     "id": "watcher-of-realms-27wornewyear",
@@ -448,15 +499,15 @@
     "code": "27WORNEWYEAR",
     "offer_type": "redeem_code",
     "title": "새해 복 많이 받으세요 | 혜택 교환 코드",
-    "reward_summary": "레어 소환 수정 5개 + 레전더리 스킬 결정 1개",
-    "note": "새해 기념 전 서버 교환 코드",
+    "reward_summary": "레어 소환 수정*5 + 레전더리 스킬 결정*1",
+    "note": "KST 기준 2027년 1월 16일 16:59까지",
     "starts_at": "2027-01-01T12:39:00.754Z",
     "expires_at": "2027-01-16T16:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Watcher_of_Realms/board/detail/8650212",
-    "verified_at": "2027-01-02T06:32:04.946Z"
+    "verified_at": "2027-01-02T12:29:08.227Z"
   },
   {
     "id": "ttukkapet-tata2027",
@@ -465,15 +516,15 @@
     "code": "tata2027",
     "offer_type": "redeem_code",
     "title": "2027년 새해 선물 교환 코드",
-    "reward_summary": "구슬 200개, 타타 뽑기 10개, 샤이닝 열매 1개",
-    "note": "2027년 새해 기념 특별 교환코드",
+    "reward_summary": "구슬*200개, 타타 뽑기*10개, 샤이닝 열매*1개",
+    "note": "2027년 1월 31일 24시까지 사용 가능",
     "starts_at": "2027-01-01T12:39:00.754Z",
-    "expires_at": "2027-01-31T23:59:59+09:00",
+    "expires_at": "2027-01-31T24:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/ttukkapet/board/detail/8650209",
-    "verified_at": "2027-01-02T06:32:04.946Z"
+    "verified_at": "2027-01-02T12:29:08.227Z"
   },
   {
     "id": "merge-teahouse-bf8vqbsaev",
@@ -515,16 +566,16 @@
     "category": "mobile-game",
     "code": "JAN1HOOP",
     "offer_type": "redeem_code",
-    "title": "신년 기념 쿠폰",
-    "reward_summary": "신년 기념 기프트 코드 보상",
-    "note": "교환 마감일 1월 15일까지",
+    "title": "NBA 바스켓볼 월드 1월 기프트 코드",
+    "reward_summary": "코트 위 행운 보상",
+    "note": "교환 마감일 1월 15일",
     "starts_at": "2027-01-01T06:54:36.144Z",
     "expires_at": "2027-01-15T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/NBABW2026/board/detail/8648418",
-    "verified_at": "2027-01-02T06:33:31.237Z"
+    "verified_at": "2027-01-02T12:31:20.223Z"
   },
   {
     "id": "viking-rise-vr2027",
@@ -532,8 +583,8 @@
     "category": "mobile-game",
     "code": "VR2027",
     "offer_type": "redeem_code",
-    "title": "2027년 새해 선물 코드",
-    "reward_summary": "새해 기념 보상",
+    "title": "바이킹 라이즈 2027 새해 선물 코드",
+    "reward_summary": "새해 특별 보상",
     "note": "선착순 지급, 족장 ID당 1회 사용 가능",
     "starts_at": "2027-01-01T06:54:36.144Z",
     "expires_at": "2027-01-06T08:59:00+09:00",
@@ -541,7 +592,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Viking_Rise/board/detail/8648422",
-    "verified_at": "2027-01-02T06:33:27.988Z"
+    "verified_at": "2027-01-02T12:31:20.223Z"
   },
   {
     "id": "fate-war-hny2027fw",
@@ -549,8 +600,8 @@
     "category": "mobile-game",
     "code": "HNY2027FW",
     "offer_type": "redeem_code",
-    "title": "2027년 새해 신년 혜택 코드",
-    "reward_summary": "신년 기념 보상",
+    "title": "페이트 워 2027 신년 혜택 코드",
+    "reward_summary": "신년 기념 아이템 보상",
     "note": "각 IGG ID당 1회 교환 가능",
     "starts_at": "2027-01-01T06:54:36.144Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
@@ -558,7 +609,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Fate_War/board/detail/8648421",
-    "verified_at": "2027-01-02T06:33:27.988Z"
+    "verified_at": "2027-01-02T12:31:20.223Z"
   },
   {
     "id": "japtemrpg-newyear2027",
@@ -566,16 +617,16 @@
     "category": "mobile-game",
     "code": "NEWYEAR2027",
     "offer_type": "redeem_code",
-    "title": "새해 기념 쿠폰",
+    "title": "잡템키우기 RPG 새해 기념 쿠폰",
     "reward_summary": "루비 300개, 외형 뽑기권(희귀~신화) 10장, 강화석 100개, 하락방지석 5개, 옵션 변경권 5장",
-    "note": "계정당 1회 사용 가능, 모든 보상은 귀속",
+    "note": "계정당 1회 사용 가능",
     "starts_at": "2027-01-01T06:54:36.144Z",
     "expires_at": "2027-02-12T20:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/japtemrpg/board/detail/8648473",
-    "verified_at": "2027-01-02T06:33:27.988Z"
+    "verified_at": "2027-01-02T12:31:20.223Z"
   },
   {
     "id": "yulgang-return-newyear271",
@@ -583,8 +634,8 @@
     "category": "mobile-game",
     "code": "NewYear271",
     "offer_type": "redeem_code",
-    "title": "2027 새해 혜택 쿠폰",
-    "reward_summary": "현무환 3개, 맹세돌 2개, 사자후 2개, 귀속 강호전 8,888개",
+    "title": "열혈강호 귀환 2027 새해 혜택 쿠폰",
+    "reward_summary": "현무환 3개, 맹세돌 2개, 사자후 2개, 귀속 강호전 8888개",
     "note": "캐릭터당 1회 사용 가능, 현발파 지도에서 교환 권장",
     "starts_at": "2027-01-01T06:54:36.144Z",
     "expires_at": "2027-01-20T23:59:00+09:00",
@@ -592,7 +643,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/yulgangreturn/board/detail/8648621",
-    "verified_at": "2027-01-02T06:33:27.988Z"
+    "verified_at": "2027-01-02T12:31:20.223Z"
   },
   {
     "id": "survivorio-survivorio2027",
@@ -600,16 +651,16 @@
     "category": "mobile-game",
     "code": "Survivorio2027",
     "offer_type": "redeem_code",
-    "title": "탕탕특공대 2027 새해맞이 기프트코드",
+    "title": "2027 새해맞이 기프트코드",
     "reward_summary": "보석 ×200, 이령 조각 ×3, 특별 행동권 ×10, 에너지 에센스 ×2500",
-    "note": "계정당 1회 사용 가능, 영문 대소문자 구분",
+    "note": "계정당 1회 사용 가능, 대소문자 구분",
     "starts_at": "2027-01-01T06:54:36.144Z",
     "expires_at": "2027-01-08T00:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Survivorio/board/detail/8648931",
-    "verified_at": "2027-01-02T06:33:26.398Z"
+    "verified_at": "2027-01-02T12:31:16.817Z"
   },
   {
     "id": "samguk-origin-1808-716e4c5ea-1",
@@ -617,16 +668,16 @@
     "category": "mobile-game",
     "code": "1808-716e4c5ea-1",
     "offer_type": "redeem_code",
-    "title": "삼국지 오리진 주간 쿠폰 375탄",
-    "reward_summary": "은자*20만, 식량*30만, 목재*20만, 무쇠*20만, 황금 모래시계*5 외",
-    "note": "캐릭터당 1회 사용 가능",
+    "title": "주간 이벤트 375탄 쿠폰",
+    "reward_summary": "은자*20만, 식량*30만, 목재*20만, 무쇠*20만, 황금 모래시계*5, 전고*5, 병과 스킬 금낭.1 * 5",
+    "note": "계정당 1회 사용 가능",
     "starts_at": "2027-01-01T06:54:11.554Z",
     "expires_at": "2027-01-05T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Samguk_Origin/board/detail/8640902",
-    "verified_at": "2027-01-02T06:33:26.398Z"
+    "verified_at": "2027-01-02T12:31:16.817Z"
   },
   {
     "id": "jjk-phantom-parade-newyear2027",
@@ -635,15 +686,15 @@
     "code": "NEWYEAR2027",
     "offer_type": "redeem_code",
     "title": "2027 새해 특별 쿠폰 코드 ②",
-    "reward_summary": "AP 패키지 1개, 수련의 등 100,000개, 회주 300개",
-    "note": "주술회전 팬텀 퍼레이드 신년 쿠폰",
+    "reward_summary": "AP 패키지*1 + 수련의 등*100,000 + 회주*300",
+    "note": "주술회전 팬텀 퍼레이드 게임 내 메뉴-교환 코드에서 입력",
     "starts_at": "2027-01-01T06:53:43.777Z",
     "expires_at": "2027-12-31T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/jjkphanparakr/board/detail/8649654",
-    "verified_at": "2027-01-02T06:33:16.926Z"
+    "verified_at": "2027-01-02T12:30:47.475Z"
   },
   {
     "id": "cheonma-avengers-nlypsw",
@@ -668,16 +719,16 @@
     "category": "mobile-game",
     "code": "4847S",
     "offer_type": "redeem_code",
-    "title": "1월 월간 쿠폰",
+    "title": "열혈강호화룡전 1월 월간 쿠폰",
     "reward_summary": "화룡구 300개, 보옥 5,000개, 만년한철 충전 아이템 30m 10개, 무공 픽업 소환 티켓 30개",
-    "note": "계정당 1회 입력 가능",
+    "note": "계정당 1회 사용 가능",
     "starts_at": "2027-01-01T06:53:26.153Z",
-    "expires_at": "2027-01-31T23:59:00+09:00",
+    "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Yulgang_Fire_Dragon_Tale/board/detail/8648236",
-    "verified_at": "2027-01-02T06:33:09.059Z"
+    "verified_at": "2027-01-02T12:30:17.140Z"
   },
   {
     "id": "samgukji-nanse-gyekjeon-thanks50",
@@ -723,12 +774,12 @@
     "reward_summary": "다이아 200 + 세련석 20 + 골드 2027",
     "note": "게임 내 설정-교환코드에서 입력",
     "starts_at": "2027-01-01T06:52:47.356Z",
-    "expires_at": "2027-01-07T23:59:59+09:00",
+    "expires_at": "2027-01-07T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Doodle_Magic_Wizard_vs_Slime/board/detail/8648408",
-    "verified_at": "2027-01-02T06:32:25.171Z"
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "dunjeonpang-ebs953",
@@ -736,16 +787,16 @@
     "category": "mobile-game",
     "code": "EBS953",
     "offer_type": "redeem_code",
-    "title": "2027 새해 맞이 선물",
-    "reward_summary": "새해 특별 선물",
-    "note": "게임 내 설정 → 보상 교환에서 입력",
+    "title": "2027년 새해 맞이 특별 선물",
+    "reward_summary": "새해 특별 보상",
+    "note": "설정 -> 보상 교환에서 입력",
     "starts_at": "2027-01-01T06:52:39.463Z",
     "expires_at": "2027-01-04T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/dunjeonpang/board/detail/8648237",
-    "verified_at": "2027-01-02T06:32:25.171Z"
+    "verified_at": "2027-01-02T12:29:26.352Z"
   },
   {
     "id": "plantis-zombie-gangsters-c6tm98",
@@ -755,14 +806,14 @@
     "offer_type": "redeem_code",
     "title": "2027년 새해 첫 선물",
     "reward_summary": "교잡 유전자 1개, 성령석 20개, 골드 2027",
-    "note": "게임 내 프로필 -> 교환 -> 교환코드 입력",
+    "note": "계정당 1회 사용 가능",
     "starts_at": "2027-01-01T06:52:39.463Z",
     "expires_at": "2027-01-06T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Plantis_Zombie_Gangsters/board/detail/8648242",
-    "verified_at": "2027-01-02T06:32:21.672Z"
+    "verified_at": "2027-01-02T12:29:26.352Z"
   },
   {
     "id": "dynasty-warriors-overlords-dwohny2027",
@@ -770,16 +821,16 @@
     "category": "mobile-game",
     "code": "DWOHNY2027",
     "offer_type": "redeem_code",
-    "title": "새해 선물",
+    "title": "새해 선물 쿠폰",
     "reward_summary": "새해 선물 보상",
-    "note": "주공 레벨 Lv.12 달성 후 사용 가능",
+    "note": "주공 레벨 Lv.12 이상 사용 가능",
     "starts_at": "2027-01-01T06:52:34.499Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Dynasty_Warriors_Overlords/board/detail/8649015",
-    "verified_at": "2027-01-02T06:32:21.672Z"
+    "verified_at": "2027-01-02T12:29:26.352Z"
   },
   {
     "id": "yulgang-next-happy2027",
@@ -787,16 +838,16 @@
     "category": "mobile-game",
     "code": "happy2027",
     "offer_type": "redeem_code",
-    "title": "열혈강호 넥스트 2027 새해 기념 쿠폰",
+    "title": "2027 새해 기념 쿠폰",
     "reward_summary": "새해 기념 보상",
-    "note": "새해 응원 메시지 기념 쿠폰",
+    "note": "계정당 1회 사용 가능",
     "starts_at": "2027-01-01T06:52:25.333Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/yulgang_next/board/detail/8648403",
-    "verified_at": "2027-01-02T06:32:20.106Z"
+    "verified_at": "2027-01-02T12:29:24.076Z"
   },
   {
     "id": "star-hero-newyear2027",
@@ -805,7 +856,7 @@
     "code": "newyear2027",
     "offer_type": "redeem_code",
     "title": "2027년 새해 기념 쿠폰",
-    "reward_summary": "영웅 모집 스크롤 10개",
+    "reward_summary": "영웅 모집 스크롤 x10개",
     "note": "모험 스테이지 3-2 클리어 후 사용 가능, 캐릭터 당 1회",
     "starts_at": "2027-01-01T06:52:25.333Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
@@ -813,7 +864,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/bbhero/board/detail/8648225",
-    "verified_at": "2027-01-02T06:32:18.443Z"
+    "verified_at": "2027-01-02T12:29:24.076Z"
   },
   {
     "id": "dream-samguk-f418m0z",
@@ -838,16 +889,16 @@
     "category": "mobile-game",
     "code": "SEASONDECCHRI3",
     "offer_type": "redeem_code",
-    "title": "[나혼자만렙키우기] 크리스마스 시즌 이벤트 쿠폰 ③",
+    "title": "[나 혼자 만렙 키우기] 크리스마스 시즌 이벤트 쿠폰 ③",
     "reward_summary": "시즈널 이벤트 뽑기권 10개, 젬 10000개, 변신 소환 티켓 100개",
-    "note": "계정당 1회 사용 가능, 설정 > 쿠폰에서 입력",
+    "note": "계정당 1회 사용 가능, 게임 내 설정 -> 쿠폰에서 입력",
     "starts_at": "2027-01-01T06:52:19.112Z",
     "expires_at": "2027-01-20T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Max_Level_Idle/board/detail/8649295",
-    "verified_at": "2027-01-02T06:32:16.643Z"
+    "verified_at": "2027-01-02T12:29:20.862Z"
   },
   {
     "id": "syungsyung-uqwtueik",
@@ -855,7 +906,7 @@
     "category": "mobile-game",
     "code": "UQWTUEIK",
     "offer_type": "redeem_code",
-    "title": "슝슝수련기 2027 새해 쿠폰",
+    "title": "슝슝수련기 2027년 새해 쿠폰",
     "reward_summary": "복신 조각 10, 녹식 조각 10, 수신 조각 10",
     "note": "계정당 1회 사용 가능",
     "starts_at": "2027-01-01T06:52:16.333Z",
@@ -864,7 +915,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/syungsyung/board/detail/8648726",
-    "verified_at": "2027-01-02T06:32:13.207Z"
+    "verified_at": "2027-01-02T12:29:18.598Z"
   },
   {
     "id": "horde-war-avengers-summon-jktferv5",
@@ -872,16 +923,16 @@
     "category": "mobile-game",
     "code": "jktferv5",
     "offer_type": "redeem_code",
-    "title": "새해맞이 연속 선물! 5일차",
+    "title": "호드 워 새해맞이 선물 5",
     "reward_summary": "다이아 600개, 에픽 엘레멘티움 결정 1개, 아티팩트 가루 700개",
     "note": "캐릭터당 1회 사용 가능",
     "starts_at": "2027-01-01T06:52:13.933Z",
-    "expires_at": "2027-01-31T23:59:00+09:00",
+    "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Horde_War_Avengers_Summon/board/detail/8634063",
-    "verified_at": "2027-01-02T06:32:11.637Z"
+    "verified_at": "2027-01-02T12:29:11.839Z"
   },
   {
     "id": "horde-war-avengers-summon-efthbws4",
@@ -889,16 +940,16 @@
     "category": "mobile-game",
     "code": "efthbws4",
     "offer_type": "redeem_code",
-    "title": "새해맞이 연속 선물! 4일차",
+    "title": "호드 워 새해맞이 선물 4",
     "reward_summary": "금화 800k, 실버 미스릴 3개, 응과의 핵 400개",
     "note": "캐릭터당 1회 사용 가능",
     "starts_at": "2027-01-01T06:52:13.933Z",
-    "expires_at": "2027-01-31T23:59:00+09:00",
+    "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Horde_War_Avengers_Summon/board/detail/8634063",
-    "verified_at": "2027-01-02T06:32:11.637Z"
+    "verified_at": "2027-01-02T12:29:11.839Z"
   },
   {
     "id": "forest-sigh-neverland-happynewyear2027",
@@ -906,7 +957,7 @@
     "category": "mobile-game",
     "code": "HAPPYNEWYEAR2027",
     "offer_type": "redeem_code",
-    "title": "2027 해피 뉴 이어 새해 쿠폰",
+    "title": "숲의 사이 새해 기념 선물 쿠폰",
     "reward_summary": "레어 보물지도 1개, 도전자 은화 1개, 용구슬 정수 100개",
     "note": "캐릭터당 1회 사용 가능",
     "starts_at": "2027-01-01T06:52:13.933Z",
@@ -915,7 +966,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Forest_Sigh_Neverland/board/detail/8648639",
-    "verified_at": "2027-01-02T06:32:09.117Z"
+    "verified_at": "2027-01-02T12:29:11.839Z"
   },
   {
     "id": "ragnarok-origin-classic-roocnewyear27",
@@ -940,16 +991,16 @@
     "category": "mobile-game",
     "code": "GANGHO26259801",
     "offer_type": "redeem_code",
-    "title": "소년가행 1월 1일 새해 첫날 금요일 쿠폰",
+    "title": "소년가행 새해 첫날 금요일 쿠폰",
     "reward_summary": "주금 영웅첩 ×10, 구전금단 ×200",
-    "note": "새해 첫날 기념 공용 쿠폰",
+    "note": "2027년 1월 8일 23:59까지",
     "starts_at": "2027-01-01T06:51:22.091Z",
-    "expires_at": "2027-01-08T23:59:59+09:00",
+    "expires_at": "2027-01-08T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/TheBloodofYouth/board/detail/8648649",
-    "verified_at": "2027-01-02T06:31:31.296Z"
+    "verified_at": "2027-01-02T12:28:27.392Z"
   },
   {
     "id": "mir-2-revolution-gszmir531",
@@ -974,8 +1025,8 @@
     "category": "mobile-game",
     "code": "BSRNEWYEAR2027",
     "offer_type": "redeem_code",
-    "title": "블리치 신년 특별 선물",
-    "reward_summary": "신년 특별 선물",
+    "title": "블리치 새해 특별 선물 쿠폰",
+    "reward_summary": "새해 기념 특별 보상",
     "note": "유효기간 내 사용",
     "starts_at": "2027-01-01T06:51:20.132Z",
     "expires_at": null,
@@ -983,7 +1034,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/BLEACH_Soul_Resonance/board/detail/8648233",
-    "verified_at": "2027-01-02T06:31:26.807Z"
+    "verified_at": "2027-01-02T12:28:22.988Z"
   },
   {
     "id": "soul-guide-god-newyear2027",
@@ -992,15 +1043,15 @@
     "code": "NEWYEAR2027",
     "offer_type": "redeem_code",
     "title": "영혼인도자 새해 기념 특별 쿠폰",
-    "reward_summary": "펫 자질단, 탈것의 혼, 신수 열쇠, 고급 영주 리셋령, 귀속 원보 100개",
+    "reward_summary": "펫 자질단 2개, 탈것의 혼 2개, 신수 열쇠 4개, 고급 영주 리셋령 3개, 귀속 원보 100개",
     "note": "캐릭터당 1회 사용 가능",
     "starts_at": "2027-01-01T06:51:17.845Z",
-    "expires_at": "2027-01-10T23:59:59+09:00",
+    "expires_at": "2027-01-10T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Soul_Ferryman/board/detail/8648625",
-    "verified_at": "2027-01-02T06:31:24.769Z"
+    "verified_at": "2027-01-02T12:28:21.343Z"
   },
   {
     "id": "the-war-of-genesis-mobile-happyyear2027",
@@ -1026,15 +1077,15 @@
     "code": "1003BM2GROW27T4N",
     "offer_type": "redeem_code",
     "title": "천상비M2 신년맞이 기념 쿠폰",
-    "reward_summary": "고급 단축부 랜덤상자, 강화석 선택상자, 만상결정 및 각종 충전석",
+    "reward_summary": "고급 단축부 랜덤상자 20개, 강화석 선택상자 20개, 만상결정 200개, 충전석 3종 및 떡국 10개",
     "note": "계정당 1회 사용 가능",
     "starts_at": "2027-01-01T06:51:16.288Z",
-    "expires_at": "2027-01-14T23:59:59+09:00",
+    "expires_at": "2027-01-14T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/cheonsangbim2/board/detail/8648245",
-    "verified_at": "2027-01-02T06:31:24.769Z"
+    "verified_at": "2027-01-02T12:28:21.343Z"
   },
   {
     "id": "dungeon-hunter-6-d9m2eaw",
@@ -1043,7 +1094,7 @@
     "code": "d9m2eaw",
     "offer_type": "redeem_code",
     "title": "1/1 웰컴 2027 쿠폰",
-    "reward_summary": "다이아 300, 룬 탐색 토큰 5, SP 부관 조각 상자Ⅴ 5",
+    "reward_summary": "다이아 300개, 룬 탐색 토큰 5개, SP 부관 조각 상자Ⅴ 5개",
     "note": "20레벨 이상 사용 가능",
     "starts_at": "2027-01-01T06:51:10.782Z",
     "expires_at": "2027-02-28T23:59:59+09:00",
@@ -1051,7 +1102,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Dungeon_Hunter6_Awakening/board/detail/8648412",
-    "verified_at": "2027-01-02T06:31:17.911Z"
+    "verified_at": "2027-01-02T12:28:12.303Z"
   },
   {
     "id": "freezborn-growing-2027만세",
@@ -1077,15 +1128,15 @@
     "code": "1807-8c8fda47e-1",
     "offer_type": "redeem_code",
     "title": "신정 기념 교환코드",
-    "reward_summary": "황금 300, 전고 15, 산업 아이템상자 10, 보조 스킬 금낭.2 20개",
-    "note": "신정 기념 공용 교환코드",
+    "reward_summary": "황금*300, 전고*15, 산업 아이템상자*10, 보조 스킬 금낭.2*20",
+    "note": "신정 기념 교환코드",
     "starts_at": "2027-01-01T06:51:10.782Z",
     "expires_at": "2027-01-04T00:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Samgukji_Lords_War/board/detail/8648235",
-    "verified_at": "2027-01-02T06:31:17.911Z"
+    "verified_at": "2027-01-02T12:28:09.706Z"
   },
   {
     "id": "log-w-rogw2027w",
@@ -1094,7 +1145,7 @@
     "code": "ROGW2027W",
     "offer_type": "redeem_code",
     "title": "1/1 웰컴 2027 쿠폰",
-    "reward_summary": "식물 2027개, 한정 UR+ 영웅 조각 2개, 다이아 200개",
+    "reward_summary": "식물×2027, 한정 UR+ 영웅 조각×2, 다이아×200",
     "note": "캐릭터 당 1회 사용 가능",
     "starts_at": "2027-01-01T06:51:08.763Z",
     "expires_at": "2027-03-31T23:59:59+09:00",
@@ -1102,7 +1153,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/ROGW_Remains_Of_Gods/board/detail/8648410",
-    "verified_at": "2027-01-02T00:29:55.208Z"
+    "verified_at": "2027-01-02T12:28:09.706Z"
   },
   {
     "id": "dragon-w-a7s9k2p5",
@@ -1110,16 +1161,16 @@
     "category": "mobile-game",
     "code": "A7S9K2P5",
     "offer_type": "redeem_code",
-    "title": "1/1 웰컴 2027 쿠폰",
+    "title": "드래곤W 1/1 웰컴 2027 쿠폰",
     "reward_summary": "1성 랜덤 보석*1, 곰젤리*3, 펫 경험치*1000",
-    "note": "13레벨 이상 캐릭터당 1회 사용 가능",
+    "note": "메인 화면 좌측 상단 [혜택] - [교환코드] - [쿠폰 입력] (13레벨 이상)",
     "starts_at": "2027-01-01T06:51:05.967Z",
-    "expires_at": "2027-01-07T00:00:00+09:00",
+    "expires_at": "2027-01-07T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/DragonW/board/detail/8648411",
-    "verified_at": "2027-01-02T06:31:09.604Z"
+    "verified_at": "2027-01-02T12:28:07.803Z"
   },
   {
     "id": "samgukji-origin-2-newyear2027",
@@ -1127,16 +1178,16 @@
     "category": "mobile-game",
     "code": "NEWYEAR2027",
     "offer_type": "redeem_code",
-    "title": "신정 페스티벌 1일차 쿠폰",
+    "title": "2027 신정 페스티벌 일일 쿠폰 (1/1)",
     "reward_summary": "황금×300, 초고속 행군×30, 병과 스킬책·2×50",
-    "note": "캐릭터 당 1회 사용 가능",
+    "note": "캐릭터 당 1회",
     "starts_at": "2027-01-01T06:51:04.430Z",
     "expires_at": "2027-01-07T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/samgukji_origin2/board/detail/8648243",
-    "verified_at": "2027-01-02T06:31:06.759Z"
+    "verified_at": "2027-01-02T12:28:06.326Z"
   },
   {
     "id": "nyangjjik-heroes-newyear2027",
@@ -1145,15 +1196,15 @@
     "code": "NEWYEAR2027",
     "offer_type": "redeem_code",
     "title": "2027년 새해맞이 쿠폰",
-    "reward_summary": "보석 x 30,000, 최고급 카드 연료 x3, 일반 진화의 결정 x3, 고급 동료 소환 열쇠 x5, 일반 동료 소환 열쇠 x20",
-    "note": "선착순 300,000개 한정 발행",
+    "reward_summary": "보석 x30,000, 최고급 카드 연료 x3 외",
+    "note": "300,000개 한정 발행, 계정 당 1회",
     "starts_at": "2027-01-01T06:51:04.430Z",
     "expires_at": "2027-02-01T00:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Furry_Fighters_Idle_RPG/board/detail/8649317",
-    "verified_at": "2027-01-02T06:31:06.759Z"
+    "verified_at": "2027-01-02T12:28:06.326Z"
   },
   {
     "id": "brown-dust-2-2701bd2tyr",
@@ -1161,16 +1212,16 @@
     "category": "mobile-game",
     "code": "2701BD2TYR",
     "offer_type": "redeem_code",
-    "title": "브라운더스트2 2027년 1월 이달의 쿠폰",
+    "title": "2027년 1월 이달의 쿠폰",
     "reward_summary": "뽑기권 3장",
     "note": "계정당 1회 사용 가능",
     "starts_at": "2027-01-01T06:51:02.858Z",
-    "expires_at": "2027-01-31T23:59:59+09:00",
+    "expires_at": "2027-01-31T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/BrownDust2/board/detail/8648653",
-    "verified_at": "2027-01-02T06:31:04.447Z"
+    "verified_at": "2027-01-02T12:28:04.133Z"
   },
   {
     "id": "animals-garden-hny2027",
@@ -1178,8 +1229,8 @@
     "category": "mobile-game",
     "code": "HNY2027",
     "offer_type": "redeem_code",
-    "title": "2027년 새해 기념 특별 리딤코드",
-    "reward_summary": "새해 선물 보상",
+    "title": "애니멀 가든 2027년 새해 기념 리딤코드",
+    "reward_summary": "새해 기념 보상",
     "note": "계정당 1회 사용 가능",
     "starts_at": "2027-01-01T00:35:17.437Z",
     "expires_at": null,
@@ -1187,7 +1238,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Animals_Garden/board/detail/8647237",
-    "verified_at": "2027-01-02T06:34:14.547Z"
+    "verified_at": "2027-01-02T12:32:46.620Z"
   },
   {
     "id": "samgukji-go-idle-newyear2027",
@@ -1212,16 +1263,16 @@
     "category": "mobile-game",
     "code": "1807-8c8fda47e-1",
     "offer_type": "redeem_code",
-    "title": "삼국지 오리진 신정 기념 교환코드",
+    "title": "신정 이벤트 교환코드",
     "reward_summary": "황금×300, 전고×15, 산업 아이템상자×10, 보조 스킬 금낭.2×20",
-    "note": "캐릭터당 1회 사용 가능",
+    "note": "계정당 1회 사용 가능",
     "starts_at": "2027-01-01T00:35:14.625Z",
     "expires_at": "2027-01-04T00:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Samguk_Origin/board/detail/8648043",
-    "verified_at": "2027-01-02T06:33:26.398Z"
+    "verified_at": "2027-01-02T12:31:16.817Z"
   },
   {
     "id": "hero-clash-jan2027hc1",
@@ -1247,15 +1298,15 @@
     "code": "HAPPYNEWYEAR20278",
     "offer_type": "redeem_code",
     "title": "드래곤네스트 월드 새해 맞이 쿠폰",
-    "reward_summary": "유니크 속성 문장 랜덤 패키지 ×1, 즐거운 축제 쿠폰 ×10, 여신의 축복 ×10",
-    "note": "선착순 1,000회 제한",
+    "reward_summary": "유니크 속성 문장 랜덤 패키지 1개, 즐거운 축제 쿠폰 10개, 여신의 축복 10개",
+    "note": "선착순 1,000회 한정",
     "starts_at": "2027-01-01T00:35:14.625Z",
     "expires_at": null,
     "is_flash": true,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/DragonnestWorld/board/detail/8648042",
-    "verified_at": "2027-01-02T06:33:24.602Z"
+    "verified_at": "2027-01-02T12:31:10.114Z"
   },
   {
     "id": "3kingdomsslaves-slave2027luck",
@@ -1280,8 +1331,8 @@
     "category": "mobile-game",
     "code": "HP2027",
     "offer_type": "redeem_code",
-    "title": "본어게인 새해 혜택 쿠폰",
-    "reward_summary": "새해 패권 쟁취 지원 보상",
+    "title": "새해 혜택 쿠폰",
+    "reward_summary": "새해 기념 보상",
     "note": "기간 내 사용 필수",
     "starts_at": "2027-01-01T00:33:44.039Z",
     "expires_at": "2027-01-08T00:00:00+09:00",
@@ -1289,7 +1340,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/boneagain/board/detail/8648050",
-    "verified_at": "2027-01-02T06:32:20.106Z"
+    "verified_at": "2027-01-02T12:29:24.076Z"
   },
   {
     "id": "samgukji-go-newyear2027",
@@ -1314,16 +1365,16 @@
     "category": "mobile-game",
     "code": "JAN2027",
     "offer_type": "redeem_code",
-    "title": "1월 특별 쿠폰 선물",
+    "title": "아케론 1월 특별 쿠폰",
     "reward_summary": "100만 금화*5, 탈것 진급단*50, 정령 진급단*50",
-    "note": "계정당 1회 사용 가능",
+    "note": "계정당 1회 입력 가능",
     "starts_at": "2027-01-01T00:32:45.705Z",
-    "expires_at": "2027-01-31T23:59:00+09:00",
+    "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Origin_of_Chaos/board/detail/8647180",
-    "verified_at": "2027-01-02T06:31:22.372Z"
+    "verified_at": "2027-01-02T12:28:19.654Z"
   },
   {
     "id": "acheron-end-of-prelude-hello2027",
@@ -1331,16 +1382,16 @@
     "category": "mobile-game",
     "code": "HELLO2027",
     "offer_type": "redeem_code",
-    "title": "2027 새해 선물",
+    "title": "아케론 2027 새해 특별 쿠폰",
     "reward_summary": "100레드다이아 ×5, 초급 신병단 ×20, 신병의 혼 ×1",
-    "note": "계정당 1회 사용 가능",
+    "note": "계정당 1회 입력 가능",
     "starts_at": "2027-01-01T00:32:45.705Z",
-    "expires_at": "2027-01-10T23:59:00+09:00",
+    "expires_at": "2027-01-10T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Origin_of_Chaos/board/detail/8647181",
-    "verified_at": "2027-01-02T06:31:22.372Z"
+    "verified_at": "2027-01-02T12:28:19.654Z"
   },
   {
     "id": "merge-defense-mercenary-a7m9q2",
@@ -1366,15 +1417,15 @@
     "code": "YXVHAEUO",
     "offer_type": "redeem_code",
     "title": "조조의 꿈 새해기념 쿠폰",
-    "reward_summary": "새해 기념 특별 선물",
-    "note": "프로필 메뉴 내 쿠폰교환에서 입력",
+    "reward_summary": "새해 기념 보상",
+    "note": "2027년 1월 31일까지 사용 가능",
     "starts_at": "2026-12-31T18:36:25.190Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/JoJo_Dream/board/detail/8647176",
-    "verified_at": "2027-01-02T06:33:24.602Z"
+    "verified_at": "2027-01-02T12:31:10.114Z"
   },
   {
     "id": "jojo-dream-qzbikysp",
@@ -1383,15 +1434,15 @@
     "code": "QZBIKYSP",
     "offer_type": "redeem_code",
     "title": "조조의 꿈 1월 쿠폰 4",
-    "reward_summary": "1월 특별 쿠폰 보상",
-    "note": "프로필 메뉴 내 쿠폰교환에서 입력",
+    "reward_summary": "1월 특별 선물",
+    "note": "GM조조의 1월 쿠폰 4종 중 하나",
     "starts_at": "2026-12-31T18:36:25.190Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/JoJo_Dream/board/detail/8647175",
-    "verified_at": "2027-01-02T06:33:24.602Z"
+    "verified_at": "2027-01-02T12:31:10.114Z"
   },
   {
     "id": "jojo-dream-pswglpoc",
@@ -1400,15 +1451,15 @@
     "code": "PSWGLPOC",
     "offer_type": "redeem_code",
     "title": "조조의 꿈 1월 쿠폰 3",
-    "reward_summary": "1월 특별 쿠폰 보상",
-    "note": "프로필 메뉴 내 쿠폰교환에서 입력",
+    "reward_summary": "1월 특별 선물",
+    "note": "GM조조의 1월 쿠폰 4종 중 하나",
     "starts_at": "2026-12-31T18:36:25.190Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/JoJo_Dream/board/detail/8647175",
-    "verified_at": "2027-01-02T06:33:24.602Z"
+    "verified_at": "2027-01-02T12:31:10.114Z"
   },
   {
     "id": "jojo-dream-hitvvthc",
@@ -1417,15 +1468,15 @@
     "code": "HITVVTHC",
     "offer_type": "redeem_code",
     "title": "조조의 꿈 1월 쿠폰 2",
-    "reward_summary": "1월 특별 쿠폰 보상",
-    "note": "프로필 메뉴 내 쿠폰교환에서 입력",
+    "reward_summary": "1월 특별 선물",
+    "note": "GM조조의 1월 쿠폰 4종 중 하나",
     "starts_at": "2026-12-31T18:36:25.190Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/JoJo_Dream/board/detail/8647175",
-    "verified_at": "2027-01-02T06:33:24.602Z"
+    "verified_at": "2027-01-02T12:31:10.114Z"
   },
   {
     "id": "jojo-dream-lqzyxrpa",
@@ -1434,15 +1485,15 @@
     "code": "LQZYXRPA",
     "offer_type": "redeem_code",
     "title": "조조의 꿈 1월 쿠폰 1",
-    "reward_summary": "1월 특별 쿠폰 보상",
-    "note": "프로필 메뉴 내 쿠폰교환에서 입력",
+    "reward_summary": "1월 특별 선물",
+    "note": "GM조조의 1월 쿠폰 4종 중 하나",
     "starts_at": "2026-12-31T18:36:25.190Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/JoJo_Dream/board/detail/8647175",
-    "verified_at": "2027-01-02T06:33:24.602Z"
+    "verified_at": "2027-01-02T12:31:10.114Z"
   },
   {
     "id": "moe-moe2027",
@@ -1450,16 +1501,16 @@
     "category": "mobile-game",
     "code": "MOE2027",
     "offer_type": "redeem_code",
-    "title": "모에라이 새해 맞이 특별 쿠폰",
-    "reward_summary": "새해 기념 특별 보상",
-    "note": "단장 레벨 20 달성 후 사용 가능",
+    "title": "모에라이 2027 새해 맞이 특별 쿠폰",
+    "reward_summary": "새해 맞이 보상",
+    "note": "단장 레벨 20 달성 시 사용 가능",
     "starts_at": "2026-12-31T18:36:25.190Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/moe/board/detail/8647218",
-    "verified_at": "2027-01-02T06:33:24.602Z"
+    "verified_at": "2027-01-02T12:31:10.114Z"
   },
   {
     "id": "moe-happy2701",
@@ -1468,15 +1519,15 @@
     "code": "HAPPY2701",
     "offer_type": "redeem_code",
     "title": "모에라이 1월 특별 쿠폰",
-    "reward_summary": "특별 쿠폰 보상",
-    "note": "단장 레벨 20 달성 후 사용 가능",
+    "reward_summary": "1월 특별 보상",
+    "note": "단장 레벨 20 달성 시 사용 가능",
     "starts_at": "2026-12-31T18:36:25.190Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/moe/board/detail/8647219",
-    "verified_at": "2027-01-02T06:33:24.602Z"
+    "verified_at": "2027-01-02T12:31:10.114Z"
   },
   {
     "id": "miracleswordm-newyear",
@@ -1484,16 +1535,16 @@
     "category": "mobile-game",
     "code": "NewYear",
     "offer_type": "redeem_code",
-    "title": "기적의검 1월 1일 특별 쿠폰",
+    "title": "기적의검 1월 1일 인게임 특별 쿠폰",
     "reward_summary": "인게임 이벤트 보상",
-    "note": "인게임 이벤트",
+    "note": "기적의검 1월 1주차 인게임 이벤트 쿠폰",
     "starts_at": "2026-12-31T18:36:18.840Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/MiracleSwordM/board/detail/8647299",
-    "verified_at": "2027-01-02T06:33:24.602Z"
+    "verified_at": "2027-01-02T12:31:10.114Z"
   },
   {
     "id": "hoododeok-survival-duck2027",
@@ -1553,15 +1604,15 @@
     "code": "2027HAPPYNEWYEAR",
     "offer_type": "redeem_code",
     "title": "2027년 새해맞이 쿠폰",
-    "reward_summary": "보석 500000개, 지팡이 뽑기권 500개, 마법 뽑기권 50개, 패밀리어 뽑기권 50개, 오브 뽑기권 5000개",
+    "reward_summary": "보석 50만개, 지팡이/오브 뽑기권 각 500개, 마법/패밀리어 뽑기권 각 50개",
     "note": "유효기간 내 사용",
     "starts_at": "2026-12-31T18:36:18.840Z",
-    "expires_at": "2027-01-07T23:59:00+09:00",
+    "expires_at": "2027-01-07T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Demon_Sorceress/board/detail/8647390",
-    "verified_at": "2027-01-02T06:33:20.176Z"
+    "verified_at": "2027-01-02T12:30:58.043Z"
   },
   {
     "id": "crazy-arcade-idle-새해복많이",
@@ -1604,15 +1655,15 @@
     "code": "HNY2027",
     "offer_type": "redeem_code",
     "title": "2027년 새해맞이 신년 쿠폰",
-    "reward_summary": "신년 선물",
-    "note": "띄어쓰기 없이 정확히 입력",
+    "reward_summary": "신년 선물 보상",
+    "note": "띄어쓰기 없이 입력, 기간 내 사용",
     "starts_at": "2026-12-31T18:36:18.840Z",
     "expires_at": "2027-01-04T00:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Heart_of_Valor/board/detail/8647487",
-    "verified_at": "2027-01-02T06:33:20.176Z"
+    "verified_at": "2027-01-02T12:30:58.043Z"
   },
   {
     "id": "samgukji-jeonkipan-2027hnysgs",
@@ -1654,16 +1705,16 @@
     "category": "mobile-game",
     "code": "OPENINGGIFT",
     "offer_type": "redeem_code",
-    "title": "정식 출시 기념 쿠폰",
-    "reward_summary": "신화 등급 리아도르 결정 50개, 욕망의 키스 1개, 여신의 채찍 10개 등",
-    "note": "정식 오픈 기념",
+    "title": "원스토어 정식 출시 오픈 축하 쿠폰",
+    "reward_summary": "신화 등급 리아도르 결정 50개 + 욕망의 키스 1개 + 여신의 채찍 10개 + 프로필 테두리 1개 + 소녀 경험치 50,000 + 에픽 장비 선택 상자 1개",
+    "note": "욕망의 소녀들: REBORN 게임 내에서 입력 가능",
     "starts_at": "2026-12-31T18:35:40.970Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/EnchantressesReborn/board/detail/8645784",
-    "verified_at": "2027-01-02T06:33:16.926Z"
+    "verified_at": "2027-01-02T12:30:47.475Z"
   },
   {
     "id": "yulgang-fire-dragon-tale-2027rising",
@@ -1671,16 +1722,16 @@
     "category": "mobile-game",
     "code": "2027RISING",
     "offer_type": "redeem_code",
-    "title": "2027년 신년 쿠폰",
+    "title": "열혈강호화룡전 2027년 신년 쿠폰",
     "reward_summary": "화룡구 200개, 보옥 10,000개, 전설 동료 소환권 1개, 동료 픽업 소환 티켓 10개",
-    "note": "계정당 1회 입력 가능",
+    "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-31T18:35:19.110Z",
-    "expires_at": "2027-01-08T23:59:00+09:00",
+    "expires_at": "2027-01-08T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Yulgang_Fire_Dragon_Tale/board/detail/8647193",
-    "verified_at": "2027-01-02T06:33:09.059Z"
+    "verified_at": "2027-01-02T12:30:17.140Z"
   },
   {
     "id": "kaion-m-9scjsmvv",
@@ -1688,16 +1739,16 @@
     "category": "mobile-game",
     "code": "9SCJSMVV",
     "offer_type": "redeem_code",
-    "title": "카이온M 1월 정기 쿠폰",
+    "title": "1월 정기 쿠폰",
     "reward_summary": "일반~영웅 마법인형 카드(11개) 3개",
-    "note": "계정당 1회 사용 가능",
+    "note": "설정 > 정보 & 쿠폰 탭에서 입력",
     "starts_at": "2026-12-31T18:35:00.944Z",
     "expires_at": "2027-01-31T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Kaion_M/board/detail/8647178",
-    "verified_at": "2027-01-02T06:32:36.448Z"
+    "verified_at": "2027-01-02T12:29:42.552Z"
   },
   {
     "id": "fortress3-blue-fireforluck",
@@ -1705,16 +1756,16 @@
     "category": "pc-game",
     "code": "FIREFORLUCK",
     "offer_type": "redeem_code",
-    "title": "신년 특별 쿠폰",
+    "title": "신년 특별 쿠폰 (2)",
     "reward_summary": "행운의 크링주머니 10회 상자 1개",
-    "note": "UID당 1회 사용 가능",
+    "note": "로비 [메뉴] > [환경설정] > [일반] – [쿠폰 번호 입력]",
     "starts_at": "2026-12-31T18:34:54.821Z",
     "expires_at": "2027-01-15T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
-    "source_url": "https://game.naver.com/lounge/Fortress3_BLUE/board/detail/8647164",
-    "verified_at": "2027-01-02T06:32:27.286Z"
+    "source_url": "https://game.naver.com/lounge/Fortress3_BLUE/board/detail/8647301",
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "fortress3-blue-readyaim2027",
@@ -1722,16 +1773,16 @@
     "category": "pc-game",
     "code": "READYAIM2027",
     "offer_type": "redeem_code",
-    "title": "신년 특별 쿠폰",
+    "title": "신년 특별 쿠폰 (1)",
     "reward_summary": "11,111 크링 + 크링 행운상자 1개",
-    "note": "UID당 1회 사용 가능",
+    "note": "로비 [메뉴] > [환경설정] > [일반] – [쿠폰 번호 입력]",
     "starts_at": "2026-12-31T18:34:54.821Z",
     "expires_at": "2027-01-15T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
-    "source_url": "https://game.naver.com/lounge/Fortress3_BLUE/board/detail/8647164",
-    "verified_at": "2027-01-02T06:32:27.286Z"
+    "source_url": "https://game.naver.com/lounge/Fortress3_BLUE/board/detail/8647301",
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "dragon-knight-raising-new2027",
@@ -1756,8 +1807,8 @@
     "category": "mobile-game",
     "code": "202701GIFT",
     "offer_type": "redeem_code",
-    "title": "심쿵신궁 연대기 1월 맞이 기념 쿠폰",
-    "reward_summary": "황금옥 5,000개, 요수 재화 50,000개, 2레벨 자원 선택 상자 200개, 공용 가속: 1분 10,000개",
+    "title": "1월 맞이 기념 쿠폰",
+    "reward_summary": "황금옥 X 5,000, 요수 재화 X 50,000, 2레벨 자원 선택 상자 X 200, 공용 가속: 1분 X 10,000",
     "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-31T18:34:18.296Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
@@ -1765,7 +1816,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Heartquake_Chronicles/board/detail/8647208",
-    "verified_at": "2027-01-02T06:32:20.106Z"
+    "verified_at": "2027-01-02T12:29:24.076Z"
   },
   {
     "id": "age-of-empires-mobile-aoemnewyr27",
@@ -1791,15 +1842,15 @@
     "code": "꿈을향해자유롭게",
     "offer_type": "redeem_code",
     "title": "라스트 소녀 전사 새해 기념 쿠폰",
-    "reward_summary": "새해 첫 선물 보상",
-    "note": "2027 새해 기념 쿠폰",
+    "reward_summary": "새해 기념 보상",
+    "note": "2027 새해 기념 공용 쿠폰",
     "starts_at": "2026-12-31T18:33:23.300Z",
     "expires_at": "2027-01-31T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Doomsday_Warrior/board/detail/8647302",
-    "verified_at": "2027-01-02T06:31:29.448Z"
+    "verified_at": "2027-01-02T12:28:25.724Z"
   },
   {
     "id": "city-demon-hunters-newyear11",
@@ -1807,16 +1858,16 @@
     "category": "mobile-game",
     "code": "NewYear11",
     "offer_type": "redeem_code",
-    "title": "시티 데몬헌터즈 새해 기념 쿠폰",
-    "reward_summary": "새해 선물 보상",
-    "note": "신년 맞이 공용 쿠폰",
+    "title": "시티 데몬헌터즈 새해 선물 쿠폰",
+    "reward_summary": "새해 기념 보상",
+    "note": "새해 기념 공용 쿠폰",
     "starts_at": "2026-12-31T18:33:23.300Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/ExtraordinaryDemonHunter/board/detail/8647167",
-    "verified_at": "2027-01-02T06:31:29.448Z"
+    "verified_at": "2027-01-02T12:28:25.724Z"
   },
   {
     "id": "mir-2-revolution-mirsh1230",
@@ -1841,16 +1892,16 @@
     "category": "mobile-game",
     "code": "ny2027happy",
     "offer_type": "redeem_code",
-    "title": "새해 선물 리딤 코드",
+    "title": "두근두근타운 2027년 새해 선물 리딤 코드",
     "reward_summary": "소원별 x50, 인어 집어기 x3, 비료 x3, 새 모이 x3, 수리 키트 x3",
-    "note": "2027년 1월 31일 11:00(KST)까지 사용 가능",
+    "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-31T18:33:12.498Z",
     "expires_at": "2027-01-31T11:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Heartopia/board/detail/8647171",
-    "verified_at": "2027-01-02T06:34:14.547Z"
+    "verified_at": "2027-01-02T12:32:46.620Z"
   },
   {
     "id": "undead-war-pang-gift2s9k",
@@ -1859,15 +1910,15 @@
     "code": "GIFT2S9K",
     "offer_type": "redeem_code",
     "title": "01.01 새해 선물 코드",
-    "reward_summary": "새해 혜택 패키지",
-    "note": "게임 화면 우측 상단 [메뉴]>[설정]>[교환 코드]에서 입력",
+    "reward_summary": "새해 선물 패키지 보상",
+    "note": "유효기간 2027년 6월 30일까지",
     "starts_at": "2026-12-31T18:33:12.498Z",
     "expires_at": "2027-06-30T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Undead_War_Minion_Pop/board/detail/8647179",
-    "verified_at": "2027-01-02T06:31:17.911Z"
+    "verified_at": "2027-01-02T12:28:12.303Z"
   },
   {
     "id": "neverness-to-everness-mirth",
@@ -1875,16 +1926,16 @@
     "category": "mobile-game",
     "code": "MIRTH",
     "offer_type": "redeem_code",
-    "title": "새해맞이 특별 선물",
+    "title": "이환 새해맞이 특별 선물",
     "reward_summary": "환석 ×50, 폰즈 ×20,000, 베테랑 헌터 가이드 ×3",
-    "note": "계정당 1회 사용 가능",
+    "note": "인게임 내 교환 코드 입력 메뉴에서 사용",
     "starts_at": "2026-12-31T18:32:58.594Z",
     "expires_at": "2027-01-31T01:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/NTE/board/detail/8647485",
-    "verified_at": "2027-01-02T06:31:09.604Z"
+    "verified_at": "2027-01-02T12:28:07.803Z"
   },
   {
     "id": "samgukji-paeeop-newyear27",
@@ -1892,16 +1943,16 @@
     "category": "mobile-game",
     "code": "NewYear27",
     "offer_type": "redeem_code",
-    "title": "삼국지패업 2027 새해 및 1주년 기념 한정 코드",
-    "reward_summary": "1주년 축하 이벤트 보상",
-    "note": "계정당 1회 사용 가능",
+    "title": "2027 새해 & 1주년 기념 한정 코드",
+    "reward_summary": "1주년 기념 특별 보상",
+    "note": "이벤트 기간 내 사용",
     "starts_at": "2026-12-31T18:32:39.471Z",
-    "expires_at": "2027-01-07T23:59:59+09:00",
+    "expires_at": "2027-01-07T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/kingshipfight/board/detail/8647229",
-    "verified_at": "2027-01-02T06:31:04.447Z"
+    "verified_at": "2027-01-02T12:28:04.133Z"
   },
   {
     "id": "brown-dust-2-2027hnymaster",
@@ -2015,15 +2066,15 @@
     "code": "2027AWKNEWYR",
     "offer_type": "redeem_code",
     "title": "신년 맞이 기념 쿠폰",
-    "reward_summary": "금두꺼비 5, 무공 소환권 30, 영물 소환권 30, 상급 무공 소환권 15, 상급 영물 소환권 15 등",
-    "note": "레벨 20 이상부터 사용 가능",
+    "reward_summary": "금두꺼비 5, 무공/영물 소환권 각 30, 상급 소환권 각 15 외 각종 입장권 및 재화",
+    "note": "레벨 20 이상부터 사용 가능, 계정당 1회",
     "starts_at": "2026-12-31T12:40:43.200Z",
     "expires_at": "2027-01-10T00:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Awakening/board/detail/8644772",
-    "verified_at": "2027-01-02T06:33:20.176Z"
+    "verified_at": "2027-01-02T12:30:58.043Z"
   },
   {
     "id": "saintess-ythn2027",
@@ -2032,15 +2083,15 @@
     "code": "ythn2027",
     "offer_type": "redeem_code",
     "title": "2027 새해 기념 쿠폰",
-    "reward_summary": "다이아 202만 7000개, 무기 소환권 270개, 방어구 소환권 270개, 코스튬 에센스 20만 2700개",
-    "note": "계정당 1회 사용 가능",
+    "reward_summary": "다이아 2,027,000개 + 무기 소환권 270개 + 방어구 소환권 270개 + 코스튬 에센스 202,700개",
+    "note": "설정 -> 계정 -> 쿠폰등록 또는 iOS 쿠폰입력 페이지에서 입력",
     "starts_at": "2026-12-31T12:40:43.200Z",
     "expires_at": "2027-01-07T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/saintess/board/detail/8645710",
-    "verified_at": "2027-01-02T06:33:20.176Z"
+    "verified_at": "2027-01-02T12:30:51.344Z"
   },
   {
     "id": "mech-assemble-zombie-swarm-mghny2027",
@@ -2048,16 +2099,16 @@
     "category": "mobile-game",
     "code": "MGHNY2027",
     "offer_type": "redeem_code",
-    "title": "메카 어셈블 새해 기념 선물 쿠폰",
+    "title": "새해 기념 선물",
     "reward_summary": "겨울 보급품",
-    "note": "새해 기념 교환 코드",
+    "note": "인게임 교환 코드 입력",
     "starts_at": "2026-12-31T12:40:39.519Z",
     "expires_at": "2027-01-15T00:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Mech_Assemble_Zombie_Swarm/board/detail/8645506",
-    "verified_at": "2027-01-02T06:33:18.098Z"
+    "verified_at": "2027-01-02T12:30:51.344Z"
   },
   {
     "id": "jjk-phantom-parade-satorugojo",
@@ -2065,16 +2116,16 @@
     "category": "mobile-game",
     "code": "SatoruGojo",
     "offer_type": "redeem_code",
-    "title": "주술회전 2nd 애니버서리 쿠폰",
+    "title": "2nd 애니버서리 뽑기 티켓 선물",
     "reward_summary": "[공간의 지배] 고죠 사토루 픽업 뽑기 티켓 10개",
-    "note": "인게임 메뉴 - 교환 코드에서 입력",
+    "note": "게임 내 메뉴 - 교환 코드에서 입력",
     "starts_at": "2026-12-31T12:40:39.519Z",
     "expires_at": "2027-02-08T14:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/jjkphanparakr/board/detail/8645669",
-    "verified_at": "2027-01-02T06:33:18.098Z"
+    "verified_at": "2027-01-02T12:30:51.344Z"
   },
   {
     "id": "jjk-phantom-parade-jjkppnye26",
@@ -2083,15 +2134,15 @@
     "code": "JJKPPNYE26",
     "offer_type": "redeem_code",
     "title": "2027 새해 특별 쿠폰 코드 ①",
-    "reward_summary": "AP 패키지 1개, 회주 1000개",
-    "note": "주술회전 팬텀 퍼레이드 신년 쿠폰",
+    "reward_summary": "AP 패키지 1개 + 회주 1000개",
+    "note": "게임 내 메뉴 - 교환 코드에서 입력",
     "starts_at": "2026-12-31T12:40:39.519Z",
     "expires_at": "2027-12-31T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/jjkphanparakr/board/detail/8646410",
-    "verified_at": "2027-01-02T06:33:16.926Z"
+    "verified_at": "2027-01-02T12:30:51.344Z"
   },
   {
     "id": "enchantresses-reborn-luckgift",
@@ -2100,15 +2151,15 @@
     "code": "LUCKGIFT",
     "offer_type": "redeem_code",
     "title": "원게임 루프(PC) 출시 기념 쿠폰",
-    "reward_summary": "다이아 500개, 여신의 채찍 10개, 유물 코인 100개",
-    "note": "원게임 루프(PC) 출시 기념",
+    "reward_summary": "다이아*500 + 여신의 채찍*10 + 유물 코인*100",
+    "note": "욕망의 소녀들: REBORN 게임 내에서 입력 가능",
     "starts_at": "2026-12-31T12:40:39.519Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/EnchantressesReborn/board/detail/8646453",
-    "verified_at": "2027-01-02T06:33:16.926Z"
+    "verified_at": "2027-01-02T12:30:47.475Z"
   },
   {
     "id": "enchantresses-reborn-newyear2027",
@@ -2117,15 +2168,15 @@
     "code": "NEWYEAR2027",
     "offer_type": "redeem_code",
     "title": "2027 신년 감사 쿠폰",
-    "reward_summary": "다이아 2027개, 여신의 채찍 10개, 자원 선택(12시간) 1개",
-    "note": "욕망의 소녀들: REBORN 신년 쿠폰",
+    "reward_summary": "다이아*2027 + 여신의 채찍*10 + 자원 선택[12시간]*1",
+    "note": "욕망의 소녀들: REBORN 게임 내에서 입력 가능",
     "starts_at": "2026-12-31T12:40:39.519Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/EnchantressesReborn/board/detail/8646581",
-    "verified_at": "2027-01-02T06:33:16.926Z"
+    "verified_at": "2027-01-02T12:30:47.475Z"
   },
   {
     "id": "enchantresses-reborn-happyxmas2026",
@@ -2133,16 +2184,16 @@
     "category": "mobile-game",
     "code": "HAPPYXMAS2026",
     "offer_type": "redeem_code",
-    "title": "2026 크리스마스 감사 쿠폰",
-    "reward_summary": "다이아 1225개, 기도 코인 5개, 자원 선택(12시간) 1개",
-    "note": "욕망의 소녀들: REBORN 감사 쿠폰",
+    "title": "2026년 마지막 날 감사 쿠폰 (1)",
+    "reward_summary": "다이아*1225 + 기도 코인*5 + 자원 선택[12시간]*1",
+    "note": "욕망의 소녀들: REBORN 게임 내에서 입력 가능",
     "starts_at": "2026-12-31T12:40:39.519Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/EnchantressesReborn/board/detail/8646581",
-    "verified_at": "2027-01-02T06:33:16.926Z"
+    "verified_at": "2027-01-02T12:30:47.475Z"
   },
   {
     "id": "cheonma-avengers-pre3ch",
@@ -2201,16 +2252,16 @@
     "category": "mobile-game",
     "code": "PLAYKAIONM",
     "offer_type": "redeem_code",
-    "title": "카이온M 2027 정착 지원 쿠폰 3",
-    "reward_summary": "중급 장비 상자, 랜덤 속성 강화석 상자 등",
-    "note": "정착 지원 이벤트 쿠폰",
+    "title": "2027 정착 지원 쿠폰 3",
+    "reward_summary": "중급 장비 상자 5개, 랜덤 속성 강화석 상자 5개, 귀속 강화석 상자 20개",
+    "note": "설정 > 정보 & 쿠폰 탭에서 입력",
     "starts_at": "2026-12-31T12:39:36.000Z",
     "expires_at": "2027-12-22T09:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Kaion_M/board/detail/8646215",
-    "verified_at": "2027-01-02T06:32:36.448Z"
+    "verified_at": "2027-01-02T12:29:42.552Z"
   },
   {
     "id": "kaion-m-withkaionm",
@@ -2218,16 +2269,16 @@
     "category": "mobile-game",
     "code": "WITHKAIONM",
     "offer_type": "redeem_code",
-    "title": "카이온M 2027 정착 지원 쿠폰 2",
-    "reward_summary": "아론/카인의 성장 물약, 전투 강화 주문서 등",
-    "note": "정착 지원 이벤트 쿠폰",
+    "title": "2027 정착 지원 쿠폰 2",
+    "reward_summary": "아론의 성장 물약 10개, 카인의 성장 물약 10개, 전투 강화 주문서 10개, 가속 물약(3단계) 10개",
+    "note": "설정 > 정보 & 쿠폰 탭에서 입력",
     "starts_at": "2026-12-31T12:39:36.000Z",
     "expires_at": "2027-12-22T09:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Kaion_M/board/detail/8646215",
-    "verified_at": "2027-01-02T06:32:36.448Z"
+    "verified_at": "2027-01-02T12:29:42.552Z"
   },
   {
     "id": "kaion-m-2027kaionm",
@@ -2235,16 +2286,16 @@
     "category": "mobile-game",
     "code": "2027KAIONM",
     "offer_type": "redeem_code",
-    "title": "카이온M 2027 정착 지원 쿠폰 1",
-    "reward_summary": "영웅 마법인형 카드, 상급 오오라 카드, 희귀 제작도면 등",
-    "note": "정착 지원 이벤트 쿠폰",
+    "title": "2027 정착 지원 쿠폰 1",
+    "reward_summary": "영웅 마법인형 카드(1개) 1개, 상급 오오라 카드(11개) 2개, 희귀 제작도면 2개 외",
+    "note": "설정 > 정보 & 쿠폰 탭에서 입력",
     "starts_at": "2026-12-31T12:39:36.000Z",
     "expires_at": "2027-12-22T09:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Kaion_M/board/detail/8646215",
-    "verified_at": "2027-01-02T06:32:36.448Z"
+    "verified_at": "2027-01-02T12:29:42.552Z"
   },
   {
     "id": "heroslandm-up7wfhac",
@@ -2254,14 +2305,14 @@
     "offer_type": "redeem_code",
     "title": "히어로랜드M 주간 혜택 쿠폰",
     "reward_summary": "주간 혜택 보상",
-    "note": "각 UID는 1회만 사용 가능합니다.",
+    "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-31T12:39:06.842Z",
     "expires_at": "2027-01-08T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/HerosLandM/board/detail/8646332",
-    "verified_at": "2027-01-02T06:32:13.207Z"
+    "verified_at": "2027-01-02T12:29:18.598Z"
   },
   {
     "id": "horde-war-avengers-summon-hbfswaqf",
@@ -2287,15 +2338,15 @@
     "code": "NEWYEAR27",
     "offer_type": "redeem_code",
     "title": "워라인 새해 기념 쿠폰",
-    "reward_summary": "새해 기념 선물",
-    "note": "새해 기념 선물 코드",
+    "reward_summary": "새해 기념 선물 보상",
+    "note": "공식 라운지 공지 쿠폰",
     "starts_at": "2026-12-31T12:38:21.410Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/warline/board/detail/8646320",
-    "verified_at": "2027-01-02T06:31:26.807Z"
+    "verified_at": "2027-01-02T12:28:22.988Z"
   },
   {
     "id": "omg-goddess-raising-newyear2027",
@@ -2337,16 +2388,16 @@
     "category": "mobile-game",
     "code": "BYE2026HI2027",
     "offer_type": "redeem_code",
-    "title": "성녀전쟁 2027 신년기념 특별 선물 쿠폰",
-    "reward_summary": "신년 기념 특별 선물",
-    "note": "1계정당 1회 사용 가능, 대소문자 구분 필요",
+    "title": "성녀전쟁 2027 신년기념 특별 선물",
+    "reward_summary": "신년 기념 특별 보상",
+    "note": "1계정당 1회 입력 가능",
     "starts_at": "2026-12-31T06:51:13.377Z",
     "expires_at": "2027-01-10T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/topisekai/board/detail/8644985",
-    "verified_at": "2027-01-02T06:33:14.116Z"
+    "verified_at": "2027-01-02T12:30:37.540Z"
   },
   {
     "id": "soul-eater-idle-soul202701",
@@ -2354,16 +2405,16 @@
     "category": "mobile-game",
     "code": "soul202701",
     "offer_type": "redeem_code",
-    "title": "소울이터 키우기 1월 특별 쿠폰",
-    "reward_summary": "다이아 4,000,000개, 소탕 의뢰서 묶음 20개 등",
-    "note": "2027년 2월 1일 0시까지 사용 가능",
+    "title": "새해 첫 개발자 노트 쿠폰 4",
+    "reward_summary": "다이아 4,000,000개, 소탕 의뢰서 묶음 20개 외",
+    "note": "2027년 2월 1일 0시까지",
     "starts_at": "2026-12-31T06:51:13.377Z",
     "expires_at": "2027-02-01T00:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/SoulEater_Idle/board/detail/8645135",
-    "verified_at": "2027-01-02T06:33:12.870Z"
+    "verified_at": "2027-01-02T12:30:32.876Z"
   },
   {
     "id": "soul-eater-idle-soulup",
@@ -2371,7 +2422,7 @@
     "category": "mobile-game",
     "code": "soulup",
     "offer_type": "redeem_code",
-    "title": "소울이터 키우기 새해 기념 쿠폰 3",
+    "title": "새해 첫 개발자 노트 쿠폰 3",
     "reward_summary": "보급 증서 선택 상자 20개",
     "note": "사용 기한 제한 없음",
     "starts_at": "2026-12-31T06:51:13.377Z",
@@ -2380,7 +2431,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/SoulEater_Idle/board/detail/8645135",
-    "verified_at": "2027-01-02T06:33:12.870Z"
+    "verified_at": "2027-01-02T12:30:32.876Z"
   },
   {
     "id": "soul-eater-idle-welcome",
@@ -2388,8 +2439,8 @@
     "category": "mobile-game",
     "code": "welcome",
     "offer_type": "redeem_code",
-    "title": "소울이터 키우기 새해 기념 쿠폰 2",
-    "reward_summary": "고급 연성석 10,000개, 닉네임 변경권 1개 등",
+    "title": "새해 첫 개발자 노트 쿠폰 2",
+    "reward_summary": "고급 연성석 10,000개, 연성석 300,000개 외",
     "note": "사용 기한 제한 없음",
     "starts_at": "2026-12-31T06:51:13.377Z",
     "expires_at": null,
@@ -2397,7 +2448,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/SoulEater_Idle/board/detail/8645135",
-    "verified_at": "2027-01-02T06:33:12.870Z"
+    "verified_at": "2027-01-02T12:30:32.876Z"
   },
   {
     "id": "soul-eater-idle-happy2027",
@@ -2405,8 +2456,8 @@
     "category": "mobile-game",
     "code": "happy2027",
     "offer_type": "redeem_code",
-    "title": "소울이터 키우기 새해 기념 쿠폰 1",
-    "reward_summary": "다이아 6,000,000개, 소탕 의뢰서 묶음 40개 등",
+    "title": "새해 첫 개발자 노트 쿠폰 1",
+    "reward_summary": "다이아 6,000,000개, 소탕 의뢰서 묶음 40개 외",
     "note": "사용 기한 제한 없음",
     "starts_at": "2026-12-31T06:51:13.377Z",
     "expires_at": null,
@@ -2414,7 +2465,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/SoulEater_Idle/board/detail/8645135",
-    "verified_at": "2027-01-02T06:33:12.870Z"
+    "verified_at": "2027-01-02T12:30:32.876Z"
   },
   {
     "id": "demon-sword-2026end",
@@ -2422,7 +2473,7 @@
     "category": "mobile-game",
     "code": "2026END",
     "offer_type": "redeem_code",
-    "title": "요도봉인기 2026 연말 쿠폰",
+    "title": "2026 연말 쿠폰",
     "reward_summary": "기연의 황금 열쇠 5개",
     "note": "무제한 사용 가능",
     "starts_at": "2026-12-31T06:51:13.377Z",
@@ -2431,7 +2482,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Demon_Sword/board/detail/8645190",
-    "verified_at": "2027-01-01T18:29:37.170Z"
+    "verified_at": "2027-01-02T12:30:32.876Z"
   },
   {
     "id": "spirit-king-merryspirit",
@@ -2439,7 +2490,7 @@
     "category": "mobile-game",
     "code": "MERRYSPIRIT",
     "offer_type": "redeem_code",
-    "title": "정령킹 키우기 크리스마스 파티 기념 쿠폰",
+    "title": "정령킹 키우기 크리스마스 파티 3주차 쿠폰",
     "reward_summary": "크리스마스 파티 티켓 10개, 골든 볼 장식 2개, 실버 볼 장식 50개",
     "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-31T06:51:13.377Z",
@@ -2448,7 +2499,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Spirit_King/board/detail/8645320",
-    "verified_at": "2027-01-02T06:33:11.139Z"
+    "verified_at": "2027-01-02T12:30:25.034Z"
   },
   {
     "id": "spirit-king-ocwfnjbas",
@@ -2456,16 +2507,16 @@
     "category": "mobile-game",
     "code": "OCWFNJBAS",
     "offer_type": "redeem_code",
-    "title": "정령킹 키우기 12월 31일 점검 보상 쿠폰",
-    "reward_summary": "신비한 상자 100개, 500 다이아 등",
+    "title": "정령킹 키우기 정기 점검 보상 쿠폰",
+    "reward_summary": "신비한 상자 100개, 500 다이아, 회중 시계 30개, 행동력 상자 10개",
     "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-31T06:51:13.377Z",
-    "expires_at": "2027-01-07T23:59:00+09:00",
+    "expires_at": "2027-01-07T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Spirit_King/board/detail/8645319",
-    "verified_at": "2027-01-02T06:33:12.870Z"
+    "verified_at": "2027-01-02T12:30:25.034Z"
   },
   {
     "id": "skill-wizard-idle-26스마키잘가",
@@ -2473,8 +2524,8 @@
     "category": "mobile-game",
     "code": "26스마키잘가",
     "offer_type": "redeem_code",
-    "title": "스마키 2026 연말 쿠폰",
-    "reward_summary": "루비 x 20,000 및 각종 소환권/던전 입장권",
+    "title": "스마키 2026년 마지막 쿠폰",
+    "reward_summary": "루비 20,000개 및 각종 소환권/입장권",
     "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-31T06:51:13.377Z",
     "expires_at": "2027-02-01T00:00:00+09:00",
@@ -2482,7 +2533,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Skill_Wizard_Idle/board/detail/8645383",
-    "verified_at": "2027-01-02T06:33:11.139Z"
+    "verified_at": "2027-01-02T12:30:25.034Z"
   },
   {
     "id": "immortal-rising-nut",
@@ -2490,8 +2541,8 @@
     "category": "mobile-game",
     "code": "NUT",
     "offer_type": "redeem_code",
-    "title": "이모탈 라이징 교환 코드",
-    "reward_summary": "신규 캐릭터 출시 기념 보상",
+    "title": "이모탈 라이징 캐릭터 업데이트 쿠폰",
+    "reward_summary": "게임 내 보상",
     "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-31T06:50:35.543Z",
     "expires_at": null,
@@ -2499,7 +2550,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/ImmortalRising/board/detail/8644670",
-    "verified_at": "2027-01-02T06:33:11.139Z"
+    "verified_at": "2027-01-02T12:30:25.034Z"
   },
   {
     "id": "dream-garden-cozy-lite-management-2027newyear",
@@ -2507,16 +2558,16 @@
     "category": "mobile-game",
     "code": "2027NewYear",
     "offer_type": "redeem_code",
-    "title": "드림 가든 신년 기념 쿠폰",
+    "title": "드림 가든 새해 기념 쿠폰",
     "reward_summary": "다이아×108, 물방울×128, 가속 풍차×128",
-    "note": "대소문자 구분 필요",
+    "note": "대소문자 구분에 유의",
     "starts_at": "2026-12-31T06:50:12.566Z",
     "expires_at": "2027-01-07T00:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Dream_Garden_Cozy_Lite_Management/board/detail/8645327",
-    "verified_at": "2027-01-02T06:32:30.620Z"
+    "verified_at": "2027-01-02T12:29:39.137Z"
   },
   {
     "id": "star-hero-thankshero",
@@ -2524,16 +2575,16 @@
     "category": "mobile-game",
     "code": "thankshero",
     "offer_type": "redeem_code",
-    "title": "별별 히어로 2026 연말 기념 쿠폰",
-    "reward_summary": "던전 소탕권(장비, 경험치, 골드) 각 2개",
-    "note": "모험 스테이지 3-2 클리어 필요, 계정당 1회",
+    "title": "2026년 연말 기념 쿠폰",
+    "reward_summary": "던전 소탕권(장비/경험치/골드) 각 2개",
+    "note": "모험 스테이지 3-2 클리어 후 사용 가능, 캐릭터 당 1회",
     "starts_at": "2026-12-31T06:49:32.910Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/bbhero/board/detail/8644337",
-    "verified_at": "2027-01-02T06:32:20.106Z"
+    "verified_at": "2027-01-02T12:29:24.076Z"
   },
   {
     "id": "nostalgic-corner-store-2027newyear",
@@ -2541,16 +2592,16 @@
     "category": "mobile-game",
     "code": "2027NewYear",
     "offer_type": "redeem_code",
-    "title": "추억의 잡화점 2027 새해 선물 쿠폰",
+    "title": "추억의잡화점 2027 새해 혜택 쿠폰",
     "reward_summary": "다이아 288, 보습 크림 10, 일반 돌파 상자 2",
-    "note": "대소문자 구분, 설정에서 입력",
+    "note": "대소문자 구분 필수",
     "starts_at": "2026-12-31T06:49:29.965Z",
     "expires_at": "2027-01-08T00:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Nostalgic_Corner_Store/board/detail/8644765",
-    "verified_at": "2027-01-02T06:32:13.207Z"
+    "verified_at": "2027-01-02T12:29:18.598Z"
   },
   {
     "id": "horde-war-avengers-summon-drftghb3",
@@ -2558,16 +2609,16 @@
     "category": "mobile-game",
     "code": "drftghb3",
     "offer_type": "redeem_code",
-    "title": "새해맞이 연속 선물! 3일차",
+    "title": "호드 워 새해맞이 선물 3",
     "reward_summary": "다이아 400개, 금화 1.4m, 영웅 경험치 1.4m",
     "note": "캐릭터당 1회 사용 가능",
     "starts_at": "2026-12-31T06:49:16.031Z",
-    "expires_at": "2027-01-31T23:59:00+09:00",
+    "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Horde_War_Avengers_Summon/board/detail/8634063",
-    "verified_at": "2027-01-02T06:32:11.637Z"
+    "verified_at": "2027-01-02T12:29:11.839Z"
   },
   {
     "id": "wuxia-world-wuxia2027",
@@ -2576,7 +2627,7 @@
     "code": "WUXIA2027",
     "offer_type": "redeem_code",
     "title": "2027년 새해 기념 쿠폰",
-    "reward_summary": "적소 모집령 5개, 영석 10만개, 도사 경험치 10만개, 진급단 2,027개",
+    "reward_summary": "적소 모집령 5개, 영석 100,000개, 도사 경험치 100,000개, 진급단 2,027개",
     "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-31T06:48:32.203Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
@@ -2584,7 +2635,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/wuxia/board/detail/8645210",
-    "verified_at": "2027-01-02T06:31:36.443Z"
+    "verified_at": "2027-01-02T12:28:29.066Z"
   },
   {
     "id": "i9-inferno-nine-hello2027",
@@ -2592,16 +2643,16 @@
     "category": "mobile-game",
     "code": "HELLO2027",
     "offer_type": "redeem_code",
-    "title": "인페르노나인 새해 기념 특별 쿠폰",
+    "title": "인페르노나인 2027년 새해 기념 특별 쿠폰",
     "reward_summary": "새해 선물 보상",
-    "note": "이벤트 종료 후 라운지 보관함에서 확인",
+    "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-31T06:48:24.523Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Inferno_Nine/board/detail/8644877",
-    "verified_at": "2027-01-02T06:31:24.769Z"
+    "verified_at": "2027-01-02T12:28:21.343Z"
   },
   {
     "id": "cheonsangbi-m2-1003bm2luck27k7m",
@@ -2627,7 +2678,7 @@
     "code": "dzh22yu",
     "offer_type": "redeem_code",
     "title": "12/31 굿바이 2026 쿠폰",
-    "reward_summary": "다이아 300, 카드 탐색 토큰 5, SP 부관 조각 상자Ⅴ 5",
+    "reward_summary": "다이아 300개, 카드 탐색 토큰 5개, SP 부관 조각 상자Ⅴ 5개",
     "note": "20레벨 이상 사용 가능",
     "starts_at": "2026-12-31T06:48:14.510Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
@@ -2635,7 +2686,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Dungeon_Hunter6_Awakening/board/detail/8644542",
-    "verified_at": "2027-01-02T06:31:17.911Z"
+    "verified_at": "2027-01-02T12:28:12.303Z"
   },
   {
     "id": "log-w-rogw2026b",
@@ -2644,7 +2695,7 @@
     "code": "ROGW2026B",
     "offer_type": "redeem_code",
     "title": "12/31 굿바이 2026 쿠폰",
-    "reward_summary": "영웅 모집권 10개, UR+ 영웅 조각 2개, 다이아 100개",
+    "reward_summary": "영웅 모집권x10, UR+ 영웅 조각x2, 다이아x100",
     "note": "캐릭터 당 1회 사용 가능",
     "starts_at": "2026-12-31T06:48:12.437Z",
     "expires_at": "2027-02-28T23:59:59+09:00",
@@ -2652,7 +2703,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/ROGW_Remains_Of_Gods/board/detail/8644543",
-    "verified_at": "2027-01-02T00:29:55.208Z"
+    "verified_at": "2027-01-02T12:28:09.706Z"
   },
   {
     "id": "samgukji-origin-2-7165-5276a6ec1-1",
@@ -2660,16 +2711,16 @@
     "category": "mobile-game",
     "code": "7165-5276a6ec1-1",
     "offer_type": "redeem_code",
-    "title": "[주간 이벤트] 제157탄 주간 쿠폰",
+    "title": "제157탄 주간 쿠폰",
     "reward_summary": "군수령*10, 스킬책*15, 중급 경험단*10, 식량*10만",
-    "note": "캐릭터당 1회 사용 가능",
+    "note": "캐릭터당 1회만 사용 가능",
     "starts_at": "2026-12-31T06:48:05.992Z",
     "expires_at": "2027-01-07T00:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/samgukji_origin2/board/detail/8644335",
-    "verified_at": "2027-01-02T06:31:09.604Z"
+    "verified_at": "2027-01-02T12:28:06.326Z"
   },
   {
     "id": "yulgang-fire-dragon-tale-u5h9rj",
@@ -2677,16 +2728,16 @@
     "category": "mobile-game",
     "code": "U5H9RJ",
     "offer_type": "redeem_code",
-    "title": "12월 4차 주간 쿠폰",
+    "title": "열혈강호화룡전 12월 4차 주간 쿠폰",
     "reward_summary": "만년한철 충전 아이템 30m 10개, 화룡구 200개, 동료 소환 두루마리 5개, 변경석 2,000개, 보옥 5,000개",
-    "note": "계정당 1회 입력 가능",
+    "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-31T00:33:56.129Z",
-    "expires_at": "2027-01-04T09:59:00+09:00",
+    "expires_at": "2027-01-04T09:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Yulgang_Fire_Dragon_Tale/board/detail/8634068",
-    "verified_at": "2027-01-02T06:33:09.059Z"
+    "verified_at": "2027-01-02T12:30:17.140Z"
   },
   {
     "id": "lunar-eversoul-newyear2027",
@@ -2694,16 +2745,16 @@
     "category": "mobile-game",
     "code": "NEWYEAR2027",
     "offer_type": "redeem_code",
-    "title": "에버소울 2027 새해 기념 무료 쿠폰",
-    "reward_summary": "새해 특별 보상",
+    "title": "2027 새해 기념 무료 쿠폰",
+    "reward_summary": "새해 기념 특별 보상",
     "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-31T00:30:31.911Z",
-    "expires_at": "2027-01-02T23:59:59+09:00",
+    "expires_at": "2027-01-02T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
-    "source_url": "https://game.naver.com/lounge/LUNAR_EverSoul/board/detail/8644017",
-    "verified_at": "2027-01-02T06:31:04.447Z"
+    "source_url": "https://game.naver.com/lounge/LUNAR_EverSoul/board/detail/8647867",
+    "verified_at": "2027-01-02T12:28:04.133Z"
   },
   {
     "id": "sinsudo-sinsudo2027",
@@ -2713,14 +2764,14 @@
     "offer_type": "redeem_code",
     "title": "신수도 2027 신년 쿠폰",
     "reward_summary": "신년 기념 보상",
-    "note": "계정당 1회 사용 가능",
+    "note": "2027년 1월 1일 ~ 1월 31일 사용 가능",
     "starts_at": "2026-12-30T18:38:24.159Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/sinsudo/board/detail/8643155",
-    "verified_at": "2027-01-02T00:31:56.278Z"
+    "verified_at": "2027-01-02T12:30:25.034Z"
   },
   {
     "id": "sinsudo-9jjw8xd7mm",
@@ -2729,7 +2780,7 @@
     "code": "9JJW8XD7MM",
     "offer_type": "redeem_code",
     "title": "신수도 진골 쿠폰",
-    "reward_summary": "진골 보상",
+    "reward_summary": "진골 소환 관련 아이템",
     "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-30T18:38:24.159Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
@@ -2737,7 +2788,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/sinsudo/board/detail/8643155",
-    "verified_at": "2027-01-02T06:33:11.139Z"
+    "verified_at": "2027-01-02T12:30:25.034Z"
   },
   {
     "id": "sinsudo-sinsudoy300",
@@ -2746,7 +2797,7 @@
     "code": "SINSUDOY300",
     "offer_type": "redeem_code",
     "title": "신수도 영옥 쿠폰",
-    "reward_summary": "영옥 보상",
+    "reward_summary": "영옥",
     "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-30T18:38:24.159Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
@@ -2754,7 +2805,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/sinsudo/board/detail/8643155",
-    "verified_at": "2027-01-02T06:33:11.139Z"
+    "verified_at": "2027-01-02T12:30:25.034Z"
   },
   {
     "id": "sinsudo-sinsudo50000",
@@ -2763,7 +2814,7 @@
     "code": "SINSUDO50000",
     "offer_type": "redeem_code",
     "title": "신수도 엽전 쿠폰",
-    "reward_summary": "엽전 보상",
+    "reward_summary": "엽전 50,000",
     "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-30T18:38:24.159Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
@@ -2771,7 +2822,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/sinsudo/board/detail/8643155",
-    "verified_at": "2027-01-02T06:33:11.139Z"
+    "verified_at": "2027-01-02T12:30:25.034Z"
   },
   {
     "id": "yulgang-fire-dragon-tale-byebye2026",
@@ -2779,16 +2830,16 @@
     "category": "mobile-game",
     "code": "BYEBYE2026",
     "offer_type": "redeem_code",
-    "title": "2026 연말 쿠폰",
+    "title": "열혈강호화룡전 2026 연말 쿠폰",
     "reward_summary": "화룡구 200개, 보옥 10,000개, 동료 픽업 소환 티켓 10개, 동료 소환 두루마리 10개",
-    "note": "계정당 1회 입력 가능",
+    "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-30T18:38:20.822Z",
-    "expires_at": "2027-01-07T23:59:00+09:00",
+    "expires_at": "2027-01-07T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Yulgang_Fire_Dragon_Tale/board/detail/8643558",
-    "verified_at": "2027-01-02T06:33:09.059Z"
+    "verified_at": "2027-01-02T12:30:17.140Z"
   },
   {
     "id": "star-sailors-sailorswithxmas",
@@ -2813,16 +2864,16 @@
     "category": "pc-game",
     "code": "1LASTSHOT",
     "offer_type": "redeem_code",
-    "title": "새해 카운트다운 D-1 쿠폰",
-    "reward_summary": "2,000 크링 + 전용 아이템 행운상자 1개",
-    "note": "UID당 1회 사용 가능",
+    "title": "새해 카운트다운 쿠폰 (4)",
+    "reward_summary": "신년 특별 쿠폰 보상",
+    "note": "로비 [메뉴] > [환경설정] > [일반] – [쿠폰 번호 입력]",
     "starts_at": "2026-12-30T18:36:46.190Z",
     "expires_at": "2027-01-15T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
-    "source_url": "https://game.naver.com/lounge/Fortress3_BLUE/board/detail/8643553",
-    "verified_at": "2027-01-02T06:32:27.286Z"
+    "source_url": "https://game.naver.com/lounge/Fortress3_BLUE/board/detail/8647301",
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "epic-another-crabs-treasure-643c46-2026-12-31",
@@ -2850,16 +2901,16 @@
     "category": "mobile-game",
     "code": "HAPPY2027",
     "offer_type": "redeem_code",
-    "title": "2027년 새해 특별 선물",
+    "title": "숲의소환단 2027년 새해 특별 선물 쿠폰",
     "reward_summary": "새해 특별 쿠폰 보상",
-    "note": "계정당 1회 입력 가능",
+    "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-30T12:37:23.538Z",
-    "expires_at": "2027-01-31T23:59:00+09:00",
+    "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Tree_World/board/detail/8642425",
-    "verified_at": "2027-01-02T06:33:09.059Z"
+    "verified_at": "2027-01-02T12:30:17.140Z"
   },
   {
     "id": "tree-world-thanks2026",
@@ -2867,16 +2918,16 @@
     "category": "mobile-game",
     "code": "THANKS2026",
     "offer_type": "redeem_code",
-    "title": "2026년 연말 감사 선물",
+    "title": "숲의소환단 2026년 연말 감사 선물 쿠폰",
     "reward_summary": "연말 감사 쿠폰 보상",
-    "note": "계정당 1회 입력 가능",
+    "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-30T12:37:23.538Z",
-    "expires_at": "2027-01-31T23:59:00+09:00",
+    "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Tree_World/board/detail/8642425",
-    "verified_at": "2027-01-02T06:33:09.059Z"
+    "verified_at": "2027-01-02T12:30:17.140Z"
   },
   {
     "id": "star-sailors-welcome2027",
@@ -2886,14 +2937,14 @@
     "offer_type": "redeem_code",
     "title": "2027년 맞이 GM 쿠폰 선물",
     "reward_summary": "금빛 메모리 피스 20개, 금빛 나침반 2개, 은빛 나침반 7개, 골드 202700",
-    "note": "서버 계정당 1회 입력 가능",
+    "note": "서버 계정당 1회만 수령 가능",
     "starts_at": "2026-12-30T12:37:23.538Z",
     "expires_at": "2027-01-31T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Star_Sailors/board/detail/8642433",
-    "verified_at": "2027-01-02T06:33:09.059Z"
+    "verified_at": "2027-01-02T12:30:14.645Z"
   },
   {
     "id": "raising-souls-soul-dash",
@@ -2918,16 +2969,16 @@
     "category": "mobile-game",
     "code": "WORHEROWITHU",
     "offer_type": "redeem_code",
-    "title": "크리스마스 티야의 특별한 만남 | 교환 코드",
-    "reward_summary": "레어 소환 수정 3개 + 대형 체력 포션 1개",
-    "note": "크리스마스 기념 전 서버 교환 코드",
+    "title": "크리스마스 티야의 특별한 만남 교환 코드",
+    "reward_summary": "레어 소환 수정 x3 + 대형 체력 포션 x1",
+    "note": "KST 기준 2027년 1월 11일 16:59까지",
     "starts_at": "2026-12-30T12:35:14.159Z",
     "expires_at": "2027-01-11T16:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Watcher_of_Realms/board/detail/8642223",
-    "verified_at": "2027-01-02T06:32:04.946Z"
+    "verified_at": "2027-01-02T12:29:08.227Z"
   },
   {
     "id": "busy-saviour-newyear2027",
@@ -2935,16 +2986,16 @@
     "category": "mobile-game",
     "code": "NEWYEAR2027",
     "offer_type": "redeem_code",
-    "title": "비지 세이비어 신년 이벤트 기념 쿠폰",
-    "reward_summary": "신년 이벤트 기념 보상",
-    "note": "신규 이벤트 기념 공용 쿠폰",
+    "title": "비지 세이비어 신년 이벤트 쿠폰",
+    "reward_summary": "신년 이벤트 보상",
+    "note": "신년 이벤트 기념 쿠폰",
     "starts_at": "2026-12-30T12:34:43.490Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/busysavior/board/detail/8641151",
-    "verified_at": "2027-01-02T06:31:31.296Z"
+    "verified_at": "2027-01-02T12:28:27.392Z"
   },
   {
     "id": "that-guy-is-a-dragon-dtamazing",
@@ -2952,16 +3003,16 @@
     "category": "mobile-game",
     "code": "DTAMAZING",
     "offer_type": "redeem_code",
-    "title": "그놈은 드래곤 1주년 기념 쿠폰 4",
+    "title": "그놈은 드래곤 1주년 기념 코드 4",
     "reward_summary": "운명 소환권 10개, 영혼 연금술약 20개, 4시간 자원 선택 상자 3개",
-    "note": "1주년 기념 특별 교환 코드",
+    "note": "1주년 기념 PV 공개 특별 교환 코드",
     "starts_at": "2026-12-30T12:34:32.134Z",
     "expires_at": "2027-01-28T00:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Dragon_Traveler/board/detail/8643088",
-    "verified_at": "2027-01-02T06:31:29.448Z"
+    "verified_at": "2027-01-02T12:28:25.724Z"
   },
   {
     "id": "that-guy-is-a-dragon-dtcombo",
@@ -2969,16 +3020,16 @@
     "category": "mobile-game",
     "code": "DTCOMBO",
     "offer_type": "redeem_code",
-    "title": "그놈은 드래곤 1주년 기념 쿠폰 3",
+    "title": "그놈은 드래곤 1주년 기념 코드 3",
     "reward_summary": "전승의 드래곤 크리스탈 30개, 황금 호각 20개, 4시간 자원 선택 상자 3개",
-    "note": "1주년 기념 특별 교환 코드",
+    "note": "1주년 기념 PV 공개 특별 교환 코드",
     "starts_at": "2026-12-30T12:34:32.134Z",
     "expires_at": "2027-01-28T00:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Dragon_Traveler/board/detail/8643088",
-    "verified_at": "2027-01-02T06:31:29.448Z"
+    "verified_at": "2027-01-02T12:28:25.724Z"
   },
   {
     "id": "that-guy-is-a-dragon-dtgreat",
@@ -2986,16 +3037,16 @@
     "category": "mobile-game",
     "code": "DTGREAT",
     "offer_type": "redeem_code",
-    "title": "그놈은 드래곤 1주년 기념 쿠폰 2",
+    "title": "그놈은 드래곤 1주년 기념 코드 2",
     "reward_summary": "다이아 1,000개, 소환권 20개, 4시간 자원 선택 상자 3개",
-    "note": "1주년 기념 특별 교환 코드",
+    "note": "1주년 기념 PV 공개 특별 교환 코드",
     "starts_at": "2026-12-30T12:34:32.134Z",
     "expires_at": "2027-01-28T00:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Dragon_Traveler/board/detail/8643088",
-    "verified_at": "2027-01-02T06:31:29.448Z"
+    "verified_at": "2027-01-02T12:28:25.724Z"
   },
   {
     "id": "that-guy-is-a-dragon-dt1stbonus",
@@ -3003,16 +3054,16 @@
     "category": "mobile-game",
     "code": "DT1STBONUS",
     "offer_type": "redeem_code",
-    "title": "그놈은 드래곤 1주년 기념 쿠폰 1",
+    "title": "그놈은 드래곤 1주년 기념 코드 1",
     "reward_summary": "다이아 1,000개, 2시간 자원 선택 상자 1개, 칭호 1개",
-    "note": "1주년 기념 특별 교환 코드",
+    "note": "1주년 기념 PV 공개 특별 교환 코드",
     "starts_at": "2026-12-30T12:34:32.134Z",
     "expires_at": "2027-01-28T00:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Dragon_Traveler/board/detail/8643088",
-    "verified_at": "2027-01-02T06:31:29.448Z"
+    "verified_at": "2027-01-02T12:28:25.724Z"
   },
   {
     "id": "genshin-impact-tsaritsa",
@@ -3054,16 +3105,16 @@
     "category": "mobile-game",
     "code": "27NEWJAN",
     "offer_type": "redeem_code",
-    "title": "발할라 서바이벌 1월 월간 쿠폰",
+    "title": "1월 월간 쿠폰 이벤트",
     "reward_summary": "영웅 조각 랜덤 상자 20개, 희귀 무기 소환권 10장, 영광의 보석 1회 소환권 10장",
     "note": "계정당 최대 1회 수령 가능",
     "starts_at": "2026-12-30T06:50:33.838Z",
-    "expires_at": "2027-01-31T23:59:59+09:00",
+    "expires_at": "2027-01-31T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/valhallasurvival/board/detail/8641189",
-    "verified_at": "2027-01-02T06:33:06.606Z"
+    "verified_at": "2027-01-02T12:30:14.645Z"
   },
   {
     "id": "my-little-goddess-merryxmas2026",
@@ -3071,16 +3122,16 @@
     "category": "mobile-game",
     "code": "MERRYXMAS2026",
     "offer_type": "redeem_code",
-    "title": "마이 리틀 가디스 크리스마스 쿠폰",
+    "title": "크리스마스 쿠폰",
     "reward_summary": "크리스마스 기념 보상",
-    "note": "계정당 1회 입력 가능",
+    "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-30T06:50:33.838Z",
-    "expires_at": "2027-01-31T23:59:59+09:00",
+    "expires_at": "2027-01-31T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/MyLittleGoddess/board/detail/8641391",
-    "verified_at": "2027-01-02T06:33:06.606Z"
+    "verified_at": "2027-01-02T12:30:14.645Z"
   },
   {
     "id": "my-little-goddess-mylittlegoddess",
@@ -3088,16 +3139,16 @@
     "category": "mobile-game",
     "code": "MYLITTLEGODDESS",
     "offer_type": "redeem_code",
-    "title": "마이 리틀 가디스 정식 쿠폰",
-    "reward_summary": "픽업 영웅 소환권 30개, 다이아몬드 3000개, SSR 기본 영웅 선택권 1개, 골드 던전 열쇠 5개",
-    "note": "계정당 1회 입력 가능",
+    "title": "마이 리틀 가디스 쿠폰",
+    "reward_summary": "픽업 영웅 소환권 30개, 다이아몬드 3000개, SSR 기본 영웅 선택권 1개 등",
+    "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-30T06:50:33.838Z",
-    "expires_at": "2027-12-31T23:59:59+09:00",
+    "expires_at": "2027-12-31T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/MyLittleGoddess/board/detail/8641391",
-    "verified_at": "2027-01-02T06:33:06.606Z"
+    "verified_at": "2027-01-02T12:30:14.645Z"
   },
   {
     "id": "my-little-goddess-newyear2027",
@@ -3105,16 +3156,16 @@
     "category": "mobile-game",
     "code": "NEWYEAR2027",
     "offer_type": "redeem_code",
-    "title": "마이 리틀 가디스 새해 기념 쿠폰",
-    "reward_summary": "픽업 영웅 소환권 20개, 픽업 펫 소환권 10개, 펫 경주 티켓 4개, 홈런 게임 티켓 4개",
-    "note": "계정당 1회 입력 가능",
+    "title": "새해 쿠폰",
+    "reward_summary": "픽업 영웅 소환권 20개, 픽업 펫 소환권 10개 등",
+    "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-30T06:50:33.838Z",
-    "expires_at": "2027-03-31T23:59:59+09:00",
+    "expires_at": "2027-03-31T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/MyLittleGoddess/board/detail/8641391",
-    "verified_at": "2027-01-02T06:33:06.606Z"
+    "verified_at": "2027-01-02T12:30:14.645Z"
   },
   {
     "id": "chosun-classic-happynewyear2027",
@@ -3156,7 +3207,7 @@
     "category": "mobile-game",
     "code": "ByeY26",
     "offer_type": "redeem_code",
-    "title": "토이 삼국 쿠폰",
+    "title": "토이 삼국 새해 기념 쿠폰",
     "reward_summary": "게임 내 보상",
     "note": "유효기간 내 사용 가능",
     "starts_at": "2026-12-30T06:47:03.948Z",
@@ -3165,7 +3216,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/toysamguk/board/detail/8641405",
-    "verified_at": "2027-01-02T06:31:26.807Z"
+    "verified_at": "2027-01-02T12:28:22.988Z"
   },
   {
     "id": "samgukji-jehu-1808-716e4c5ea-1",
@@ -3190,16 +3241,16 @@
     "category": "mobile-game",
     "code": "fhbhdsy2",
     "offer_type": "redeem_code",
-    "title": "새해맞이 연속 선물! 2일차",
+    "title": "호드 워 새해맞이 선물 2",
     "reward_summary": "다이아 450개, 전설 핵심 조각 선택 4개, 드래곤룬 크리스탈 150개",
     "note": "캐릭터당 1회 사용 가능",
     "starts_at": "2026-12-30T00:30:46.189Z",
-    "expires_at": "2027-01-31T23:59:00+09:00",
+    "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Horde_War_Avengers_Summon/board/detail/8634063",
-    "verified_at": "2027-01-02T06:32:11.637Z"
+    "verified_at": "2027-01-02T12:29:11.839Z"
   },
   {
     "id": "galaxy-express-welcometoge",
@@ -3209,14 +3260,14 @@
     "offer_type": "redeem_code",
     "title": "은하열차 키우기 오픈 기념 쿠폰",
     "reward_summary": "보석 30,000개, 일반 도트봇 설계도 20장, 고급 도트봇 설계도 10장, 봉인된 초대 티켓 20장, 유실 기술 복원 키 10개",
-    "note": "계정당 1회 사용 가능, 사용 기한 없음",
+    "note": "계정당 1회 입력 가능, 사용 기한 없음",
     "starts_at": "2026-12-29T18:39:41.035Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/galaxyexpress/board/detail/8639926",
-    "verified_at": "2027-01-02T00:31:36.574Z"
+    "verified_at": "2027-01-02T12:30:08.153Z"
   },
   {
     "id": "raising-souls-soul-soar",
@@ -3241,16 +3292,16 @@
     "category": "pc-game",
     "code": "2MORENIGHTS",
     "offer_type": "redeem_code",
-    "title": "새해 카운트다운 D-2 쿠폰",
-    "reward_summary": "2,000 크링 + 전용 아이템 행운상자 1개",
-    "note": "UID당 1회 사용 가능",
+    "title": "새해 카운트다운 쿠폰 (3)",
+    "reward_summary": "신년 특별 쿠폰 보상",
+    "note": "로비 [메뉴] > [환경설정] > [일반] – [쿠폰 번호 입력]",
     "starts_at": "2026-12-29T18:38:28.309Z",
     "expires_at": "2027-01-15T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
-    "source_url": "https://game.naver.com/lounge/Fortress3_BLUE/board/detail/8640068",
-    "verified_at": "2027-01-02T06:32:27.286Z"
+    "source_url": "https://game.naver.com/lounge/Fortress3_BLUE/board/detail/8647301",
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "watcher-of-realms-annibesthero",
@@ -3258,16 +3309,16 @@
     "category": "mobile-game",
     "code": "ANNIBESTHERO",
     "offer_type": "redeem_code",
-    "title": "연간 영웅 투표 이벤트 교환 코드",
-    "reward_summary": "레어 소환 수정 3개 + 대형 체력 포션 1개",
-    "note": "연간 영웅 투표 기념 교환 코드",
+    "title": "연간 영웅 투표 기념 교환 코드",
+    "reward_summary": "레어 소환 수정 x3 + 대형 체력 포션 x1",
+    "note": "서버 시간 기준 2027년 1월 6일 23:59까지",
     "starts_at": "2026-12-29T18:37:04.523Z",
     "expires_at": "2027-01-06T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Watcher_of_Realms/board/detail/8638855",
-    "verified_at": "2027-01-02T06:32:04.946Z"
+    "verified_at": "2027-01-02T12:29:08.227Z"
   },
   {
     "id": "epic-the-survivalists-a43bfc-2026-12-30",
@@ -3297,14 +3348,14 @@
     "offer_type": "redeem_code",
     "title": "다람쥐키우기 미지의 세계 오픈 기념 쿠폰",
     "reward_summary": "보석 1,000개 + 황금 도토리 500개",
-    "note": "계정당 1회 사용 가능",
+    "note": "계정당 1회 입력 가능",
     "starts_at": "2026-12-29T12:43:21.522Z",
     "expires_at": "2027-03-28T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Squirrel_Sheriff/board/detail/8638699",
-    "verified_at": "2027-01-01T18:29:14.627Z"
+    "verified_at": "2027-01-02T12:30:08.153Z"
   },
   {
     "id": "raising-souls-soul-rush",
@@ -3346,7 +3397,7 @@
     "category": "mobile-game",
     "code": "LEGENDS10",
     "offer_type": "redeem_code",
-    "title": "서버 시즌 기념 교환 코드",
+    "title": "전설의 서 시즌 오픈 기념 교환 코드",
     "reward_summary": "일망석 주사위 5개, 용수석 500개, 극소형 체력빵 2개, 골드 5,000,000",
     "note": "계정당 1회 사용 가능",
     "starts_at": "2026-12-29T12:41:27.658Z",
@@ -3355,7 +3406,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Dragonheir_Silent_Gods/board/detail/8638987",
-    "verified_at": "2027-01-02T06:32:09.117Z"
+    "verified_at": "2027-01-02T12:29:09.435Z"
   },
   {
     "id": "dugeundugun-town-bizboom",
@@ -3363,16 +3414,16 @@
     "category": "mobile-game",
     "code": "BIZBOOM",
     "offer_type": "redeem_code",
-    "title": "연말 깜짝 선물",
+    "title": "두근두근타운 연말 깜짝 선물",
     "reward_summary": "달빛 크리스탈 x30",
-    "note": "계정당 1회 사용 가능",
+    "note": "계정당 1회 입력 가능",
     "starts_at": "2026-12-29T12:40:41.433Z",
     "expires_at": "2027-02-01T00:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Heartopia/board/detail/8638856",
-    "verified_at": "2027-01-02T06:31:22.372Z"
+    "verified_at": "2027-01-02T12:28:19.654Z"
   },
   {
     "id": "gumballs-dungeons-dl2396",
@@ -3822,16 +3873,16 @@
     "category": "mobile-game",
     "code": "NAVER500Gift",
     "offer_type": "redeem_code",
-    "title": "드림 가든 라운지 500명 돌파 기념 쿠폰",
+    "title": "네이버 라운지 500명 돌파 기념 쿠폰",
     "reward_summary": "다이아x77, 물방울x77, 가속 풍차x77, 벚꽃 꽃잎x25",
-    "note": "대소문자 구분 필요",
+    "note": "대소문자 구분 입력",
     "starts_at": "2026-12-28T18:36:22.584Z",
     "expires_at": "2027-01-07T00:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Dream_Garden_Cozy_Lite_Management/board/detail/8635516",
-    "verified_at": "2027-01-02T06:32:30.620Z"
+    "verified_at": "2027-01-02T12:29:42.552Z"
   },
   {
     "id": "fortress3-blue-3cheers2027",
@@ -3839,16 +3890,16 @@
     "category": "pc-game",
     "code": "3CHEERS2027",
     "offer_type": "redeem_code",
-    "title": "새해 카운트다운 D-3 쿠폰",
-    "reward_summary": "2,000 크링 + 전용 아이템 행운상자 1개",
-    "note": "UID당 1회 사용 가능",
+    "title": "새해 카운트다운 쿠폰 (2)",
+    "reward_summary": "신년 특별 쿠폰 보상",
+    "note": "로비 [메뉴] > [환경설정] > [일반] – [쿠폰 번호 입력]",
     "starts_at": "2026-12-28T18:36:15.720Z",
     "expires_at": "2027-01-15T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
-    "source_url": "https://game.naver.com/lounge/Fortress3_BLUE/board/detail/8636600",
-    "verified_at": "2027-01-02T06:32:27.286Z"
+    "source_url": "https://game.naver.com/lounge/Fortress3_BLUE/board/detail/8647301",
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "overtime-dokkaebi-파순토벌",
@@ -3858,14 +3909,14 @@
     "offer_type": "redeem_code",
     "title": "업데이트 기념 쿠폰",
     "reward_summary": "보석 3,000개, 동료 뽑기권 10장",
-    "note": "1월 10일까지, 우편함 → 쿠폰 입력",
+    "note": "우편함 -> 쿠폰 입력",
     "starts_at": "2026-12-28T18:36:05.837Z",
-    "expires_at": "2027-01-10T23:59:59+09:00",
+    "expires_at": "2027-01-10T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Overtime_Dokkaebi/board/detail/8636760",
-    "verified_at": "2027-01-02T06:32:25.171Z"
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "jojos-golden-spirit-1798482930255",
@@ -3890,16 +3941,16 @@
     "category": "mobile-game",
     "code": "esdftbw1",
     "offer_type": "redeem_code",
-    "title": "새해맞이 연속 선물! 1일차",
+    "title": "호드 워 새해맞이 선물 1",
     "reward_summary": "다이아 200개, 영웅 경험치 660k, 장신구 뽑기권 2개",
     "note": "캐릭터당 1회 사용 가능",
     "starts_at": "2026-12-28T18:35:21.948Z",
-    "expires_at": "2027-01-31T23:59:00+09:00",
+    "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Horde_War_Avengers_Summon/board/detail/8634063",
-    "verified_at": "2027-01-02T06:32:11.637Z"
+    "verified_at": "2027-01-02T12:29:11.839Z"
   },
   {
     "id": "epic-alien-isolation-2026-12-29",
@@ -3996,15 +4047,15 @@
     "code": "derhj1228",
     "offer_type": "redeem_code",
     "title": "월요일 선물 쿠폰",
-    "reward_summary": "월요일 선물 패키지",
-    "note": "게임 내 [혜택] > [접속 패키지]에서 입력",
+    "reward_summary": "월요일 선물 패키지 보상",
+    "note": "유효기간 2027년 1월 4일까지",
     "starts_at": "2026-12-28T12:40:44.904Z",
     "expires_at": "2027-01-04T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Devil_2M/board/detail/8635602",
-    "verified_at": "2027-01-02T06:31:17.911Z"
+    "verified_at": "2027-01-02T12:28:12.303Z"
   },
   {
     "id": "gumballs-dungeons-dl7941",
@@ -4114,16 +4165,16 @@
     "category": "pc-game",
     "code": "HAPPY2027",
     "offer_type": "redeem_code",
-    "title": "묵혼 온라인 새해 맞이 선물 코드",
-    "reward_summary": "희영신년(15일) 칭호, 신년 용돈봉투*27, 붉은원석 조각 주머니*100, 수호자의 주문서*3 등",
+    "title": "새해 맞이 선물 코드",
+    "reward_summary": "희영신년 칭호(15일), 신년 용돈봉투x27, 붉은원석 조각 주머니x100 외 부적 패키지",
     "note": "마을의 수행 안내인 NPC에게 입력",
     "starts_at": "2026-12-28T06:55:53.373Z",
-    "expires_at": "2027-01-03T23:59:59+09:00",
+    "expires_at": "2027-01-03T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/MOOKHON/board/detail/8634789",
-    "verified_at": "2027-01-02T06:32:30.620Z"
+    "verified_at": "2027-01-02T12:29:42.552Z"
   },
   {
     "id": "mookhon-xmas2026",
@@ -4148,16 +4199,16 @@
     "category": "mobile-game",
     "code": "BRwxkTPm",
     "offer_type": "redeem_code",
-    "title": "삼국지: 킹덤 주간 선물 코드",
-    "reward_summary": "주간 선물 보상",
-    "note": "프로필 아이콘 > 선물 교환에서 입력",
+    "title": "주간 선물 코드",
+    "reward_summary": "인게임 아이템 보상",
+    "note": "좌측 상단 프로필 > 선물 교환",
     "starts_at": "2026-12-28T06:55:49.688Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Samgukji_Kingdom/board/detail/8633777",
-    "verified_at": "2027-01-02T06:32:30.620Z"
+    "verified_at": "2027-01-02T12:29:42.552Z"
   },
   {
     "id": "potatozombie-g3wz6pcpvauzd4",
@@ -4165,16 +4216,16 @@
     "category": "mobile-game",
     "code": "G3WZ6PCPVAUZD4",
     "offer_type": "redeem_code",
-    "title": "감자슉슈슉 주간 특별 쿠폰",
-    "reward_summary": "주간 특별 보상",
-    "note": "프로필 > 교환코드 입력",
+    "title": "주간 특별 쿠폰",
+    "reward_summary": "인게임 아이템 보상",
+    "note": "좌측 상단 프로필 > 교환코드 입력",
     "starts_at": "2026-12-28T06:55:49.688Z",
     "expires_at": "2027-01-03T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/potatozombie/board/detail/8634064",
-    "verified_at": "2027-01-02T06:32:30.620Z"
+    "verified_at": "2027-01-02T12:29:42.552Z"
   },
   {
     "id": "merge-seasons-meowtrick",
@@ -4199,16 +4250,16 @@
     "category": "mobile-game",
     "code": "1228WNRKSZNVHS",
     "offer_type": "redeem_code",
-    "title": "쿠로코의 농구 주간 선물 쿠폰",
-    "reward_summary": "주간 선물 보상",
-    "note": "이벤트 홀 >> 혜택 이벤트 >> 쿠폰 교환에서 입력",
+    "title": "주간 선물 쿠폰",
+    "reward_summary": "인게임 아이템 보상",
+    "note": "이벤트 홀 >> 혜택 이벤트 >> 쿠폰 교환",
     "starts_at": "2026-12-28T06:55:49.688Z",
     "expires_at": "2027-01-03T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/kurobas_sr/board/detail/8634335",
-    "verified_at": "2027-01-02T06:32:30.620Z"
+    "verified_at": "2027-01-02T12:29:42.552Z"
   },
   {
     "id": "beastlord-the-new-land-bl3hwl9ur",
@@ -4233,16 +4284,16 @@
     "category": "mobile-game",
     "code": "HFHamoGIFT",
     "offer_type": "redeem_code",
-    "title": "드림 가든 주간 특별 혜택 쿠폰",
+    "title": "주간 특별 쿠폰",
     "reward_summary": "다이아x50, 플라워 코인x20, 벚꽃 꽃잎x20",
-    "note": "대소문자 구분 필요",
+    "note": "영문 대소문자 유의",
     "starts_at": "2026-12-28T06:55:49.688Z",
     "expires_at": "2027-01-04T00:00:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Dream_Garden_Cozy_Lite_Management/board/detail/8634605",
-    "verified_at": "2027-01-02T06:32:30.620Z"
+    "verified_at": "2027-01-02T12:29:42.552Z"
   },
   {
     "id": "waste-gunstar-idle-rpg-yufl4564",
@@ -4319,7 +4370,7 @@
     "code": "6E3mC8t7",
     "offer_type": "redeem_code",
     "title": "[12월 28일] 월요일 선물",
-    "reward_summary": "아이템 보상",
+    "reward_summary": "멋진 아이템",
     "note": "게임 내 설정 > 계정 > 교환 코드에서 입력",
     "starts_at": "2026-12-28T06:54:30.650Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
@@ -4327,7 +4378,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/tokyo_ghoul_awakening/board/detail/8634376",
-    "verified_at": "2027-01-02T06:32:04.946Z"
+    "verified_at": "2027-01-02T12:29:08.227Z"
   },
   {
     "id": "top-heroes-naverpay",
@@ -4352,16 +4403,16 @@
     "category": "mobile-game",
     "code": "1VA7VQ98",
     "offer_type": "redeem_code",
-    "title": "귀판오분전 특별 쿠폰",
-    "reward_summary": "특별 보상 아이템",
-    "note": "대소문자 구분 입력",
+    "title": "귀판오분전 12월 28일 특별 쿠폰",
+    "reward_summary": "특별 쿠폰 보상",
+    "note": "대소문자 구분 입력, 계정당 1회 사용 가능",
     "starts_at": "2026-12-28T06:54:13.824Z",
-    "expires_at": "2027-01-03T23:59:59+09:00",
+    "expires_at": "2027-01-03T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Ghostvengers/board/detail/8634066",
-    "verified_at": "2027-01-02T06:31:24.769Z"
+    "verified_at": "2027-01-02T12:28:21.343Z"
   },
   {
     "id": "dugeundugun-town-p9k3n7a5m2r8",
@@ -4369,16 +4420,16 @@
     "category": "mobile-game",
     "code": "p9k3n7a5m2r8",
     "offer_type": "redeem_code",
-    "title": "주간 깜짝 선물",
+    "title": "두근두근타운 주간 깜짝 선물",
     "reward_summary": "소원별 x3, 수리 키트 x5, 성장제 x10",
-    "note": "계정당 1회 사용 가능",
+    "note": "계정당 1회 입력 가능",
     "starts_at": "2026-12-28T06:54:09.384Z",
     "expires_at": "2027-02-06T00:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Heartopia/board/detail/8634598",
-    "verified_at": "2027-01-02T06:31:22.372Z"
+    "verified_at": "2027-01-02T12:28:19.654Z"
   },
   {
     "id": "sword-x-staff-sxssns04",
@@ -4403,16 +4454,16 @@
     "category": "mobile-game",
     "code": "MON8V1D",
     "offer_type": "redeem_code",
-    "title": "언데드 워: 쫄병팡팡 월요일 교환 코드",
-    "reward_summary": "월요일 전용 패키지 보상",
-    "note": "게임 화면 우측 상단 [메뉴]→[설정]→[교환 코드]에서 입력",
+    "title": "언데드 워 월요일 깜짝 선물",
+    "reward_summary": "월요일 전용 패키지",
+    "note": "게임 내 메뉴 -> 설정 -> 교환 코드에서 입력",
     "starts_at": "2026-12-28T06:54:07.894Z",
     "expires_at": "2027-06-30T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Undead_War_Minion_Pop/board/detail/8634234",
-    "verified_at": "2027-01-02T06:31:19.795Z"
+    "verified_at": "2027-01-02T12:28:13.494Z"
   },
   {
     "id": "dungeon-hunter-6-dz5k6cg",
@@ -4421,7 +4472,7 @@
     "code": "dz5k6cg",
     "offer_type": "redeem_code",
     "title": "12/28 월요병 극복 쿠폰",
-    "reward_summary": "다이아 200, 전설 소환 스크롤 5, SSR 부관 조각 50",
+    "reward_summary": "다이아 200개, 전설 소환 스크롤 5개, SSR 부관 조각 50개",
     "note": "20레벨 이상 사용 가능",
     "starts_at": "2026-12-28T06:54:07.894Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
@@ -4429,7 +4480,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Dungeon_Hunter6_Awakening/board/detail/8634236",
-    "verified_at": "2027-01-02T06:31:17.911Z"
+    "verified_at": "2027-01-02T12:28:12.303Z"
   },
   {
     "id": "log-w-kad2fgq",
@@ -4438,7 +4489,7 @@
     "code": "kad2fgq",
     "offer_type": "redeem_code",
     "title": "12/28 월요일 쿠폰",
-    "reward_summary": "뽑기 코인 선택 상자 5개, 장비 강화석 40개",
+    "reward_summary": "뽑기 코인 선택 상자x5, 장비 강화석x40",
     "note": "캐릭터 당 1회 사용 가능",
     "starts_at": "2026-12-28T06:54:02.737Z",
     "expires_at": "2027-02-28T23:59:59+09:00",
@@ -4446,7 +4497,7 @@
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/ROGW_Remains_Of_Gods/board/detail/8634238",
-    "verified_at": "2027-01-02T00:29:55.208Z"
+    "verified_at": "2027-01-02T12:28:09.706Z"
   },
   {
     "id": "dragon-w-d8f1v7j",
@@ -4471,16 +4522,16 @@
     "category": "pc-game",
     "code": "4EVERBLUE",
     "offer_type": "redeem_code",
-    "title": "새해 카운트다운 D-4 쿠폰",
+    "title": "새해 카운트다운 쿠폰 (1)",
     "reward_summary": "2,000 크링 + 전용 아이템 행운상자 1개",
-    "note": "UID당 1회 사용 가능",
+    "note": "로비 [메뉴] > [환경설정] > [일반] – [쿠폰 번호 입력]",
     "starts_at": "2026-12-27T18:26:52.556Z",
     "expires_at": "2027-01-15T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
-    "source_url": "https://game.naver.com/lounge/Fortress3_BLUE/board/detail/8633384",
-    "verified_at": "2027-01-02T06:32:27.286Z"
+    "source_url": "https://game.naver.com/lounge/Fortress3_BLUE/board/detail/8647301",
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "acorn-expedition-1798395984553",
@@ -4595,14 +4646,14 @@
     "offer_type": "redeem_code",
     "title": "소년가행 일요일 주말 쿠폰",
     "reward_summary": "잠룡패 ×5, 등천주 ×10",
-    "note": "주말 성장 지원 쿠폰",
+    "note": "2027년 1월 31일까지 사용 가능",
     "starts_at": "2026-12-27T06:32:27.335Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/TheBloodofYouth/board/detail/8631597",
-    "verified_at": "2027-01-02T06:31:31.296Z"
+    "verified_at": "2027-01-02T12:28:27.392Z"
   },
   {
     "id": "busy-saviour-a4kc8mwg",
@@ -4610,16 +4661,16 @@
     "category": "mobile-game",
     "code": "a4kc8mwg",
     "offer_type": "redeem_code",
-    "title": "비지 세이비어 12월 27일 주말 쿠폰",
-    "reward_summary": "특별 주말 보상",
-    "note": "주말 기념 공용 쿠폰",
+    "title": "비지 세이비어 주말 쿠폰",
+    "reward_summary": "특별 주말 쿠폰 보상",
+    "note": "2027년 1월 31일까지 사용 가능",
     "starts_at": "2026-12-27T06:32:27.335Z",
     "expires_at": "2027-01-31T23:59:59+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/busysavior/board/detail/8631185",
-    "verified_at": "2027-01-02T06:31:31.296Z"
+    "verified_at": "2027-01-02T12:28:27.392Z"
   },
   {
     "id": "dragon-w-b2n6q4z",
@@ -4644,16 +4695,16 @@
     "category": "mobile-game",
     "code": "LASTLANTERN",
     "offer_type": "redeem_code",
-    "title": "야근 도깨비 감사 쿠폰 7",
-    "reward_summary": "보석 300, 유물권 2",
-    "note": "우편함에서 7일 안에 수령",
+    "title": "감사 쿠폰 (7)",
+    "reward_summary": "보석 300 · 유물권 2",
+    "note": "우편함 -> 쿠폰 입력",
     "starts_at": "2026-12-27T00:29:27.581Z",
-    "expires_at": "2027-01-25T23:59:59+09:00",
+    "expires_at": "2027-01-25T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Overtime_Dokkaebi/board/detail/8630650",
-    "verified_at": "2027-01-01T12:39:36.345Z"
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "city-demon-hunters-epic4389",
@@ -4662,15 +4713,15 @@
     "code": "EPIC4389",
     "offer_type": "redeem_code",
     "title": "시티 데몬헌터즈 주간 혜택 쿠폰",
-    "reward_summary": "주간 보상",
-    "note": "주간 혜택 공용 쿠폰",
+    "reward_summary": "주간 혜택 보상",
+    "note": "주간 보상 공용 쿠폰",
     "starts_at": "2026-12-27T00:27:55.819Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/ExtraordinaryDemonHunter/board/detail/8631083",
-    "verified_at": "2027-01-02T06:31:29.448Z"
+    "verified_at": "2027-01-02T12:28:25.724Z"
   },
   {
     "id": "lunar-eversoul-week7530",
@@ -4678,16 +4729,16 @@
     "category": "mobile-game",
     "code": "week7530",
     "offer_type": "redeem_code",
-    "title": "에버소울 주말 파이팅 선물",
+    "title": "12/27 주말 파이팅 선물",
     "reward_summary": "주말 특별 선물",
-    "note": "계정당 1회 사용 가능",
+    "note": "계정당 1회 수령 가능",
     "starts_at": "2026-12-27T00:27:20.224Z",
     "expires_at": null,
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/LUNAR_EverSoul/board/detail/8630970",
-    "verified_at": "2027-01-02T06:31:04.447Z"
+    "verified_at": "2027-01-02T12:28:04.133Z"
   },
   {
     "id": "doodle-magic-wizard-vs-slime-6dvplg",
@@ -4712,16 +4763,16 @@
     "category": "mobile-game",
     "code": "VANTSTUDIO",
     "offer_type": "redeem_code",
-    "title": "야근 도깨비 감사 쿠폰",
-    "reward_summary": "보석 300, 황금권 1",
+    "title": "감사 쿠폰 (11)",
+    "reward_summary": "보석 300 · 황금권 1",
     "note": "우편함 -> 쿠폰 입력",
     "starts_at": "2026-12-26T18:25:48.882Z",
-    "expires_at": "2027-01-25T23:59:59+09:00",
+    "expires_at": "2027-01-25T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Overtime_Dokkaebi/board/detail/8630650",
-    "verified_at": "2027-01-02T00:31:08.131Z"
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "overtime-dokkaebi-thankyouyg",
@@ -4729,16 +4780,16 @@
     "category": "mobile-game",
     "code": "THANKYOUYG",
     "offer_type": "redeem_code",
-    "title": "야근 도깨비 감사 쿠폰",
-    "reward_summary": "보석 500, 동료권 2",
+    "title": "감사 쿠폰 (10)",
+    "reward_summary": "보석 500 · 동료권 2",
     "note": "우편함 -> 쿠폰 입력",
     "starts_at": "2026-12-26T18:25:48.882Z",
-    "expires_at": "2027-01-25T23:59:59+09:00",
+    "expires_at": "2027-01-25T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Overtime_Dokkaebi/board/detail/8630650",
-    "verified_at": "2027-01-02T00:31:08.131Z"
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "overtime-dokkaebi-hapjegi100",
@@ -4746,16 +4797,16 @@
     "category": "mobile-game",
     "code": "HAPJEGI100",
     "offer_type": "redeem_code",
-    "title": "야근 도깨비 감사 쿠폰",
-    "reward_summary": "보석 300, 황금권 1",
+    "title": "감사 쿠폰 (9)",
+    "reward_summary": "보석 300 · 황금권 1",
     "note": "우편함 -> 쿠폰 입력",
     "starts_at": "2026-12-26T18:25:48.882Z",
-    "expires_at": "2027-01-25T23:59:59+09:00",
+    "expires_at": "2027-01-25T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Overtime_Dokkaebi/board/detail/8630650",
-    "verified_at": "2027-01-02T00:31:08.131Z"
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "overtime-dokkaebi-namsannight",
@@ -4763,16 +4814,16 @@
     "category": "mobile-game",
     "code": "NAMSANNIGHT",
     "offer_type": "redeem_code",
-    "title": "야근 도깨비 감사 쿠폰",
-    "reward_summary": "보석 500, 동료권 2",
+    "title": "감사 쿠폰 (8)",
+    "reward_summary": "보석 500 · 동료권 2",
     "note": "우편함 -> 쿠폰 입력",
     "starts_at": "2026-12-26T18:25:48.882Z",
-    "expires_at": "2027-01-25T23:59:59+09:00",
+    "expires_at": "2027-01-25T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Overtime_Dokkaebi/board/detail/8630650",
-    "verified_at": "2027-01-02T00:31:08.131Z"
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "overtime-dokkaebi-yageunsudang",
@@ -4780,16 +4831,16 @@
     "category": "mobile-game",
     "code": "YAGEUNSUDANG",
     "offer_type": "redeem_code",
-    "title": "감사 쿠폰 모음 (6)",
+    "title": "감사 쿠폰 (6)",
     "reward_summary": "보석 700",
-    "note": "우편함 → 쿠폰 입력",
+    "note": "우편함 -> 쿠폰 입력",
     "starts_at": "2026-12-26T18:25:48.882Z",
-    "expires_at": "2027-01-25T23:59:59+09:00",
+    "expires_at": "2027-01-25T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Overtime_Dokkaebi/board/detail/8630650",
-    "verified_at": "2027-01-02T06:32:25.171Z"
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "overtime-dokkaebi-bungeoppang",
@@ -4797,16 +4848,16 @@
     "category": "mobile-game",
     "code": "BUNGEOPPANG",
     "offer_type": "redeem_code",
-    "title": "감사 쿠폰 모음 (5)",
+    "title": "감사 쿠폰 (5)",
     "reward_summary": "보석 300 · 동료권 3",
-    "note": "우편함 → 쿠폰 입력",
+    "note": "우편함 -> 쿠폰 입력",
     "starts_at": "2026-12-26T18:25:48.882Z",
-    "expires_at": "2027-01-25T23:59:59+09:00",
+    "expires_at": "2027-01-25T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Overtime_Dokkaebi/board/detail/8630650",
-    "verified_at": "2027-01-02T06:32:25.171Z"
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "overtime-dokkaebi-euljiro11pm",
@@ -4814,16 +4865,16 @@
     "category": "mobile-game",
     "code": "EULJIRO11PM",
     "offer_type": "redeem_code",
-    "title": "감사 쿠폰 모음 (4)",
+    "title": "감사 쿠폰 (4)",
     "reward_summary": "보석 300 · 동료권 3",
-    "note": "우편함 → 쿠폰 입력",
+    "note": "우편함 -> 쿠폰 입력",
     "starts_at": "2026-12-26T18:25:48.882Z",
-    "expires_at": "2027-01-25T23:59:59+09:00",
+    "expires_at": "2027-01-25T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Overtime_Dokkaebi/board/detail/8630650",
-    "verified_at": "2027-01-02T06:32:25.171Z"
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "overtime-dokkaebi-miru2027",
@@ -4831,16 +4882,16 @@
     "category": "mobile-game",
     "code": "MIRU2027",
     "offer_type": "redeem_code",
-    "title": "감사 쿠폰 모음 (3)",
+    "title": "감사 쿠폰 (3)",
     "reward_summary": "보석 500 · 유물권 1",
-    "note": "우편함 → 쿠폰 입력",
+    "note": "우편함 -> 쿠폰 입력",
     "starts_at": "2026-12-26T18:25:48.882Z",
-    "expires_at": "2027-01-25T23:59:59+09:00",
+    "expires_at": "2027-01-25T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Overtime_Dokkaebi/board/detail/8630650",
-    "verified_at": "2027-01-02T06:32:25.171Z"
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "overtime-dokkaebi-kkaebi2027",
@@ -4848,16 +4899,16 @@
     "category": "mobile-game",
     "code": "KKAEBI2027",
     "offer_type": "redeem_code",
-    "title": "감사 쿠폰 모음 (2)",
+    "title": "감사 쿠폰 (2)",
     "reward_summary": "보석 500 · 동료권 2",
-    "note": "우편함 → 쿠폰 입력",
+    "note": "우편함 -> 쿠폰 입력",
     "starts_at": "2026-12-26T18:25:48.882Z",
-    "expires_at": "2027-01-25T23:59:59+09:00",
+    "expires_at": "2027-01-25T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Overtime_Dokkaebi/board/detail/8630650",
-    "verified_at": "2027-01-02T06:32:25.171Z"
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "overtime-dokkaebi-dokkaebiopen",
@@ -4865,16 +4916,16 @@
     "category": "mobile-game",
     "code": "DOKKAEBIOPEN",
     "offer_type": "redeem_code",
-    "title": "감사 쿠폰 모음 (1)",
+    "title": "감사 쿠폰 (1)",
     "reward_summary": "보석 3,000 · 동료권 10 · 황금권 2",
-    "note": "우편함 → 쿠폰 입력",
+    "note": "우편함 -> 쿠폰 입력",
     "starts_at": "2026-12-26T18:25:48.882Z",
-    "expires_at": "2027-01-25T23:59:59+09:00",
+    "expires_at": "2027-01-25T23:59:00+09:00",
     "is_flash": false,
     "status": "active",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Overtime_Dokkaebi/board/detail/8630650",
-    "verified_at": "2027-01-02T06:32:25.171Z"
+    "verified_at": "2027-01-02T12:29:36.364Z"
   },
   {
     "id": "dunjeonpang-35ab4k",
