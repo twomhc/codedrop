@@ -2751,7 +2751,7 @@
     "starts_at": "2026-12-31T00:30:31.911Z",
     "expires_at": "2027-01-02T23:59:00+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/LUNAR_EverSoul/board/detail/8647867",
     "verified_at": "2027-01-02T12:28:04.133Z"
@@ -3505,7 +3505,7 @@
     "starts_at": "2026-12-29T07:03:50.856Z",
     "expires_at": "2027-01-02T23:59:59+09:00",
     "is_flash": true,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/24manru3/board/detail/8637607",
     "verified_at": "2026-12-29T07:03:50.856Z"
@@ -4392,7 +4392,7 @@
     "starts_at": "2026-12-28T06:54:17.903Z",
     "expires_at": "2027-01-02T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Top_Heroes/board/detail/8617860",
     "verified_at": "2026-12-30T06:47:11.768Z"
@@ -5945,7 +5945,7 @@
     "starts_at": "2026-12-26T00:30:31.393Z",
     "expires_at": "2027-01-02T23:59:59+09:00",
     "is_flash": false,
-    "status": "active",
+    "status": "expired",
     "source_track": "regular_scan",
     "source_url": "https://game.naver.com/lounge/Top_Heroes/board/detail/8613586",
     "verified_at": "2026-12-29T07:01:49.284Z"
